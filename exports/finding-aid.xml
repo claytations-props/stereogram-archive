@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4193</quantity>
+    <quantity>4206</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7290,6 +7290,110 @@
       <unittitle>The Flume, Franconia Notch, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
       <unitdate normal="1876/1889">1876–1889</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4199.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4201">
+     <did>
+      <unitid>STA-4201</unitid>
+      <unittitle>Franconia Notch, from Echo Lake</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4200.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4202">
+     <did>
+      <unitid>STA-4202</unitid>
+      <unittitle>Eagle Cliff from Echo Lake, Franconia Notch</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4201.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4203">
+     <did>
+      <unitid>STA-4203</unitid>
+      <unittitle>Eagle Cliff from Echo Lake, Franconia Notch, N.H</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4202.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4204">
+     <did>
+      <unitid>STA-4204</unitid>
+      <unittitle>Echo Lake, Franconia Notch, by Kilburn Brothers</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4203.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4205">
+     <did>
+      <unitid>STA-4205</unitid>
+      <unittitle>Echo Lake and Steamboat, Franconia Notch, N.H</unittitle>
+      <unitdate normal="1876/1889">1876–1889</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4204.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4206">
+     <did>
+      <unitid>STA-4206</unitid>
+      <unittitle>Steamer Ida, Echo Lake, Franconia Notch, N.H, from Robert N. Dennis collection of stereoscopic views 8</unittitle>
+      <unitdate normal="1885/1895">c. 1890</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4205.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4207">
+     <did>
+      <unitid>STA-4207</unitid>
+      <unittitle>Echo Lake, Franconia Notch, N.H, by Kilburn Brothers</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4206.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4208">
+     <did>
+      <unitid>STA-4208</unitid>
+      <unittitle>Echo Lake, Franconia Notch, by Kilburn Brothers 8</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4207.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4209">
+     <did>
+      <unitid>STA-4209</unitid>
+      <unittitle>Echo Lake, Franconia Notch, by Kilburn Brothers 4</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4208.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4210">
+     <did>
+      <unitid>STA-4210</unitid>
+      <unittitle>Echo Lake, Franconia Notch, by Kilburn Brothers 16</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4209.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4211">
+     <did>
+      <unitid>STA-4211</unitid>
+      <unittitle>Echo Lake, Franconia Notch, by Kilburn Brothers 6</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4210.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4212">
+     <did>
+      <unitid>STA-4212</unitid>
+      <unittitle>Echo Lake, Franconia Notch, by Kilburn Brothers 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4211.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4213">
+     <did>
+      <unitid>STA-4213</unitid>
+      <unittitle>Echo Lake, Franconia Notch, by Kilburn Brothers 14</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4212.jpg"/>
      </did>
     </c>
    </c>
