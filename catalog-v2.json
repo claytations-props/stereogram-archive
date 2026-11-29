@@ -304143,5 +304143,1454 @@
    "cliff",
    "trees"
   ]
+ },
+ {
+  "title": "Summit House, Mt. Washington, N.H, by U.S. Stereoscopic Co.",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "c. 1875",
+  "sy": 1875,
+  "era": "mid",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Summit_House%2C_Mt._Washington%2C_N.H%2C_by_U.S._Stereoscopic_Co..jpg/1920px-Summit_House%2C_Mt._Washington%2C_N.H%2C_by_U.S._Stereoscopic_Co..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Summit_House%2C_Mt._Washington%2C_N.H%2C_by_U.S._Stereoscopic_Co..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Summit_House,_Mt._Washington,_N.H,_by_U.S._Stereoscopic_Co..jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1362,
+  "id": "STA-4141",
+  "rect": "rect/4140.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.12,
+  "rot": 0.01,
+  "range": 1.46,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.3555,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Summit_House%2C_Mt._Washington%2C_N.H%2C_by_U.S._Stereoscopic_Co..jpg/1920px-Summit_House%2C_Mt._Washington%2C_N.H%2C_by_U.S._Stereoscopic_Co..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3555,
+   "L": [
+    0.329688,
+    0.0,
+    0.123177,
+    0.0,
+    0.489005,
+    0.458115
+   ],
+   "R": [
+    0.33094,
+    -0.016074,
+    0.529075,
+    -0.007795,
+    0.488229,
+    0.479283
+   ],
+   "g": [
+    1.0,
+    0.9897
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.01° of rotation. Depth measured gentle (1.46% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "U.S. Stereoscopic Co.",
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1875~",
+  "date_start": 1870,
+  "date_end": 1880,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12008746,
+  "source_revision_id": null,
+  "source_sha1": "2153d19879aaf096a6c14808d6458bdd88f1036d"
+ },
+ {
+  "title": "Ascending Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ascending_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Ascending_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/9/96/Ascending_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Ascending_Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1395,
+  "id": "STA-4142",
+  "rect": "rect/4141.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.02,
+  "range": 1.81,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.1353,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Ascending_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Ascending_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.1353,
+   "L": [
+    0.389062,
+    0.0,
+    0.094531,
+    0.0,
+    0.672114,
+    0.279367
+   ],
+   "R": [
+    0.392259,
+    -0.004007,
+    0.518063,
+    -0.008301,
+    0.674488,
+    0.280485
+   ],
+   "g": [
+    0.9547,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.02° of rotation. Depth measured moderate (1.81% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007377,
+  "source_revision_id": null,
+  "source_sha1": "33d4c5db948123e6563405979de8b3088718f643"
+ },
+ {
+  "title": "Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1413,
+  "id": "STA-4143",
+  "rect": "rect/4142.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.31,
+  "rot": 0.03,
+  "range": 3.38,
+  "f": 0.46,
+  "depth": "Deep",
+  "va": 2.3333,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 2.3333,
+   "L": [
+    0.21875,
+    0.0,
+    0.160677,
+    0.0,
+    0.181635,
+    0.470737
+   ],
+   "R": [
+    0.219219,
+    0.000118,
+    0.566004,
+    0.000864,
+    0.180704,
+    0.460271
+   ],
+   "g": [
+    0.9816,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.31% vertical error and 0.03° of rotation. Depth measured deep (3.38% of frame width); hung in the VR Parlor at 46% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007712,
+  "source_revision_id": null,
+  "source_sha1": "c92537a1f1052aa984f8fd80602a0d8356c09f68"
+ },
+ {
+  "title": "Mt. Washington, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1438,
+  "id": "STA-4144",
+  "rect": "rect/4143.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.05,
+  "range": 3.07,
+  "f": 0.85,
+  "depth": "Deep",
+  "va": 1.2464,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.2464,
+   "L": [
+    0.360938,
+    0.0,
+    0.127865,
+    0.0,
+    0.551041,
+    0.336472
+   ],
+   "R": [
+    0.365623,
+    0.00747,
+    0.531806,
+    -0.018047,
+    0.558326,
+    0.339321
+   ],
+   "g": [
+    1.0,
+    0.9543
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.05° of rotation. Depth measured deep (3.07% of frame width); hung in the VR Parlor at 85% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007888,
+  "source_revision_id": null,
+  "source_sha1": "86af4d057c0cb1bb3145e85347387b8eb0581201"
+ },
+ {
+  "title": "Summit of Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Summit_of_Mt._Washington_%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Summit_of_Mt._Washington_%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Summit_of_Mt._Washington_%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Summit_of_Mt._Washington_,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1420,
+  "id": "STA-4145",
+  "rect": "rect/4144.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.01,
+  "range": 0.88,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.2181,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Summit_of_Mt._Washington_%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Summit_of_Mt._Washington_%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.2181,
+   "L": [
+    0.392708,
+    0.0,
+    0.083073,
+    0.0,
+    0.621486,
+    0.308735
+   ],
+   "R": [
+    0.384926,
+    -0.006123,
+    0.51777,
+    0.003738,
+    0.610632,
+    0.325553
+   ],
+   "g": [
+    0.965,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.01° of rotation. Depth measured gentle (0.88% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007474,
+  "source_revision_id": null,
+  "source_sha1": "0bfb200f0e878c059387d06a0e018b7653e27807"
+ },
+ {
+  "title": "Mt. Washington R.R",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Washington_R.R,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1422,
+  "id": "STA-4146",
+  "rect": "rect/4145.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.0,
+  "range": 1.79,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.1624,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.1624,
+   "L": [
+    0.305729,
+    0.0,
+    0.15599,
+    0.0,
+    0.506012,
+    0.100701
+   ],
+   "R": [
+    0.30641,
+    -0.000759,
+    0.506175,
+    -0.003483,
+    0.509374,
+    0.085913
+   ],
+   "g": [
+    1.0,
+    0.9129
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.0° of rotation. Depth measured moderate (1.79% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007440,
+  "source_revision_id": null,
+  "source_sha1": "2ed72c71fbe90ade1aac1befc5201bae0bfbba56"
+ },
+ {
+  "title": "Mt. Washington, from the Fabyan House",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "c. 1872",
+  "sy": 1872,
+  "era": "mid",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mt._Washington%2C_from_the_Fabyan_House%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington%2C_from_the_Fabyan_House%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Mt._Washington%2C_from_the_Fabyan_House%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Washington,_from_the_Fabyan_House,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1417,
+  "id": "STA-4147",
+  "rect": "rect/4146.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.01,
+  "range": 0.71,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.3309,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Mt._Washington%2C_from_the_Fabyan_House%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington%2C_from_the_Fabyan_House%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3309,
+   "L": [
+    0.379167,
+    0.0,
+    0.102344,
+    0.0,
+    0.550302,
+    0.393863
+   ],
+   "R": [
+    0.380124,
+    -0.016273,
+    0.526767,
+    -0.003279,
+    0.551139,
+    0.394689
+   ],
+   "g": [
+    1.0,
+    0.9971
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.01° of rotation. Depth measured gentle (0.71% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1872~",
+  "date_start": 1867,
+  "date_end": 1877,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 10250396,
+  "source_revision_id": null,
+  "source_sha1": "0ad690221da266359e8abdd5e1123b5e9633ff7d"
+ },
+ {
+  "title": "Foot, Mt. Washington R.R",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Foot%2C_Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Foot%2C_Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/28/Foot%2C_Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Foot,_Mt._Washington_R.R,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1356,
+  "id": "STA-4148",
+  "rect": "rect/4147.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.0,
+  "range": 1.76,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.0864,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Foot%2C_Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Foot%2C_Mt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0864,
+   "L": [
+    0.419271,
+    0.0,
+    0.054948,
+    0.0,
+    0.77918,
+    0.073081
+   ],
+   "R": [
+    0.417908,
+    -0.002484,
+    0.513221,
+    -0.000911,
+    0.781044,
+    0.061422
+   ],
+   "g": [
+    0.9635,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.0° of rotation. Depth measured moderate (1.76% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12008751,
+  "source_revision_id": null,
+  "source_sha1": "2a7a30e0178cd015d7694a6f727bd169c483b27c"
+ },
+ {
+  "title": "Engine, Mt. Washington Railroad",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Engine%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Engine%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Engine%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Engine,_Mt._Washington_Railroad,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1384,
+  "id": "STA-4149",
+  "rect": "rect/4148.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.02,
+  "range": 0.62,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8873,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Engine%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Engine%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8873,
+   "L": [
+    0.38125,
+    0.0,
+    0.097135,
+    0.0,
+    0.84964,
+    0.080844
+   ],
+   "R": [
+    0.382616,
+    -0.007435,
+    0.529158,
+    0.004373,
+    0.849531,
+    0.067316
+   ],
+   "g": [
+    1.0,
+    0.9933
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.02° of rotation. Depth measured gentle (0.62% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12008530,
+  "source_revision_id": null,
+  "source_sha1": "baffdf2e254cf44ecad837d535a4169bf1ea0af4"
+ },
+ {
+  "title": "Railway up Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Railway_up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Railway_up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/04/Railway_up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Railway_up_Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1421,
+  "id": "STA-4150",
+  "rect": "rect/4149.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.03,
+  "range": 1.0,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8874,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Railway_up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Railway_up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8874,
+   "L": [
+    0.40625,
+    0.0,
+    0.08099,
+    0.0,
+    0.881645,
+    0.049649
+   ],
+   "R": [
+    0.404632,
+    -0.001572,
+    0.506378,
+    -0.009161,
+    0.882743,
+    0.057324
+   ],
+   "g": [
+    0.8913,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.03° of rotation. Depth measured gentle (1.0% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007533,
+  "source_revision_id": null,
+  "source_sha1": "2a2aafab009f588fa4415a477efd62b6d0143771"
+ },
+ {
+  "title": "Mt. Washington Railroad Depot",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mt._Washington_Railroad_Depot%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington_Railroad_Depot%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Mt._Washington_Railroad_Depot%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Washington_Railroad_Depot,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1440,
+  "id": "STA-4151",
+  "rect": "rect/4150.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.01,
+  "range": 0.58,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.081,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Mt._Washington_Railroad_Depot%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington_Railroad_Depot%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.081,
+   "L": [
+    0.375521,
+    0.0,
+    0.109115,
+    0.0,
+    0.660396,
+    0.272772
+   ],
+   "R": [
+    0.379054,
+    -0.006396,
+    0.532092,
+    0.00601,
+    0.668099,
+    0.261932
+   ],
+   "g": [
+    1.0,
+    0.9183
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.01° of rotation. Depth measured gentle (0.58% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007915,
+  "source_revision_id": null,
+  "source_sha1": "941ba4a035674264277322a57bd6f145bd9a8d47"
+ },
+ {
+  "title": "Mt. Washington R.R. Station",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mt._Washington_R.R._Station%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington_R.R._Station%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Mt._Washington_R.R._Station%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Washington_R.R._Station,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1427,
+  "id": "STA-4152",
+  "rect": "rect/4151.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.12,
+  "rot": 0.01,
+  "range": 0.95,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9512,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Mt._Washington_R.R._Station%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington_R.R._Station%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9512,
+   "L": [
+    0.345313,
+    0.0,
+    0.121615,
+    0.0,
+    0.696304,
+    0.147353
+   ],
+   "R": [
+    0.345576,
+    -0.004037,
+    0.518134,
+    0.004171,
+    0.697102,
+    0.141989
+   ],
+   "g": [
+    0.9076,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.01° of rotation. Depth measured gentle (0.95% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007837,
+  "source_revision_id": null,
+  "source_sha1": "7b160f1cf96b09298f861c358cfe31d5e1da49ef"
+ },
+ {
+  "title": "Depot, Mt. Washington Railroad",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Depot%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Depot%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Depot%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Depot,_Mt._Washington_Railroad,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1428,
+  "id": "STA-4153",
+  "rect": "rect/4152.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.28,
+  "rot": 0.01,
+  "range": 1.71,
+  "f": 0.97,
+  "depth": "Moderate",
+  "va": 2.1167,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Depot%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Depot%2C_Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 2.1167,
+   "L": [
+    0.283333,
+    0.0,
+    0.089323,
+    0.0,
+    0.256487,
+    0.472555
+   ],
+   "R": [
+    0.284472,
+    0.000791,
+    0.626867,
+    -0.012058,
+    0.257339,
+    0.480261
+   ],
+   "g": [
+    0.8,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.28% vertical error and 0.01° of rotation. Depth measured moderate (1.71% of frame width); hung in the VR Parlor at 97% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007271,
+  "source_revision_id": null,
+  "source_sha1": "82cfba5a16a9840671e155f90c93e320a348082c"
+ },
+ {
+  "title": "Up Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Up_Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1435,
+  "id": "STA-4154",
+  "rect": "rect/4153.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.01,
+  "range": 1.11,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8191,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Up_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8191,
+   "L": [
+    0.360938,
+    0.0,
+    0.115885,
+    0.0,
+    0.840119,
+    0.08292
+   ],
+   "R": [
+    0.360926,
+    0.010456,
+    0.521622,
+    -0.018983,
+    0.836427,
+    0.092797
+   ],
+   "g": [
+    1.0,
+    0.9821
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.01° of rotation. Depth measured gentle (1.11% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007582,
+  "source_revision_id": null,
+  "source_sha1": "7538f1c908d2c1667d4657d3cc627971b1b0a955"
+ },
+ {
+  "title": "Mt. Washington Railroad",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mt._Washington_Railroad,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2519,
+  "h": 1333,
+  "id": "STA-4155",
+  "rect": "rect/4154.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.0,
+  "range": 0.23,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.0225,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington_Railroad%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0225,
+   "L": [
+    0.448958,
+    0.0,
+    0.019531,
+    0.0,
+    0.829724,
+    0.122539
+   ],
+   "R": [
+    0.448711,
+    0.013712,
+    0.505919,
+    -0.025532,
+    0.823851,
+    0.08211
+   ],
+   "g": [
+    0.9162,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.0° of rotation. Depth measured gentle (0.23% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007298,
+  "source_revision_id": null,
+  "source_sha1": "b5b169fc160f1e8107faad62eb70b046777b4193"
+ },
+ {
+  "title": "Summit, Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Summit%2C_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Summit%2C_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Summit%2C_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Summit,_Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1381,
+  "id": "STA-4156",
+  "rect": "rect/4155.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.02,
+  "range": 1.92,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.5479,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Summit%2C_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Summit%2C_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.5479,
+   "L": [
+    0.386979,
+    0.0,
+    0.103906,
+    0.0,
+    0.495356,
+    0.410217
+   ],
+   "R": [
+    0.381878,
+    -0.007943,
+    0.516513,
+    -0.012832,
+    0.490283,
+    0.427482
+   ],
+   "g": [
+    1.0,
+    0.9809
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.02° of rotation. Depth measured moderate (1.92% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007739,
+  "source_revision_id": null,
+  "source_sha1": "4553279e1d353bec171eac36f80883c62ffc38b5"
+ },
+ {
+  "title": "Carriage Road to Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carriage_Road_to_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Carriage_Road_to_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Carriage_Road_to_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Carriage_Road_to_Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1408,
+  "id": "STA-4157",
+  "rect": "rect/4156.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.03,
+  "range": 1.21,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9872,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Carriage_Road_to_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Carriage_Road_to_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9872,
+   "L": [
+    0.280729,
+    0.0,
+    0.184635,
+    0.0,
+    0.552632,
+    0.282895
+   ],
+   "R": [
+    0.284756,
+    -0.005756,
+    0.619859,
+    -0.015073,
+    0.557534,
+    0.297224
+   ],
+   "g": [
+    1.0,
+    0.9831
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.03° of rotation. Depth measured gentle (1.21% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007262,
+  "source_revision_id": null,
+  "source_sha1": "4b92049c41829e1b7bbbdaaa9354d0b15b1d9bd3"
+ },
+ {
+  "title": "Frost work on Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Frost_work_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Frost_work_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Frost_work_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Frost_work_on_Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1794,
+  "id": "STA-4158",
+  "rect": "rect/4157.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.12,
+  "rot": 0.02,
+  "range": 0.64,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.0065,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Frost_work_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Frost_work_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0065,
+   "L": [
+    0.402604,
+    0.0,
+    0.079948,
+    0.0,
+    0.610493,
+    0.054452
+   ],
+   "R": [
+    0.401623,
+    -0.010837,
+    0.519544,
+    0.004394,
+    0.609493,
+    0.048613
+   ],
+   "g": [
+    0.9551,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.02° of rotation. Depth measured gentle (0.64% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "people"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12008989,
+  "source_revision_id": null,
+  "source_sha1": "29017cab50ce69a4b79a01e1d69f4a2e8b4c1a24"
+ },
+ {
+  "title": "Rail Road on Mt. Washington",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rail_Road_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Rail_Road_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Rail_Road_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Rail_Road_on_Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1425,
+  "id": "STA-4159",
+  "rect": "rect/4158.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.15,
+  "rot": 0.0,
+  "range": 1.84,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.4597,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Rail_Road_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Rail_Road_on_Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.4597,
+   "L": [
+    0.358854,
+    0.0,
+    0.135156,
+    0.0,
+    0.472,
+    0.3815
+   ],
+   "R": [
+    0.364563,
+    -0.010694,
+    0.546004,
+    -0.003264,
+    0.478258,
+    0.371371
+   ],
+   "g": [
+    1.0,
+    0.9734
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.0° of rotation. Depth measured moderate (1.84% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007759,
+  "source_revision_id": null,
+  "source_sha1": "a81439ea5da2b844362908ae07fed02c6ef88c78"
+ },
+ {
+  "title": "Track repairer,Mt. Washington R.R",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Track_repairer%2CMt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Track_repairer%2CMt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/7/71/Track_repairer%2CMt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Track_repairer,Mt._Washington_R.R,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1436,
+  "id": "STA-4160",
+  "rect": "rect/4159.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.01,
+  "range": 4.82,
+  "f": 0.82,
+  "depth": "Deep",
+  "va": 0.7977,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Track_repairer%2CMt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Track_repairer%2CMt._Washington_R.R%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7977,
+   "L": [
+    0.365625,
+    0.0,
+    0.121094,
+    0.0,
+    0.873883,
+    0.065045
+   ],
+   "R": [
+    0.367291,
+    -0.028519,
+    0.539958,
+    -0.005179,
+    0.880303,
+    0.062518
+   ],
+   "g": [
+    1.0,
+    0.9978
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.01° of rotation. Depth measured deep (4.82% of frame width); hung in the VR Parlor at 82% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "people"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12008286,
+  "source_revision_id": null,
+  "source_sha1": "3e9ded3d906f4687c9bd51b85355090b3b8e6389"
+ },
+ {
+  "title": "Summit House, Mt. Washington, N.H",
+  "place": "Mt. Washington, New Hampshire",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Summit_House%2C_Mt._Washington%2C_N.H%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Summit_House%2C_Mt._Washington%2C_N.H%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/41/Summit_House%2C_Mt._Washington%2C_N.H%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Summit_House,_Mt._Washington,_N.H,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1462,
+  "id": "STA-4161",
+  "rect": "rect/4160.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.08,
+  "rot": 0.0,
+  "range": 0.73,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.6697,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Summit_House%2C_Mt._Washington%2C_N.H%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Summit_House%2C_Mt._Washington%2C_N.H%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.6697,
+   "L": [
+    0.269271,
+    0.0,
+    0.149219,
+    0.0,
+    0.752437,
+    0.182749
+   ],
+   "R": [
+    0.268102,
+    -0.013044,
+    0.573398,
+    -0.000526,
+    0.747965,
+    0.19192
+   ],
+   "g": [
+    0.9867,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.0° of rotation. Depth measured gentle (0.73% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 12007784,
+  "source_revision_id": null,
+  "source_sha1": "e4601cebe70c9600d854b2ed69e19b5a4a217734"
  }
 ]

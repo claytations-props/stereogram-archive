@@ -1,0 +1,69 @@
+{
+ "title": "Mt. Washington",
+ "place": "Mt. Washington, New Hampshire",
+ "year": "1860",
+ "sy": 1860,
+ "era": "early",
+ "cats": [
+  "mountains"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Mt._Washington,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1413,
+ "id": "STA-4143",
+ "rect": "rect/4142.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.31,
+ "rot": 0.03,
+ "range": 3.38,
+ "f": 0.46,
+ "depth": "Deep",
+ "va": 2.3333,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mt._Washington%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 2.3333,
+  "L": [
+   0.21875,
+   0.0,
+   0.160677,
+   0.0,
+   0.181635,
+   0.470737
+  ],
+  "R": [
+   0.219219,
+   0.000118,
+   0.566004,
+   0.000864,
+   0.180704,
+   0.460271
+  ],
+  "g": [
+   0.9816,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.31% vertical error and 0.03° of rotation. Depth measured deep (3.38% of frame width); hung in the VR Parlor at 46% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "mountains"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1860",
+ "date_start": 1860,
+ "date_end": 1860,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 12007712,
+ "source_revision_id": null,
+ "source_sha1": "c92537a1f1052aa984f8fd80602a0d8356c09f68"
+}
