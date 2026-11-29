@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4183.json",
+ "name": "The Flume, with Suspended Boulder, near View, by American Stereoscopic Company (New York)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4182.jpg",
+ "identifier": "STA-4183",
+ "creator": {
+  "@type": "Person",
+  "name": "American Stereoscopic Company (New York)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Flume Gorge, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Flume,_with_Suspended_Boulder,_near_View,_by_American_Stereoscopic_Company_(New_York).jpg"
+}

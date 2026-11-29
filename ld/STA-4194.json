@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4194.json",
+ "name": "Flume, from below, looking up",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4193.jpg",
+ "identifier": "STA-4194",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Flume Gorge, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Flume,_from_below,_looking_up,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4186.json",
+ "name": "Flume, Franconia, N.H",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4185.jpg",
+ "identifier": "STA-4186",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Flume Gorge, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Flume,_Franconia,_N.H,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

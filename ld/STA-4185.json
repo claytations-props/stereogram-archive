@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4185.json",
+ "name": "View in the Flume (Winter), Franconia Mts., N.H",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4184.jpg",
+ "identifier": "STA-4185",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Flume Gorge, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_in_the_Flume_(Winter),_Franconia_Mts.,_N.H,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
