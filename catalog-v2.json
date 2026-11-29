@@ -309577,7 +309577,12 @@
   "license_url": null,
   "source_page_id": 12000506,
   "source_revision_id": null,
-  "source_sha1": "09bd0577c5f2173709cbb01dc29918c618b7c7d2"
+  "source_sha1": "09bd0577c5f2173709cbb01dc29918c618b7c7d2",
+  "tags": [
+   "rowboat",
+   "ship",
+   "harbor"
+  ]
  },
  {
   "title": "View in the Harbor, New York",
@@ -309646,7 +309651,11 @@
   "license_url": null,
   "source_page_id": 7154160,
   "source_revision_id": null,
-  "source_sha1": "e5d8c88d1be1c91452d21244d99c4bb2182999e1"
+  "source_sha1": "e5d8c88d1be1c91452d21244d99c4bb2182999e1",
+  "tags": [
+   "ship",
+   "harbor"
+  ]
  },
  {
   "title": "On board United States Ship Colorado, New York Harbor",
@@ -309715,7 +309724,11 @@
   "license_url": null,
   "source_page_id": 11999990,
   "source_revision_id": null,
-  "source_sha1": "27c068ac5787cd94e68833287874b19398eb8720"
+  "source_sha1": "27c068ac5787cd94e68833287874b19398eb8720",
+  "tags": [
+   "warship",
+   "portrait group"
+  ]
  },
  {
   "title": "Steam yachts and ferry boats, New York Harbor",
@@ -309784,6 +309797,11 @@
   "license_url": null,
   "source_page_id": 11999723,
   "source_revision_id": null,
-  "source_sha1": "651af1b2342cf8b1fc975019e6b8c0c9307eda5f"
+  "source_sha1": "651af1b2342cf8b1fc975019e6b8c0c9307eda5f",
+  "tags": [
+   "steamboat",
+   "ship",
+   "harbor"
+  ]
  }
 ]
