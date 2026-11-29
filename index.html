@@ -809,12 +809,24 @@ $("#howBtn").onclick=()=>{const h=$("#how");h.style.display=h.style.display==="n
 $("#surprise").onclick=()=>{const list=filtered();if(!list.length)return;currentList=list;openViewer(Math.floor(Math.random()*list.length))};
 
 /* viewer */
-function parlorUrl(d){return "vr.html"+(d.cats&&d.cats[0]?"?set="+encodeURIComponent("series:"+d.cats[0]):"")+"#"+d.id}
+/* Round 21: the "VR Parlor" link always opened the card in its first
+   series set, whatever the visitor was browsing — from the Reading List,
+   or a collection filter, Prev/Next in the Parlor then stepped through
+   that series instead of the list they were browsing. The Parlor already
+   accepts ?set=favs and ?set=coll:<name>, so the viewer carries its
+   open-time context across: the Reading List, the collection filter, or
+   the series chip, in that order. From-all opens (hero, Featured shelf,
+   #STA-#### hash) leave state holding a stale filter while the viewer
+   context is "All items", so the set is keyed off the open-time context,
+   not raw state — and a search has no Parlor set of its own, so it falls
+   back to the card's first series. */
+let viewerParlorSet=null;
+function parlorUrl(d){const s=viewerParlorSet||(d.cats&&d.cats[0]?"series:"+d.cats[0]:null);return "vr.html"+(s?"?set="+encodeURIComponent(s):"")+"#"+d.id}
 let vi=0,mode="pair",wigTimer=null,wigSide=false,lastFocus=null;
 let vrec=null,viewToken=0,viewerContext="All items";
 function cur(){return currentList[vi]}
 function openViewer(i,fromAll){
- if(fromAll){vi=i;currentList=DATA.slice();viewerContext="All items"}else{vi=i;viewerContext=listContext()}
+ if(fromAll){vi=i;currentList=DATA.slice();viewerContext="All items";viewerParlorSet=null}else{vi=i;viewerContext=listContext();viewerParlorSet=state.cat==="favs"?"favs":state.coll!=="all"?"coll:"+state.coll:state.cat!=="all"?"series:"+state.cat:null}
  const d=cur();if(!d)return;
  lastFocus=document.activeElement;
  $("#viewer").classList.add("open");document.body.style.overflow="hidden";
