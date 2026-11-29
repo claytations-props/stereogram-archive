@@ -1007,6 +1007,11 @@ function runParlorSearch(q){
        wall disagreed (live walk, round 19). It names the set still
        showing now, so the visitor knows nothing changed. */
     statusEl.textContent='No cards match "'+q+'".'+(curSet?' Still showing '+curSet.label+'.':'')+' Try another word, or browse a set.';
+    /* Round 21: the no-match branch returned before the ✕ was ever
+       shown, so after a first-search no-match there was no one-tap way
+       to clear the failed query (the box keeps the query for correction,
+       round 19 — the ✕ is the way out of it). */
+    document.getElementById('parlorSearchClear').hidden=false;
     return;
   }
   searchSet={key:'search:'+q,label:'Search: "'+q+'"',indices:idx};
@@ -1026,6 +1031,14 @@ function runParlorSearch(q){
   updateStatus();
 }
 function clearParlorSearch(){
+  /* Round 21: the box-clearing used to sit behind the early return, so
+     with no search set there was no way to clear a failed query at all —
+     and the Find box had no input listener, so the native (x) on a
+     type="search" box emptied the box while the search set stayed in
+     place. The box is always cleared and the ✕ hidden now, whether or
+     not a search is running; the set-clearing below still needs one. */
+  const input=document.getElementById('parlorSearch');if(input)input.value='';
+  document.getElementById('parlorSearchClear').hidden=true;
   if(!searchSet)return;
   const wasCurrent=curSet&&curSet.key===searchSet.key;
   searchSet=null;
@@ -1041,8 +1054,6 @@ function clearParlorSearch(){
      search set (just removed from SETS) left the dropdown with no
      selection until the next card's texture load refreshed it. */
   buildSetOptions();drawSetPanel();
-  const input=document.getElementById('parlorSearch');if(input)input.value='';
-  document.getElementById('parlorSearchClear').hidden=true;
   if(wasCurrent){
     renderWall();
     showPos(curPos);
@@ -1302,6 +1313,17 @@ document.getElementById('saveBtn').onclick=()=>toggleSaveCurrent();
    Find does the same for a tap. */
 document.getElementById('parlorSearchBtn').onclick=()=>runParlorSearch(document.getElementById('parlorSearch').value);
 document.getElementById('parlorSearch').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();runParlorSearch(e.target.value);}});
+/* Round 21: the Find box had no input listener — only Enter ran a search.
+   The ✕ now follows the box (visible whenever it holds text), and
+   emptying the box clears the search at once, so the native (x) on a
+   type="search" box, or selecting all and deleting, cannot leave the box
+   and the set disagreeing. The failed query still stays in the box for
+   correction (round 19); the ✕ is the one-tap way out of it. */
+document.getElementById('parlorSearch').addEventListener('input',e=>{
+  const v=e.target.value;
+  document.getElementById('parlorSearchClear').hidden=!v;
+  if(!v)clearParlorSearch();
+});
 document.getElementById('parlorSearchClear').onclick=()=>clearParlorSearch();
 /* Round 17: the flat Parlor keyboard had no ten-card jump — Shift+arrows
    stepped one card while reading and paged one wall while browsing,
