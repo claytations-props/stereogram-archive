@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4206</quantity>
+    <quantity>4210</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7394,6 +7394,30 @@
       <unittitle>Echo Lake, Franconia Notch, by Kilburn Brothers 14</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4212.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4214">
+     <did>
+      <unitid>STA-4214</unitid>
+      <unittitle>Instantaneous view, New York Harbor, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4213.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4215">
+     <did>
+      <unitid>STA-4215</unitid>
+      <unittitle>View in the Harbor, New York</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4214.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4217">
+     <did>
+      <unitid>STA-4217</unitid>
+      <unittitle>Steam yachts and ferry boats, New York Harbor</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4216.jpg"/>
      </did>
     </c>
    </c>
@@ -27401,6 +27425,14 @@
       <unittitle>Ruins of Fort Ticonderoga, N.Y, by Styles, A. F. (Adin French), 1832-1910</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4117.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4216">
+     <did>
+      <unitid>STA-4216</unitid>
+      <unittitle>On board United States Ship Colorado, New York Harbor</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4215.jpg"/>
      </did>
     </c>
    </c>
