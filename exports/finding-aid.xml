@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4227</quantity>
+    <quantity>4236</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10223,6 +10223,78 @@
       <unittitle>Above the Boulder, looking down the Flume</unittitle>
       <unitdate normal="1858">1858</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4197.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4235">
+     <did>
+      <unitid>STA-4235</unitid>
+      <unittitle>Hilarious gods, Garden of the Gods, Col., U.S.A</unittitle>
+      <unitdate normal="1887">1887</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4234.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4236">
+     <did>
+      <unitid>STA-4236</unitid>
+      <unittitle>Garden of the Gods</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4235.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4237">
+     <did>
+      <unitid>STA-4237</unitid>
+      <unittitle>Garden of the Gods, Colorado</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4236.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4238">
+     <did>
+      <unitid>STA-4238</unitid>
+      <unittitle>Garden of the Gods, Colorado, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4237.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4239">
+     <did>
+      <unitid>STA-4239</unitid>
+      <unittitle>Gateway Rocks, Garden of the Gods, Colorado</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4238.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4240">
+     <did>
+      <unitid>STA-4240</unitid>
+      <unittitle>Cathedral Rocks, Garden of the Gods, Colorado</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4239.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4241">
+     <did>
+      <unitid>STA-4241</unitid>
+      <unittitle>Cathedral Spires, Garden of the Gods, Col</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4240.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4242">
+     <did>
+      <unitid>STA-4242</unitid>
+      <unittitle>Gateway (Garden of the Gods), Colorado, U.S.A</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4241.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4243">
+     <did>
+      <unitid>STA-4243</unitid>
+      <unittitle>Gate Way to Garden of the Gods, Colorado</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4242.jpg"/>
      </did>
     </c>
    </c>

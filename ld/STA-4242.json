@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4242.json",
+ "name": "Gateway (Garden of the Gods), Colorado, U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4241.jpg",
+ "identifier": "STA-4242",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Garden of the Gods, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gateway_(Garden_of_the_Gods),_Colorado,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
