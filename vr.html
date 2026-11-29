@@ -100,7 +100,7 @@ a{color:var(--brass)}
     <div class="cardinfo"><div class="setcrumb" id="setCrumb"></div><h2 id="ciTitle"></h2><div id="ciMeta"></div><div><a id="backLink" href="index.html">← Back to the flat gallery</a></div></div>
     <div class="controls">
       <label class="setpick">Set <select id="setSelect" aria-label="Choose a set"></select></label>
-      <label class="setpick">Find <input type="search" id="parlorSearch" aria-label="Search the parlor by title, place or year" placeholder="Title, place, year…"></label>
+      <label class="setpick">Find <input type="search" id="parlorSearch" aria-label="Search the parlor by title, place or year" placeholder="Title, place, year…" title="Press / to focus Find"></label>
       <button id="parlorSearchBtn">Find</button>
       <button id="parlorSearchClear" hidden aria-label="Clear the search" title="Clear the search">✕</button>
       <button id="prev10Btn" aria-label="Jump back">«</button>
@@ -112,7 +112,7 @@ a{color:var(--brass)}
       <button id="recBtn">Catalogue card: off</button>
       <button id="saveBtn" aria-pressed="false">♡ Save</button>
     </div>
-    <div class="kbdhint">Arrow keys step &middot; Shift + Arrow jumps &middot; Home / End first / last</div>
+    <div class="kbdhint">Arrow keys step &middot; Shift + Arrow jumps &middot; Home / End first / last &middot; / focuses Find</div>
   </div>
 </div>
 
@@ -1301,6 +1301,19 @@ document.getElementById('parlorSearchClear').onclick=()=>clearParlorSearch();
    the first/last card (first/last wall page while browsing). The
    handler is named so the harness can extract and test it. */
 function parlorKey(e){
+  /* Round 21: the gallery's "/" reaches its search box (rounds 19–20),
+     but the Parlor's Find had no key — a visitor who learns "/" in the
+     gallery tries it here and gets silence. "/" focuses Find from
+     anywhere outside a text field, including from the set dropdown
+     (a select takes no text, the round-20 gallery precedent); inside
+     the Find box, or any input, "/" types as itself. Round 20 deferred
+     this on "Find is Tab-reachable" — but that reasoning applies equally
+     to the gallery search box, which got "/" anyway, so consistency
+     governs now. */
+  if(e.key==="/"){
+    if(e.target.closest&&e.target.closest("input,textarea"))return;
+    e.preventDefault();document.getElementById('parlorSearch').focus();return;
+  }
   /* Round 11: typing in the search box must not step cards or page the
      wall — the gallery's viewer guard does the same for its inputs. */
   if(e.target.closest&&e.target.closest("input,select,textarea"))return;
