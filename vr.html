@@ -1124,6 +1124,17 @@ function showPos(pos){
   busy=true;curPos=pos;cur=idx;
   const d=DATA[idx];
   statusEl.textContent='Loading card: '+d.t+'\u2026';
+  /* Round 21: the caption plaque and the flat card info kept naming the
+     previous card until the new texture landed, while the status line
+     already said "Loading card: <new>" — the heading and the status
+     disagreed for the whole load (round 20 flagged it as a later-round
+     candidate). The caption is drawn for the incoming card at once, and
+     the wall highlight moves with it; the load callback still redraws
+     both as an idempotent refresh. This does not touch the projector
+     dip: drawCaption never writes statusEl or projValue, and paintedIdx
+     still flips only when the texture is really on the planes. */
+  drawCaption(d);
+  updateWallHi();
   texLoader.load(d.img,tex=>{
     tex.colorSpace=THREE.SRGBColorSpace;tex.anisotropy=8;
     let W=1.02,H=W/d.a; if(H>1.0){H=1.0;W=H*d.a;}
