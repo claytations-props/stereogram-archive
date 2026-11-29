@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4162.json",
+ "name": "Cathedral Ledge, North Conway, N.H, by James Cremer's Stereoscopic Emporium",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4161.jpg",
+ "identifier": "STA-4162",
+ "creator": {
+  "@type": "Person",
+  "name": "James Cremer's Stereoscopic Emporium"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "North Conway, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cathedral_Ledge,_North_Conway,_N.H,_by_James_Cremer%27s_Stereoscopic_Emporium.jpg"
+}

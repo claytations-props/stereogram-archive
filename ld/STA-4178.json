@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4178.json",
+ "name": "Mount Chocorua, North Conway",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4177.jpg",
+ "identifier": "STA-4178",
+ "dateCreated": "1859",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "North Conway, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mount_Chocorua,_North_Conway,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

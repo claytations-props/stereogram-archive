@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4154</quantity>
+    <quantity>4173</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7100,6 +7100,70 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4139.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4164">
+     <did>
+      <unitid>STA-4164</unitid>
+      <unittitle>Dianna's Baths, North Conway, N.H, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4163.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4165">
+     <did>
+      <unitid>STA-4165</unitid>
+      <unittitle>Artist's Falls, North Conway, N.H, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4164.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4166">
+     <did>
+      <unitid>STA-4166</unitid>
+      <unittitle>Echo Lake, North Conway, N.H, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4165.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4168">
+     <did>
+      <unitid>STA-4168</unitid>
+      <unittitle>Echo Lake, North Conway, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4167.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4169">
+     <did>
+      <unitid>STA-4169</unitid>
+      <unittitle>Diana's Baths, North Conway</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4168.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4171">
+     <did>
+      <unitid>STA-4171</unitid>
+      <unittitle>Scene at North Conway, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4170.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4172">
+     <did>
+      <unitid>STA-4172</unitid>
+      <unittitle>Brook Scene, North Conway, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4171.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4173">
+     <did>
+      <unitid>STA-4173</unitid>
+      <unittitle>Diana's Baths, North Conway, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4172.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -9791,6 +9855,54 @@
       <unittitle>Rail Road on Mt. Washington</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4158.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4162">
+     <did>
+      <unitid>STA-4162</unitid>
+      <unittitle>Cathedral Ledge, North Conway, N.H, by James Cremer's Stereoscopic Emporium</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4161.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4167">
+     <did>
+      <unitid>STA-4167</unitid>
+      <unittitle>White Horse Ledge, North Conway, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4166.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4170">
+     <did>
+      <unitid>STA-4170</unitid>
+      <unittitle>Cathedral, North Conway, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4169.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4175">
+     <did>
+      <unitid>STA-4175</unitid>
+      <unittitle>The Cathedral, North Conway, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4174.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4177">
+     <did>
+      <unitid>STA-4177</unitid>
+      <unittitle>The Devil's Den, Hart's Ledge, North Conway, N.H, by N.E. Stereoscopic Company</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4176.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4179">
+     <did>
+      <unitid>STA-4179</unitid>
+      <unittitle>Cathedral, North Conway, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4178.jpg"/>
      </did>
     </c>
    </c>
@@ -26158,6 +26270,30 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4160.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4163">
+     <did>
+      <unitid>STA-4163</unitid>
+      <unittitle>View in North Conway, N.H</unittitle>
+      <unitdate normal="1864/1866">1864–1866</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4162.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4176">
+     <did>
+      <unitid>STA-4176</unitid>
+      <unittitle>North Conway and Mote Mountain, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4175.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4180">
+     <did>
+      <unitid>STA-4180</unitid>
+      <unittitle>McMillan House and Mote Mountains, North Conway, N.H, by N.E. Stereoscopic Company</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4179.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -29587,6 +29723,22 @@
       <unittitle>Track repairer,Mt. Washington R.R</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4159.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4174">
+     <did>
+      <unitid>STA-4174</unitid>
+      <unittitle>Cathedral Avenue, (North Conway, N.H.)</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4173.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4178">
+     <did>
+      <unitid>STA-4178</unitid>
+      <unittitle>Mount Chocorua, North Conway</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4177.jpg"/>
      </did>
     </c>
    </c>
