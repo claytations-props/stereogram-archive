@@ -325,7 +325,7 @@ canvas#ana.show{display:block}
          (the newest photographs) read as the same choice, and the
          "Sort: " prefix appeared on one option only (live walk, round
          20). The labels now name the thing being sorted. -->
-    <select id="sort" aria-label="Sort items"><option value="recent">Recently added</option><option value="featured">Accession order</option><option value="old">Oldest photographs first</option><option value="new">Newest photographs first</option><option value="az">Title A–Z</option><option value="shuffle">Shuffle</option></select>
+    <select id="sort" aria-label="Sort items"><option value="recent">Recently added</option><option value="featured">Accession order</option><option value="old">Oldest photographs first</option><option value="new">Newest photographs first</option><option value="az">Title A–Z</option><option value="shuffle">Shuffle</option><option value="timeline" hidden>In date order</option></select>
     <button class="btn" id="reshuffle" hidden>↻ Shuffle again</button>
     <button class="btn" id="clearFilters" hidden>Clear search &amp; filters</button>
     <span class="viewtog"><button class="btn on" id="vShelves" aria-pressed="true">Shelves</button><button class="btn" id="vRegister" aria-pressed="false">Register</button><button class="btn" id="vTimeline" aria-pressed="false">Timeline</button></span>
@@ -684,8 +684,19 @@ function render(){
  }
  /* Round 9: the sort control does nothing in Timeline view (date
     order is the view), so it reads disabled there instead of silently
-    being overridden. */
+    being overridden.
+    Round 21: disabled was not enough — the control kept showing the
+    stale sort ("Recently added", or "Shuffle" after a shuffle) while
+    the list was in date order, and the count line naming the order
+    did not cure the control itself contradicting it (live walk,
+    round 21: the disabled control still showed "Recently added").
+    A hidden "In date order" option is the value while Timeline is
+    active, so the control names the order in force; leaving Timeline
+    restores the visitor's own sort. The option is hidden, never a
+    choice, and the select is disabled in Timeline, so no change
+    event can fire from it. This supersedes the round-15 hold. */
  $("#sort").disabled=state.view==="timeline";
+ $("#sort").value=state.view==="timeline"?"timeline":state.sort;
  $("#count").textContent="Showing "+currentList.length+" of "+DATA.length+" items"+(ctx!=="All items"?" · "+ctx:"")+sortTxt;
  $("#clearFilters").hidden=!isFiltered();
  /* Round 6: "Surprise me" on an empty result list silently did nothing,
