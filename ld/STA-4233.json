@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4233.json",
+ "name": "Gen. Anderson's tomb, West Point",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4232.jpg",
+ "identifier": "STA-4233",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "West Point, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gen._Anderson%27s_tomb,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4218.json",
+ "name": "Siege Battery, West Point",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4217.jpg",
+ "identifier": "STA-4218",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "West Point, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Siege_Battery,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

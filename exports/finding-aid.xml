@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4210</quantity>
+    <quantity>4227</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7418,6 +7418,38 @@
       <unittitle>Steam yachts and ferry boats, New York Harbor</unittitle>
       <unitdate normal="1858">1858</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4216.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4219">
+     <did>
+      <unitid>STA-4219</unitid>
+      <unittitle>View of West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4218.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4222">
+     <did>
+      <unitid>STA-4222</unitid>
+      <unittitle>View of West Point and vicinity</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4221.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4227">
+     <did>
+      <unitid>STA-4227</unitid>
+      <unittitle>West Point, Hudson River</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4226.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4231">
+     <did>
+      <unitid>STA-4231</unitid>
+      <unittitle>The Hudson from West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4230.jpg"/>
      </did>
     </c>
    </c>
@@ -26582,6 +26614,38 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4179.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4223">
+     <did>
+      <unitid>STA-4223</unitid>
+      <unittitle>View of West Point, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4222.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4224">
+     <did>
+      <unitid>STA-4224</unitid>
+      <unittitle>West Point Hotel</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4223.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4225">
+     <did>
+      <unitid>STA-4225</unitid>
+      <unittitle>Building interior, West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4224.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4234">
+     <did>
+      <unitid>STA-4234</unitid>
+      <unittitle>Roes Hotel, West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4233.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -27433,6 +27497,70 @@
       <unittitle>On board United States Ship Colorado, New York Harbor</unittitle>
       <unitdate normal="1858">1858</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4215.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4218">
+     <did>
+      <unitid>STA-4218</unitid>
+      <unittitle>Siege Battery, West Point</unittitle>
+      <unitdate normal="1864/1866">1864–1866</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4217.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4220">
+     <did>
+      <unitid>STA-4220</unitid>
+      <unittitle>Trophy Point, West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4219.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4221">
+     <did>
+      <unitid>STA-4221</unitid>
+      <unittitle>View of West Point, artillery</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4220.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4226">
+     <did>
+      <unitid>STA-4226</unitid>
+      <unittitle>Crow Nest, West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4225.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4228">
+     <did>
+      <unitid>STA-4228</unitid>
+      <unittitle>West Point, N. Y.</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4227.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4229">
+     <did>
+      <unitid>STA-4229</unitid>
+      <unittitle>Shore batteries, West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4228.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4232">
+     <did>
+      <unitid>STA-4232</unitid>
+      <unittitle>Sea wall battery, West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4231.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4233">
+     <did>
+      <unitid>STA-4233</unitid>
+      <unittitle>Gen. Anderson's tomb, West Point</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4232.jpg"/>
      </did>
     </c>
    </c>
@@ -30035,6 +30163,14 @@
       <unittitle>Mount Chocorua, North Conway</unittitle>
       <unitdate normal="1859">1859</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4177.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4230">
+     <did>
+      <unitid>STA-4230</unitid>
+      <unittitle>West Point, relief guard</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4229.jpg"/>
      </did>
     </c>
    </c>
