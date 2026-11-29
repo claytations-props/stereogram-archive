@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4133</quantity>
+    <quantity>4154</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9687,6 +9687,110 @@
       <unittitle>Entrance, Watkins Glen, N.Y</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4129.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4142">
+     <did>
+      <unitid>STA-4142</unitid>
+      <unittitle>Ascending Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4141.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4143">
+     <did>
+      <unitid>STA-4143</unitid>
+      <unittitle>Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4142.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4144">
+     <did>
+      <unitid>STA-4144</unitid>
+      <unittitle>Mt. Washington, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4143.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4145">
+     <did>
+      <unitid>STA-4145</unitid>
+      <unittitle>Summit of Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4144.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4146">
+     <did>
+      <unitid>STA-4146</unitid>
+      <unittitle>Mt. Washington R.R</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4145.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4148">
+     <did>
+      <unitid>STA-4148</unitid>
+      <unittitle>Foot, Mt. Washington R.R</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4147.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4149">
+     <did>
+      <unitid>STA-4149</unitid>
+      <unittitle>Engine, Mt. Washington Railroad</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4148.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4150">
+     <did>
+      <unitid>STA-4150</unitid>
+      <unittitle>Railway up Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4149.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4154">
+     <did>
+      <unitid>STA-4154</unitid>
+      <unittitle>Up Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4153.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4155">
+     <did>
+      <unitid>STA-4155</unitid>
+      <unittitle>Mt. Washington Railroad</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4154.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4156">
+     <did>
+      <unitid>STA-4156</unitid>
+      <unittitle>Summit, Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4155.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4157">
+     <did>
+      <unitid>STA-4157</unitid>
+      <unittitle>Carriage Road to Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4156.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4159">
+     <did>
+      <unitid>STA-4159</unitid>
+      <unittitle>Rail Road on Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4158.jpg"/>
      </did>
     </c>
    </c>
@@ -26006,6 +26110,54 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4101.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4141">
+     <did>
+      <unitid>STA-4141</unitid>
+      <unittitle>Summit House, Mt. Washington, N.H, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4140.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4147">
+     <did>
+      <unitid>STA-4147</unitid>
+      <unittitle>Mt. Washington, from the Fabyan House</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4146.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4151">
+     <did>
+      <unitid>STA-4151</unitid>
+      <unittitle>Mt. Washington Railroad Depot</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4150.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4152">
+     <did>
+      <unitid>STA-4152</unitid>
+      <unittitle>Mt. Washington R.R. Station</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4151.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4153">
+     <did>
+      <unitid>STA-4153</unitid>
+      <unittitle>Depot, Mt. Washington Railroad</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4152.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4161">
+     <did>
+      <unitid>STA-4161</unitid>
+      <unittitle>Summit House, Mt. Washington, N.H</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4160.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -29419,6 +29571,22 @@
       <unittitle>On the Long Branch Pier</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4012.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4158">
+     <did>
+      <unitid>STA-4158</unitid>
+      <unittitle>Frost work on Mt. Washington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4157.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4160">
+     <did>
+      <unitid>STA-4160</unitid>
+      <unittitle>Track repairer,Mt. Washington R.R</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4159.jpg"/>
      </did>
     </c>
    </c>

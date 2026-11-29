@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4160.json",
+ "name": "Track repairer,Mt. Washington R.R",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4159.jpg",
+ "identifier": "STA-4160",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mt. Washington, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Track_repairer,Mt._Washington_R.R,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
