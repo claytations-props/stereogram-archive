@@ -248795,5 +248795,1008 @@
   "date_start": 1858,
   "date_end": 1858,
   "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Siege Battery, West Point",
+  "place": "West Point, New York",
+  "year": "1864–1866",
+  "sy": 1864,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Siege_Battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Siege_Battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Siege_Battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Siege_Battery,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2516,
+  "h": 1211,
+  "id": "STA-4218",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4217.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.01,
+  "range": 1.23,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.0341,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Siege_Battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Siege_Battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0341,
+   "L": [
+    0.379167,
+    0.0,
+    0.097135,
+    0.0,
+    0.761905,
+    0.220238
+   ],
+   "R": [
+    0.379447,
+    -0.003099,
+    0.516039,
+    -0.003337,
+    0.763369,
+    0.210798
+   ],
+   "g": [
+    0.9242,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.01° of rotation. Depth measured gentle (1.23% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1864/1866",
+  "date_start": 1864,
+  "date_end": 1866,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "View of West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/9/96/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2610,
+  "h": 1326,
+  "id": "STA-4219",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4218.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.14,
+  "rot": 0.06,
+  "range": 0.59,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.3132,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3132,
+   "L": [
+    0.373437,
+    0.0,
+    0.117969,
+    0.0,
+    0.56,
+    0.413846
+   ],
+   "R": [
+    0.374348,
+    -0.00677,
+    0.511595,
+    0.003283,
+    0.562194,
+    0.388937
+   ],
+   "g": [
+    0.8763,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.14% vertical error and 0.06° of rotation. Depth measured gentle (0.59% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Trophy Point, West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Trophy_Point%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Trophy_Point%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/29/Trophy_Point%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Trophy_Point,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2628,
+  "h": 1326,
+  "id": "STA-4220",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4219.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.06,
+  "rot": 0.0,
+  "range": 1.89,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 0.782,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Trophy_Point%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Trophy_Point%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.782,
+   "L": [
+    0.371875,
+    0.0,
+    0.120052,
+    0.0,
+    0.942208,
+    0.032508
+   ],
+   "R": [
+    0.369861,
+    -0.022498,
+    0.529598,
+    0.005237,
+    0.947758,
+    0.022649
+   ],
+   "g": [
+    1.0,
+    0.9946
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.06% vertical error and 0.0° of rotation. Depth measured moderate (1.89% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "View of West Point, artillery",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/View_of_West_Point%2C_artillery%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-View_of_West_Point%2C_artillery%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/42/View_of_West_Point%2C_artillery%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_West_Point,_artillery,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2610,
+  "h": 1314,
+  "id": "STA-4221",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4220.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.24,
+  "rot": 0.01,
+  "range": 0.37,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 2.1728,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/View_of_West_Point%2C_artillery%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-View_of_West_Point%2C_artillery%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 2.1728,
+   "L": [
+    0.340625,
+    0.0,
+    0.132031,
+    0.0,
+    0.311272,
+    0.459669
+   ],
+   "R": [
+    0.342308,
+    -0.000954,
+    0.519964,
+    -0.000726,
+    0.312725,
+    0.442411
+   ],
+   "g": [
+    1.0,
+    0.9435
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.24% vertical error and 0.01° of rotation. Depth measured gentle (0.37% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "View of West Point and vicinity",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/View_of_West_Point_and_vicinity%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-View_of_West_Point_and_vicinity%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/07/View_of_West_Point_and_vicinity%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_West_Point_and_vicinity,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2610,
+  "h": 1314,
+  "id": "STA-4222",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4221.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.08,
+  "rot": 0.01,
+  "range": 0.7,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.6473,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/View_of_West_Point_and_vicinity%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-View_of_West_Point_and_vicinity%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.6473,
+   "L": [
+    0.295312,
+    0.0,
+    0.12474,
+    0.0,
+    0.905895,
+    0.052223
+   ],
+   "R": [
+    0.299026,
+    -0.006915,
+    0.517829,
+    0.004542,
+    0.907345,
+    0.02545
+   ],
+   "g": [
+    1.0,
+    0.9426
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.01° of rotation. Depth measured gentle (0.7% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "View of West Point, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png/1920px-View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/44/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png",
+  "license": "Public domain",
+  "w": 2628,
+  "h": 1305,
+  "id": "STA-4223",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4222.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.16,
+  "rot": 0.01,
+  "range": 0.97,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.0798,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png/1920px-View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0798,
+   "L": [
+    0.401562,
+    0.0,
+    0.090885,
+    0.0,
+    0.749213,
+    0.02256
+   ],
+   "R": [
+    0.400072,
+    0.004631,
+    0.515783,
+    -0.006359,
+    0.744842,
+    0.033433
+   ],
+   "g": [
+    0.9514,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.01° of rotation. Depth measured gentle (0.97% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "West Point Hotel",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/West_Point_Hotel%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-West_Point_Hotel%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/aa/West_Point_Hotel%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:West_Point_Hotel,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2616,
+  "h": 1311,
+  "id": "STA-4224",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4223.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.07,
+  "rot": 0.0,
+  "range": 2.27,
+  "f": 1.0,
+  "depth": "Deep",
+  "va": 0.8469,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/West_Point_Hotel%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-West_Point_Hotel%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8469,
+   "L": [
+    0.394792,
+    0.0,
+    0.098177,
+    0.0,
+    0.930353,
+    0.0421
+   ],
+   "R": [
+    0.404699,
+    -0.002289,
+    0.509052,
+    -0.001438,
+    0.939854,
+    0.029669
+   ],
+   "g": [
+    0.9754,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.0° of rotation. Depth measured deep (2.27% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Building interior, West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Building_interior%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Building_interior%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Building_interior%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Building_interior,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2610,
+  "h": 1311,
+  "id": "STA-4225",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4224.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.15,
+  "rot": 0.01,
+  "range": 5.08,
+  "f": 0.67,
+  "depth": "Deep",
+  "va": 0.9333,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Building_interior%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Building_interior%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9333,
+   "L": [
+    0.335417,
+    0.0,
+    0.138802,
+    0.0,
+    0.715768,
+    0.116701
+   ],
+   "R": [
+    0.336302,
+    0.001035,
+    0.525421,
+    -0.002218,
+    0.717912,
+    0.08718
+   ],
+   "g": [
+    0.9938,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.01° of rotation. Depth measured deep (5.08% of frame width); hung in the VR Parlor at 67% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Crow Nest, West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Crow_Nest%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Crow_Nest%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/20/Crow_Nest%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Crow_Nest,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2628,
+  "h": 1326,
+  "id": "STA-4226",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4225.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.08,
+  "rot": 0.01,
+  "range": 1.21,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9113,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Crow_Nest%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Crow_Nest%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9113,
+   "L": [
+    0.379688,
+    0.0,
+    0.102344,
+    0.0,
+    0.825593,
+    0.045924
+   ],
+   "R": [
+    0.384937,
+    -0.011203,
+    0.528349,
+    0.011924,
+    0.832307,
+    0.026573
+   ],
+   "g": [
+    0.9263,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.01° of rotation. Depth measured gentle (1.21% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "West Point, Hudson River",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/West_Point%2C_Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-West_Point%2C_Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/5d/West_Point%2C_Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:West_Point,_Hudson_River,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2628,
+  "h": 1326,
+  "id": "STA-4227",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4226.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.05,
+  "range": 2.24,
+  "f": 1.0,
+  "depth": "Deep",
+  "va": 0.7995,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/West_Point%2C_Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-West_Point%2C_Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7995,
+   "L": [
+    0.344792,
+    0.0,
+    0.129948,
+    0.0,
+    0.854489,
+    0.089267
+   ],
+   "R": [
+    0.349823,
+    -0.03542,
+    0.540656,
+    0.018801,
+    0.862665,
+    0.071387
+   ],
+   "g": [
+    0.9125,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.05° of rotation. Depth measured deep (2.24% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "West Point, N. Y.",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/West_Point%2C_N._Y.%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-West_Point%2C_N._Y.%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/8c/West_Point%2C_N._Y.%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:West_Point,_N._Y.,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2571,
+  "h": 1236,
+  "id": "STA-4228",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4227.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.16,
+  "rot": 0.01,
+  "range": 0.73,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 2.4401,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/West_Point%2C_N._Y.%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-West_Point%2C_N._Y.%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 2.4401,
+   "L": [
+    0.424479,
+    0.0,
+    0.067969,
+    0.0,
+    0.361863,
+    0.34182
+   ],
+   "R": [
+    0.422307,
+    -0.003514,
+    0.514538,
+    0.005108,
+    0.35991,
+    0.345719
+   ],
+   "g": [
+    0.996,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.01° of rotation. Depth measured gentle (0.73% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Shore batteries, West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Shore_batteries%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Shore_batteries%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Shore_batteries%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Shore_batteries,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2571,
+  "h": 1263,
+  "id": "STA-4229",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4228.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.2,
+  "rot": 0.02,
+  "range": 0.9,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.4914,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Shore_batteries%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Shore_batteries%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.4914,
+   "L": [
+    0.316146,
+    0.0,
+    0.130469,
+    0.0,
+    0.431601,
+    0.330329
+   ],
+   "R": [
+    0.317669,
+    -0.006707,
+    0.539344,
+    0.002292,
+    0.430291,
+    0.326681
+   ],
+   "g": [
+    1.0,
+    0.9491
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.2% vertical error and 0.02° of rotation. Depth measured gentle (0.9% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "West Point, relief guard",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/West_Point%2C_relief_guard%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-West_Point%2C_relief_guard%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/7/70/West_Point%2C_relief_guard%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:West_Point,_relief_guard,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2616,
+  "h": 1311,
+  "id": "STA-4230",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4229.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.0,
+  "range": 1.1,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.1994,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/West_Point%2C_relief_guard%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-West_Point%2C_relief_guard%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.1994,
+   "L": [
+    0.410417,
+    0.0,
+    0.06849,
+    0.0,
+    0.682952,
+    0.024428
+   ],
+   "R": [
+    0.410508,
+    0.006681,
+    0.505173,
+    -0.015753,
+    0.675417,
+    0.047115
+   ],
+   "g": [
+    0.8533,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.0° of rotation. Depth measured gentle (1.1% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "The Hudson from West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/The_Hudson_from_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Hudson_from_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/3f/The_Hudson_from_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Hudson_from_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2604,
+  "h": 1326,
+  "id": "STA-4231",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4230.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.11,
+  "rot": 0.01,
+  "range": 1.05,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.3099,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/The_Hudson_from_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Hudson_from_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3099,
+   "L": [
+    0.339062,
+    0.0,
+    0.107031,
+    0.0,
+    0.50818,
+    0.347137
+   ],
+   "R": [
+    0.339139,
+    -0.009019,
+    0.549474,
+    -0.008719,
+    0.510616,
+    0.359712
+   ],
+   "g": [
+    0.9174,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.01° of rotation. Depth measured gentle (1.05% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Sea wall battery, West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Sea_wall_battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Sea_wall_battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/35/Sea_wall_battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Sea_wall_battery,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2619,
+  "h": 1314,
+  "id": "STA-4232",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4231.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.16,
+  "rot": 0.01,
+  "range": 1.19,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.2424,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Sea_wall_battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Sea_wall_battery%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.2424,
+   "L": [
+    0.381771,
+    0.0,
+    0.101302,
+    0.0,
+    0.612669,
+    0.288162
+   ],
+   "R": [
+    0.385494,
+    -0.00809,
+    0.52445,
+    0.003263,
+    0.615285,
+    0.282314
+   ],
+   "g": [
+    0.9214,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.01° of rotation. Depth measured gentle (1.19% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Gen. Anderson's tomb, West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Gen._Anderson%27s_tomb%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Gen._Anderson%27s_tomb%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Gen._Anderson%27s_tomb%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Gen._Anderson%27s_tomb,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2613,
+  "h": 1329,
+  "id": "STA-4233",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4232.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.19,
+  "rot": 0.02,
+  "range": 0.37,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 2.1043,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Gen._Anderson%27s_tomb%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Gen._Anderson%27s_tomb%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 2.1043,
+   "L": [
+    0.357292,
+    0.0,
+    0.113802,
+    0.0,
+    0.333675,
+    0.047595
+   ],
+   "R": [
+    0.358506,
+    -0.004256,
+    0.535528,
+    0.005818,
+    0.334686,
+    0.056847
+   ],
+   "g": [
+    0.9301,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.19% vertical error and 0.02° of rotation. Depth measured gentle (0.37% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Roes Hotel, West Point",
+  "place": "West Point, New York",
+  "year": "1858",
+  "sy": 1858,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Roes_Hotel%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Roes_Hotel%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Roes_Hotel%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Roes_Hotel,_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2562,
+  "h": 1254,
+  "id": "STA-4234",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4233.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.06,
+  "rot": 0.01,
+  "range": 0.53,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.595,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Roes_Hotel%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Roes_Hotel%2C_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.595,
+   "L": [
+    0.367188,
+    0.0,
+    0.12526,
+    0.0,
+    0.470213,
+    0.421809
+   ],
+   "R": [
+    0.368048,
+    -0.007212,
+    0.532864,
+    -0.010089,
+    0.469111,
+    0.44058
+   ],
+   "g": [
+    1.0,
+    0.8048
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.06% vertical error and 0.01° of rotation. Depth measured gentle (0.53% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1858",
+  "date_start": 1858,
+  "date_end": 1858,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
  }
 ]

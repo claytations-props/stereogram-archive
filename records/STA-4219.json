@@ -1,0 +1,69 @@
+{
+ "title": "View of West Point",
+ "place": "West Point, New York",
+ "year": "1858",
+ "sy": 1858,
+ "era": "early",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/9/96/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:View_of_West_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+ "license": "Public domain",
+ "w": 2610,
+ "h": 1326,
+ "id": "STA-4219",
+ "rect": "rect/4218.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.14,
+ "rot": 0.06,
+ "range": 0.59,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.3132,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-View_of_West_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.3132,
+  "L": [
+   0.373437,
+   0.0,
+   0.117969,
+   0.0,
+   0.56,
+   0.413846
+  ],
+  "R": [
+   0.374348,
+   -0.00677,
+   0.511595,
+   0.003283,
+   0.562194,
+   0.388937
+  ],
+  "g": [
+   0.8763,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.14% vertical error and 0.06° of rotation. Depth measured gentle (0.59% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1858",
+ "date_start": 1858,
+ "date_end": 1858,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10468962,
+ "source_revision_id": null,
+ "source_sha1": "d4757aef8cf2408ab360688162da8d6e7367935a"
+}
