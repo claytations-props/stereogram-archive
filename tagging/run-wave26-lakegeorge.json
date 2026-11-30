@@ -1,0 +1,27 @@
+{
+ "assignments": {
+  "STA-4263": {
+   "tags": [
+    "hotel",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4264": {
+   "tags": [
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4265": {
+   "tags": [
+    "rowboat",
+    "lake",
+    "mountain"
+   ],
+   "conf": "high"
+  }
+ }
+}
