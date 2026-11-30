@@ -1,0 +1,69 @@
+{
+ "title": "Arlington, Va",
+ "place": "Arlington, Virginia",
+ "year": "1864",
+ "sy": 1864,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Arlington%2C_Va%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Arlington%2C_Va%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Arlington%2C_Va%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Arlington,_Va,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2728,
+ "h": 1411,
+ "id": "STA-4247",
+ "rect": "rect/4246.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.2,
+ "rot": 0.05,
+ "range": 2.5,
+ "f": 0.98,
+ "depth": "Deep",
+ "va": 1.3369,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Arlington%2C_Va%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Arlington%2C_Va%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.3369,
+  "L": [
+   0.322396,
+   0.0,
+   0.147656,
+   0.0,
+   0.466264,
+   0.157603
+  ],
+  "R": [
+   0.323575,
+   0.000761,
+   0.538135,
+   -0.0012,
+   0.467533,
+   0.152298
+  ],
+  "g": [
+   1.0,
+   0.9672
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.2% vertical error and 0.05° of rotation. Depth measured deep (2.5% of frame width); hung in the VR Parlor at 98% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1864",
+ "date_start": 1864,
+ "date_end": 1864,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10093752,
+ "source_revision_id": null,
+ "source_sha1": "e660f508bb8f7410d8a47eb552ccb1f58ea61553"
+}
