@@ -1,0 +1,59 @@
+{
+ "assignments": {
+  "STA-4297": {
+   "tags": [
+    "hotel",
+    "lake",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-4298": {
+   "tags": [
+    "hotel",
+    "lake",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-4299": {
+   "tags": [
+    "hotel",
+    "lake",
+    "paddle steamer"
+   ],
+   "conf": "high"
+  },
+  "STA-4300": {
+   "tags": [
+    "hotel",
+    "lake",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-4302": {
+   "tags": [
+    "room interior",
+    "fireplace"
+   ],
+   "conf": "high"
+  },
+  "STA-4303": {
+   "tags": [
+    "hotel",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-4304": {
+   "tags": [
+    "hotel",
+    "lake",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ }
+}
