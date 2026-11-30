@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4330</quantity>
+    <quantity>4341</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7770,6 +7770,78 @@
       <unittitle>Prospect Mountain House, Ft. Wm. Henry Hotel, Steamer Horicon, Carpenter's Hotel. West from Fort George Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4339.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4341">
+     <did>
+      <unitid>STA-4341</unitid>
+      <unittitle>Recluse Island, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4340.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4342">
+     <did>
+      <unitid>STA-4342</unitid>
+      <unittitle>Recluse Island, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4341.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4344">
+     <did>
+      <unitid>STA-4344</unitid>
+      <unittitle>Rogers Rock from Baldwin, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4343.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4345">
+     <did>
+      <unitid>STA-4345</unitid>
+      <unittitle>Rogers Slide, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4344.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4346">
+     <did>
+      <unitid>STA-4346</unitid>
+      <unittitle>Shelving Rock Bay, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4345.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4347">
+     <did>
+      <unitid>STA-4347</unitid>
+      <unittitle>Ship Island, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4346.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4348">
+     <did>
+      <unitid>STA-4348</unitid>
+      <unittitle>Silver cascade, near Caldwell, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4347.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4350">
+     <did>
+      <unitid>STA-4350</unitid>
+      <unittitle>South-east, from Bolton, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4349.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4351">
+     <did>
+      <unitid>STA-4351</unitid>
+      <unittitle>Steamer Ganouskie, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4350.jpg"/>
      </did>
     </c>
    </c>
@@ -27294,6 +27366,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4335.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4343">
+     <did>
+      <unitid>STA-4343</unitid>
+      <unittitle>Residence of Col. W. W. Price - front, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4342.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -34696,6 +34776,14 @@
       <unittitle>Parlor, Ft. Wm. Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4331.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4349">
+     <did>
+      <unitid>STA-4349</unitid>
+      <unittitle>Site of Old Ft. Wm. Henry, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4348.jpg"/>
      </did>
     </c>
    </c>
