@@ -1,0 +1,72 @@
+{
+ "assignments": {
+  "STA-4305": {
+   "tags": [
+    "hotel",
+    "lake",
+    "pier"
+   ],
+   "conf": "high"
+  },
+  "STA-4306": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4307": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4308": {
+   "tags": [
+    "fountain",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4309": {
+   "tags": [
+    "fountain",
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4310": {
+   "tags": [
+    "house",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4311": {
+   "tags": [
+    "house",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4312": {
+   "tags": [
+    "paddle steamer",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-4313": {
+   "tags": [
+    "room interior",
+    "fireplace"
+   ],
+   "conf": "high"
+  }
+ }
+}
