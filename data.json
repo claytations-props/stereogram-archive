@@ -251391,5 +251391,183 @@
   "date_start": 1864,
   "date_end": 1864,
   "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Fort Wm. Henry Hotel, Lake George",
+  "place": "Lake George, New York",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities",
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fort_Wm._Henry_Hotel%2C_Lake_George%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort_Wm._Henry_Hotel%2C_Lake_George%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Fort_Wm._Henry_Hotel%2C_Lake_George%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_Wm._Henry_Hotel,_Lake_George,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2604,
+  "h": 1311,
+  "id": "STA-4263",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4262.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.2,
+  "rot": 0.02,
+  "range": 0.39,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.9775,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Fort_Wm._Henry_Hotel%2C_Lake_George%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort_Wm._Henry_Hotel%2C_Lake_George%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.9775,
+   "L": [
+    0.411979,
+    0.0,
+    0.071094,
+    0.0,
+    0.41365,
+    0.38728
+   ],
+   "R": [
+    0.415584,
+    0.001592,
+    0.508324,
+    -0.008116,
+    0.416519,
+    0.385191
+   ],
+   "g": [
+    1.0,
+    0.9261
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.2% vertical error and 0.02° of rotation. Depth measured gentle (0.39% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Bloody Pond, Lake George, N.Y, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "Lake George, New York",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bloody_Pond%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Bloody_Pond%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/89/Bloody_Pond%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Bloody_Pond,_Lake_George,_N.Y,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg",
+  "license": "Public domain",
+  "w": 2631,
+  "h": 1284,
+  "id": "STA-4264",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4263.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.15,
+  "rot": 0.01,
+  "range": 0.84,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.4681,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bloody_Pond%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Bloody_Pond%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.4681,
+   "L": [
+    0.383854,
+    0.0,
+    0.108594,
+    0.0,
+    0.535752,
+    0.443436
+   ],
+   "R": [
+    0.389553,
+    -0.017169,
+    0.522187,
+    -0.002181,
+    0.542241,
+    0.438853
+   ],
+   "g": [
+    1.0,
+    0.983
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.01° of rotation. Depth measured gentle (0.84% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "The Narrows, Lake George, N.Y, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "Lake George, New York",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/The_Narrows%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png/1920px-The_Narrows%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/26/The_Narrows%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Narrows,_Lake_George,_N.Y,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png",
+  "license": "Public domain",
+  "w": 2511,
+  "h": 1254,
+  "id": "STA-4265",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4264.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.12,
+  "rot": 0.01,
+  "range": 0.69,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.1135,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/The_Narrows%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png/1920px-The_Narrows%2C_Lake_George%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.1135,
+   "L": [
+    0.321875,
+    0.0,
+    0.172656,
+    0.0,
+    0.578728,
+    0.345673
+   ],
+   "R": [
+    0.318834,
+    -0.005028,
+    0.639844,
+    0.003834,
+    0.584005,
+    0.325869
+   ],
+   "g": [
+    1.0,
+    0.9769
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.01° of rotation. Depth measured gentle (0.69% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
  }
 ]
