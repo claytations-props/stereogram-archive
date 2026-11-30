@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4269.json",
+ "name": "\"Good bye to Lake George.\" Glen's Falls Stage, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4268.jpg",
+ "identifier": "STA-4269",
+ "creator": {
+  "@type": "Person",
+  "name": "Stoddard, Seneca Ray"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake George, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%22Good_bye_to_Lake_George.%22_Glen%27s_Falls_Stage,_by_Stoddard,_Seneca_Ray,_1844-1917_,_1844-1917_2.jpg"
+}

@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4275.json",
+ "name": "(Portrait of Native American women.) (3990424633)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4274.jpg",
+ "identifier": "STA-4275",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake George, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:(Portrait_of_Native_American_women.)_(3990424633).jpg"
+}

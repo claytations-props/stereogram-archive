@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4257</quantity>
+    <quantity>4268</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7466,6 +7466,46 @@
       <unittitle>The Narrows, Lake George, N.Y, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4264.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4270">
+     <did>
+      <unitid>STA-4270</unitid>
+      <unittitle>"In the Narrows," Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4269.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4272">
+     <did>
+      <unitid>STA-4272</unitid>
+      <unittitle>"Recluse Island," Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4271.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4273">
+     <did>
+      <unitid>STA-4273</unitid>
+      <unittitle>"Recluse Island," Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4272.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4274">
+     <did>
+      <unitid>STA-4274</unitid>
+      <unittitle>"The deserted nest," Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4273.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4276">
+     <did>
+      <unitid>STA-4276</unitid>
+      <unittitle>Crosbyside dock, Lake George, Aug. 28, 1877. (3990424519)</unittitle>
+      <unitdate normal="1877">1877</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4275.jpg"/>
      </did>
     </c>
    </c>
@@ -30413,6 +30453,46 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4229.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4266">
+     <did>
+      <unitid>STA-4266</unitid>
+      <unittitle>"An object of general interest." Sketching under difficulties, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4265.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4267">
+     <did>
+      <unitid>STA-4267</unitid>
+      <unittitle>"Babes in the woods," Lake George, Aug. 5, 1876, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4266.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4268">
+     <did>
+      <unitid>STA-4268</unitid>
+      <unittitle>"Culinary Department" (Indians), Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4267.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4269">
+     <did>
+      <unitid>STA-4269</unitid>
+      <unittitle>"Good bye to Lake George." Glen's Falls Stage, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4268.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4275">
+     <did>
+      <unitid>STA-4275</unitid>
+      <unittitle>(Portrait of Native American women.) (3990424633)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4274.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-oddities">
     <did>
@@ -34112,6 +34192,14 @@
       <unittitle>Interior of First Baptist Curch, Nyack, N.Y, by Van Wagner</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4050.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4271">
+     <did>
+      <unitid>STA-4271</unitid>
+      <unittitle>"Recluse Island," Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4270.jpg"/>
      </did>
     </c>
    </c>
