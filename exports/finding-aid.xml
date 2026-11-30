@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4254</quantity>
+    <quantity>4257</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7450,6 +7450,22 @@
       <unittitle>The Hudson from West Point</unittitle>
       <unitdate normal="1858">1858</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4230.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4264">
+     <did>
+      <unitid>STA-4264</unitid>
+      <unittitle>Bloody Pond, Lake George, N.Y, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4263.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4265">
+     <did>
+      <unitid>STA-4265</unitid>
+      <unittitle>The Narrows, Lake George, N.Y, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4264.jpg"/>
      </did>
     </c>
    </c>
@@ -26820,6 +26836,14 @@
       <unittitle>Arlington House, Gen. Lee's residence</unittitle>
       <unitdate normal="1864">1864</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4261.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4263">
+     <did>
+      <unitid>STA-4263</unitid>
+      <unittitle>Fort Wm. Henry Hotel, Lake George</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4262.jpg"/>
      </did>
     </c>
    </c>
