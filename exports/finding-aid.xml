@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4268</quantity>
+    <quantity>4276</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7506,6 +7506,62 @@
       <unittitle>Crosbyside dock, Lake George, Aug. 28, 1877. (3990424519)</unittitle>
       <unitdate normal="1877">1877</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4275.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4277">
+     <did>
+      <unitid>STA-4277</unitid>
+      <unittitle>A glimpse of Caldwell, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4276.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4278">
+     <did>
+      <unitid>STA-4278</unitid>
+      <unittitle>Bathing place at Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4277.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4279">
+     <did>
+      <unitid>STA-4279</unitid>
+      <unittitle>Black Mountain, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4278.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4280">
+     <did>
+      <unitid>STA-4280</unitid>
+      <unittitle>Boats on the shore of Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4279.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4282">
+     <did>
+      <unitid>STA-4282</unitid>
+      <unittitle>Caldwell, from Crosbyside, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4281.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4283">
+     <did>
+      <unitid>STA-4283</unitid>
+      <unittitle>Caldwell from beach, east of Ft. Wm. Henry Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4282.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4284">
+     <did>
+      <unitid>STA-4284</unitid>
+      <unittitle>Caldwell from east beach, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4283.jpg"/>
      </did>
     </c>
    </c>
@@ -26884,6 +26940,14 @@
       <unittitle>Fort Wm. Henry Hotel, Lake George</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4262.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4281">
+     <did>
+      <unitid>STA-4281</unitid>
+      <unittitle>Caldwell, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4280.jpg"/>
      </did>
     </c>
    </c>
