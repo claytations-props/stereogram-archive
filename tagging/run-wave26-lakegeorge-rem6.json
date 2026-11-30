@@ -1,0 +1,84 @@
+{
+ "assignments": {
+  "STA-4314": {
+   "tags": [
+    "stagecoach",
+    "crowd",
+    "hotel"
+   ],
+   "conf": "high"
+  },
+  "STA-4315": {
+   "tags": [
+    "camping",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4316": {
+   "tags": [
+    "hotel",
+    "lake",
+    "pier"
+   ],
+   "conf": "high"
+  },
+  "STA-4317": {
+   "tags": [
+    "lake",
+    "island",
+    "trees",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-4318": {
+   "tags": [
+    "lake",
+    "pier",
+    "swimming"
+   ],
+   "conf": "high"
+  },
+  "STA-4319": {
+   "tags": [
+    "hotel",
+    "lake",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4320": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4321": {
+   "tags": [
+    "lake",
+    "island",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4322": {
+   "tags": [
+    "lake",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4323": {
+   "tags": [
+    "lake",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ }
+}
