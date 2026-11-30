@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4321</quantity>
+    <quantity>4330</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7748,6 +7748,30 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4329.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4331">
+     <did>
+      <unitid>STA-4331</unitid>
+      <unittitle>Paradise Bay, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4330.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4333">
+     <did>
+      <unitid>STA-4333</unitid>
+      <unittitle>Pearl Point House from Dock, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4332.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4340">
+     <did>
+      <unitid>STA-4340</unitid>
+      <unittitle>Prospect Mountain House, Ft. Wm. Henry Hotel, Steamer Horicon, Carpenter's Hotel. West from Fort George Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4339.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -10599,6 +10623,22 @@
       <unittitle>On Prospect Mountain, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4328.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4337">
+     <did>
+      <unitid>STA-4337</unitid>
+      <unittitle>Pilot Mountain, from Miller's, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4336.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4338">
+     <did>
+      <unitid>STA-4338</unitid>
+      <unittitle>Pilot Mountain. Mohican Dock. "Jimmie's rock.", by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4337.jpg"/>
      </did>
     </c>
    </c>
@@ -27230,6 +27270,30 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4319.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4334">
+     <did>
+      <unitid>STA-4334</unitid>
+      <unittitle>Piazza, Fort Wm. Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4333.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4335">
+     <did>
+      <unitid>STA-4335</unitid>
+      <unittitle>Piazza, Fort Wm. Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4334.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4336">
+     <did>
+      <unitid>STA-4336</unitid>
+      <unittitle>Piazza of Fort William Henry Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4335.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -30829,14 +30893,6 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4268.jpg"/>
      </did>
     </c>
-    <c level="item" id="sta-4275">
-     <did>
-      <unitid>STA-4275</unitid>
-      <unittitle>(Portrait of Native American women.) (3990424633)</unittitle>
-      <unitdate normal="1870">1870</unitdate>
-      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4274.jpg"/>
-     </did>
-    </c>
     <c level="item" id="sta-4285">
      <did>
       <unitid>STA-4285</unitid>
@@ -30883,6 +30939,14 @@
       <unittitle>Indian encampment, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4314.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4339">
+     <did>
+      <unitid>STA-4339</unitid>
+      <unittitle>Portrait of Native American women, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4338.jpg"/>
      </did>
     </c>
    </c>
@@ -34624,6 +34688,14 @@
       <unittitle>Hall - "St. Mary's of the Lake.", by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4312.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4332">
+     <did>
+      <unitid>STA-4332</unitid>
+      <unittitle>Parlor, Ft. Wm. Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4331.jpg"/>
      </did>
     </c>
    </c>

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4340.json",
+ "name": "Prospect Mountain House, Ft. Wm. Henry Hotel, Steamer Horicon, Carpenter's Hotel. West from Fort George Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4339.jpg",
+ "identifier": "STA-4340",
+ "creator": {
+  "@type": "Person",
+  "name": "Stoddard, Seneca Ray"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake George, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Prospect_Mountain_House,_Ft._Wm._Henry_Hotel,_Steamer_Horicon,_Carpenter%27s_Hotel._West_from_Fort_George_Hotel,_Lake_George,_by_Stoddard,_Seneca_Ray,_1844-1917_,_1844-1917.jpg"
+}
