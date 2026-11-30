@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4302.json",
+ "name": "Fort William Henry Hotel parlor, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4301.jpg",
+ "identifier": "STA-4302",
+ "creator": {
+  "@type": "Person",
+  "name": "Stoddard, Seneca Ray"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake George, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fort_William_Henry_Hotel_parlor,_by_Stoddard,_Seneca_Ray,_1844-1917_,_1844-1917.jpg"
+}

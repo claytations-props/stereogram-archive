@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4287</quantity>
+    <quantity>4295</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7578,6 +7578,46 @@
       <unittitle>Fort William Henry Hotel from the Lake House, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4294.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4297">
+     <did>
+      <unitid>STA-4297</unitid>
+      <unittitle>Fort William Henry Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4296.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4298">
+     <did>
+      <unitid>STA-4298</unitid>
+      <unittitle>Fort William Henry Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4297.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4299">
+     <did>
+      <unitid>STA-4299</unitid>
+      <unittitle>Fort William Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4298.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4300">
+     <did>
+      <unitid>STA-4300</unitid>
+      <unittitle>Fort William Henry Hotel. From Caldwell, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4299.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4304">
+     <did>
+      <unitid>STA-4304</unitid>
+      <unittitle>Fort Wm. Henry Hotel from Crosbyside, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4303.jpg"/>
      </did>
     </c>
    </c>
@@ -26998,6 +27038,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4295.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4303">
+     <did>
+      <unitid>STA-4303</unitid>
+      <unittitle>Fort Wm. Henry Hotel - colonade from west, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4302.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -34352,6 +34400,22 @@
       <unittitle>Dining room, Fort Wm. Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4290.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4301">
+     <did>
+      <unitid>STA-4301</unitid>
+      <unittitle>Fort William Henry Hotel office, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4300.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4302">
+     <did>
+      <unitid>STA-4302</unitid>
+      <unittitle>Fort William Henry Hotel parlor, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4301.jpg"/>
      </did>
     </c>
    </c>
