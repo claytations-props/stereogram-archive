@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4295</quantity>
+    <quantity>4304</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7618,6 +7618,30 @@
       <unittitle>Fort Wm. Henry Hotel from Crosbyside, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4303.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4308">
+     <did>
+      <unitid>STA-4308</unitid>
+      <unittitle>Fountain, Fort William Henry Hotel, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4307.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4309">
+     <did>
+      <unitid>STA-4309</unitid>
+      <unittitle>Fountain, Fort William Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4308.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4312">
+     <did>
+      <unitid>STA-4312</unitid>
+      <unittitle>Ganouskie (steamer), Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4311.jpg"/>
      </did>
     </c>
    </c>
@@ -27046,6 +27070,46 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4302.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4305">
+     <did>
+      <unitid>STA-4305</unitid>
+      <unittitle>Fort Wm. Henry Hotel from dock, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4304.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4306">
+     <did>
+      <unitid>STA-4306</unitid>
+      <unittitle>Fort Wm. Henry Hotel from the east, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4305.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4307">
+     <did>
+      <unitid>STA-4307</unitid>
+      <unittitle>Fort Wm. Henry Hotel from the east, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 4</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4306.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4310">
+     <did>
+      <unitid>STA-4310</unitid>
+      <unittitle>Fourteen-mile Island hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4309.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4311">
+     <did>
+      <unitid>STA-4311</unitid>
+      <unittitle>Fourteen-mile Island hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4310.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -34416,6 +34480,14 @@
       <unittitle>Fort William Henry Hotel parlor, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4301.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4313">
+     <did>
+      <unitid>STA-4313</unitid>
+      <unittitle>Hall - "St. Mary's of the Lake.", by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4312.jpg"/>
      </did>
     </c>
    </c>
