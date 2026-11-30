@@ -1,0 +1,66 @@
+{
+ "assignments": {
+  "STA-4277": {
+   "tags": [
+    "paddle steamer",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4278": {
+   "tags": [
+    "swimming",
+    "lake",
+    "pier"
+   ],
+   "conf": "high"
+  },
+  "STA-4279": {
+   "tags": [
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4280": {
+   "tags": [
+    "rowboat",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-4281": {
+   "tags": [
+    "house",
+    "trees",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-4282": {
+   "tags": [
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4283": {
+   "tags": [
+    "beach",
+    "lake",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-4284": {
+   "tags": [
+    "lake",
+    "mountain",
+    "trees",
+    "rowboat"
+   ],
+   "conf": "high"
+  }
+ }
+}
