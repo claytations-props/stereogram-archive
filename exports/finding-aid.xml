@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4304</quantity>
+    <quantity>4314</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7642,6 +7642,62 @@
       <unittitle>Ganouskie (steamer), Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4311.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4316">
+     <did>
+      <unitid>STA-4316</unitid>
+      <unittitle>Lake George, N.Y., Trout Pavilion, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4315.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4317">
+     <did>
+      <unitid>STA-4317</unitid>
+      <unittitle>Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4316.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4318">
+     <did>
+      <unitid>STA-4318</unitid>
+      <unittitle>Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4317.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4319">
+     <did>
+      <unitid>STA-4319</unitid>
+      <unittitle>Lake George - Rogers Rock Hotel, from the north, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4318.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4321">
+     <did>
+      <unitid>STA-4321</unitid>
+      <unittitle>Looking east from Recluse Island, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4320.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4322">
+     <did>
+      <unitid>STA-4322</unitid>
+      <unittitle>Moonlight on Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4321.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4323">
+     <did>
+      <unitid>STA-4323</unitid>
+      <unittitle>Morning - Green Island, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4322.jpg"/>
      </did>
     </c>
    </c>
@@ -27110,6 +27166,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4310.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4320">
+     <did>
+      <unitid>STA-4320</unitid>
+      <unittitle>Lake House, from dock, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4319.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -30747,6 +30811,22 @@
       <unittitle>Crosbyside, the lawn, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4287.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4314">
+     <did>
+      <unitid>STA-4314</unitid>
+      <unittitle>Homeward bound, coaches at Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4313.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4315">
+     <did>
+      <unitid>STA-4315</unitid>
+      <unittitle>Indian encampment, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4314.jpg"/>
      </did>
     </c>
    </c>
