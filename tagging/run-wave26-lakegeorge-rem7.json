@@ -1,0 +1,59 @@
+{
+ "assignments": {
+  "STA-4324": {
+   "tags": [
+    "hotel",
+    "lake",
+    "pier"
+   ],
+   "conf": "high"
+  },
+  "STA-4325": {
+   "tags": [
+    "lake",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-4326": {
+   "tags": [
+    "fountain",
+    "lake",
+    "pier"
+   ],
+   "conf": "high"
+  },
+  "STA-4327": {
+   "tags": [
+    "fountain",
+    "lake",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-4328": {
+   "tags": [
+    "lake",
+    "island",
+    "trees",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-4329": {
+   "tags": [
+    "trees",
+    "pine tree"
+   ],
+   "conf": "high"
+  },
+  "STA-4330": {
+   "tags": [
+    "lake",
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ }
+}
