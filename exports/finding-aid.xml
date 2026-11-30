@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4314</quantity>
+    <quantity>4321</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7700,6 +7700,54 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4322.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4324">
+     <did>
+      <unitid>STA-4324</unitid>
+      <unittitle>New Ft. Wm. Henry Hotel, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4323.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4325">
+     <did>
+      <unitid>STA-4325</unitid>
+      <unittitle>North from Crosbyside, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4324.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4326">
+     <did>
+      <unitid>STA-4326</unitid>
+      <unittitle>North from Fort Wm. Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4325.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4327">
+     <did>
+      <unitid>STA-4327</unitid>
+      <unittitle>North from the Fort William Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4326.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4328">
+     <did>
+      <unitid>STA-4328</unitid>
+      <unittitle>Northwest Bay, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4327.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4330">
+     <did>
+      <unitid>STA-4330</unitid>
+      <unittitle>Paradise Bay, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4329.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -10543,6 +10591,14 @@
       <unittitle>Gate Way to Garden of the Gods, Colorado</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4242.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4329">
+     <did>
+      <unitid>STA-4329</unitid>
+      <unittitle>On Prospect Mountain, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4328.jpg"/>
      </did>
     </c>
    </c>
