@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4236</quantity>
+    <quantity>4254</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -26718,6 +26718,110 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4233.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4244">
+     <did>
+      <unitid>STA-4244</unitid>
+      <unittitle>The Arlington House, at Arlington, Va</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4243.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4245">
+     <did>
+      <unitid>STA-4245</unitid>
+      <unittitle>Arlington House, Va. (back view)</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4244.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4246">
+     <did>
+      <unitid>STA-4246</unitid>
+      <unittitle>Cottage, Arlington</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4245.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4247">
+     <did>
+      <unitid>STA-4247</unitid>
+      <unittitle>Arlington, Va</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4246.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4248">
+     <did>
+      <unitid>STA-4248</unitid>
+      <unittitle>Arlington House</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4247.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4249">
+     <did>
+      <unitid>STA-4249</unitid>
+      <unittitle>Cemetery, Arlington, Va</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4248.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4251">
+     <did>
+      <unitid>STA-4251</unitid>
+      <unittitle>Arlington National Cemetery</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4250.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4254">
+     <did>
+      <unitid>STA-4254</unitid>
+      <unittitle>Arlington House, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4253.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4255">
+     <did>
+      <unitid>STA-4255</unitid>
+      <unittitle>Arlington national cemetery</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4254.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4259">
+     <did>
+      <unitid>STA-4259</unitid>
+      <unittitle>Speakers' stand, Arlington, Va</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4258.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4260">
+     <did>
+      <unitid>STA-4260</unitid>
+      <unittitle>Arlington House, U.S. National cemetery</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4259.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4261">
+     <did>
+      <unitid>STA-4261</unitid>
+      <unittitle>Temple of Fame, Arlington National Cemetery</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4260.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4262">
+     <did>
+      <unitid>STA-4262</unitid>
+      <unittitle>Arlington House, Gen. Lee's residence</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4261.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -27633,6 +27737,46 @@
       <unittitle>Gen. Anderson's tomb, West Point</unittitle>
       <unitdate normal="1858">1858</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4232.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4250">
+     <did>
+      <unitid>STA-4250</unitid>
+      <unittitle>Soldiers' grave, Arlington</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4249.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4252">
+     <did>
+      <unitid>STA-4252</unitid>
+      <unittitle>Soldier's Cemetery, Arlington</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4251.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4256">
+     <did>
+      <unitid>STA-4256</unitid>
+      <unittitle>Soldiers' cemetery, Arlington, Va</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4255.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4257">
+     <did>
+      <unitid>STA-4257</unitid>
+      <unittitle>Soldiers cemetery, Arlington, Va</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4256.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4258">
+     <did>
+      <unitid>STA-4258</unitid>
+      <unittitle>Soldiers' grave, Arlington, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4257.jpg"/>
      </did>
     </c>
    </c>

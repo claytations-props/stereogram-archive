@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4260.json",
+ "name": "Arlington House, U.S. National cemetery",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4259.jpg",
+ "identifier": "STA-4260",
+ "dateCreated": "1864",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Arlington, Virginia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Arlington_House,_U.S._National_cemetery,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
