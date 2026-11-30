@@ -1,0 +1,79 @@
+{
+ "assignments": {
+  "STA-4266": {
+   "tags": [
+    "rowboat",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4267": {
+   "tags": [
+    "children",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4268": {
+   "tags": [
+    "camping",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4269": {
+   "tags": [
+    "stagecoach",
+    "hotel"
+   ],
+   "conf": "high"
+  },
+  "STA-4270": {
+   "tags": [
+    "lake",
+    "island",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4272": {
+   "tags": [
+    "lake",
+    "trees",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-4273": {
+   "tags": [
+    "rowboat",
+    "lake",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-4274": {
+   "tags": [
+    "waterfall",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4275": {
+   "tags": [
+    "portrait group",
+    "dog"
+   ],
+   "conf": "high"
+  },
+  "STA-4276": {
+   "tags": [
+    "lake",
+    "mountain",
+    "children"
+   ],
+   "conf": "high"
+  }
+ }
+}
