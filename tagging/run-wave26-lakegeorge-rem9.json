@@ -1,0 +1,93 @@
+{
+ "assignments": {
+  "STA-4341": {
+   "tags": [
+    "house",
+    "lake",
+    "pier",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-4342": {
+   "tags": [
+    "lake",
+    "island",
+    "trees",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-4343": {
+   "tags": [
+    "house",
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4344": {
+   "tags": [
+    "lake",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4345": {
+   "tags": [
+    "lake",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4346": {
+   "tags": [
+    "lake",
+    "rowboat",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4347": {
+   "tags": [
+    "lake",
+    "mountain",
+    "trees",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-4348": {
+   "tags": [
+    "waterfall",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-4349": {
+   "tags": [
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4350": {
+   "tags": [
+    "sailboat",
+    "rowboat",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-4351": {
+   "tags": [
+    "paddle steamer",
+    "lake",
+    "portrait group"
+   ],
+   "conf": "high"
+  }
+ }
+}
