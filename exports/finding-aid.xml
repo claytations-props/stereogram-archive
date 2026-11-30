@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4276</quantity>
+    <quantity>4287</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7500,14 +7500,6 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4273.jpg"/>
      </did>
     </c>
-    <c level="item" id="sta-4276">
-     <did>
-      <unitid>STA-4276</unitid>
-      <unittitle>Crosbyside dock, Lake George, Aug. 28, 1877. (3990424519)</unittitle>
-      <unitdate normal="1877">1877</unitdate>
-      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4275.jpg"/>
-     </did>
-    </c>
     <c level="item" id="sta-4277">
      <did>
       <unitid>STA-4277</unitid>
@@ -7562,6 +7554,30 @@
       <unittitle>Caldwell from east beach, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4283.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4290">
+     <did>
+      <unitid>STA-4290</unitid>
+      <unittitle>Crosbyside dock, Lake George, Aug. 28, 1877, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate normal="1877">1877</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4289.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4292">
+     <did>
+      <unitid>STA-4292</unitid>
+      <unittitle>Echo Bay, Rogers Rock, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4291.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4295">
+     <did>
+      <unitid>STA-4295</unitid>
+      <unittitle>Fort William Henry Hotel from the Lake House, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4294.jpg"/>
      </did>
     </c>
    </c>
@@ -26950,6 +26966,38 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4280.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4289">
+     <did>
+      <unitid>STA-4289</unitid>
+      <unittitle>Crosbyside House, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4288.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4293">
+     <did>
+      <unitid>STA-4293</unitid>
+      <unittitle>Fort George House from Fort Wm. Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4292.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4294">
+     <did>
+      <unitid>STA-4294</unitid>
+      <unittitle>Fort William Henry Hotel from dock, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4293.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4296">
+     <did>
+      <unitid>STA-4296</unitid>
+      <unittitle>Fort William Henry Hotel from the east, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4295.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -30555,6 +30603,38 @@
       <unittitle>(Portrait of Native American women.) (3990424633)</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4274.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4285">
+     <did>
+      <unitid>STA-4285</unitid>
+      <unittitle>Camp life on Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4284.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4286">
+     <did>
+      <unitid>STA-4286</unitid>
+      <unittitle>Camping out, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4285.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4287">
+     <did>
+      <unitid>STA-4287</unitid>
+      <unittitle>Croquet players on lawn. Phenix Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4286.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4288">
+     <did>
+      <unitid>STA-4288</unitid>
+      <unittitle>Crosbyside, the lawn, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4287.jpg"/>
      </did>
     </c>
    </c>
@@ -34264,6 +34344,14 @@
       <unittitle>"Recluse Island," Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4270.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4291">
+     <did>
+      <unitid>STA-4291</unitid>
+      <unittitle>Dining room, Fort Wm. Henry Hotel, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4290.jpg"/>
      </did>
     </c>
    </c>
