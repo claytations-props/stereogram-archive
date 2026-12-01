@@ -1,0 +1,69 @@
+{
+ "title": "Center Harbor",
+ "place": "Center Harbor, New Hampshire",
+ "year": "1863",
+ "sy": 1863,
+ "era": "early",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Center_Harbor%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Center_Harbor%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Center_Harbor%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Center_Harbor,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1411,
+ "id": "STA-4426",
+ "rect": "rect/4425.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.09,
+ "rot": 0.02,
+ "range": 1.83,
+ "f": 1.0,
+ "depth": "Moderate",
+ "va": 0.8353,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Center_Harbor%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Center_Harbor%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 0.8353,
+  "L": [
+   0.375,
+   0.0,
+   0.09974,
+   0.0,
+   0.870707,
+   0.070202
+  ],
+  "R": [
+   0.377379,
+   0.010909,
+   0.508173,
+   -0.003288,
+   0.870843,
+   0.068586
+  ],
+  "g": [
+   1.0,
+   0.9856
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.02° of rotation. Depth measured moderate (1.83% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1863",
+ "date_start": 1863,
+ "date_end": 1863,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10020959,
+ "source_revision_id": null,
+ "source_sha1": "74b765dc8391f8739370cca08f0e739492aa4a71"
+}
