@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4421.json",
+ "name": "Coal formation (?), Manitou Grand Caverns, by W. E. Hook",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4420.jpg",
+ "identifier": "STA-4421",
+ "creator": {
+  "@type": "Person",
+  "name": "W. E. Hook"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manitou, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Coal_formation_(%3F),_Manitou_Grand_Caverns,_by_W._E._Hook.jpg"
+}

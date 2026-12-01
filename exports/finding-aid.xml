@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4341</quantity>
+    <quantity>4448</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -7844,6 +7844,342 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4350.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4352">
+     <did>
+      <unitid>STA-4352</unitid>
+      <unittitle>Steamer Horicon, Lake George, 1877, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate normal="1877">1877</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4351.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4353">
+     <did>
+      <unitid>STA-4353</unitid>
+      <unittitle>Tea Island - Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4352.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4355">
+     <did>
+      <unitid>STA-4355</unitid>
+      <unittitle>The Trout Brook, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4354.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4362">
+     <did>
+      <unitid>STA-4362</unitid>
+      <unittitle>West from Waltonian Isle, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4361.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4367">
+     <did>
+      <unitid>STA-4367</unitid>
+      <unittitle>View of the Lake, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4366.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4372">
+     <did>
+      <unitid>STA-4372</unitid>
+      <unittitle>Havanna (Havana) Glen., Central Gorge</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4371.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4373">
+     <did>
+      <unitid>STA-4373</unitid>
+      <unittitle>Whispering Falls, Havana Glen, N. Y.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4372.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4374">
+     <did>
+      <unitid>STA-4374</unitid>
+      <unittitle>Curtain Cascade, Havana Glen, N. Y.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4373.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4375">
+     <did>
+      <unitid>STA-4375</unitid>
+      <unittitle>View of Havana Glen, by A. Newton Oakley</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4374.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4376">
+     <did>
+      <unitid>STA-4376</unitid>
+      <unittitle>Eagle Cliff Falls, Havana Glen, N. Y.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4375.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4377">
+     <did>
+      <unitid>STA-4377</unitid>
+      <unittitle>View of falls, Havana Glen, by A. Newton Oakley</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4376.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4378">
+     <did>
+      <unitid>STA-4378</unitid>
+      <unittitle>View from Council Chamber, Havana Glen, by A. Newton Oakley</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4377.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4379">
+     <did>
+      <unitid>STA-4379</unitid>
+      <unittitle>Eagle Fall, lower view, Havana Glen, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4378.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4380">
+     <did>
+      <unitid>STA-4380</unitid>
+      <unittitle>Looking down from Glen Chaos, Havana Glen, by Gates, G. F. (George F.) 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4379.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4381">
+     <did>
+      <unitid>STA-4381</unitid>
+      <unittitle>Looking down from Glen Chaos, Havana Glen, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4380.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4382">
+     <did>
+      <unitid>STA-4382</unitid>
+      <unittitle>Curtain Cascade, Havana Glen, N. Y, by H.C. White Co.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4381.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4383">
+     <did>
+      <unitid>STA-4383</unitid>
+      <unittitle>Curtain Cascade, Havana Glen, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4382.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4384">
+     <did>
+      <unitid>STA-4384</unitid>
+      <unittitle>Echo Falls, Havana Glen, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4383.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4385">
+     <did>
+      <unitid>STA-4385</unitid>
+      <unittitle>Council Chamber, Havana Glen, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4384.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4386">
+     <did>
+      <unitid>STA-4386</unitid>
+      <unittitle>Fairies' Cascades, Havana Glen, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4385.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4387">
+     <did>
+      <unitid>STA-4387</unitid>
+      <unittitle>Whispering Fall, Havana Glen, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4386.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4405">
+     <did>
+      <unitid>STA-4405</unitid>
+      <unittitle>Saco Lake, Crawford Notch</unittitle>
+      <unitdate normal="1877/1895">1877–1895</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4404.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4417">
+     <did>
+      <unitid>STA-4417</unitid>
+      <unittitle>Rainbow Fall, 60 ft. One mile from Manitou House, Manitou, Co</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4416.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4426">
+     <did>
+      <unitid>STA-4426</unitid>
+      <unittitle>Center Harbor</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4425.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4435">
+     <did>
+      <unitid>STA-4435</unitid>
+      <unittitle>Center Harbor, from Lake Winnipeseogee, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4434.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4437">
+     <did>
+      <unitid>STA-4437</unitid>
+      <unittitle>Steamer Chocorus at Landing, Centre Harbor</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4436.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4438">
+     <did>
+      <unitid>STA-4438</unitid>
+      <unittitle>Lake Winnipesaukee, from Center Harbor, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1855/1865">1855–1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4437.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4441">
+     <did>
+      <unitid>STA-4441</unitid>
+      <unittitle>Lake Winnipesiogee and Center Harbor, by George L. Hovey</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4440.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4442">
+     <did>
+      <unitid>STA-4442</unitid>
+      <unittitle>Taughannock Falls, New York</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4441.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4443">
+     <did>
+      <unitid>STA-4443</unitid>
+      <unittitle>Taughannock Falls, 215 feet high</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4442.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4444">
+     <did>
+      <unitid>STA-4444</unitid>
+      <unittitle>Taughannock Falls, Upper Falls, by W. L. Hall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4443.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4445">
+     <did>
+      <unitid>STA-4445</unitid>
+      <unittitle>Top of Taughannock Falls, by C. M. Marsh</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4444.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4446">
+     <did>
+      <unitid>STA-4446</unitid>
+      <unittitle>Taughannock Falls from below. Height of Falls 215 feet. Height of Cliffs 380 feet, by C. M. Marsh</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4445.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4447">
+     <did>
+      <unitid>STA-4447</unitid>
+      <unittitle>Taughannock Falls on Cayuga Lake. Height of Falls, 215 feet, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4446.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4448">
+     <did>
+      <unitid>STA-4448</unitid>
+      <unittitle>Looking off from crest of Taughannock Falls, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4447.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4450">
+     <did>
+      <unitid>STA-4450</unitid>
+      <unittitle>Tanghonoch Falls, Watkins Glen</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4449.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4451">
+     <did>
+      <unitid>STA-4451</unitid>
+      <unittitle>Taughannock Fall, view from Halsey's Hotel, at sunrise, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4450.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4453">
+     <did>
+      <unitid>STA-4453</unitid>
+      <unittitle>Taghanic Falls, 215 feet high, Ithaca, New York</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4452.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4454">
+     <did>
+      <unitid>STA-4454</unitid>
+      <unittitle>Study in Ravine below Taughanic Falls near Cayuga Lake</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4453.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4456">
+     <did>
+      <unitid>STA-4456</unitid>
+      <unittitle>View from top of Taughannock Fall, showing a portion of the great West Bank, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4455.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4457">
+     <did>
+      <unitid>STA-4457</unitid>
+      <unittitle>View of the Lake, by American Stereoscopic Company (New York)</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4456.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4458">
+     <did>
+      <unitid>STA-4458</unitid>
+      <unittitle>Taughannock Fall, from the lower ravine, at sunrise, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4457.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -10711,6 +11047,158 @@
       <unittitle>Pilot Mountain. Mohican Dock. "Jimmie's rock.", by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4337.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4389">
+     <did>
+      <unitid>STA-4389</unitid>
+      <unittitle>The Tunnel, lower end, Havana Glen, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4388.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4390">
+     <did>
+      <unitid>STA-4390</unitid>
+      <unittitle>Crawford Notch</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4389.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4391">
+     <did>
+      <unitid>STA-4391</unitid>
+      <unittitle>In Crawford Notch</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4390.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4392">
+     <did>
+      <unitid>STA-4392</unitid>
+      <unittitle>View in Crawford Notch, White Mountains</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4391.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4393">
+     <did>
+      <unitid>STA-4393</unitid>
+      <unittitle>Crawford Notch, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4392.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4394">
+     <did>
+      <unitid>STA-4394</unitid>
+      <unittitle>Crawford Notch, from Robert N. Dennis collection of stereoscopic views 5</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4393.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4395">
+     <did>
+      <unitid>STA-4395</unitid>
+      <unittitle>Crawford Notch, from Robert N. Dennis collection of stereoscopic views 13</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4394.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4396">
+     <did>
+      <unitid>STA-4396</unitid>
+      <unittitle>Crawford Notch, from Robert N. Dennis collection of stereoscopic views 14</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4395.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4397">
+     <did>
+      <unitid>STA-4397</unitid>
+      <unittitle>Crawford Notch, from Robert N. Dennis collection of stereoscopic views 10</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4396.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4398">
+     <did>
+      <unitid>STA-4398</unitid>
+      <unittitle>Crawford Notch, from Robert N. Dennis collection of stereoscopic views 7</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4397.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4399">
+     <did>
+      <unitid>STA-4399</unitid>
+      <unittitle>Crawford Notch, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4398.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4400">
+     <did>
+      <unitid>STA-4400</unitid>
+      <unittitle>Crawford Notch, from Robert N. Dennis collection of stereoscopic views 4</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4399.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4403">
+     <did>
+      <unitid>STA-4403</unitid>
+      <unittitle>Crawford Notch, White Mountains</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4402.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4406">
+     <did>
+      <unitid>STA-4406</unitid>
+      <unittitle>Pulpit Rock, Crawford Notch</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4405.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4413">
+     <did>
+      <unitid>STA-4413</unitid>
+      <unittitle>Manitou and Pikes Peak, Colorado, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4412.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4415">
+     <did>
+      <unitid>STA-4415</unitid>
+      <unittitle>Manitou and Pike's Peak, Colorado, U.S.A, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4414.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4419">
+     <did>
+      <unitid>STA-4419</unitid>
+      <unittitle>Williams Canyon, Manitou Colorado, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4418.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4422">
+     <did>
+      <unitid>STA-4422</unitid>
+      <unittitle>Manitou and Pike's Peak, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4421.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4424">
+     <did>
+      <unitid>STA-4424</unitid>
+      <unittitle>Manitou and Pikes Peak, Colorado, by Kilburn Brothers 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4423.jpg"/>
      </did>
     </c>
    </c>
@@ -27374,6 +27862,270 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4342.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4354">
+     <did>
+      <unitid>STA-4354</unitid>
+      <unittitle>The Seasons - Winter. View at residence Col. Price, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4353.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4356">
+     <did>
+      <unitid>STA-4356</unitid>
+      <unittitle>The piazza, Ft. Wm. Henry Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4355.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4357">
+     <did>
+      <unitid>STA-4357</unitid>
+      <unittitle>The piazza, Ft. Wm. Henry Hotel, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4356.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4359">
+     <did>
+      <unitid>STA-4359</unitid>
+      <unittitle>Trout Pavilion - front, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4358.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4360">
+     <did>
+      <unitid>STA-4360</unitid>
+      <unittitle>View at Bolton, Lake George, N.Y, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4359.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4363">
+     <did>
+      <unitid>STA-4363</unitid>
+      <unittitle>Women and children sitting on lawn, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4362.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4364">
+     <did>
+      <unitid>STA-4364</unitid>
+      <unittitle>View of a Hotel, Asbury Park (NYPL b11707648-G90F454 003F)</unittitle>
+      <unitdate normal="1880">1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4363.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4366">
+     <did>
+      <unitid>STA-4366</unitid>
+      <unittitle>Bird's eye view of the camps</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4365.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4368">
+     <did>
+      <unitid>STA-4368</unitid>
+      <unittitle>Bird's eye view, Ocean Grove</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4367.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4370">
+     <did>
+      <unitid>STA-4370</unitid>
+      <unittitle>Bird's eye view of Ocean Grove</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4369.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4371">
+     <did>
+      <unitid>STA-4371</unitid>
+      <unittitle>View of the Lake</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4370.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4388">
+     <did>
+      <unitid>STA-4388</unitid>
+      <unittitle>Bird eye view of Havana N. Y.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4387.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4401">
+     <did>
+      <unitid>STA-4401</unitid>
+      <unittitle>Gates of Crawford Notch from Crawford House</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4400.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4407">
+     <did>
+      <unitid>STA-4407</unitid>
+      <unittitle>The Manitou mansion, at Manitou</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4406.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4408">
+     <did>
+      <unitid>STA-4408</unitid>
+      <unittitle>Manitou</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4407.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4409">
+     <did>
+      <unitid>STA-4409</unitid>
+      <unittitle>Manitou, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4408.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4410">
+     <did>
+      <unitid>STA-4410</unitid>
+      <unittitle>Manitou, Colorado</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4409.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4412">
+     <did>
+      <unitid>STA-4412</unitid>
+      <unittitle>Beebe(e) house, Manitou</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4411.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4414">
+     <did>
+      <unitid>STA-4414</unitid>
+      <unittitle>Cliff House, Manitou Park, Colorado</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4413.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4416">
+     <did>
+      <unitid>STA-4416</unitid>
+      <unittitle>Depot D. &amp; R. G. R. R., Manitou</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4415.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4418">
+     <did>
+      <unitid>STA-4418</unitid>
+      <unittitle>Manitou House, by Thomas Hine</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4417.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4425">
+     <did>
+      <unitid>STA-4425</unitid>
+      <unittitle>View in Center Harbor, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4424.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4428">
+     <did>
+      <unitid>STA-4428</unitid>
+      <unittitle>View in Center Harbor, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4427.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4429">
+     <did>
+      <unitid>STA-4429</unitid>
+      <unittitle>Front view of the Senter House, Center Harbor, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4428.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4430">
+     <did>
+      <unitid>STA-4430</unitid>
+      <unittitle>Center Harbor, N.H, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4429.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4431">
+     <did>
+      <unitid>STA-4431</unitid>
+      <unittitle>Senter House, Center Harbor</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4430.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4432">
+     <did>
+      <unitid>STA-4432</unitid>
+      <unittitle>Senter House, Center Harbor, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4431.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4433">
+     <did>
+      <unitid>STA-4433</unitid>
+      <unittitle>Moulton House, Center Harbor, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4432.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4434">
+     <did>
+      <unitid>STA-4434</unitid>
+      <unittitle>Senter House, Center Harbor, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4433.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4436">
+     <did>
+      <unitid>STA-4436</unitid>
+      <unittitle>Lake Winnipesaukee from the Old Pine, Center Harbor, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4435.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4440">
+     <did>
+      <unitid>STA-4440</unitid>
+      <unittitle>Senter House, from garden, Centre Harbor, N.H</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4439.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4449">
+     <did>
+      <unitid>STA-4449</unitid>
+      <unittitle>The Old Gun Factory of 1812, Taughannock, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4448.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4452">
+     <did>
+      <unitid>STA-4452</unitid>
+      <unittitle>Taughonic Falls, Old Gun Factory</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4451.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -28870,6 +29622,22 @@
       <unittitle>Farm house and rows of potatoes(?)</unittitle>
       <unitdate normal="1867">1867</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/3176.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4411">
+     <did>
+      <unitid>STA-4411</unitid>
+      <unittitle>Indian wigwam, Manitou, Colorado</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4410.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4439">
+     <did>
+      <unitid>STA-4439</unitid>
+      <unittitle>Red Hill, from Centre Harbor, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4438.jpg"/>
      </did>
     </c>
    </c>
@@ -31027,6 +31795,78 @@
       <unittitle>Portrait of Native American women, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4338.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4358">
+     <did>
+      <unitid>STA-4358</unitid>
+      <unittitle>The straw ride, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4357.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4361">
+     <did>
+      <unitid>STA-4361</unitid>
+      <unittitle>Waltonian Club, Waltonian Isle, Lake George, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4360.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4365">
+     <did>
+      <unitid>STA-4365</unitid>
+      <unittitle>View of happy campers</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4364.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4369">
+     <did>
+      <unitid>STA-4369</unitid>
+      <unittitle>Pitman House. Coach in view</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4368.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4402">
+     <did>
+      <unitid>STA-4402</unitid>
+      <unittitle>Elephant's Head, Crawford Notch</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4401.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4404">
+     <did>
+      <unitid>STA-4404</unitid>
+      <unittitle>Crawford House, (from the P. &amp; O.R.R.), Crawford Notch</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4403.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4423">
+     <did>
+      <unitid>STA-4423</unitid>
+      <unittitle>Navajoe soda spring, Manitou, by Thomas Hine 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4422.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4427">
+     <did>
+      <unitid>STA-4427</unitid>
+      <unittitle>View from Center Harbor, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4426.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4455">
+     <did>
+      <unitid>STA-4455</unitid>
+      <unittitle>Park at Taughannock House, looking north, by Walker, L. E., 1826-1916</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4454.jpg"/>
      </did>
     </c>
    </c>
@@ -34784,6 +35624,22 @@
       <unittitle>Site of Old Ft. Wm. Henry, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4348.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4420">
+     <did>
+      <unitid>STA-4420</unitid>
+      <unittitle>The organ, Manitou Grand Caverns, by W. E. Hook</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4419.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4421">
+     <did>
+      <unitid>STA-4421</unitid>
+      <unittitle>Coal formation (?), Manitou Grand Caverns, by W. E. Hook</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4420.jpg"/>
      </did>
     </c>
    </c>

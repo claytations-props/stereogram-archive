@@ -1,0 +1,70 @@
+{
+ "assignments": {
+  "STA-4364": {
+   "tags": [
+    "hotel",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-4365": {
+   "tags": [
+    "tents",
+    "camping",
+    "family"
+   ],
+   "conf": "high"
+  },
+  "STA-4366": {
+   "tags": [
+    "tents",
+    "camping",
+    "lake",
+    "ocean"
+   ],
+   "conf": "high"
+  },
+  "STA-4367": {
+   "tags": [
+    "lake",
+    "rowboat",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4368": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4369": {
+   "tags": [
+    "hotel",
+    "stagecoach",
+    "horse",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-4370": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4371": {
+   "tags": [
+    "house",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ },
+ "held": {},
+ "notes": "Asbury Park / Ocean Grove: all 8 rects viewed; all real photo content. STA-4365 is a family in a large camp tent; STA-4366 is the camp-town bird's-eye with lake and ocean beyond.",
+ "wave": "wave27-asbury"
+}

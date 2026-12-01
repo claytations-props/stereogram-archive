@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4382.json",
+ "name": "Curtain Cascade, Havana Glen, N. Y, by H.C. White Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4381.jpg",
+ "identifier": "STA-4382",
+ "creator": {
+  "@type": "Person",
+  "name": "H.C. White Co."
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Havana Glen, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Curtain_Cascade,_Havana_Glen,_N._Y,_by_H.C._White_Co..jpg"
+}

@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4391.json",
+ "name": "In Crawford Notch",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4390.jpg",
+ "identifier": "STA-4391",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Crawford Notch, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:In_Crawford_Notch,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4441.json",
+ "name": "Lake Winnipesiogee and Center Harbor, by George L. Hovey",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4440.jpg",
+ "identifier": "STA-4441",
+ "creator": {
+  "@type": "Person",
+  "name": "George L. Hovey"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Center Harbor, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lake_Winnipesiogee_and_Center_Harbor,_by_George_L._Hovey.jpg"
+}

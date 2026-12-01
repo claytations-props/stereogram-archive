@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4447.json",
+ "name": "Taughannock Falls on Cayuga Lake. Height of Falls, 215 feet, by Eagles, J. D., 1837-1907",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4446.jpg",
+ "identifier": "STA-4447",
+ "creator": {
+  "@type": "Person",
+  "name": "Eagles, J. D."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taughannock Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Taughannock_Falls_on_Cayuga_Lake._Height_of_Falls,_215_feet,_by_Eagles,_J._D.,_1837-1907.png"
+}

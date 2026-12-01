@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4455.json",
+ "name": "Park at Taughannock House, looking north, by Walker, L. E., 1826-1916",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4454.jpg",
+ "identifier": "STA-4455",
+ "creator": {
+  "@type": "Person",
+  "name": "Walker, L. E."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taughannock Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Park_at_Taughannock_House,_looking_north,_by_Walker,_L._E.,_1826-1916.jpg"
+}

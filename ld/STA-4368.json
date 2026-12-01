@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4368.json",
+ "name": "Bird's eye view, Ocean Grove",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4367.jpg",
+ "identifier": "STA-4368",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ocean Grove, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view,_Ocean_Grove,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4445.json",
+ "name": "Top of Taughannock Falls, by C. M. Marsh",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4444.jpg",
+ "identifier": "STA-4445",
+ "creator": {
+  "@type": "Person",
+  "name": "C. M. Marsh"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taughannock Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Top_of_Taughannock_Falls,_by_C._M._Marsh.jpg"
+}

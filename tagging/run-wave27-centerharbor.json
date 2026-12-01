@@ -1,0 +1,133 @@
+{
+ "assignments": {
+  "STA-4425": {
+   "tags": [
+    "house",
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4426": {
+   "tags": [
+    "lake",
+    "island",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4427": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4428": {
+   "tags": [
+    "hotel",
+    "crowd",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4429": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4430": {
+   "tags": [
+    "house",
+    "church",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4431": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4432": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4433": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4434": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4435": {
+   "tags": [
+    "lake",
+    "rowboat",
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4436": {
+   "tags": [
+    "house",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4437": {
+   "tags": [
+    "paddle steamer",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4438": {
+   "tags": [
+    "lake",
+    "island",
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4440": {
+   "tags": [
+    "hotel",
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4441": {
+   "tags": [
+    "house",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ },
+ "held": {
+  "STA-4439": "Cornfield is the dominant subject and has no vocabulary term; the lake and small house behind are background only."
+ },
+ "notes": "Center Harbor: all 17 rects viewed; all real photo content. STA-4427 is a single man leaning at a picket fence gate; STA-4435 is the lake landing with rowboats and the hotel on the hill; STA-4437 is the steamer Chocorus at the landing.",
+ "wave": "wave27-centerharbor"
+}

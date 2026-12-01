@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4377.json",
+ "name": "View of falls, Havana Glen, by A. Newton Oakley",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4376.jpg",
+ "identifier": "STA-4377",
+ "creator": {
+  "@type": "Person",
+  "name": "A. Newton Oakley"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Havana Glen, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_falls,_Havana_Glen,_by_A._Newton_Oakley.png"
+}

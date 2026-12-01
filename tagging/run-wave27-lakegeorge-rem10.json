@@ -1,0 +1,102 @@
+{
+ "assignments": {
+  "STA-4352": {
+   "tags": [
+    "paddle steamer",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-4353": {
+   "tags": [
+    "island",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4354": {
+   "tags": [
+    "statue",
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4355": {
+   "tags": [
+    "creek",
+    "rapids",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-4356": {
+   "tags": [
+    "hotel",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-4357": {
+   "tags": [
+    "marching band",
+    "hotel"
+   ],
+   "conf": "high"
+  },
+  "STA-4358": {
+   "tags": [
+    "horse",
+    "wagon",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-4359": {
+   "tags": [
+    "hotel",
+    "bridge",
+    "gazebo",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4360": {
+   "tags": [
+    "house",
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4361": {
+   "tags": [
+    "rowboat",
+    "fishermen",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4362": {
+   "tags": [
+    "canoe",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-4363": {
+   "tags": [
+    "hotel",
+    "rowboat",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ },
+ "held": {},
+ "notes": "Lake George remainder rem10: all 12 rects viewed; all real photo content. STA-4354 is a statue of a robed woman on a lawn (The Seasons - Winter). STA-4357 is the hotel band on the piazza.",
+ "wave": "wave27-lakegeorge-rem10"
+}

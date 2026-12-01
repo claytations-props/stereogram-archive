@@ -1,0 +1,144 @@
+{
+ "assignments": {
+  "STA-4407": {
+   "tags": [
+    "mansion",
+    "hotel",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-4408": {
+   "tags": [
+    "house",
+    "mountain",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-4409": {
+   "tags": [
+    "hotel",
+    "bridge",
+    "gazebo",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-4410": {
+   "tags": [
+    "house",
+    "mountain",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-4412": {
+   "tags": [
+    "hotel",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-4413": {
+   "tags": [
+    "house",
+    "mountain",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-4414": {
+   "tags": [
+    "hotel",
+    "crowd",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-4415": {
+   "tags": [
+    "mountain",
+    "pine tree",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-4416": {
+   "tags": [
+    "depot",
+    "train station"
+   ],
+   "conf": "high"
+  },
+  "STA-4417": {
+   "tags": [
+    "waterfall",
+    "ice",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-4418": {
+   "tags": [
+    "hotel",
+    "crowd",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-4419": {
+   "tags": [
+    "canyon",
+    "rock formation",
+    "pine tree"
+   ],
+   "conf": "high"
+  },
+  "STA-4420": {
+   "tags": [
+    "cave",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-4421": {
+   "tags": [
+    "cave",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-4422": {
+   "tags": [
+    "mountain",
+    "valley",
+    "house",
+    "snow"
+   ],
+   "conf": "high"
+  },
+  "STA-4423": {
+   "tags": [
+    "hot spring",
+    "portrait group",
+    "bridge"
+   ],
+   "conf": "high"
+  },
+  "STA-4424": {
+   "tags": [
+    "mountain",
+    "valley",
+    "house",
+    "snow"
+   ],
+   "conf": "high"
+  }
+ },
+ "held": {
+  "STA-4411": "Distant tipi on a hillside is the only subject and has no vocabulary term; trees and hillside too generic to carry tags."
+ },
+ "notes": "Manitou: all 18 rects viewed; all real photo content. STA-4417 is Rainbow Fall frozen with icicles; STA-4420/4421 are the Grand Caverns interiors (The Organ stalactites, Coal formation); STA-4423 is the posed group of 6 at the Navajoe soda spring.",
+ "wave": "wave27-manitou"
+}

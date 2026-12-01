@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4378.json",
+ "name": "View from Council Chamber, Havana Glen, by A. Newton Oakley",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4377.jpg",
+ "identifier": "STA-4378",
+ "creator": {
+  "@type": "Person",
+  "name": "A. Newton Oakley"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Havana Glen, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_from_Council_Chamber,_Havana_Glen,_by_A._Newton_Oakley.jpg"
+}

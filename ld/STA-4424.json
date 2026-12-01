@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4424.json",
+ "name": "Manitou and Pikes Peak, Colorado, by Kilburn Brothers 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4423.jpg",
+ "identifier": "STA-4424",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn Brothers"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manitou, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Manitou_and_Pikes_Peak,_Colorado,_by_Kilburn_Brothers_2.jpg"
+}

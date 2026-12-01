@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-4447.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Taughannock Falls on Cayuga Lake. Height of Falls, 215 feet, by Eagles, J. D., 1837-1907"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Eagles, J. D."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1837-1907"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "c. 1880"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Taughannock Falls, New York"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-4447.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-4447/canvas/1",
+   "type": "Canvas",
+   "width": 1542,
+   "height": 530,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-4447/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-4447/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/4446.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1542,
+        "height": 530,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Taughannock_Falls_on_Cayuga_Lake._Height_of_Falls%2C_215_feet%2C_by_Eagles%2C_J._D.%2C_1837-1907.png/1920px-Taughannock_Falls_on_Cayuga_Lake._Height_of_Falls%2C_215_feet%2C_by_Eagles%2C_J._D.%2C_1837-1907.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-4447/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

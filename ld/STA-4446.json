@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4446.json",
+ "name": "Taughannock Falls from below. Height of Falls 215 feet. Height of Cliffs 380 feet, by C. M. Marsh",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4445.jpg",
+ "identifier": "STA-4446",
+ "creator": {
+  "@type": "Person",
+  "name": "C. M. Marsh"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taughannock Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Taughannock_Falls_from_below._Height_of_Falls_215_feet._Height_of_Cliffs_380_feet,_by_C._M._Marsh.jpg"
+}

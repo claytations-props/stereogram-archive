@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4451.json",
+ "name": "Taughannock Fall, view from Halsey's Hotel, at sunrise, by E. & H.T. Anthony (Firm)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4450.jpg",
+ "identifier": "STA-4451",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taughannock Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Taughannock_Fall,_view_from_Halsey%27s_Hotel,_at_sunrise,_by_E._%26_H.T._Anthony_(Firm).jpg"
+}

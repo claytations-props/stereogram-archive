@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4444.json",
+ "name": "Taughannock Falls, Upper Falls, by W. L. Hall",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4443.jpg",
+ "identifier": "STA-4444",
+ "creator": {
+  "@type": "Person",
+  "name": "W. L. Hall"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taughannock Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Taughannock_Falls,_Upper_Falls,_by_W._L._Hall.jpg"
+}

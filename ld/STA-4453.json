@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4453.json",
+ "name": "Taghanic Falls, 215 feet high, Ithaca, New York",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4452.jpg",
+ "identifier": "STA-4453",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taughannock Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Taghanic_Falls,_215_feet_high,_Ithaca,_New_York,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

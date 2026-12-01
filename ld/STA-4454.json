@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4454.json",
+ "name": "Study in Ravine below Taughanic Falls near Cayuga Lake",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4453.jpg",
+ "identifier": "STA-4454",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taughannock Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Study_in_Ravine_below_Taughanic_Falls_near_Cayuga_Lake,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}
