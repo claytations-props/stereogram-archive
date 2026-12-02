@@ -1,0 +1,69 @@
+{
+ "title": "Bower Cave, Yosemite",
+ "place": "Yosemite, California",
+ "year": "1870",
+ "sy": 1870,
+ "era": "mid",
+ "cats": [
+  "mountains"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Bower_Cave%2C_Yosemite%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Bower_Cave%2C_Yosemite%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/1/17/Bower_Cave%2C_Yosemite%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Bower_Cave,_Yosemite,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1479,
+ "id": "STA-4521",
+ "rect": "rect/4520.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.14,
+ "rot": 0.01,
+ "range": 2.3,
+ "f": 1.0,
+ "depth": "Deep",
+ "va": 0.8964,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Bower_Cave%2C_Yosemite%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Bower_Cave%2C_Yosemite%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 0.8964,
+  "L": [
+   0.319792,
+   0.0,
+   0.171094,
+   0.0,
+   0.659923,
+   0.163295
+  ],
+  "R": [
+   0.321679,
+   0.00426,
+   0.569619,
+   -0.002764,
+   0.65985,
+   0.171155
+  ],
+  "g": [
+   0.9908,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.14% vertical error and 0.01° of rotation. Depth measured deep (2.3% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "mountains"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1870",
+ "date_start": 1870,
+ "date_end": 1870,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7211730,
+ "source_revision_id": null,
+ "source_sha1": "2b3a41346fa9368fcb51875813308edbce1c5ab7"
+}
