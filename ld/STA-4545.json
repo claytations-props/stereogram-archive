@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4545.json",
+ "name": "Finger Rock, Weber Canyon, Union Pacific R.R",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4544.jpg",
+ "identifier": "STA-4545",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Weber Canyon, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Finger_Rock,_Weber_Canyon,_Union_Pacific_R.R,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

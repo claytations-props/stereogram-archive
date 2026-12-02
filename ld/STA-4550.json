@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4550.json",
+ "name": "Mouth of Weber (Canyon), by C. W. Carter",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4549.jpg",
+ "identifier": "STA-4550",
+ "creator": {
+  "@type": "Person",
+  "name": "C. W. Carter"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Weber Canyon, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mouth_of_Weber_(Canyon),_by_C._W._Carter.jpg"
+}

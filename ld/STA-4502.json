@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4502.json",
+ "name": "Clarendon Hotel, Green Cove Springs, Fla",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4501.jpg",
+ "identifier": "STA-4502",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Green Cove Springs, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Clarendon_Hotel,_Green_Cove_Springs,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

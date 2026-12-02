@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4486.json",
+ "name": "Grand Promenade, Forsyth Park",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4485.jpg",
+ "identifier": "STA-4486",
+ "dateCreated": "1867",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Grand_Promenade,_Forsyth_Park,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

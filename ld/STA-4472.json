@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4472.json",
+ "name": "Trenton Falls Hotel, by J. Robert Moore",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4471.jpg",
+ "identifier": "STA-4472",
+ "creator": {
+  "@type": "Person",
+  "name": "J. Robert Moore"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Trenton Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Trenton_Falls_Hotel,_by_J._Robert_Moore.png"
+}

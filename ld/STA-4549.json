@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4549.json",
+ "name": "Lower Weber Canyon, looking west, Devil's Gate bridge in the foreground. Union Pacifc Railroad",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4548.jpg",
+ "identifier": "STA-4549",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Weber Canyon, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lower_Weber_Canyon,_looking_west,_Devil%27s_Gate_bridge_in_the_foreground._Union_Pacifc_Railroad,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

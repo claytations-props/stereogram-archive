@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4542.json",
+ "name": "Ogden Canyon, near mouth Weber County, Utah 1871 (Stereoscopic view) (30580540285)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4541.jpg",
+ "identifier": "STA-4542",
+ "dateCreated": "1871",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden Canyon, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ogden_Canyon,_near_mouth_Weber_County,_Utah_1871_(Stereoscopic_view)_(30580540285).jpg"
+}

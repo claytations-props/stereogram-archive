@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4541.json",
+ "name": "Devils Gate, Weber Canyon Weber County, Utah 1869 (Stereoscopic view) (29946731733)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4540.jpg",
+ "identifier": "STA-4541",
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Weber Canyon, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Devils_Gate,_Weber_Canyon_Weber_County,_Utah_1869_(Stereoscopic_view)_(29946731733).jpg"
+}

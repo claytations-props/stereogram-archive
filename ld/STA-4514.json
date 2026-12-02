@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4514.json",
+ "name": "View of the Yosemite Valley from above",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4513.jpg",
+ "identifier": "STA-4514",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Yosemite, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_the_Yosemite_Valley_from_above,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

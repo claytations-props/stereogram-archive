@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4484.json",
+ "name": "Forsyth Park, Savannah, Ga. (View of an African-American woman with a baby carriage.), by Littleton View Co. 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4483.jpg",
+ "identifier": "STA-4484",
+ "creator": {
+  "@type": "Person",
+  "name": "Littleton View Co."
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Forsyth_Park,_Savannah,_Ga._(View_of_an_African-American_woman_with_a_baby_carriage.),_by_Littleton_View_Co._2.jpg"
+}
