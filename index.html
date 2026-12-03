@@ -525,7 +525,13 @@ let state={cat:"all",era:"all",q:"",sort:"recent",coll:"all",view:"shelves"};
 let favs=new Set(JSON.parse(localStorage.getItem("stereoFavs")||"[]"));
 const $=s=>document.querySelector(s);
 const chips=$("#chips");
-CATS.forEach(([k,l])=>{const b=document.createElement("button");b.className="chip"+(k==="all"?" on":"");b.dataset.k=k;b.textContent=l;b.setAttribute("aria-pressed",k==="all"?"true":"false");b.onclick=()=>setCat(k);chips.appendChild(b)});
+/* Round 22: the chips called setCat(k) outright, so clicking the active
+   chip did nothing — the ♥ Reading List chip could not be toggled off
+   (live walk, round 21), and neither could any series chip. The Finding
+   Aid rows already toggle (setCat(state.cat===k?"all":k)), so the chips
+   do the same now: a second tap on the active chip returns to All.
+   Clicking "All" while already on All still just sets All. */
+CATS.forEach(([k,l])=>{const b=document.createElement("button");b.className="chip"+(k==="all"?" on":"");b.dataset.k=k;b.textContent=l;b.setAttribute("aria-pressed",k==="all"?"true":"false");b.onclick=()=>setCat(state.cat===k?"all":k);chips.appendChild(b)});
 function chipCount(k){if(k==="all")return DATA.length;if(k==="favs")return favs.size;return DATA.filter(d=>d.cats.includes(k)).length}
 /* Era options carry live counts, like the series chips since round 3:
    the dropdown was the one shelf choice made blind. */
