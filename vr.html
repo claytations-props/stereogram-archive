@@ -1029,6 +1029,17 @@ function runParlorSearch(q){
   showPos(0);
   document.getElementById('parlorSearchClear').hidden=false;
   updateStatus();
+  /* Round 22: the same dead-arrows fault as the set dropdown — after
+     Enter the Find box keeps focus, so parlorKey ignores the arrows
+     and the visitor cannot step through the matches they just found
+     (round 21 deferral). A match blurs the box, so focus returns to
+     the page and the arrows step at once. A no-match returns before
+     this, so the failed query keeps focus for correction in place
+     (round 19). Blurring when the box is not focused — the Find button
+     path, where focus already sits on the button — is a no-op. The fix
+     is a blur, not a jump to the Next button, so the Tab order is not
+     hijacked to the middle of the control bar. */
+  document.getElementById('parlorSearch').blur();
 }
 function clearParlorSearch(){
   /* Round 21: the box-clearing used to sit behind the early return, so
@@ -1460,6 +1471,15 @@ function selectSet(key){
   drawSetPanel();renderWall();
   showPos(curPos);
   updateStatus();
+  /* Round 22: arrow keys stayed dead after a set change — parlorKey
+     ignores arrows while focus sits in a select, and the dropdown keeps
+     focus after a change (round 21 deferral). The select is blurred, so
+     focus returns to the page and the arrows step at once. Blurring when
+     the select is not focused — the cabinet path, where no dropdown is
+     involved — is a no-op. The fix is a blur, not a jump to the Next
+     button, so the Tab order is not hijacked to the middle of the
+     control bar. */
+  document.getElementById('setSelect').blur();
 }
 function openTile(pos){
   curPos=pos;
