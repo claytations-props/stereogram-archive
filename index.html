@@ -811,7 +811,12 @@ function syncShelfBtns(shId,pId,nId){const sh=document.getElementById(shId);if(!
 function wireShelfBtns(shId,pId,nId){document.getElementById(pId).onclick=()=>{document.getElementById(shId).scrollBy({left:-170,behavior:"smooth"});};document.getElementById(nId).onclick=()=>{document.getElementById(shId).scrollBy({left:170,behavior:"smooth"});};document.getElementById(shId).addEventListener("scroll",()=>syncShelfBtns(shId,pId,nId));}
 wireShelfBtns("featShelf","featPrev","featNext");
 addEventListener("resize",()=>{syncShelfBtns("featShelf","featPrev","featNext");});
-$("#howBtn").onclick=()=>{const h=$("#how");h.style.display=h.style.display==="none"?"block":"none";h.scrollIntoView({behavior:"smooth"})};
+/* Round 22: the button never said whether the box was open — it read
+   "How to view" either way, while the Finding Aid toggle next to it
+   says "tap to open" / "tap to close". It now says "tap to close" while
+   open, with aria-expanded to match, so the state is visible. */
+$("#howBtn").setAttribute("aria-expanded","false");
+$("#howBtn").onclick=()=>{const h=$("#how");const open=h.style.display==="none";h.style.display=open?"block":"none";$("#howBtn").textContent=open?"How to view · tap to close":"How to view";$("#howBtn").setAttribute("aria-expanded",open?"true":"false");if(open)h.scrollIntoView({behavior:"smooth"})};
 $("#surprise").onclick=()=>{const list=filtered();if(!list.length)return;currentList=list;openViewer(Math.floor(Math.random()*list.length))};
 
 /* viewer */
