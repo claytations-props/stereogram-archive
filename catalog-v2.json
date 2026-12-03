@@ -335057,7 +335057,12 @@
   "license_url": null,
   "source_page_id": 10069423,
   "source_revision_id": null,
-  "source_sha1": "fb63009e7a911ac2fa332b47d6d1b21febe8e763"
+  "source_sha1": "fb63009e7a911ac2fa332b47d6d1b21febe8e763",
+  "tags": [
+   "shipyard",
+   "sailing ship",
+   "river"
+  ]
  },
  {
   "title": "Interior of First Baptist Church, Nyack, N.Y, by Van Wagner",
@@ -335195,7 +335200,12 @@
   "license_url": null,
   "source_page_id": 50184241,
   "source_revision_id": null,
-  "source_sha1": "0b1bde6005d5b419b775eaa6c48a2a86f25bcad3"
+  "source_sha1": "0b1bde6005d5b419b775eaa6c48a2a86f25bcad3",
+  "tags": [
+   "gazebo",
+   "garden",
+   "trees"
+  ]
  },
  {
   "title": "View of Nyack (NYPL b11707985-G91F130 003F)",
@@ -335264,7 +335274,12 @@
   "license_url": null,
   "source_page_id": 50184233,
   "source_revision_id": null,
-  "source_sha1": "34f5249ca1b3f97a11c636b3ec770b5f3d6cbd98"
+  "source_sha1": "34f5249ca1b3f97a11c636b3ec770b5f3d6cbd98",
+  "tags": [
+   "main street",
+   "horse-drawn carriage",
+   "trees"
+  ]
  },
  {
   "title": "View of a home in Nyack (NYPL b11707985-G91F130 009F)",
@@ -335333,7 +335348,11 @@
   "license_url": null,
   "source_page_id": 50184368,
   "source_revision_id": null,
-  "source_sha1": "b2a0f6857855a7f516884356dbecdb004e11a4bb"
+  "source_sha1": "b2a0f6857855a7f516884356dbecdb004e11a4bb",
+  "tags": [
+   "house",
+   "trees"
+  ]
  },
  {
   "title": "View of a residence, Nyack, N.Y (NYPL b11707985-G91F130 010F)",
@@ -335402,7 +335421,11 @@
   "license_url": null,
   "source_page_id": 50184429,
   "source_revision_id": null,
-  "source_sha1": "89a536fe9a0e11ea0f40712b85aa6aa1cd60663f"
+  "source_sha1": "89a536fe9a0e11ea0f40712b85aa6aa1cd60663f",
+  "tags": [
+   "house",
+   "trees"
+  ]
  },
  {
   "title": "Nyack, from the Boulevard (NYPL b11707985-G91F130 002F)",
@@ -335540,7 +335563,12 @@
   "license_url": null,
   "source_page_id": 10068230,
   "source_revision_id": null,
-  "source_sha1": "c233074e44b73b873b487b4b7acf9c344b3381d5"
+  "source_sha1": "c233074e44b73b873b487b4b7acf9c344b3381d5",
+  "tags": [
+   "creek",
+   "waterfall",
+   "trees"
+  ]
  },
  {
   "title": "View of a river, by Van Wagner 2",
@@ -335609,6 +335637,1460 @@
   "license_url": null,
   "source_page_id": 10068235,
   "source_revision_id": null,
-  "source_sha1": "50b5f2d4ac4f1c67cf1099a8ba080bd932ef0121"
+  "source_sha1": "50b5f2d4ac4f1c67cf1099a8ba080bd932ef0121",
+  "tags": [
+   "bridge",
+   "creek",
+   "trees"
+  ]
+ },
+ {
+  "title": "Ft. Marion, St. Augustine, Fla",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Ft._Marion,_St._Augustine,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2519,
+  "h": 1351,
+  "id": "STA-4571",
+  "rect": "rect/4570.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.12,
+  "rot": 0.03,
+  "range": 0.55,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.0092,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0092,
+   "L": [
+    0.398958,
+    0.0,
+    0.088802,
+    0.0,
+    0.736893,
+    0.059709
+   ],
+   "R": [
+    0.395616,
+    0.005832,
+    0.562444,
+    -0.00807,
+    0.734625,
+    0.061273
+   ],
+   "g": [
+    0.9717,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.03° of rotation. Depth measured gentle (0.55% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265680,
+  "source_revision_id": null,
+  "source_sha1": "4246390fb3b3c26af4c09e5c9cea58f4e70b5fdf"
+ },
+ {
+  "title": "Entrance. Ft. Marion, St. Augustine, Fla",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Entrance._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Entrance._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Entrance._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance._Ft._Marion,_St._Augustine,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2504,
+  "h": 1354,
+  "id": "STA-4572",
+  "rect": "rect/4571.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.01,
+  "range": 1.1,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9707,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Entrance._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Entrance._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9707,
+   "L": [
+    0.447917,
+    0.0,
+    0.03776,
+    0.0,
+    0.853565,
+    0.058285
+   ],
+   "R": [
+    0.447832,
+    -9.4e-05,
+    0.509278,
+    -0.002812,
+    0.85297,
+    0.070767
+   ],
+   "g": [
+    1.0,
+    0.9469
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.01° of rotation. Depth measured gentle (1.1% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265675,
+  "source_revision_id": null,
+  "source_sha1": "190906e710e32aa41074a75cf870c80c3f64c156"
+ },
+ {
+  "title": "The Moat. Ft. Marion, St. Augustine, Fla",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_Moat._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Moat._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/07/The_Moat._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Moat._Ft._Marion,_St._Augustine,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2417,
+  "h": 1310,
+  "id": "STA-4573",
+  "rect": "rect/4572.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.06,
+  "rot": 0.01,
+  "range": 1.55,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 0.9363,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/The_Moat._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Moat._Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9363,
+   "L": [
+    0.459375,
+    0.0,
+    0.028906,
+    0.0,
+    0.904899,
+    0.033141
+   ],
+   "R": [
+    0.455568,
+    0.006614,
+    0.510214,
+    -0.010054,
+    0.903922,
+    0.041185
+   ],
+   "g": [
+    0.9808,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.06% vertical error and 0.01° of rotation. Depth measured moderate (1.55% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265668,
+  "source_revision_id": null,
+  "source_sha1": "ddc7923c0808f3d407a8fc1cf7a235f397ca5946"
+ },
+ {
+  "title": "Interior of Ft. Marion, St. Augustine, Fla",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Interior_of_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Interior_of_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Interior_of_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Ft._Marion,_St._Augustine,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1399,
+  "id": "STA-4574",
+  "rect": "rect/4573.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.03,
+  "range": 0.58,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8426,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Interior_of_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Interior_of_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8426,
+   "L": [
+    0.3875,
+    0.0,
+    0.079948,
+    0.0,
+    0.900102,
+    0.049439
+   ],
+   "R": [
+    0.393427,
+    -0.003919,
+    0.512508,
+    0.004183,
+    0.899885,
+    0.046386
+   ],
+   "g": [
+    0.9964,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.03° of rotation. Depth measured gentle (0.58% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265747,
+  "source_revision_id": null,
+  "source_sha1": "9270ccb4f9e2e7fb24b2988f97dbac44cecbef83"
+ },
+ {
+  "title": "Watch Tower, Ft. Marion, St. Augustine, Fla",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Watch_Tower%2C_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Watch_Tower%2C_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/84/Watch_Tower%2C_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Watch_Tower,_Ft._Marion,_St._Augustine,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2443,
+  "h": 1358,
+  "id": "STA-4575",
+  "rect": "rect/4574.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.07,
+  "rot": 0.0,
+  "range": 0.87,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9499,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Watch_Tower%2C_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Watch_Tower%2C_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9499,
+   "L": [
+    0.454167,
+    0.0,
+    0.034635,
+    0.0,
+    0.860356,
+    0.058575
+   ],
+   "R": [
+    0.455316,
+    -0.003271,
+    0.511269,
+    0.00643,
+    0.861246,
+    0.058253
+   ],
+   "g": [
+    1.0,
+    0.998
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.0° of rotation. Depth measured gentle (0.87% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265672,
+  "source_revision_id": null,
+  "source_sha1": "489d05551216a49a0ce93e21444230d676c07cda"
+ },
+ {
+  "title": "Spanish Coat of Arms. Ft. Marion, St. Augustine, Florida",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Spanish_Coat_of_Arms._Ft._Marion%2C_St._Augustine%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Spanish_Coat_of_Arms._Ft._Marion%2C_St._Augustine%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Spanish_Coat_of_Arms._Ft._Marion%2C_St._Augustine%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Spanish_Coat_of_Arms._Ft._Marion,_St._Augustine,_Florida,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2515,
+  "h": 1316,
+  "id": "STA-4576",
+  "rect": "rect/4575.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.0,
+  "range": 0.39,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9386,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Spanish_Coat_of_Arms._Ft._Marion%2C_St._Augustine%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Spanish_Coat_of_Arms._Ft._Marion%2C_St._Augustine%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9386,
+   "L": [
+    0.438021,
+    0.0,
+    0.05026,
+    0.0,
+    0.891542,
+    0.053234
+   ],
+   "R": [
+    0.438457,
+    -0.00807,
+    0.514946,
+    0.010063,
+    0.892604,
+    0.038792
+   ],
+   "g": [
+    0.9865,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.0° of rotation. Depth measured gentle (0.39% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265662,
+  "source_revision_id": null,
+  "source_sha1": "3008c7f99c4a7f853daf4c74eed348e46bbc4f50"
+ },
+ {
+  "title": "Fort Marion, outside view. St. Augustine",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Fort_Marion%2C_outside_view._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort_Marion%2C_outside_view._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Fort_Marion%2C_outside_view._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_Marion,_outside_view._St._Augustine,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1379,
+  "id": "STA-4577",
+  "rect": "rect/4576.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.11,
+  "rot": 0.0,
+  "range": 0.52,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.0604,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Fort_Marion%2C_outside_view._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort_Marion%2C_outside_view._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0604,
+   "L": [
+    0.347396,
+    0.0,
+    0.082031,
+    0.0,
+    0.650465,
+    0.308687
+   ],
+   "R": [
+    0.346618,
+    0.002009,
+    0.526762,
+    -0.007387,
+    0.647425,
+    0.305682
+   ],
+   "g": [
+    1.0,
+    0.9434
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.0° of rotation. Depth measured gentle (0.52% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265793,
+  "source_revision_id": null,
+  "source_sha1": "29bebb0f1f85539b3a68cec9b4b1a05931c6e5a5"
+ },
+ {
+  "title": "Stairway at Fort Marion",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Stairway_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Stairway_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Stairway_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Stairway_at_Fort_Marion,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1400,
+  "id": "STA-4578",
+  "rect": "rect/4577.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.12,
+  "rot": 0.01,
+  "range": 8.67,
+  "f": 0.49,
+  "depth": "Deep",
+  "va": 0.7329,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Stairway_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Stairway_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7329,
+   "L": [
+    0.240104,
+    0.0,
+    0.15651,
+    0.0,
+    0.64053,
+    0.272403
+   ],
+   "R": [
+    0.247795,
+    -0.008669,
+    0.600231,
+    -0.002194,
+    0.646727,
+    0.283492
+   ],
+   "g": [
+    1.0,
+    0.9068
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.01° of rotation. Depth measured deep (8.67% of frame width); hung in the VR Parlor at 49% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265768,
+  "source_revision_id": null,
+  "source_sha1": "bca18a3fd12db35652e55b083c9f9695db7e5a92"
+ },
+ {
+  "title": "Entrance to Fort Marion",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Entrance_to_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Entrance_to_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Entrance_to_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Entrance_to_Fort_Marion,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1397,
+  "id": "STA-4579",
+  "rect": "rect/4578.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.04,
+  "range": 0.83,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.1629,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Entrance_to_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Entrance_to_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.1629,
+   "L": [
+    0.323437,
+    0.0,
+    0.095573,
+    0.0,
+    0.544898,
+    0.390306
+   ],
+   "R": [
+    0.328615,
+    -0.013709,
+    0.520775,
+    0.000743,
+    0.550941,
+    0.400176
+   ],
+   "g": [
+    1.0,
+    0.8939
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.04° of rotation. Depth measured gentle (0.83% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265764,
+  "source_revision_id": null,
+  "source_sha1": "3aa09d9563061bfa9600665f4ea2bc5dc4a8699a"
+ },
+ {
+  "title": "Fort Marion, St. Augustine",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/81/Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_Marion,_St._Augustine,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1391,
+  "id": "STA-4580",
+  "rect": "rect/4579.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.0,
+  "range": 0.56,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.1845,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.1845,
+   "L": [
+    0.357812,
+    0.0,
+    0.102344,
+    0.0,
+    0.594262,
+    0.152152
+   ],
+   "R": [
+    0.358811,
+    -0.003543,
+    0.513753,
+    0.005635,
+    0.595616,
+    0.147059
+   ],
+   "g": [
+    0.997,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.0° of rotation. Depth measured gentle (0.56% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265955,
+  "source_revision_id": null,
+  "source_sha1": "9176ef47fb8f68952f2b45f1e2e01a7bb38ec678"
+ },
+ {
+  "title": "Fort Marion. St. Augustine",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fort_Marion._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort_Marion._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Fort_Marion._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_Marion._St._Augustine,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1399,
+  "id": "STA-4581",
+  "rect": "rect/4580.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.16,
+  "rot": 0.01,
+  "range": 1.9,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.0871,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Fort_Marion._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort_Marion._St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0871,
+   "L": [
+    0.325,
+    0.0,
+    0.12474,
+    0.0,
+    0.585117,
+    0.368502
+   ],
+   "R": [
+    0.332542,
+    -0.018831,
+    0.536731,
+    -0.001382,
+    0.582297,
+    0.365709
+   ],
+   "g": [
+    1.0,
+    0.9663
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.01° of rotation. Depth measured moderate (1.9% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7266014,
+  "source_revision_id": null,
+  "source_sha1": "eb6e7360f146754a83c11e004c2bfcad6a340aab"
+ },
+ {
+  "title": "Door way. Fort Marion",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Door_way._Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Door_way._Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/08/Door_way._Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Door_way._Fort_Marion,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1405,
+  "id": "STA-4582",
+  "rect": "rect/4581.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.01,
+  "range": 2.14,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 0.8566,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Door_way._Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Door_way._Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8566,
+   "L": [
+    0.385937,
+    0.0,
+    0.107552,
+    0.0,
+    0.877282,
+    0.068458
+   ],
+   "R": [
+    0.387351,
+    -0.004662,
+    0.510674,
+    0.007628,
+    0.880057,
+    0.044029
+   ],
+   "g": [
+    0.9993,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.01° of rotation. Depth measured moderate (2.14% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265772,
+  "source_revision_id": null,
+  "source_sha1": "5976af526c73d38568eb0f61ab88cbfbdac05b6e"
+ },
+ {
+  "title": "Sea Wall, looking towards Ft. Marion, St. Augustine, Fla",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/5/59/Sea_Wall%2C_looking_towards_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/59/Sea_Wall%2C_looking_towards_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Sea_Wall,_looking_towards_Ft._Marion,_St._Augustine,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 760,
+  "h": 380,
+  "id": "STA-4583",
+  "rect": "rect/4582.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.18,
+  "rot": 0.01,
+  "range": 0.56,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.8324,
+  "px": {
+   "s": "https://upload.wikimedia.org/wikipedia/commons/5/59/Sea_Wall%2C_looking_towards_Ft._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ar": 1.8324,
+   "L": [
+    0.446053,
+    0.0,
+    0.033553,
+    0.0,
+    0.486842,
+    0.488158
+   ],
+   "R": [
+    0.446044,
+    -0.001957,
+    0.506957,
+    -0.003698,
+    0.488144,
+    0.463091
+   ],
+   "g": [
+    1.0,
+    0.9505
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.18% vertical error and 0.01° of rotation. Depth measured gentle (0.56% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "water"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7267754,
+  "source_revision_id": null,
+  "source_sha1": "678952564ed1dd055d344432d91cbcdb7f693101"
+ },
+ {
+  "title": "Fort. Marion, St. Augustine, Fla",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Fort._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Fort._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort._Marion,_St._Augustine,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1415,
+  "id": "STA-4584",
+  "rect": "rect/4583.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.0,
+  "range": 0.49,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.5925,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Fort._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Fort._Marion%2C_St._Augustine%2C_Fla%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.5925,
+   "L": [
+    0.376563,
+    0.0,
+    0.114844,
+    0.0,
+    0.4572,
+    0.382175
+   ],
+   "R": [
+    0.376444,
+    -0.005937,
+    0.521721,
+    -0.005845,
+    0.458004,
+    0.386787
+   ],
+   "g": [
+    1.0,
+    0.9805
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.0° of rotation. Depth measured gentle (0.49% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7265733,
+  "source_revision_id": null,
+  "source_sha1": "9fd2fac0a7f1cc7e917fce0e0db35e06f966da52"
+ },
+ {
+  "title": "View from Look-out Tower. Fort Marion, St. Augustine, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/View_from_Look-out_Tower._Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-View_from_Look-out_Tower._Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a5/View_from_Look-out_Tower._Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_from_Look-out_Tower._Fort_Marion,_St._Augustine,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1800,
+  "id": "STA-4585",
+  "rect": "rect/4584.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.01,
+  "range": 0.87,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.97,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/View_from_Look-out_Tower._Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-View_from_Look-out_Tower._Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.97,
+   "L": [
+    0.286458,
+    0.0,
+    0.185677,
+    0.0,
+    0.448931,
+    0.393112
+   ],
+   "R": [
+    0.28592,
+    -0.006576,
+    0.584158,
+    0.00755,
+    0.449654,
+    0.400661
+   ],
+   "g": [
+    0.9387,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.01° of rotation. Depth measured gentle (0.87% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7266172,
+  "source_revision_id": null,
+  "source_sha1": "f5ec96add14ce8d012aa51b6336dde61b72fbe45"
+ },
+ {
+  "title": "Indian prisoners at Fort Marion",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Indian_prisoners_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Indian_prisoners_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Indian_prisoners_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Indian_prisoners_at_Fort_Marion,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1581,
+  "id": "STA-4586",
+  "rect": "rect/4585.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.23,
+  "rot": 0.0,
+  "range": 0.53,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 2.2538,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Indian_prisoners_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Indian_prisoners_at_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 2.2538,
+   "L": [
+    0.383854,
+    0.0,
+    0.077344,
+    0.0,
+    0.29486,
+    0.384581
+   ],
+   "R": [
+    0.383363,
+    -0.001015,
+    0.522358,
+    -0.004539,
+    0.295282,
+    0.37784
+   ],
+   "g": [
+    0.9048,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.23% vertical error and 0.0° of rotation. Depth measured gentle (0.53% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "people"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7266399,
+  "source_revision_id": null,
+  "source_sha1": "7b0e883bbdc975c83628c926d9934dad6127ae58"
+ },
+ {
+  "title": "The Watch Tower, Fort Marion, Florida",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Watch_Tower%2C_Fort_Marion%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Watch_Tower%2C_Fort_Marion%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/37/The_Watch_Tower%2C_Fort_Marion%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Watch_Tower,_Fort_Marion,_Florida,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1681,
+  "id": "STA-4587",
+  "rect": "rect/4586.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.13,
+  "rot": 0.02,
+  "range": 2.9,
+  "f": 0.89,
+  "depth": "Deep",
+  "va": 1.2519,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_Watch_Tower%2C_Fort_Marion%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Watch_Tower%2C_Fort_Marion%2C_Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.2519,
+   "L": [
+    0.339062,
+    0.0,
+    0.116406,
+    0.0,
+    0.441052,
+    0.29983
+   ],
+   "R": [
+    0.331912,
+    -0.00322,
+    0.512275,
+    0.011336,
+    0.437312,
+    0.28728
+   ],
+   "g": [
+    1.0,
+    0.9247
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.02° of rotation. Depth measured deep (2.9% of frame width); hung in the VR Parlor at 89% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7266418,
+  "source_revision_id": null,
+  "source_sha1": "e0f25bc95f44cdd7e9151cf1e7adca5f761b902e"
+ },
+ {
+  "title": "Fort Marion, St. Augustine, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Fort_Marion,_St._Augustine,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1769,
+  "id": "STA-4588",
+  "rect": "rect/4587.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.07,
+  "range": 1.19,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8066,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8066,
+   "L": [
+    0.393229,
+    0.0,
+    0.10026,
+    0.0,
+    0.75423,
+    0.114827
+   ],
+   "R": [
+    0.395699,
+    -0.001358,
+    0.522922,
+    0.006995,
+    0.753554,
+    0.107298
+   ],
+   "g": [
+    1.0,
+    0.9802
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.07° of rotation. Depth measured gentle (1.19% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7266195,
+  "source_revision_id": null,
+  "source_sha1": "ea6b65d698ed40f0fd435c4eabe62aad98d6beb6"
+ },
+ {
+  "title": "The Archway of Fort Marion, St. Augustine",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_Archway_of_Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Archway_of_Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/a/a9/The_Archway_of_Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Archway_of_Fort_Marion,_St._Augustine,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1790,
+  "id": "STA-4589",
+  "rect": "rect/4588.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.02,
+  "range": 2.19,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 0.704,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/The_Archway_of_Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Archway_of_Fort_Marion%2C_St._Augustine%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.704,
+   "L": [
+    0.340625,
+    0.0,
+    0.152344,
+    0.0,
+    0.73965,
+    0.125398
+   ],
+   "R": [
+    0.340969,
+    -0.001303,
+    0.57975,
+    -0.005226,
+    0.739219,
+    0.132375
+   ],
+   "g": [
+    1.0,
+    0.9798
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.02° of rotation. Depth measured moderate (2.19% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7266200,
+  "source_revision_id": null,
+  "source_sha1": "e0433e2229e40e8fafd490f26d054f224625d8cf"
+ },
+ {
+  "title": "St. Augustine, from Fort Marion",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/St._Augustine%2C_from_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-St._Augustine%2C_from_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/14/St._Augustine%2C_from_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:St._Augustine,_from_Fort_Marion,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1737,
+  "id": "STA-4590",
+  "rect": "rect/4589.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.12,
+  "rot": 0.01,
+  "range": 0.52,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.223,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/St._Augustine%2C_from_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-St._Augustine%2C_from_Fort_Marion%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.223,
+   "L": [
+    0.388542,
+    0.0,
+    0.100781,
+    0.0,
+    0.50041,
+    0.410582
+   ],
+   "R": [
+    0.382981,
+    -0.000715,
+    0.511265,
+    -0.002538,
+    0.49519,
+    0.432018
+   ],
+   "g": [
+    0.9576,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.01° of rotation. Depth measured gentle (0.52% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7266427,
+  "source_revision_id": null,
+  "source_sha1": "164fb1cb60003274e8fe0e05d119634c184df843"
+ },
+ {
+  "title": "The Chapel Dungeon, Fort Marion. Florida",
+  "place": "St. Augustine, Florida",
+  "year": "1868",
+  "sy": 1868,
+  "era": "early",
+  "cats": [
+   "war"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/The_Chapel_Dungeon%2C_Fort_Marion._Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-The_Chapel_Dungeon%2C_Fort_Marion._Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e3/The_Chapel_Dungeon%2C_Fort_Marion._Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Chapel_Dungeon,_Fort_Marion._Florida,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1748,
+  "id": "STA-4591",
+  "rect": "rect/4590.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.11,
+  "rot": 0.01,
+  "range": 0.48,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.7992,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/The_Chapel_Dungeon%2C_Fort_Marion._Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-The_Chapel_Dungeon%2C_Fort_Marion._Florida%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7992,
+   "L": [
+    0.323437,
+    0.0,
+    0.096094,
+    0.0,
+    0.633768,
+    0.040375
+   ],
+   "R": [
+    0.327086,
+    0.00179,
+    0.505749,
+    -0.003272,
+    0.638118,
+    0.046064
+   ],
+   "g": [
+    0.8618,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.01° of rotation. Depth measured gentle (0.48% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "war"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1868",
+  "date_start": 1868,
+  "date_end": 1868,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7266409,
+  "source_revision_id": null,
+  "source_sha1": "237a6fd426d59108da7745b2d4ecb98f17609af7"
  }
 ]
