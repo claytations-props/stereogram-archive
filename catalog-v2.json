@@ -335711,7 +335711,11 @@
   "license_url": null,
   "source_page_id": 7265680,
   "source_revision_id": null,
-  "source_sha1": "4246390fb3b3c26af4c09e5c9cea58f4e70b5fdf"
+  "source_sha1": "4246390fb3b3c26af4c09e5c9cea58f4e70b5fdf",
+  "tags": [
+   "fort",
+   "staircase"
+  ]
  },
  {
   "title": "Entrance. Ft. Marion, St. Augustine, Fla",
@@ -336194,7 +336198,11 @@
   "license_url": null,
   "source_page_id": 7265768,
   "source_revision_id": null,
-  "source_sha1": "bca18a3fd12db35652e55b083c9f9695db7e5a92"
+  "source_sha1": "bca18a3fd12db35652e55b083c9f9695db7e5a92",
+  "tags": [
+   "fort",
+   "staircase"
+  ]
  },
  {
   "title": "Entrance to Fort Marion",
@@ -336332,7 +336340,11 @@
   "license_url": null,
   "source_page_id": 7265955,
   "source_revision_id": null,
-  "source_sha1": "9176ef47fb8f68952f2b45f1e2e01a7bb38ec678"
+  "source_sha1": "9176ef47fb8f68952f2b45f1e2e01a7bb38ec678",
+  "tags": [
+   "fort",
+   "cannon"
+  ]
  },
  {
   "title": "Fort Marion. St. Augustine",
@@ -336401,7 +336413,11 @@
   "license_url": null,
   "source_page_id": 7266014,
   "source_revision_id": null,
-  "source_sha1": "eb6e7360f146754a83c11e004c2bfcad6a340aab"
+  "source_sha1": "eb6e7360f146754a83c11e004c2bfcad6a340aab",
+  "tags": [
+   "fort",
+   "bay"
+  ]
  },
  {
   "title": "Door way. Fort Marion",
@@ -336539,7 +336555,11 @@
   "license_url": null,
   "source_page_id": 7267754,
   "source_revision_id": null,
-  "source_sha1": "678952564ed1dd055d344432d91cbcdb7f693101"
+  "source_sha1": "678952564ed1dd055d344432d91cbcdb7f693101",
+  "tags": [
+   "bay",
+   "house"
+  ]
  },
  {
   "title": "Fort. Marion, St. Augustine, Fla",
@@ -336746,7 +336766,11 @@
   "license_url": null,
   "source_page_id": 7266399,
   "source_revision_id": null,
-  "source_sha1": "7b0e883bbdc975c83628c926d9934dad6127ae58"
+  "source_sha1": "7b0e883bbdc975c83628c926d9934dad6127ae58",
+  "tags": [
+   "portrait group",
+   "fort"
+  ]
  },
  {
   "title": "The Watch Tower, Fort Marion, Florida",
@@ -336953,7 +336977,11 @@
   "license_url": null,
   "source_page_id": 7266200,
   "source_revision_id": null,
-  "source_sha1": "e0433e2229e40e8fafd490f26d054f224625d8cf"
+  "source_sha1": "e0433e2229e40e8fafd490f26d054f224625d8cf",
+  "tags": [
+   "fort",
+   "cannon"
+  ]
  },
  {
   "title": "St. Augustine, from Fort Marion",
@@ -337022,7 +337050,11 @@
   "license_url": null,
   "source_page_id": 7266427,
   "source_revision_id": null,
-  "source_sha1": "164fb1cb60003274e8fe0e05d119634c184df843"
+  "source_sha1": "164fb1cb60003274e8fe0e05d119634c184df843",
+  "tags": [
+   "fort",
+   "house"
+  ]
  },
  {
   "title": "The Chapel Dungeon, Fort Marion. Florida",
@@ -337092,5 +337124,1109 @@
   "source_page_id": 7266409,
   "source_revision_id": null,
   "source_sha1": "237a6fd426d59108da7745b2d4ecb98f17609af7"
+ },
+ {
+  "title": "Decorations of Independence Hall",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Decorations_of_Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Decorations_of_Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Decorations_of_Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Decorations_of_Independence_Hall,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1395,
+  "id": "STA-4592",
+  "rect": "rect/4591.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.11,
+  "rot": 0.0,
+  "range": 10.16,
+  "f": 0.38,
+  "depth": "Deep",
+  "va": 0.8269,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Decorations_of_Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Decorations_of_Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8269,
+   "L": [
+    0.378125,
+    0.0,
+    0.099219,
+    0.0,
+    0.896834,
+    0.056691
+   ],
+   "R": [
+    0.377683,
+    0.00011,
+    0.512024,
+    -0.000508,
+    0.897242,
+    0.047634
+   ],
+   "g": [
+    1.0,
+    0.9999
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.0° of rotation. Depth measured deep (10.16% of frame width); hung in the VR Parlor at 38% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488364,
+  "source_revision_id": null,
+  "source_sha1": "ee6c5e073d57b4d493dda53c1aadafb4f4359f5c"
+ },
+ {
+  "title": "Independence Hall, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1876",
+  "sy": 1876,
+  "era": "mid",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1416,
+  "id": "STA-4593",
+  "rect": "rect/4592.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.22,
+  "rot": 0.05,
+  "range": 0.91,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.3247,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3247,
+   "L": [
+    0.373958,
+    0.0,
+    0.11276,
+    0.0,
+    0.545821,
+    0.064955
+   ],
+   "R": [
+    0.375884,
+    0.001533,
+    0.512182,
+    0.000163,
+    0.547436,
+    0.051159
+   ],
+   "g": [
+    0.9993,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.22% vertical error and 0.05° of rotation. Depth measured gentle (0.91% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1876",
+  "date_start": 1876,
+  "date_end": 1876,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488577,
+  "source_revision_id": null,
+  "source_sha1": "e10b4ac1c00ae57c872ec97ca5d4273c404ad88a"
+ },
+ {
+  "title": "In Independence Hall, Philadelphia",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/In_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-In_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/3e/In_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:In_Independence_Hall,_Philadelphia,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1414,
+  "id": "STA-4594",
+  "rect": "rect/4593.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.17,
+  "rot": 0.14,
+  "range": 11.77,
+  "f": 0.3,
+  "depth": "Deep",
+  "va": 0.934,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/In_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-In_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.934,
+   "L": [
+    0.383333,
+    0.0,
+    0.08099,
+    0.0,
+    0.794355,
+    0.078125
+   ],
+   "R": [
+    0.387248,
+    0.001338,
+    0.522411,
+    -0.002535,
+    0.802749,
+    0.071494
+   ],
+   "g": [
+    1.0,
+    0.9934
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.17% vertical error and 0.14° of rotation. Depth measured deep (11.77% of frame width); hung in the VR Parlor at 30% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488375,
+  "source_revision_id": null,
+  "source_sha1": "9ed7415c11f0fdb4f6fbba9d5ad0ad9725ad141d"
+ },
+ {
+  "title": "Independence Hall, from Robert N. Dennis collection of stereoscopic views 3",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg/1920px-Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/42/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1395,
+  "id": "STA-4595",
+  "rect": "rect/4594.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.22,
+  "rot": 0.02,
+  "range": 9.38,
+  "f": 0.33,
+  "depth": "Deep",
+  "va": 1.0145,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg/1920px-Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0145,
+   "L": [
+    0.363542,
+    0.0,
+    0.130469,
+    0.0,
+    0.702758,
+    0.219101
+   ],
+   "R": [
+    0.365036,
+    0.002827,
+    0.505163,
+    -0.004785,
+    0.701947,
+    0.252188
+   ],
+   "g": [
+    0.9664,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.22% vertical error and 0.02° of rotation. Depth measured deep (9.38% of frame width); hung in the VR Parlor at 33% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488600,
+  "source_revision_id": null,
+  "source_sha1": "77fe6bdd066ca6268655c87f5e4d6cd0bf1de9a2"
+ },
+ {
+  "title": "Independence Hall, Philadelphia",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/32/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_Philadelphia,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1516,
+  "id": "STA-4596",
+  "rect": "rect/4595.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.01,
+  "range": 1.11,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9299,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9299,
+   "L": [
+    0.463021,
+    0.0,
+    0.028906,
+    0.0,
+    0.899341,
+    0.037159
+   ],
+   "R": [
+    0.471939,
+    -0.00024,
+    0.505888,
+    -0.00153,
+    0.91677,
+    0.039476
+   ],
+   "g": [
+    1.0,
+    0.9922
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.01° of rotation. Depth measured gentle (1.11% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488345,
+  "source_revision_id": null,
+  "source_sha1": "e3ac35bbbf15c61b9f9fc2ff3bc5bd23875a4045"
+ },
+ {
+  "title": "Independence Hall and Washington's statue",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Independence_Hall_and_Washington%27s_statue%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Independence_Hall_and_Washington%27s_statue%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/82/Independence_Hall_and_Washington%27s_statue%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall_and_Washington%27s_statue,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1408,
+  "id": "STA-4597",
+  "rect": "rect/4596.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.25,
+  "rot": 0.03,
+  "range": 2.03,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.2524,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Independence_Hall_and_Washington%27s_statue%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Independence_Hall_and_Washington%27s_statue%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.2524,
+   "L": [
+    0.341146,
+    0.0,
+    0.13724,
+    0.0,
+    0.529352,
+    0.035931
+   ],
+   "R": [
+    0.340754,
+    0.002469,
+    0.545202,
+    -0.00026,
+    0.527683,
+    0.037173
+   ],
+   "g": [
+    0.9638,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.25% vertical error and 0.03° of rotation. Depth measured moderate (2.03% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488369,
+  "source_revision_id": null,
+  "source_sha1": "ced04905b96e53895b54cf536dc77e563e43fca3"
+ },
+ {
+  "title": "Liberty Bell, Independence Hall, Philadelphia, Pa",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1925",
+  "sy": 1925,
+  "era": "late",
+  "cats": [
+   "oddities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Liberty_Bell%2C_Independence_Hall%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Liberty_Bell%2C_Independence_Hall%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Liberty_Bell%2C_Independence_Hall%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Liberty_Bell,_Independence_Hall,_Philadelphia,_Pa,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1403,
+  "id": "STA-4598",
+  "rect": "rect/4597.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.2,
+  "rot": 0.21,
+  "range": 4.41,
+  "f": 0.96,
+  "depth": "Deep",
+  "va": 0.7422,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Liberty_Bell%2C_Independence_Hall%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Liberty_Bell%2C_Independence_Hall%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7422,
+   "L": [
+    0.334375,
+    0.0,
+    0.154427,
+    0.0,
+    0.879065,
+    0.07876
+   ],
+   "R": [
+    0.338775,
+    -0.006442,
+    0.569448,
+    9.3e-05,
+    0.882487,
+    0.074286
+   ],
+   "g": [
+    0.9586,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.2% vertical error and 0.21° of rotation. Depth measured deep (4.41% of frame width); hung in the VR Parlor at 96% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "oddities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1925",
+  "date_start": 1925,
+  "date_end": 1925,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488507,
+  "source_revision_id": null,
+  "source_sha1": "61071e06532c6c78482e58e019543d969cf7ae75"
+ },
+ {
+  "title": "Independence Hall",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/50/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1404,
+  "id": "STA-4599",
+  "rect": "rect/4598.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.07,
+  "rot": 0.0,
+  "range": 0.79,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8353,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Independence_Hall%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8353,
+   "L": [
+    0.377604,
+    0.0,
+    0.111719,
+    0.0,
+    0.881218,
+    0.052284
+   ],
+   "R": [
+    0.375803,
+    0.002143,
+    0.51368,
+    -0.001064,
+    0.876998,
+    0.069246
+   ],
+   "g": [
+    1.0,
+    0.9901
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.0° of rotation. Depth measured gentle (0.79% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488571,
+  "source_revision_id": null,
+  "source_sha1": "5d729f80a31b273d6d8c87b869c16ac394a5e908"
+ },
+ {
+  "title": "Independence Hall, Philadelphia, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_Philadelphia,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1411,
+  "id": "STA-4600",
+  "rect": "rect/4599.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.15,
+  "rot": 0.0,
+  "range": 0.75,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.3752,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3752,
+   "L": [
+    0.393229,
+    0.0,
+    0.095573,
+    0.0,
+    0.554545,
+    0.060101
+   ],
+   "R": [
+    0.397129,
+    0.001897,
+    0.510765,
+    -0.008006,
+    0.55653,
+    0.0518
+   ],
+   "g": [
+    1.0,
+    0.989
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.0° of rotation. Depth measured gentle (0.75% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488440,
+  "source_revision_id": null,
+  "source_sha1": "22b5396ac7f888a42b016d83e597c91d9315fbde"
+ },
+ {
+  "title": "Interior of Independence Hall, Philadelphia",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Interior_of_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Interior_of_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Interior_of_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Independence_Hall,_Philadelphia,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1367,
+  "id": "STA-4601",
+  "rect": "rect/4600.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.17,
+  "rot": 0.01,
+  "range": 2.08,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.071,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Interior_of_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Interior_of_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.071,
+   "L": [
+    0.377083,
+    0.0,
+    0.104948,
+    0.0,
+    0.704901,
+    0.043274
+   ],
+   "R": [
+    0.372807,
+    -0.005734,
+    0.520049,
+    -4.8e-05,
+    0.704291,
+    0.039439
+   ],
+   "g": [
+    1.0,
+    0.9964
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.17% vertical error and 0.01° of rotation. Depth measured moderate (2.08% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488350,
+  "source_revision_id": null,
+  "source_sha1": "9b67fbb9db4e889556bbe112ee1f6da9425253d9"
+ },
+ {
+  "title": "State building. (Independence Hall)",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/State_building._%28Independence_Hall%29%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-State_building._%28Independence_Hall%29%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/9/9b/State_building._%28Independence_Hall%29%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:State_building._(Independence_Hall),_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1386,
+  "id": "STA-4602",
+  "rect": "rect/4601.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.15,
+  "rot": 0.01,
+  "range": 0.44,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.048,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/State_building._%28Independence_Hall%29%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-State_building._%28Independence_Hall%29%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.048,
+   "L": [
+    0.386458,
+    0.0,
+    0.098698,
+    0.0,
+    0.728395,
+    0.220679
+   ],
+   "R": [
+    0.395235,
+    -0.000899,
+    0.519732,
+    0.00068,
+    0.745168,
+    0.213982
+   ],
+   "g": [
+    0.9596,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.01° of rotation. Depth measured gentle (0.44% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488387,
+  "source_revision_id": null,
+  "source_sha1": "803bbcc3bd1abb374980908f00fc89ee479b9691"
+ },
+ {
+  "title": "Independence Hall, where Declaration of Independence was signed in 1776, Philadelphia, Pa",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1925",
+  "sy": 1925,
+  "era": "late",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Independence_Hall%2C_where_Declaration_of_Independence_was_signed_in_1776%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Independence_Hall%2C_where_Declaration_of_Independence_was_signed_in_1776%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Independence_Hall%2C_where_Declaration_of_Independence_was_signed_in_1776%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_where_Declaration_of_Independence_was_signed_in_1776,_Philadelphia,_Pa,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1413,
+  "id": "STA-4603",
+  "rect": "rect/4602.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.27,
+  "rot": 0.12,
+  "range": 4.9,
+  "f": 0.56,
+  "depth": "Deep",
+  "va": 1.1783,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Independence_Hall%2C_where_Declaration_of_Independence_was_signed_in_1776%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Independence_Hall%2C_where_Declaration_of_Independence_was_signed_in_1776%2C_Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.1783,
+   "L": [
+    0.395833,
+    0.0,
+    0.097656,
+    0.0,
+    0.650858,
+    0.298184
+   ],
+   "R": [
+    0.40104,
+    -0.000257,
+    0.50638,
+    0.003744,
+    0.657249,
+    0.296
+   ],
+   "g": [
+    0.9723,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.27% vertical error and 0.12° of rotation. Depth measured deep (4.9% of frame width); hung in the VR Parlor at 56% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1925",
+  "date_start": 1925,
+  "date_end": 1925,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488511,
+  "source_revision_id": null,
+  "source_sha1": "0cc155789b33bdcb4dbe6cf74c60129b42c740dd"
+ },
+ {
+  "title": "Independence Hall, Philadelphia, from Robert N. Dennis collection of stereoscopic views 7",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1896",
+  "sy": 1896,
+  "era": "mid",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_7.png/1920px-Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/54/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_Philadelphia,_from_Robert_N._Dennis_collection_of_stereoscopic_views_7.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1407,
+  "id": "STA-4604",
+  "rect": "rect/4603.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.07,
+  "rot": 0.0,
+  "range": 0.44,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9729,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_7.png/1920px-Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_7.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9729,
+   "L": [
+    0.373958,
+    0.0,
+    0.108594,
+    0.0,
+    0.74772,
+    0.205167
+   ],
+   "R": [
+    0.382672,
+    0.002035,
+    0.520239,
+    -0.011946,
+    0.756349,
+    0.185735
+   ],
+   "g": [
+    0.98,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.0° of rotation. Depth measured gentle (0.44% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1896",
+  "date_start": 1896,
+  "date_end": 1896,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488562,
+  "source_revision_id": null,
+  "source_sha1": "f52c1e4c00619cacf1c0966d5c46ecac5c233c46"
+ },
+ {
+  "title": "Independence Hall, Philadelphia, from Robert N. Dennis collection of stereoscopic views 4",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_4.jpg/1920px-Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/7/79/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_Philadelphia,_from_Robert_N._Dennis_collection_of_stereoscopic_views_4.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1401,
+  "id": "STA-4605",
+  "rect": "rect/4604.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.02,
+  "range": 0.81,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.7294,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_4.jpg/1920px-Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7294,
+   "L": [
+    0.322917,
+    0.0,
+    0.145052,
+    0.0,
+    0.8647,
+    0.080875
+   ],
+   "R": [
+    0.330404,
+    0.004866,
+    0.524884,
+    0.007775,
+    0.874328,
+    0.054621
+   ],
+   "g": [
+    1.0,
+    0.9695
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.02° of rotation. Depth measured gentle (0.81% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488485,
+  "source_revision_id": null,
+  "source_sha1": "c5b601ffbc28bca869cf7400e8189cef355e25ac"
+ },
+ {
+  "title": "East from Independence Hall, Philadelphia",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/East_from_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-East_from_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/cf/East_from_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:East_from_Independence_Hall,_Philadelphia,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1453,
+  "id": "STA-4606",
+  "rect": "rect/4605.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.18,
+  "rot": 0.02,
+  "range": 0.44,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.038,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/East_from_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-East_from_Independence_Hall%2C_Philadelphia%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.038,
+   "L": [
+    0.327604,
+    0.0,
+    0.149219,
+    0.0,
+    0.594701,
+    0.324338
+   ],
+   "R": [
+    0.33159,
+    0.000393,
+    0.5424,
+    -0.00089,
+    0.600901,
+    0.305412
+   ],
+   "g": [
+    1.0,
+    0.9498
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.18% vertical error and 0.02° of rotation. Depth measured gentle (0.44% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7485250,
+  "source_revision_id": null,
+  "source_sha1": "0bc212babec59e7b43e0abf63231e90416d7bc44"
+ },
+ {
+  "title": "Independence Hall, where Declaration of Independence was made in 1776. Philadelphia, Pa",
+  "place": "Philadelphia, Pennsylvania",
+  "year": "1904",
+  "sy": 1904,
+  "era": "late",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Independence_Hall%2C_where_Declaration_of_Independence_was_made_in_1776._Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Independence_Hall%2C_where_Declaration_of_Independence_was_made_in_1776._Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Independence_Hall%2C_where_Declaration_of_Independence_was_made_in_1776._Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_where_Declaration_of_Independence_was_made_in_1776._Philadelphia,_Pa,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1389,
+  "id": "STA-4607",
+  "rect": "rect/4606.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.11,
+  "rot": 0.01,
+  "range": 1.12,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8032,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Independence_Hall%2C_where_Declaration_of_Independence_was_made_in_1776._Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Independence_Hall%2C_where_Declaration_of_Independence_was_made_in_1776._Philadelphia%2C_Pa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8032,
+   "L": [
+    0.367708,
+    0.0,
+    0.124219,
+    0.0,
+    0.902464,
+    0.053901
+   ],
+   "R": [
+    0.367802,
+    0.008081,
+    0.525639,
+    -0.007784,
+    0.904917,
+    0.051929
+   ],
+   "g": [
+    1.0,
+    0.9714
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.01° of rotation. Depth measured gentle (1.12% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "creator_dates": null,
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": "1904",
+  "date_start": 1904,
+  "date_end": 1904,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7488620,
+  "source_revision_id": null,
+  "source_sha1": "74c4f589109b65d50b06a224c1dcf4af0234ca04"
  }
 ]
