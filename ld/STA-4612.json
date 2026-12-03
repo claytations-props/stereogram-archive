@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4612.json",
+ "name": "Wallingford tornado, by French, D. (David) 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4611.jpg",
+ "identifier": "STA-4612",
+ "creator": {
+  "@type": "Person",
+  "name": "French, D. (David)"
+ },
+ "dateCreated": "1878",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wallingford, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Wallingford_tornado,_by_French,_D._(David)_2.jpg"
+}

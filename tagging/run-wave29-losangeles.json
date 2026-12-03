@@ -1,0 +1,16 @@
+{"assignments": {
+ "STA-4623": {"tags": ["main street", "horse-drawn carriage"], "conf": "high"},
+ "STA-4624": {"tags": ["main street", "horse-drawn carriage"], "conf": "high"},
+ "STA-4625": {"tags": ["main street", "storefront"], "conf": "high"},
+ "STA-4626": {"tags": ["main street", "horse-drawn carriage"], "conf": "high"},
+ "STA-4628": {"tags": ["main street", "horse-drawn carriage"], "conf": "high"},
+ "STA-4631": {"tags": ["trees", "house"], "conf": "high"},
+ "STA-4632": {"tags": ["house", "trees"], "conf": "high"},
+ "STA-4633": {"tags": ["hotel", "trees"], "conf": "high"},
+ "STA-4634": {"tags": ["house", "trees", "horse"], "conf": "high"},
+ "STA-4637": {"tags": ["mountain", "house"], "conf": "high"},
+ "STA-4638": {"tags": ["schoolhouse", "house"], "conf": "high"},
+ "STA-4639": {"tags": ["palm tree", "horse-drawn carriage"], "conf": "high"},
+ "STA-4640": {"tags": ["main street", "horse-drawn carriage", "crowd"], "conf": "high"},
+ "STA-4641": {"tags": ["main street", "storefront"], "conf": "high"}
+}}

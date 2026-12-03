@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4650.json",
+ "name": "Clear Creek Canyon, by W. H. Jackson & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4649.jpg",
+ "identifier": "STA-4650",
+ "creator": {
+  "@type": "Person",
+  "name": "W. H. Jackson & Co."
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clear Creek Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Clear_Creek_Canyon,_by_W._H._Jackson_%26_Co..jpg"
+}

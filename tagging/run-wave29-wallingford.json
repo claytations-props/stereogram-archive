@@ -1,0 +1,11 @@
+{"assignments": {
+ "STA-4609": {"tags": ["house", "ruins"], "conf": "high"},
+ "STA-4613": {"tags": ["house", "ruins"], "conf": "high"},
+ "STA-4614": {"tags": ["ruins", "house"], "conf": "high"},
+ "STA-4616": {"tags": ["horse-drawn carriage", "trees", "house"], "conf": "high"},
+ "STA-4617": {"tags": ["house", "ruins", "crowd"], "conf": "high"},
+ "STA-4618": {"tags": ["barn", "haystack", "ruins"], "conf": "high"},
+ "STA-4619": {"tags": ["barn", "haystack", "ruins"], "conf": "high"},
+ "STA-4620": {"tags": ["train wreck", "crowd"], "conf": "high"},
+ "STA-4621": {"tags": ["trees", "house", "crowd"], "conf": "high"}
+}}

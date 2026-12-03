@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4563.json",
+ "name": "Interior of First Baptist Church, Nyack, N.Y, by Van Wagner",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4562.jpg",
+ "identifier": "STA-4563",
+ "creator": {
+  "@type": "Person",
+  "name": "Van Wagner"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nyack, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_First_Baptist_Church,_Nyack,_N.Y,_by_Van_Wagner.jpg"
+}

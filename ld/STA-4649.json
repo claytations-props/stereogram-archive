@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4649.json",
+ "name": "Clear Creek Canyon, by George Ball",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4648.jpg",
+ "identifier": "STA-4649",
+ "creator": {
+  "@type": "Person",
+  "name": "George Ball"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clear Creek Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Clear_Creek_Canyon,_by_George_Ball.jpg"
+}

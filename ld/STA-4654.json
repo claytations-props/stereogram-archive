@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4654.json",
+ "name": "The forks of creek, Clear Creek, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4653.jpg",
+ "identifier": "STA-4654",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clear Creek Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_forks_of_creek,_Clear_Creek,_by_Weitfle,_Charles,_1836-1921.jpg"
+}

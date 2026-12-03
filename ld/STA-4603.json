@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4603.json",
+ "name": "Independence Hall, where Declaration of Independence was signed in 1776, Philadelphia, Pa",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4602.jpg",
+ "identifier": "STA-4603",
+ "dateCreated": "1925",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Independence_Hall,_where_Declaration_of_Independence_was_signed_in_1776,_Philadelphia,_Pa,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

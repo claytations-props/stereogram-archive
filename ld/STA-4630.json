@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4630.json",
+ "name": "Palms at Los Angeles, Cal, by Continent Stereoscopic Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4629.jpg",
+ "identifier": "STA-4630",
+ "creator": {
+  "@type": "Person",
+  "name": "Continent Stereoscopic Company"
+ },
+ "dateCreated": "1878",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Los Angeles, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Palms_at_Los_Angeles,_Cal,_by_Continent_Stereoscopic_Company.png"
+}

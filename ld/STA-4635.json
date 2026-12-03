@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4635.json",
+ "name": "Pico House Los Angeles",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4634.jpg",
+ "identifier": "STA-4635",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Los Angeles, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pico_House_Los_Angeles,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

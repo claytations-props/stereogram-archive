@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4609.json",
+ "name": "Wallingford tornado. (View of a collapsed house.), by French, D. (David)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4608.jpg",
+ "identifier": "STA-4609",
+ "creator": {
+  "@type": "Person",
+  "name": "French, D. (David)"
+ },
+ "dateCreated": "1878",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wallingford, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Wallingford_tornado._(View_of_a_collapsed_house.),_by_French,_D._(David).jpg"
+}

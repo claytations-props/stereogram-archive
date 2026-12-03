@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4598.json",
+ "name": "Liberty Bell, Independence Hall, Philadelphia, Pa",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4597.jpg",
+ "identifier": "STA-4598",
+ "dateCreated": "1925",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Liberty_Bell,_Independence_Hall,_Philadelphia,_Pa,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

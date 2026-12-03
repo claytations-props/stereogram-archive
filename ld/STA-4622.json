@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4622.json",
+ "name": "View of a field, by Camp, D. S. (Daniel S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4621.jpg",
+ "identifier": "STA-4622",
+ "creator": {
+  "@type": "Person",
+  "name": "Camp, D. S. (Daniel S.)"
+ },
+ "dateCreated": "1878",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wallingford, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_field,_by_Camp,_D._S._(Daniel_S.).jpg"
+}

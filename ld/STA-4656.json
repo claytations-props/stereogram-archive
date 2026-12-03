@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4656.json",
+ "name": "View in cañon of Clear Creek, above Georgetown, Colorado Ter, by Chamberlain, W. G. (William Gunnison)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4655.jpg",
+ "identifier": "STA-4656",
+ "creator": {
+  "@type": "Person",
+  "name": "Chamberlain, W. G. (William Gunnison)"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clear Creek Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_in_ca%C3%B1on_of_Clear_Creek,_above_Georgetown,_Colorado_Ter,_by_Chamberlain,_W._G._(William_Gunnison).jpg"
+}

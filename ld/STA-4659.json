@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4659.json",
+ "name": "Beauty's Bend, Clear Creek Canon, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4658.jpg",
+ "identifier": "STA-4659",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clear Creek Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Beauty%27s_Bend,_Clear_Creek_Canon,_by_Weitfle,_Charles,_1836-1921.jpg"
+}
