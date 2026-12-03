@@ -1465,6 +1465,20 @@ function selectSet(key){
   const s=SETS.find(x=>x.key===key);
   if(!s||!s.indices.length)return;
   curSet=s;syncSetSwitcher();setPanelPage=panelPageForSet(s.key);
+  /* Round 22: the Find box kept a stale query after switching away from
+     a search set (round 21 deferral) — the box named a search that was no
+     longer running. The box now follows the active set: switching away
+     empties it and hides the ✕, switching back to the search set puts its
+     query back in, so the box always names the search in force. The query
+     is recoverable from the search set's key ('search:' + the query).
+     runParlorSearch sets curSet directly, not through here, so a fresh
+     search is untouched; setting the value by script fires no input
+     event, so the round-21 listener cannot recurse. */
+  const findInput=document.getElementById('parlorSearch');
+  if(findInput){
+    if(searchSet&&s.key===searchSet.key){findInput.value=searchSet.key.slice(7);document.getElementById('parlorSearchClear').hidden=false;}
+    else{findInput.value='';document.getElementById('parlorSearchClear').hidden=true;}
+  }
   const p=s.indices.indexOf(cur);
   curPos=p>=0?p:0;
   wallPage=Math.floor(curPos/PAGE);
