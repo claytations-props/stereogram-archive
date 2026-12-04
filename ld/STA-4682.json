@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4682.json",
+ "name": "Laurel House, Catskill Mts., N.Y, by H. S. Fifield",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4681.jpg",
+ "identifier": "STA-4682",
+ "creator": {
+  "@type": "Person",
+  "name": "H. S. Fifield"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Laurel_House,_Catskill_Mts.,_N.Y,_by_H._S._Fifield.jpg"
+}

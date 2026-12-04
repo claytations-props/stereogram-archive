@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4730.json",
+ "name": "Sudbury River Conduit, B.W.W. div. 4, sec 15, May 13 1876, view from Newton side and looking west",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4729.jpg",
+ "identifier": "STA-4730",
+ "dateCreated": "1876",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sudbury River, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Sudbury_River_Conduit,_B.W.W._div._4,_sec_15,_May_13_1876,_view_from_Newton_side_and_looking_west,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

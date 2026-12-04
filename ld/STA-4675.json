@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4675.json",
+ "name": "Cauterskill Junior Fall",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4674.jpg",
+ "identifier": "STA-4675",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cauterskill_Junior_Fall,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

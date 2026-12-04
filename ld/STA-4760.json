@@ -1,0 +1,12 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4760.json",
+ "name": "View of two people on a boat in the moonlight",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4759.jpg",
+ "identifier": "STA-4760",
+ "dateCreated": "1859",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_two_people_on_a_boat_in_the_moonlight,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

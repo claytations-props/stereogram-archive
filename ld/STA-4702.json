@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4702.json",
+ "name": "View of the Grove at the front of the Laurel House, Catskill Mts. N.Y, by H. S. Fifield",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4701.jpg",
+ "identifier": "STA-4702",
+ "creator": {
+  "@type": "Person",
+  "name": "H. S. Fifield"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_the_Grove_at_the_front_of_the_Laurel_House,_Catskill_Mts._N.Y,_by_H._S._Fifield.jpg"
+}

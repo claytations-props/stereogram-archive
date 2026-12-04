@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4679.json",
+ "name": "Glen Mary on the Catskill",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4678.jpg",
+ "identifier": "STA-4679",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Glen_Mary_on_the_Catskill,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

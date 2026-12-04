@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-4680.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Haines' Fall, by American Stereoscopic Co., fl. 1896-1906"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "American Stereoscopic Co., fl. 1896-1906"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "c. 1890"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Catskill Mountains"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-4680.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-4680/canvas/1",
+   "type": "Canvas",
+   "width": 1552,
+   "height": 879,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-4680/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-4680/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/4679.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1552,
+        "height": 879,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Haines%27_Fall%2C_by_American_Stereoscopic_Co.%2C_fl._1896-1906.jpg/1920px-Haines%27_Fall%2C_by_American_Stereoscopic_Co.%2C_fl._1896-1906.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-4680/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

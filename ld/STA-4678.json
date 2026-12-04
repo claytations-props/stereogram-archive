@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4678.json",
+ "name": "From the Porch of Catskill Mountain House",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4677.jpg",
+ "identifier": "STA-4678",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:From_the_Porch_of_Catskill_Mountain_House,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

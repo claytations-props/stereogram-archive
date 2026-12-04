@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4767.json",
+ "name": "Boat on the St. Croix river",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4766.jpg",
+ "identifier": "STA-4767",
+ "dateCreated": "1868",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Croix River"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Boat_on_the_St._Croix_river,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

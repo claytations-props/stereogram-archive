@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4684.json",
+ "name": "Man sitting atop a fallen tree trunk",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4683.jpg",
+ "identifier": "STA-4684",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Man_sitting_atop_a_fallen_tree_trunk,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

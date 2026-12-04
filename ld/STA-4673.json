@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4673.json",
+ "name": "Catskill Mts",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4672.jpg",
+ "identifier": "STA-4673",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Catskill_Mts,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

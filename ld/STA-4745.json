@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4745.json",
+ "name": "New York the elevated railway, by Barker, George, 1844-1894",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4744.jpg",
+ "identifier": "STA-4745",
+ "creator": {
+  "@type": "Person",
+  "name": "Barker, George"
+ },
+ "dateCreated": "1885",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New York, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:New_York_the_elevated_railway,_by_Barker,_George,_1844-1894.jpg"
+}

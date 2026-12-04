@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4672.json",
+ "name": "Boarding House at Haines Falls -- Chas. Haines, Proprietor, by J. N. Robinson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4671.jpg",
+ "identifier": "STA-4672",
+ "creator": {
+  "@type": "Person",
+  "name": "J. N. Robinson"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Boarding_House_at_Haines_Falls_--_Chas._Haines,_Proprietor,_by_J._N._Robinson.jpg"
+}

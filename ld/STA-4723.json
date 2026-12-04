@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4723.json",
+ "name": "Boston Water works, Sudbury River Conduit, Nov. 6, 1876, automatic apparatus for recording heights of water at dam on Sudbury River",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4722.jpg",
+ "identifier": "STA-4723",
+ "dateCreated": "1876",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sudbury River, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Boston_Water_works,_Sudbury_River_Conduit,_Nov._6,_1876,_automatic_apparatus_for_recording_heights_of_water_at_dam_on_Sudbury_River,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

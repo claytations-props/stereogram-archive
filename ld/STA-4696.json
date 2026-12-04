@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4696.json",
+ "name": "Top of the Overlook Cliff, looking west, by Lewis, Edward, fl. 1860-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4695.jpg",
+ "identifier": "STA-4696",
+ "creator": {
+  "@type": "Person",
+  "name": "Lewis, Edward, fl. 1860-1880"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Top_of_the_Overlook_Cliff,_looking_west,_by_Lewis,_Edward,_fl._1860-1880.jpg"
+}

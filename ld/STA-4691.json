@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4691.json",
+ "name": "Pulpit Rock, near the House, by Lewis, Edward, fl. 1860-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4690.jpg",
+ "identifier": "STA-4691",
+ "creator": {
+  "@type": "Person",
+  "name": "Lewis, Edward, fl. 1860-1880"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pulpit_Rock,_near_the_House,_by_Lewis,_Edward,_fl._1860-1880.jpg"
+}

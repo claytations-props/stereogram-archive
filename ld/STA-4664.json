@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4664.json",
+ "name": "From Owl's Head, Cherry Mt. Slide, Jefferson, N.H, from Robert N. Dennis collection of stereoscopic views 5",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4663.jpg",
+ "identifier": "STA-4664",
+ "dateCreated": "1885",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Jefferson, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:From_Owl%27s_Head,_Cherry_Mt._Slide,_Jefferson,_N.H,_from_Robert_N._Dennis_collection_of_stereoscopic_views_5.jpg"
+}

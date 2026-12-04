@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4695.json",
+ "name": "The Falls below the (B)ridge, Cauterskill Clove, Catskill Mts. N.Y, by H. S. Fifield",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4694.jpg",
+ "identifier": "STA-4695",
+ "creator": {
+  "@type": "Person",
+  "name": "H. S. Fifield"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Falls_below_the_(B)ridge,_Cauterskill_Clove,_Catskill_Mts._N.Y,_by_H._S._Fifield.jpg"
+}

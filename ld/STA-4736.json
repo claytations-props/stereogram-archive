@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4736.json",
+ "name": "Battery Park, extreme southern part of Manhattan island, elevated railway and New York Bay, New York City",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4735.jpg",
+ "identifier": "STA-4736",
+ "dateCreated": "1902",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New York, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Battery_Park,_extreme_southern_part_of_Manhattan_island,_elevated_railway_and_New_York_Bay,_New_York_City,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

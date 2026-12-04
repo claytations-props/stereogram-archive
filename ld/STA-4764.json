@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4764.json",
+ "name": "Carver's cave, near St. Paul, Minn",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4763.jpg",
+ "identifier": "STA-4764",
+ "dateCreated": "1862",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Paul, Minnesota"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Carver%27s_cave,_near_St._Paul,_Minn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

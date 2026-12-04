@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4687.json",
+ "name": "Mountain House, by Allen's Photograph Gallery",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4686.jpg",
+ "identifier": "STA-4687",
+ "creator": {
+  "@type": "Person",
+  "name": "Allen's Photograph Gallery"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mountain_House,_by_Allen%27s_Photograph_Gallery.jpg"
+}

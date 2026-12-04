@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4758.json",
+ "name": "View of building with people in front of it",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4757.jpg",
+ "identifier": "STA-4758",
+ "dateCreated": "1868",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Stillwater, Minnesota"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_building_with_people_in_front_of_it,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

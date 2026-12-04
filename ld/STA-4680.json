@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4680.json",
+ "name": "Haines' Fall, by American Stereoscopic Co., fl. 1896-1906",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4679.jpg",
+ "identifier": "STA-4680",
+ "creator": {
+  "@type": "Person",
+  "name": "American Stereoscopic Co., fl. 1896-1906"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskill Mountains"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Haines%27_Fall,_by_American_Stereoscopic_Co.,_fl._1896-1906.jpg"
+}

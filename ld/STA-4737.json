@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4737.json",
+ "name": "New York elevated railway, U. S. A, by Kilburn Brothers 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4736.jpg",
+ "identifier": "STA-4737",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn Brothers"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New York, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:New_York_elevated_railway,_U._S._A,_by_Kilburn_Brothers_2.png"
+}

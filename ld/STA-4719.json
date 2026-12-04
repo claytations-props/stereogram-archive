@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4719.json",
+ "name": "Stereoscopic views of the Boston Water Works - Sudbury River Conduit",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4718.jpg",
+ "identifier": "STA-4719",
+ "dateCreated": "1876",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sudbury River, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Stereoscopic_views_of_the_Boston_Water_Works_-_Sudbury_River_Conduit,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}
