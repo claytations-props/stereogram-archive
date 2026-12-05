@@ -1104,7 +1104,25 @@ function syncSaveUI(){
 function buildSetOptions(){
   const sel=document.getElementById('setSelect');if(!sel)return;
   sel.innerHTML='';
-  SETS.forEach(s=>{const o=document.createElement('option');o.value=s.key;o.textContent=s.label+' · '+s.indices.length;sel.appendChild(o);});
+  /* Round 23: the dropdown ran all ~19 sets together in one flat
+     list, while the in-room cabinet groups the same sets under Start /
+     Collections / Series headings — the flat dropdown was the only
+     place the sets ran together ungrouped. It groups them the same
+     way now, in the cabinet's own order (All cards, Reading List,
+     Recent Accessions, the search set, then Collections, then Series),
+     so a flat visitor finds a set the same way a headset visitor
+     does. Empty groups are omitted. sel.options still counts every
+     option across the groups, so syncSetSwitcher's length check is
+     unchanged. */
+  const start=[...SETS.filter(s=>s.key==='all'),...SETS.filter(s=>s.key==='favs'),...SETS.filter(s=>s.key==='recent'),...SETS.filter(s=>s.key.startsWith('search:'))];
+  const colls=SETS.filter(s=>s.key.startsWith('coll:'));
+  const series=SETS.filter(s=>s.key.startsWith('series:'));
+  [['Start',start],['Collections',colls],['Series',series]].forEach(([label,sets])=>{
+    if(!sets.length)return;
+    const g=document.createElement('optgroup');g.label=label;
+    sets.forEach(s=>{const o=document.createElement('option');o.value=s.key;o.textContent=s.label+' · '+s.indices.length;g.appendChild(o);});
+    sel.appendChild(g);
+  });
   sel.value=curSet?curSet.key:'';
   sel.disabled=!SETS.length;
 }
