@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4821.json",
+ "name": "View of Shaw's Garden, by Robert Benecke",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4820.jpg",
+ "identifier": "STA-4821",
+ "creator": {
+  "@type": "Person",
+  "name": "Robert Benecke"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Shaw%27s_Garden,_by_Robert_Benecke.png"
+}

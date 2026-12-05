@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4826.json",
+ "name": "Main Gate, interior view at Shaw's Garden, St. Louis, Mo (NYPL b12555092-G90F440 003F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4825.jpg",
+ "identifier": "STA-4826",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Main_Gate,_interior_view_at_Shaw%27s_Garden,_St._Louis,_Mo_(NYPL_b12555092-G90F440_003F).tiff"
+}

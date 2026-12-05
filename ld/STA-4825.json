@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4825.json",
+ "name": "Entrance to Shaw's Garden, St. Louis, Mo, by Robert Benecke",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4824.jpg",
+ "identifier": "STA-4825",
+ "creator": {
+  "@type": "Person",
+  "name": "Robert Benecke"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Entrance_to_Shaw%27s_Garden,_St._Louis,_Mo,_by_Robert_Benecke.jpg"
+}

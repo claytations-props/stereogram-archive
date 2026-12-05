@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4827.json",
+ "name": "Flowers and statuary, Shaw's Garden, St. Louis (NYPL NYPG90-F438-G90F438 013F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4826.jpg",
+ "identifier": "STA-4827",
+ "dateCreated": "1898",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Flowers_and_statuary,_Shaw%27s_Garden,_St._Louis_(NYPL_NYPG90-F438-G90F438_013F).tiff"
+}

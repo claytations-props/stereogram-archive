@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4807</quantity>
+    <quantity>4820</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -38512,6 +38512,110 @@
       <unittitle>Phillip's Point, Swampscott</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4807.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4818">
+     <did>
+      <unitid>STA-4818</unitid>
+      <unittitle>Palms at the Shaw's Garden, Mo</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4817.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4819">
+     <did>
+      <unitid>STA-4819</unitid>
+      <unittitle>Shaw's Garden from Hot House, looking south</unittitle>
+      <unitdate normal="1870/1871">1870–1871</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4818.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4820">
+     <did>
+      <unitid>STA-4820</unitid>
+      <unittitle>Shaw's Garden, St. Louis, Mo, by Keystone View Company</unittitle>
+      <unitdate normal="1897">1897</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4819.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4821">
+     <did>
+      <unitid>STA-4821</unitid>
+      <unittitle>View of Shaw's Garden, by Robert Benecke</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4820.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4822">
+     <did>
+      <unitid>STA-4822</unitid>
+      <unittitle>Landscaping at Shaw's Garden, St. Louis, Mo, by Boehl &amp; Koenig</unittitle>
+      <unitdate normal="1866/1874">1866–1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4821.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4823">
+     <did>
+      <unitid>STA-4823</unitid>
+      <unittitle>Observatory at Shaw's Garden, St. Louis, by Boehl &amp; Koenig</unittitle>
+      <unitdate normal="1868/1874">1868–1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4822.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4824">
+     <did>
+      <unitid>STA-4824</unitid>
+      <unittitle>Green House in Shaw's Garden, St. Louis, Mo, by Boehl &amp; Koenig</unittitle>
+      <unitdate normal="1866/1874">1866–1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4823.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4825">
+     <did>
+      <unitid>STA-4825</unitid>
+      <unittitle>Entrance to Shaw's Garden, St. Louis, Mo, by Robert Benecke</unittitle>
+      <unitdate normal="1870/1880">1870–1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4824.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4826">
+     <did>
+      <unitid>STA-4826</unitid>
+      <unittitle>Main Gate, interior view at Shaw's Garden, St. Louis, Mo (NYPL b12555092-G90F440 003F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4825.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4827">
+     <did>
+      <unitid>STA-4827</unitid>
+      <unittitle>Flowers and statuary, Shaw's Garden, St. Louis (NYPL NYPG90-F438-G90F438 013F)</unittitle>
+      <unitdate normal="1898">1898</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4826.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4828">
+     <did>
+      <unitid>STA-4828</unitid>
+      <unittitle>Shaw's Garden, St. Louis, Mo (NYPL b12555092-G90F440 001F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4827.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4829">
+     <did>
+      <unitid>STA-4829</unitid>
+      <unittitle>Shaw's Garden from the Conservatory, St. Louis. Mo, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4828.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4830">
+     <did>
+      <unitid>STA-4830</unitid>
+      <unittitle>Green House in Shaw's Garden, St. Louis (NYPL b12555092-G90F440 004F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4829.jpg"/>
      </did>
     </c>
    </c>

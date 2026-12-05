@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4830.json",
+ "name": "Green House in Shaw's Garden, St. Louis (NYPL b12555092-G90F440 004F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4829.jpg",
+ "identifier": "STA-4830",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Green_House_in_Shaw%27s_Garden,_St._Louis_(NYPL_b12555092-G90F440_004F).tiff"
+}
