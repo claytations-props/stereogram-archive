@@ -112,7 +112,7 @@ a{color:var(--brass)}
       <button id="recBtn">Catalogue card: off</button>
       <button id="saveBtn" aria-pressed="false">♡ Save</button>
     </div>
-    <div class="kbdhint">Arrow keys step &middot; Shift + Arrow jumps &middot; Home / End first / last &middot; / focuses Find</div>
+    <div class="kbdhint" id="kbdHint">Arrow keys step &middot; Shift + Arrow jumps &middot; Home / End first / last &middot; / focuses Find</div>
   </div>
 </div>
 
@@ -1435,6 +1435,23 @@ function syncFlatWallButtons(){
   document.getElementById('prev10Btn').disabled=browsing&&wallPage<=0;
   document.getElementById('nextBtn').disabled=browsing&&wallPage>=pages-1;
   document.getElementById('next10Btn').disabled=browsing&&wallPage>=pages-1;
+  /* Round 23: the same buttons page the wall while browsing and step
+     cards while reading, but they read only "‹ Prev" / "Next ›" and
+     "«" / "»" in both states, and the hint said "Arrow keys step"
+     unconditionally — so a visitor paging the wall read the spent
+     direction as a dead end (live walk, round 23: "NEXT ›" disabled
+     at wall page 2 of 2 while 45 cards in the set were unstepped).
+     The labels name the action in force now: pages on the shelves,
+     cards while reading. The in-room 3D buttons stay glyph-only; the
+     intro panel already explains them. This runs on every state
+     change and wall page (setState, renderWall), so the labels can
+     never disagree with the state. */
+  document.getElementById('prevBtn').textContent=browsing?'‹ Prev page':'‹ Prev card';
+  document.getElementById('nextBtn').textContent=browsing?'Next page ›':'Next card ›';
+  document.getElementById('prev10Btn').setAttribute('aria-label',browsing?'First wall page':'Jump back 10 cards');
+  document.getElementById('next10Btn').setAttribute('aria-label',browsing?'Last wall page':'Jump forward 10 cards');
+  const kh=document.getElementById('kbdHint');
+  if(kh)kh.textContent=browsing?'Arrow keys turn pages · Shift + Arrow jumps · Home / End first / last · / focuses Find':'Arrow keys step · Shift + Arrow jumps · Home / End first / last · / focuses Find';
 }
 function setHover(hit,on){
   if(hit.userData.onHover){hit.userData.onHover(on);return;}
