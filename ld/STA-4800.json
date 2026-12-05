@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4800.json",
+ "name": "J..L. Nye's House, Plattesville, Wisconsin",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4799.jpg",
+ "identifier": "STA-4800",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Platteville, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:J..L._Nye%27s_House,_Plattesville,_Wisconsin,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

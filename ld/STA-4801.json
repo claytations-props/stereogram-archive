@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4801.json",
+ "name": "In and about the Dells of Wisconsin River. River view, 'Dell Queen' passing Leland's Point",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4800.jpg",
+ "identifier": "STA-4801",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wisconsin River"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:In_and_about_the_Dells_of_Wisconsin_River._River_view,_%27Dell_Queen%27_passing_Leland%27s_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

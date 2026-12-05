@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4771</quantity>
+    <quantity>4792</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9028,6 +9028,110 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4766.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4783">
+     <did>
+      <unitid>STA-4783</unitid>
+      <unittitle>View at Trempaleau, Wisconsin</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4782.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4785">
+     <did>
+      <unitid>STA-4785</unitid>
+      <unittitle>Scene on Wisconsin River</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4784.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4786">
+     <did>
+      <unitid>STA-4786</unitid>
+      <unittitle>Dales of the Wisconsin River</unittitle>
+      <unitdate normal="1850/1860">c. 1855</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4785.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4787">
+     <did>
+      <unitid>STA-4787</unitid>
+      <unittitle>Card Basket, Dells of the Wisconsin River</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4786.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4789">
+     <did>
+      <unitid>STA-4789</unitid>
+      <unittitle>Arctic Springs at Galesville, Wisconsin</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4788.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4790">
+     <did>
+      <unitid>STA-4790</unitid>
+      <unittitle>Gorge at Eagle Cliff, Devil's Lake, Wisconsin</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4789.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4791">
+     <did>
+      <unitid>STA-4791</unitid>
+      <unittitle>Scene on Wisconsin River, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1850/1860">c. 1855</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4790.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4794">
+     <did>
+      <unitid>STA-4794</unitid>
+      <unittitle>Coming through the Narrows, Wisconsin Dells</unittitle>
+      <unitdate normal="1895/1905">c. 1900</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4793.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4796">
+     <did>
+      <unitid>STA-4796</unitid>
+      <unittitle>The Cave of the Dells, Wisconsin River</unittitle>
+      <unitdate normal="1863/1873">c. 1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4795.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4797">
+     <did>
+      <unitid>STA-4797</unitid>
+      <unittitle>Sentinel Rock, Devil's Lake, Wisconsin</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4796.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4799">
+     <did>
+      <unitid>STA-4799</unitid>
+      <unittitle>Honey Comb, Dells of the Wisconsin River</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4798.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4801">
+     <did>
+      <unitid>STA-4801</unitid>
+      <unittitle>In and about the Dells of Wisconsin River. River view, 'Dell Queen' passing Leland's Point</unittitle>
+      <unitdate normal="1880/1890">c. 1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4800.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4802">
+     <did>
+      <unitid>STA-4802</unitid>
+      <unittitle>Foot of the Narrows, Dalles of the Wisconsin River</unittitle>
+      <unitdate normal="1850/1860">c. 1855</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4801.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -12431,6 +12535,38 @@
       <unittitle>View from Laurel House, Catskill Mts., N.Y, by Webster &amp; Albee</unittitle>
       <unitdate normal="1885/1895">c. 1890</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4699.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4782">
+     <did>
+      <unitid>STA-4782</unitid>
+      <unittitle>The Cave, Devil's Lake, Wisconsin, by Universal Stereoscopic View Co.</unittitle>
+      <unitdate normal="1891/1901">c. 1896</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4781.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4784">
+     <did>
+      <unitid>STA-4784</unitid>
+      <unittitle>Castle Rock, Wisconsin</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4783.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4795">
+     <did>
+      <unitid>STA-4795</unitid>
+      <unittitle>Leaping the chasm, Stand Rock, Wisconsin</unittitle>
+      <unitdate normal="1850/1860">c. 1855</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4794.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4798">
+     <did>
+      <unitid>STA-4798</unitid>
+      <unittitle>Turk's Head, Devil's Lake, Wisconsin</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4797.jpg"/>
      </did>
     </c>
    </c>
@@ -30286,6 +30422,22 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4780.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4788">
+     <did>
+      <unitid>STA-4788</unitid>
+      <unittitle>Part of Lower Table. General view of Galesville, Wisconsin. 1879</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4787.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4800">
+     <did>
+      <unitid>STA-4800</unitid>
+      <unittitle>J..L. Nye's House, Plattesville, Wisconsin</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4799.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -34277,6 +34429,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4759.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4793">
+     <did>
+      <unitid>STA-4793</unitid>
+      <unittitle>Winnebagoes playing Mocassin, Wisconsin</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4792.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-oddities">
     <did>
@@ -38224,6 +38384,14 @@
       <unittitle>Winter scene</unittitle>
       <unitdate normal="1869">1869</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4765.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4792">
+     <did>
+      <unitid>STA-4792</unitid>
+      <unittitle>Interior of Wisconsin Farm House</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4791.jpg"/>
      </did>
     </c>
    </c>
