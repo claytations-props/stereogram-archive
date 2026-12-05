@@ -1,0 +1,18 @@
+{"assignments": {
+  "STA-4803": {"tags": ["pipe organ", "church interior", "room interior"], "conf": "high"},
+  "STA-4804": {"tags": ["statue", "ocean", "garden", "flowers"], "conf": "high"},
+  "STA-4805": {"tags": ["ocean", "sailboat"], "conf": "high"},
+  "STA-4806": {"tags": ["cottage", "trees"], "conf": "high"},
+  "STA-4807": {"tags": ["bridge", "streetcar", "ice"], "conf": "high"},
+  "STA-4808": {"tags": ["garden", "statue", "flowers"], "conf": "high"},
+  "STA-4809": {"tags": ["main street", "horse-drawn carriage", "house", "trees"], "conf": "high"},
+  "STA-4810": {"tags": ["house", "row houses", "trees"], "conf": "high"},
+  "STA-4811": {"tags": ["house", "trees"], "conf": "high"},
+  "STA-4812": {"tags": ["bridge", "horse-drawn carriage"], "conf": "high"},
+  "STA-4813": {"tags": ["library", "trees"], "conf": "high"},
+  "STA-4814": {"tags": ["monument", "town square"], "conf": "high"},
+  "STA-4815": {"tags": ["house", "row houses"], "conf": "high"},
+  "STA-4816": {"tags": ["church interior", "pipe organ", "room interior"], "conf": "high"},
+  "STA-4817": {"tags": ["meadow", "trees"], "conf": "high"}
+},
+"notes": "Vision pass over thumbs-rect w1000 for STA-4803-STA-4817 (Essex County, Massachusetts). All 15 tagged, 0 held untagged. STA-4817: the Danvers pool itself has no vocabulary term; tagged for the visible grassy field (meadow) and trees."}
