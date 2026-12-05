@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4778.json",
+ "name": "Interior view of the coliseum, by Edward F. Smith",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4777.jpg",
+ "identifier": "STA-4778",
+ "creator": {
+  "@type": "Person",
+  "name": "Edward F. Smith"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Boston, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_view_of_the_coliseum,_by_Edward_F._Smith.png"
+}

@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4758</quantity>
+    <quantity>4771</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -30180,6 +30180,110 @@
       <unittitle>Big bridge, St. Paul, Minn</unittitle>
       <unitdate normal="1862">1862</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4767.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4769">
+     <did>
+      <unitid>STA-4769</unitid>
+      <unittitle>Boston coliseum</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4768.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4770">
+     <did>
+      <unitid>STA-4770</unitid>
+      <unittitle>Coliseum, Boston</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4769.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4771">
+     <did>
+      <unitid>STA-4771</unitid>
+      <unittitle>The coliseum, Boston</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4770.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4772">
+     <did>
+      <unitid>STA-4772</unitid>
+      <unittitle>The coliseum, Boston, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4771.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4773">
+     <did>
+      <unitid>STA-4773</unitid>
+      <unittitle>Coliseum--interior view</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4772.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4774">
+     <did>
+      <unitid>STA-4774</unitid>
+      <unittitle>The coliseum</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4773.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4775">
+     <did>
+      <unitid>STA-4775</unitid>
+      <unittitle>Coliseum,--(peace jubilee)</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4774.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4776">
+     <did>
+      <unitid>STA-4776</unitid>
+      <unittitle>View of audience filling the coliseum, from Robert N. Dennis collection of stereoscopic views 4</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4775.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4777">
+     <did>
+      <unitid>STA-4777</unitid>
+      <unittitle>Coliseum--interior view, by Towle, S. (Simon)</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4776.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4778">
+     <did>
+      <unitid>STA-4778</unitid>
+      <unittitle>Interior view of the coliseum, by Edward F. Smith</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4777.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4779">
+     <did>
+      <unitid>STA-4779</unitid>
+      <unittitle>Coliseum--St. James Park, Boston, Mass, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4778.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4780">
+     <did>
+      <unitid>STA-4780</unitid>
+      <unittitle>Coliseum,--exterior, by William G. Preston 2</unittitle>
+      <unitdate normal="1869/1872">1869–1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4779.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4781">
+     <did>
+      <unitid>STA-4781</unitid>
+      <unittitle>Coliseum--interior view, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4780.jpg"/>
      </did>
     </c>
    </c>

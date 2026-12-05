@@ -1,0 +1,16 @@
+{"assignments": {
+  "STA-4769": {"tags": ["construction", "workers"], "conf": "high"},
+  "STA-4770": {"tags": ["pipe organ", "crowd", "room interior", "exhibit hall"], "conf": "high"},
+  "STA-4771": {"tags": ["room interior", "exhibit hall"], "conf": "high"},
+  "STA-4772": {"tags": ["room interior", "exhibit hall"], "conf": "high"},
+  "STA-4773": {"tags": ["crowd", "room interior", "exhibit hall"], "conf": "high"},
+  "STA-4774": {"tags": ["crowd", "horse-drawn carriage"], "conf": "high"},
+  "STA-4775": {"tags": ["construction", "derrick"], "conf": "high"},
+  "STA-4776": {"tags": ["crowd", "room interior", "exhibit hall"], "conf": "high"},
+  "STA-4777": {"tags": ["crowd", "room interior", "exhibit hall"], "conf": "high"},
+  "STA-4778": {"tags": ["room interior", "exhibit hall"], "conf": "high"},
+  "STA-4779": {"tags": ["streetcar", "crowd", "horse", "tents"], "conf": "high"},
+  "STA-4780": {"tags": ["freight train", "railroad tracks"], "conf": "high"},
+  "STA-4781": {"tags": ["crowd", "room interior", "exhibit hall"], "conf": "high"}
+},
+"notes": "Vision pass over thumbs-rect w1000 for STA-4769-STA-4781 (Boston Coliseum). All 13 tagged, 0 held untagged. STA-4775 derrick = the tall timber hoist frame in the construction yard. STA-4779 tents = the white market stalls/tents on the jubilee grounds."}
