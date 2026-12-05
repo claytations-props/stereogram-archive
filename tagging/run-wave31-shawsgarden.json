@@ -1,16 +1,104 @@
-{"assignments": {
-  "STA-4818": {"tags": ["palm tree", "greenhouse", "flowers"], "conf": "high"},
-  "STA-4819": {"tags": ["garden", "flowers", "trees"], "conf": "high"},
-  "STA-4820": {"tags": ["garden", "flowers", "statue"], "conf": "high"},
-  "STA-4821": {"tags": ["garden", "trees", "workers"], "conf": "high"},
-  "STA-4822": {"tags": ["garden", "flowers", "trees"], "conf": "high"},
-  "STA-4823": {"tags": ["garden", "trees"], "conf": "high"},
-  "STA-4824": {"tags": ["greenhouse", "plants", "workers"], "conf": "high"},
-  "STA-4825": {"tags": ["trees", "garden"], "conf": "high"},
-  "STA-4826": {"tags": ["garden", "trees"], "conf": "high"},
-  "STA-4827": {"tags": ["garden", "flowers", "statue"], "conf": "high"},
-  "STA-4828": {"tags": ["garden", "greenhouse", "plants"], "conf": "high"},
-  "STA-4829": {"tags": ["garden", "flowers", "trees"], "conf": "high"},
-  "STA-4830": {"tags": ["greenhouse", "garden", "trees"], "conf": "high"}
-},
-"notes": "Vision pass over rects for STA-4818-STA-4830 (Shaw's Missouri Botanical Garden, St. Louis). All 13 tagged, 0 held untagged."}
+{
+ "assignments": {
+  "STA-4818": {
+   "tags": [
+    "palm tree",
+    "greenhouse",
+    "flowers"
+   ],
+   "conf": "high"
+  },
+  "STA-4819": {
+   "tags": [
+    "garden",
+    "flowers",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4820": {
+   "tags": [
+    "garden",
+    "flowers",
+    "statue"
+   ],
+   "conf": "high"
+  },
+  "STA-4821": {
+   "tags": [
+    "garden",
+    "trees",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-4822": {
+   "tags": [
+    "garden",
+    "flowers",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4823": {
+   "tags": [
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4824": {
+   "tags": [
+    "greenhouse",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-4825": {
+   "tags": [
+    "trees",
+    "garden"
+   ],
+   "conf": "high"
+  },
+  "STA-4826": {
+   "tags": [
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4827": {
+   "tags": [
+    "garden",
+    "flowers",
+    "statue"
+   ],
+   "conf": "high"
+  },
+  "STA-4828": {
+   "tags": [
+    "garden",
+    "greenhouse"
+   ],
+   "conf": "high"
+  },
+  "STA-4829": {
+   "tags": [
+    "garden",
+    "flowers",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4830": {
+   "tags": [
+    "greenhouse",
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ },
+ "notes": "Vision pass over rects for STA-4818-STA-4830 (Shaw's Missouri Botanical Garden, St. Louis). All 13 tagged, 0 held untagged. 'plants' is not in the vocabulary (196 terms); STA-4824 and STA-4828 retagged without it."
+}
