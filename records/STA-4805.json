@@ -1,0 +1,69 @@
+{
+ "title": "Marble Head",
+ "place": "Marblehead, Massachusetts",
+ "year": "1865",
+ "sy": 1865,
+ "era": "early",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Marble_Head%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Marble_Head%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/7/75/Marble_Head%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Marble_Head,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 6624,
+ "h": 3324,
+ "id": "STA-4805",
+ "rect": "rect/4804.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.21,
+ "rot": 0.25,
+ "range": 1.02,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 2.3046,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Marble_Head%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Marble_Head%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 2.3046,
+  "L": [
+   0.3625,
+   0.0,
+   0.079948,
+   0.0,
+   0.313603,
+   0.433541
+  ],
+  "R": [
+   0.367855,
+   -0.007767,
+   0.520541,
+   0.004557,
+   0.315487,
+   0.415974
+  ],
+  "g": [
+   0.9639,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.21% vertical error and 0.25° of rotation. Depth measured gentle (1.02% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1865",
+ "date_start": 1865,
+ "date_end": 1865,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 12028589,
+ "source_revision_id": null,
+ "source_sha1": "689aee076e1fb3c0ea1bd7421ff1dcb8ef08d5a2"
+}
