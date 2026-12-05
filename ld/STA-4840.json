@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4840.json",
+ "name": "Grand Basin, World's Fair, St. Louis",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4839.jpg",
+ "identifier": "STA-4840",
+ "dateCreated": "1904",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Grand_Basin,_World%27s_Fair,_St._Louis,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

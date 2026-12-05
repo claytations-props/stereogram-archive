@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4833.json",
+ "name": "Ferris Wheel from balcony of Illinois Building. Louisiana Purchase Exposition, St. Louis, by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4832.jpg",
+ "identifier": "STA-4833",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1904",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ferris_Wheel_from_balcony_of_Illinois_Building._Louisiana_Purchase_Exposition,_St._Louis,_by_Keystone_View_Company.png"
+}

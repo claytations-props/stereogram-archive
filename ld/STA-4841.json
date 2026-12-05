@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4841.json",
+ "name": "'Jerusalem,' Festival Hall and Fine Arts Building, from Ferris Wheel",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4840.jpg",
+ "identifier": "STA-4841",
+ "dateCreated": "1903",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%27Jerusalem,%27_Festival_Hall_and_Fine_Arts_Building,_from_Ferris_Wheel,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4844.json",
+ "name": "Quaint, straw-thatched houses of a Moro village, Philippine section of the World's Fair",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4843.jpg",
+ "identifier": "STA-4844",
+ "dateCreated": "1903",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Quaint,_straw-thatched_houses_of_a_Moro_village,_Philippine_section_of_the_World%27s_Fair,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

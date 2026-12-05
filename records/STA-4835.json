@@ -2,8 +2,8 @@
  "title": "\"First tank locomotive used in England (1829) and other early sytles, World's Fair, St. Louis, U.S.A.\" (Louisiana Purchase Exposition). U and U unnumbered",
  "place": "St. Louis, Missouri",
  "year": "1904",
- "sy": 1829,
- "era": "early",
+ "sy": 1904,
+ "era": "late",
  "cats": [
   "world"
  ],
@@ -65,5 +65,10 @@
  "license_url": null,
  "source_page_id": 61689085,
  "source_revision_id": null,
- "source_sha1": "3ce9ee92edfd9e3a0a0781a3fbc85c3d0320c4b7"
+ "source_sha1": "3ce9ee92edfd9e3a0a0781a3fbc85c3d0320c4b7",
+ "tags": [
+  "locomotive",
+  "railroad tracks",
+  "exhibit hall"
+ ]
 }

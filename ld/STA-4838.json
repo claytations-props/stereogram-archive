@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4838.json",
+ "name": "Festival Hall and the Cascades. Louisiana Purchase Exposition, St. Louis (NYPL b11707638-G90F442 007F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4837.jpg",
+ "identifier": "STA-4838",
+ "dateCreated": "1903",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Festival_Hall_and_the_Cascades._Louisiana_Purchase_Exposition,_St._Louis_(NYPL_b11707638-G90F442_007F).tiff"
+}

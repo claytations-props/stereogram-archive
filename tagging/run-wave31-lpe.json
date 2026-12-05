@@ -1,0 +1,17 @@
+{"assignments": {
+  "STA-4831": {"tags": ["statue", "bridge", "rowboat"], "conf": "high"},
+  "STA-4832": {"tags": ["statue", "garden", "flowers", "exposition"], "conf": "high"},
+  "STA-4833": {"tags": ["fair", "exposition", "crowd"], "conf": "high"},
+  "STA-4834": {"tags": ["statue", "crowd", "exposition"], "conf": "high"},
+  "STA-4835": {"tags": ["locomotive", "railroad tracks", "exhibit hall"], "conf": "high"},
+  "STA-4836": {"tags": ["pavilion", "house", "trees"], "conf": "high"},
+  "STA-4837": {"tags": ["statue", "crowd", "exposition"], "conf": "high"},
+  "STA-4838": {"tags": ["fountain", "crowd", "exposition"], "conf": "high"},
+  "STA-4839": {"tags": ["statue", "crowd", "exposition"], "conf": "high"},
+  "STA-4840": {"tags": ["rowboat", "exposition"], "conf": "high"},
+  "STA-4841": {"tags": ["house", "trees", "exposition"], "conf": "high"},
+  "STA-4842": {"tags": ["garden", "trees", "exposition"], "conf": "high"},
+  "STA-4843": {"tags": ["crowd", "portrait group", "exposition"], "conf": "high"},
+  "STA-4844": {"tags": ["rowboat", "house", "portrait group"], "conf": "high"}
+},
+"notes": "Vision pass over rects for STA-4831-STA-4844 (Louisiana Purchase Exposition, St. Louis). All 14 tagged, 0 held untagged. No 'ferris wheel', 'steam locomotive', or 'water' tag terms exist in the vocabulary; STA-4833 tagged fair/exposition/crowd, STA-4835 locomotive/railroad tracks/exhibit hall, STA-4840 rowboat/exposition."}

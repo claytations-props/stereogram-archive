@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4835.json",
+ "name": "\"First tank locomotive used in England (1829) and other early sytles, World's Fair, St. Louis, U.S.A.\" (Louisiana Purchase Exposition). U and U unnumbered",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4834.jpg",
+ "identifier": "STA-4835",
+ "dateCreated": "1904",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%22First_tank_locomotive_used_in_England_(1829)_and_other_early_sytles,_World%27s_Fair,_St._Louis,_U.S.A.%22_(Louisiana_Purchase_Exposition)._U_and_U_unnumbered.jpg"
+}

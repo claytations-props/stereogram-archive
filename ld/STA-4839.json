@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4839.json",
+ "name": "Colonnade of colossal statues, symbolic of the Louisiana Purchase States, by Underwood & Underwood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4838.jpg",
+ "identifier": "STA-4839",
+ "creator": {
+  "@type": "Person",
+  "name": "Underwood & Underwood"
+ },
+ "dateCreated": "1904",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Louis, Missouri"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Colonnade_of_colossal_statues,_symbolic_of_the_Louisiana_Purchase_States,_by_Underwood_%26_Underwood.jpg"
+}

@@ -1,0 +1,92 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-4835.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "\"First tank locomotive used in England (1829) and other early sytles, World's Fair, St. Louis, U.S.A.\" (Louisiana Purchase Exposition). U and U unnumbered"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1904"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "St. Louis, Missouri"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-4835.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-4835/canvas/1",
+   "type": "Canvas",
+   "width": 1612,
+   "height": 839,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-4835/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-4835/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/4834.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1612,
+        "height": 839,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/%22First_tank_locomotive_used_in_England_%281829%29_and_other_early_sytles%2C_World%27s_Fair%2C_St._Louis%2C_U.S.A.%22_%28Louisiana_Purchase_Exposition%29._U_and_U_unnumbered.jpg/1920px-%22First_tank_locomotive_used_in_England_%281829%29_and_other_early_sytles%2C_World%27s_Fair%2C_St._Louis%2C_U.S.A.%22_%28Louisiana_Purchase_Exposition%29._U_and_U_unnumbered.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-4835/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

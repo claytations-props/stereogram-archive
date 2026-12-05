@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4820</quantity>
+    <quantity>4834</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9154,6 +9154,14 @@
       <unittitle>The pool, Danvers, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4816.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4840">
+     <did>
+      <unitid>STA-4840</unitid>
+      <unittitle>Grand Basin, World's Fair, St. Louis</unittitle>
+      <unitdate normal="1904">1904</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4839.jpg"/>
      </did>
     </c>
    </c>
@@ -30550,6 +30558,22 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4815.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4833">
+     <did>
+      <unitid>STA-4833</unitid>
+      <unittitle>Ferris Wheel from balcony of Illinois Building. Louisiana Purchase Exposition, St. Louis, by Keystone View Company</unittitle>
+      <unitdate normal="1904">1904</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4832.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4841">
+     <did>
+      <unitid>STA-4841</unitid>
+      <unittitle>'Jerusalem,' Festival Hall and Fine Arts Building, from Ferris Wheel</unittitle>
+      <unitdate normal="1903">1903</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4840.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -32206,6 +32230,22 @@
       <unittitle>Red Hill, from Centre Harbor, N.H</unittitle>
       <unitdate normal="1867/1877">c. 1872</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4438.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4835">
+     <did>
+      <unitid>STA-4835</unitid>
+      <unittitle>"First tank locomotive used in England (1829) and other early sytles, World's Fair, St. Louis, U.S.A." (Louisiana Purchase Exposition). U and U unnumbered</unittitle>
+      <unitdate normal="1904">1904</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4834.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4844">
+     <did>
+      <unitid>STA-4844</unitid>
+      <unittitle>Quaint, straw-thatched houses of a Moro village, Philippine section of the World's Fair</unittitle>
+      <unitdate normal="1903">1903</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4843.jpg"/>
      </did>
     </c>
    </c>
@@ -38616,6 +38656,78 @@
       <unittitle>Green House in Shaw's Garden, St. Louis (NYPL b12555092-G90F440 004F)</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4829.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4831">
+     <did>
+      <unitid>STA-4831</unitid>
+      <unittitle>StLouisWorldFair1</unittitle>
+      <unitdate normal="1904">1904</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4830.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4832">
+     <did>
+      <unitid>STA-4832</unitid>
+      <unittitle>Jefferson's Statue and Ffestival Hall, Louisiana Purchase Exposition, St. Louis, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1904">1904</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4831.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4834">
+     <did>
+      <unitid>STA-4834</unitid>
+      <unittitle>Grand Basin from an Hill. Louisiana Purchase Exposition, St. Louis (NYPL b11707638-G90F442 008F)</unittitle>
+      <unitdate normal="1903">1903</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4833.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4836">
+     <did>
+      <unitid>STA-4836</unitid>
+      <unittitle>Canadian Pavilion. Louisiana Purchase Exposition, St. Louis (NYPL b11707638-G90F442 006F)</unittitle>
+      <unitdate normal="1903">1903</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4835.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4837">
+     <did>
+      <unitid>STA-4837</unitid>
+      <unittitle>The Louisiana Purchase Exposition at its beauty and finish. St. Louis, Mo, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4836.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4838">
+     <did>
+      <unitid>STA-4838</unitid>
+      <unittitle>Festival Hall and the Cascades. Louisiana Purchase Exposition, St. Louis (NYPL b11707638-G90F442 007F)</unittitle>
+      <unitdate normal="1903">1903</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4837.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4839">
+     <did>
+      <unitid>STA-4839</unitid>
+      <unittitle>Colonnade of colossal statues, symbolic of the Louisiana Purchase States, by Underwood &amp; Underwood</unittitle>
+      <unitdate normal="1904">1904</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4838.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4842">
+     <did>
+      <unitid>STA-4842</unitid>
+      <unittitle>Bird's eye view, World's Fair, St. Louis</unittitle>
+      <unitdate normal="1904">1904</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4841.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4843">
+     <did>
+      <unitid>STA-4843</unitid>
+      <unittitle>General view of the Pike, World's Fair, St. Louis</unittitle>
+      <unitdate normal="1904">1904</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4842.jpg"/>
      </did>
     </c>
    </c>
