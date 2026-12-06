@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4930</quantity>
+    <quantity>4935</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9226,6 +9226,30 @@
       <unittitle>On the Wissahickon, near Philadelphia (including view of a bridge)</unittitle>
       <unitdate normal="1858">1858</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4929.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4941">
+     <did>
+      <unitid>STA-4941</unitid>
+      <unittitle>Humboldt Park, Chicago</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4940.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4943">
+     <did>
+      <unitid>STA-4943</unitid>
+      <unittitle>Washington Park, Chicago</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4942.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4944">
+     <did>
+      <unitid>STA-4944</unitid>
+      <unittitle>Jefferson Park, Chicago</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4943.jpg"/>
      </did>
     </c>
    </c>
@@ -35085,6 +35109,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4939.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4945">
+     <did>
+      <unitid>STA-4945</unitid>
+      <unittitle>Lincoln Park, Chicago</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4944.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-oddities">
     <did>
@@ -39496,6 +39528,14 @@
       <unittitle>Scene at the Naval Rendezvous, Hampton Roads, Virginia, U.S.A</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4913.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4942">
+     <did>
+      <unitid>STA-4942</unitid>
+      <unittitle>View in Lincoln Park, Chicago, Ill</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4941.jpg"/>
      </did>
     </c>
    </c>
