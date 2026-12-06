@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4888.json",
+ "name": "Tunnel No 2 at the head of Echo Canyon Summit County, Utah 1869 (Stereoscopic view) (30493159651)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4887.jpg",
+ "identifier": "STA-4888",
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Summit County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Tunnel_No_2_at_the_head_of_Echo_Canyon_Summit_County,_Utah_1869_(Stereoscopic_view)_(30493159651).jpg"
+}

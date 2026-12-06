@@ -1,0 +1,92 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-4896.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "High trestle work; between Tunnel No 2 and Wasatch Summit County, Utah 1869 (Stereoscopic view) (30463691482)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1869"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Summit County, Utah"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-4896.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-4896/canvas/1",
+   "type": "Canvas",
+   "width": 1668,
+   "height": 509,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-4896/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-4896/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/4895.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1668,
+        "height": 509,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/High_trestle_work%3B_between_Tunnel_No_2_and_Wasatch_Summit_County%2C_Utah_1869_%28Stereoscopic_view%29_%2830463691482%29.jpg/1920px-High_trestle_work%3B_between_Tunnel_No_2_and_Wasatch_Summit_County%2C_Utah_1869_%28Stereoscopic_view%29_%2830463691482%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-4896/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

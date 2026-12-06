@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4884.json",
+ "name": "High trestle below Tunnel No 2 Summit County, Utah 1869 (Stereoscopic view) (29949609594)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4883.jpg",
+ "identifier": "STA-4884",
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Summit County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:High_trestle_below_Tunnel_No_2_Summit_County,_Utah_1869_(Stereoscopic_view)_(29949609594).jpg"
+}

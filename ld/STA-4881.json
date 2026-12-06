@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4881.json",
+ "name": "Quarrying granite for the Mormon Temple Salt Lake County, Utah 1872 (Stereoscopic view) (30581135305)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4880.jpg",
+ "identifier": "STA-4881",
+ "dateCreated": "1872",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Salt Lake County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Quarrying_granite_for_the_Mormon_Temple_Salt_Lake_County,_Utah_1872_(Stereoscopic_view)_(30581135305).jpg"
+}

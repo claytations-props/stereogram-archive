@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4887.json",
+ "name": "Granite Peak, Little Cottonwood Canyon Salt Lake County, Utah 1872 (Stereoscopic view) (30580412925)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4886.jpg",
+ "identifier": "STA-4887",
+ "dateCreated": "1872",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Salt Lake County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Granite_Peak,_Little_Cottonwood_Canyon_Salt_Lake_County,_Utah_1872_(Stereoscopic_view)_(30580412925).jpg"
+}

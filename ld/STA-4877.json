@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4877.json",
+ "name": "Mountain cedar Summit County, Utah 1869 (Stereoscopic view) (30581227875)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4876.jpg",
+ "identifier": "STA-4877",
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Summit County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mountain_cedar_Summit_County,_Utah_1869_(Stereoscopic_view)_(30581227875).jpg"
+}

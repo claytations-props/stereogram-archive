@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4893.json",
+ "name": "Needle Rocks, near Wasatch, on the old stage road Summit County, Utah 1869 (Stereoscopic view) (29946820703)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4892.jpg",
+ "identifier": "STA-4893",
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Summit County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Needle_Rocks,_near_Wasatch,_on_the_old_stage_road_Summit_County,_Utah_1869_(Stereoscopic_view)_(29946820703).jpg"
+}

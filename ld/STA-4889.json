@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4889.json",
+ "name": "Scene on Red Creek, near Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (29946821493)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4888.jpg",
+ "identifier": "STA-4889",
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Daggett County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Scene_on_Red_Creek,_near_Browns_Hole_Daggett_County,_Utah_1870_(Stereoscopic_view)_(29946821493).jpg"
+}

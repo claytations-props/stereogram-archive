@@ -1,0 +1,92 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-4879.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Steamboat Rock, Echo Canyon Summit County, Utah 1869 (Stereoscopic view) (30580414505)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1869"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Summit County, Utah"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-4879.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-4879/canvas/1",
+   "type": "Canvas",
+   "width": 1548,
+   "height": 789,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-4879/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-4879/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/4878.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1548,
+        "height": 789,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Steamboat_Rock%2C_Echo_Canyon_Summit_County%2C_Utah_1869_%28Stereoscopic_view%29_%2830580414505%29.jpg/1920px-Steamboat_Rock%2C_Echo_Canyon_Summit_County%2C_Utah_1869_%28Stereoscopic_view%29_%2830580414505%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-4879/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

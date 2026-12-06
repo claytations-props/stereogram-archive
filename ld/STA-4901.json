@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4901.json",
+ "name": "Saw mill (sawmill) in Ogden, Utah Ter",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4900.jpg",
+ "identifier": "STA-4901",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Saw_mill_(sawmill)_in_Ogden,_Utah_Ter,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

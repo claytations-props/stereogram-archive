@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4879.json",
+ "name": "Steamboat Rock, Echo Canyon Summit County, Utah 1869 (Stereoscopic view) (30580414505)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4878.jpg",
+ "identifier": "STA-4879",
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Summit County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Steamboat_Rock,_Echo_Canyon_Summit_County,_Utah_1869_(Stereoscopic_view)_(30580414505).jpg"
+}

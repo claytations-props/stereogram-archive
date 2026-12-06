@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4882.json",
+ "name": "Bluff near mouth of Henrys Fork Daggett County, Utah 1870 (Stereoscopic view) (29949769834)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4881.jpg",
+ "identifier": "STA-4882",
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Daggett County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bluff_near_mouth_of_Henrys_Fork_Daggett_County,_Utah_1870_(Stereoscopic_view)_(29949769834).jpg"
+}

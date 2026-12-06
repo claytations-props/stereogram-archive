@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4865</quantity>
+    <quantity>4895</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9164,6 +9164,30 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4839.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4880">
+     <did>
+      <unitid>STA-4880</unitid>
+      <unittitle>Green River, in Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (30464449182)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4879.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4885">
+     <did>
+      <unitid>STA-4885</unitid>
+      <unittitle>Distant view of Promontory and Salt Lake, Utah</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4884.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4889">
+     <did>
+      <unitid>STA-4889</unitid>
+      <unittitle>Scene on Red Creek, near Browns Hole Daggett County, Utah 1870 (Stereoscopic view) (29946821493)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4888.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -12599,6 +12623,142 @@
       <unittitle>Turk's Head, Devil's Lake, Wisconsin</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4797.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4876">
+     <did>
+      <unitid>STA-4876</unitid>
+      <unittitle>Castle Rock, distant view Summit County, Utah 1869 (Stereoscopic view) (30544586106)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4875.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4877">
+     <did>
+      <unitid>STA-4877</unitid>
+      <unittitle>Mountain cedar Summit County, Utah 1869 (Stereoscopic view) (30581227875)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4876.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4878">
+     <did>
+      <unitid>STA-4878</unitid>
+      <unittitle>Gilberts Peak, Uintah Mountains Summit County, Utah 1870 (Stereoscopic view) (29946821833)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4877.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4879">
+     <did>
+      <unitid>STA-4879</unitid>
+      <unittitle>Steamboat Rock, Echo Canyon Summit County, Utah 1869 (Stereoscopic view) (30580414505)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4878.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4883">
+     <did>
+      <unitid>STA-4883</unitid>
+      <unittitle>Uintah Mountains, head of Blacks Fork Summit County, Utah 1870 (Stereoscopic view) (30463915212)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4882.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4884">
+     <did>
+      <unitid>STA-4884</unitid>
+      <unittitle>High trestle below Tunnel No 2 Summit County, Utah 1869 (Stereoscopic view) (29949609594)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4883.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4886">
+     <did>
+      <unitid>STA-4886</unitid>
+      <unittitle>Tower on Castle Rock, Echo Canyon Summit County, Utah 1869 (Stereoscopic view) (30493159291)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4885.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4887">
+     <did>
+      <unitid>STA-4887</unitid>
+      <unittitle>Granite Peak, Little Cottonwood Canyon Salt Lake County, Utah 1872 (Stereoscopic view) (30580412925)</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4886.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4888">
+     <did>
+      <unitid>STA-4888</unitid>
+      <unittitle>Tunnel No 2 at the head of Echo Canyon Summit County, Utah 1869 (Stereoscopic view) (30493159651)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4887.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4892">
+     <did>
+      <unitid>STA-4892</unitid>
+      <unittitle>American Fork Canon (Canyon), Utah</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4891.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4893">
+     <did>
+      <unitid>STA-4893</unitid>
+      <unittitle>Needle Rocks, near Wasatch, on the old stage road Summit County, Utah 1869 (Stereoscopic view) (29946820703)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4892.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4895">
+     <did>
+      <unitid>STA-4895</unitid>
+      <unittitle>Steamboat Rocks, Echo Canon, Utah</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4894.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4896">
+     <did>
+      <unitid>STA-4896</unitid>
+      <unittitle>High trestle work; between Tunnel No 2 and Wasatch Summit County, Utah 1869 (Stereoscopic view) (30463691482)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4895.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4897">
+     <did>
+      <unitid>STA-4897</unitid>
+      <unittitle>Needle Rocks, near Wasatch, on the old stage road Summit County, Utah 1869 (Stereoscopic view) (30280871200)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4896.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4900">
+     <did>
+      <unitid>STA-4900</unitid>
+      <unittitle>Alta City, Little Cottonwood Canyon, Utah, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4899.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4902">
+     <did>
+      <unitid>STA-4902</unitid>
+      <unittitle>Salt Lake City and Wasatch Mountains, Utah</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4901.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4903">
+     <did>
+      <unitid>STA-4903</unitid>
+      <unittitle>Alta City, Little Cottonwood Canyon, Utah, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4902.jpg"/>
      </did>
     </c>
    </c>
@@ -30598,6 +30758,62 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4871.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4890">
+     <did>
+      <unitid>STA-4890</unitid>
+      <unittitle>Bird's-eye panoramic view of Great Salt Lake City Salt Lake County, Utah 1869 (Stereoscopic view) (29949768384)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4889.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4891">
+     <did>
+      <unitid>STA-4891</unitid>
+      <unittitle>Ogden bridge, Utah, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4890.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4894">
+     <did>
+      <unitid>STA-4894</unitid>
+      <unittitle>Salt Lake City, Utah</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4893.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4898">
+     <did>
+      <unitid>STA-4898</unitid>
+      <unittitle>New Tabernacle, Salt Lake City, Utah</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4897.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4899">
+     <did>
+      <unitid>STA-4899</unitid>
+      <unittitle>Salt Lake City, Utah, from Robert N. Dennis collection of stereoscopic views 5</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4898.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4904">
+     <did>
+      <unitid>STA-4904</unitid>
+      <unittitle>Eagle Gate, Salt Lake City, Utah</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4903.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4905">
+     <did>
+      <unitid>STA-4905</unitid>
+      <unittitle>Salt Lake City, Utah, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4904.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -38976,6 +39192,30 @@
       <unittitle>Florida magnolias on Honl. A. Gilbert's place</unittitle>
       <unitdate normal="1868">1868</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4874.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4881">
+     <did>
+      <unitid>STA-4881</unitid>
+      <unittitle>Quarrying granite for the Mormon Temple Salt Lake County, Utah 1872 (Stereoscopic view) (30581135305)</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4880.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4882">
+     <did>
+      <unitid>STA-4882</unitid>
+      <unittitle>Bluff near mouth of Henrys Fork Daggett County, Utah 1870 (Stereoscopic view) (29949769834)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4881.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4901">
+     <did>
+      <unitid>STA-4901</unitid>
+      <unittitle>Saw mill (sawmill) in Ogden, Utah Ter</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4900.jpg"/>
      </did>
     </c>
    </c>

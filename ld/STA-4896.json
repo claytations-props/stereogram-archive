@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4896.json",
+ "name": "High trestle work; between Tunnel No 2 and Wasatch Summit County, Utah 1869 (Stereoscopic view) (30463691482)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4895.jpg",
+ "identifier": "STA-4896",
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Summit County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:High_trestle_work;_between_Tunnel_No_2_and_Wasatch_Summit_County,_Utah_1869_(Stereoscopic_view)_(30463691482).jpg"
+}

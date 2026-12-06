@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4878.json",
+ "name": "Gilberts Peak, Uintah Mountains Summit County, Utah 1870 (Stereoscopic view) (29946821833)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4877.jpg",
+ "identifier": "STA-4878",
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Summit County, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gilberts_Peak,_Uintah_Mountains_Summit_County,_Utah_1870_(Stereoscopic_view)_(29946821833).jpg"
+}

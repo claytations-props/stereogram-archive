@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4890.json",
+ "name": "Bird's-eye panoramic view of Great Salt Lake City Salt Lake County, Utah 1869 (Stereoscopic view) (29949768384)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4889.jpg",
+ "identifier": "STA-4890",
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Salt Lake City, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_panoramic_view_of_Great_Salt_Lake_City_Salt_Lake_County,_Utah_1869_(Stereoscopic_view)_(29949768384).jpg"
+}
