@@ -1,0 +1,71 @@
+{
+ "title": "Salt Lake City and Wasatch Mountains, Utah",
+ "place": "Salt Lake City, Utah",
+ "year": "1865",
+ "sy": 1865,
+ "era": "early",
+ "cats": [
+  "mountains",
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Salt_Lake_City_and_Wasatch_Mountains%2C_Utah%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Salt_Lake_City_and_Wasatch_Mountains%2C_Utah%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Salt_Lake_City_and_Wasatch_Mountains%2C_Utah%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Salt_Lake_City_and_Wasatch_Mountains,_Utah,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2684,
+ "h": 1398,
+ "id": "STA-4902",
+ "rect": "rect/4901.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.18,
+ "rot": 0.01,
+ "range": 0.48,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.7158,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Salt_Lake_City_and_Wasatch_Mountains%2C_Utah%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Salt_Lake_City_and_Wasatch_Mountains%2C_Utah%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.7158,
+  "L": [
+   0.345833,
+   0.0,
+   0.113802,
+   0.0,
+   0.387,
+   0.4425
+  ],
+  "R": [
+   0.347812,
+   -0.003952,
+   0.566313,
+   0.017719,
+   0.387887,
+   0.449498
+  ],
+  "g": [
+   0.9539,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.18% vertical error and 0.01° of rotation. Depth measured gentle (0.48% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "mountains",
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1865",
+ "date_start": 1865,
+ "date_end": 1865,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10088686,
+ "source_revision_id": null,
+ "source_sha1": "c8a1a167bf2a944bf629e1d51fa177e1b9e6e236"
+}
