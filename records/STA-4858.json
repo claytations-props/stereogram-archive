@@ -1,0 +1,69 @@
+{
+ "title": "Florida hammock",
+ "place": "Florida",
+ "year": "1868",
+ "sy": 1868,
+ "era": "early",
+ "cats": [
+  "oddities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Florida_hammock%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Florida_hammock%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/8/85/Florida_hammock%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Florida_hammock,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1408,
+ "id": "STA-4858",
+ "rect": "rect/4857.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.17,
+ "rot": 0.04,
+ "range": 0.81,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.1341,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Florida_hammock%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Florida_hammock%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.1341,
+  "L": [
+   0.365625,
+   0.0,
+   0.104948,
+   0.0,
+   0.626518,
+   0.051113
+  ],
+  "R": [
+   0.366229,
+   0.006569,
+   0.509979,
+   -0.014397,
+   0.62812,
+   0.055147
+  ],
+  "g": [
+   0.9595,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.17% vertical error and 0.04° of rotation. Depth measured gentle (0.81% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "oddities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1868",
+ "date_start": 1868,
+ "date_end": 1868,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7251937,
+ "source_revision_id": null,
+ "source_sha1": "597153957ef47e087bb25ba12d97de35da8171f3"
+}
