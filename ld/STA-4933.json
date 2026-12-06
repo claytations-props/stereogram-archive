@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4933.json",
+ "name": "Chestnut Street, above Fourth, north side, Philadelphia",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4932.jpg",
+ "identifier": "STA-4933",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Chestnut_Street,_above_Fourth,_north_side,_Philadelphia,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4938.json",
+ "name": "Peace Jubilee, Philadelphia. Court of Honor, illuminated",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4937.jpg",
+ "identifier": "STA-4938",
+ "dateCreated": "1898",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Peace_Jubilee,_Philadelphia._Court_of_Honor,_illuminated,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

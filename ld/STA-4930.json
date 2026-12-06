@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4930.json",
+ "name": "On the Wissahickon, near Philadelphia (including view of a bridge)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4929.jpg",
+ "identifier": "STA-4930",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:On_the_Wissahickon,_near_Philadelphia_(including_view_of_a_bridge),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

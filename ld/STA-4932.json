@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4932.json",
+ "name": "Boys' brigade, Philadelphia. Peace Jubilee",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4931.jpg",
+ "identifier": "STA-4932",
+ "dateCreated": "1898",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Boys%27_brigade,_Philadelphia._Peace_Jubilee,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

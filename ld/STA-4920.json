@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4920.json",
+ "name": "Philadelphia. (Tunnel and bridges)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4919.jpg",
+ "identifier": "STA-4920",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Philadelphia._(Tunnel_and_bridges),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

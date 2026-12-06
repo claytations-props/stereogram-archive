@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4939.json",
+ "name": "Industrial parade, Con. Centennial, Philadelphia, Pa., 1887",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4938.jpg",
+ "identifier": "STA-4939",
+ "dateCreated": "1887",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Industrial_parade,_Con._Centennial,_Philadelphia,_Pa.,_1887,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

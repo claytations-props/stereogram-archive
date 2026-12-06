@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4909</quantity>
+    <quantity>4930</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9194,6 +9194,38 @@
       <unittitle>Harper's Ferry, Virginia scenery. (From Bolivar Heights.)</unittitle>
       <unitdate normal="1859">1859</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4908.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4925">
+     <did>
+      <unitid>STA-4925</unitid>
+      <unittitle>Philadelphia. (Bridge over the Schuylkill River)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4924.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4927">
+     <did>
+      <unitid>STA-4927</unitid>
+      <unittitle>On the Wissahickon, Philadelphia, Penn. (Old Log Cabin Park)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4926.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4929">
+     <did>
+      <unitid>STA-4929</unitid>
+      <unittitle>Falls Station bridge leading to Richmond, near Philadelphia</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4928.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4930">
+     <did>
+      <unitid>STA-4930</unitid>
+      <unittitle>On the Wissahickon, near Philadelphia (including view of a bridge)</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4929.jpg"/>
      </did>
     </c>
    </c>
@@ -30886,6 +30918,110 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4904.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4920">
+     <did>
+      <unitid>STA-4920</unitid>
+      <unittitle>Philadelphia. (Tunnel and bridges)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4919.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4921">
+     <did>
+      <unitid>STA-4921</unitid>
+      <unittitle>View Chestnut Street, Philadelphia</unittitle>
+      <unitdate normal="1896">1896</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4920.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4922">
+     <did>
+      <unitid>STA-4922</unitid>
+      <unittitle>Chestnut Street bridge, Philadelphia, Penn</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4921.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4923">
+     <did>
+      <unitid>STA-4923</unitid>
+      <unittitle>Connecting R.R. bridge, Philadelphia, Pa</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4922.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4924">
+     <did>
+      <unitid>STA-4924</unitid>
+      <unittitle>Market Street bridge, Philadelphia, Pa, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4923.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4926">
+     <did>
+      <unitid>STA-4926</unitid>
+      <unittitle>Parade. Arch Street, Philadelphia, Pa</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4925.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4928">
+     <did>
+      <unitid>STA-4928</unitid>
+      <unittitle>City Hall and Market Street, Philadelphia, Pa</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4927.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4931">
+     <did>
+      <unitid>STA-4931</unitid>
+      <unittitle>Market Street, west from 8th St., Philadelphia</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4930.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4933">
+     <did>
+      <unitid>STA-4933</unitid>
+      <unittitle>Chestnut Street, above Fourth, north side, Philadelphia</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4932.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4935">
+     <did>
+      <unitid>STA-4935</unitid>
+      <unittitle>Union Mutual Insurance (company building), Third St., Philadelphia, Pa</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4934.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4936">
+     <did>
+      <unitid>STA-4936</unitid>
+      <unittitle>Market St. East from Eighth. Philadelphia, Penn'a</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4935.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4937">
+     <did>
+      <unitid>STA-4937</unitid>
+      <unittitle>Third Street, below Chestnut, Philadelphia, Pa</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4936.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4938">
+     <did>
+      <unitid>STA-4938</unitid>
+      <unittitle>Peace Jubilee, Philadelphia. Court of Honor, illuminated</unittitle>
+      <unitdate normal="1898">1898</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4937.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -34915,6 +35051,38 @@
       <unittitle>A stylish Virginia turnout, U.S.A. (showing African American boy in goat cart)</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4911.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4932">
+     <did>
+      <unitid>STA-4932</unitid>
+      <unittitle>Boys' brigade, Philadelphia. Peace Jubilee</unittitle>
+      <unitdate normal="1898">1898</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4931.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4934">
+     <did>
+      <unitid>STA-4934</unitid>
+      <unittitle>Military parade, Con. Centennial, Philadelphia, Penn., 1887</unittitle>
+      <unitdate normal="1887">1887</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4933.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4939">
+     <did>
+      <unitid>STA-4939</unitid>
+      <unittitle>Industrial parade, Con. Centennial, Philadelphia, Pa., 1887</unittitle>
+      <unitdate normal="1887">1887</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4938.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4940">
+     <did>
+      <unitid>STA-4940</unitid>
+      <unittitle>Industrial parade, Con. Centennial, Philadelphia, Pa., 1887, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1887">1887</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4939.jpg"/>
      </did>
     </c>
    </c>
