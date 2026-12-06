@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4895</quantity>
+    <quantity>4909</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9188,6 +9188,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4888.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4909">
+     <did>
+      <unitid>STA-4909</unitid>
+      <unittitle>Harper's Ferry, Virginia scenery. (From Bolivar Heights.)</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4908.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -12759,6 +12767,70 @@
       <unittitle>Alta City, Little Cottonwood Canyon, Utah, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4902.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4906">
+     <did>
+      <unitid>STA-4906</unitid>
+      <unittitle>Salt Pond Mountain view, Virginia</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4905.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4908">
+     <did>
+      <unitid>STA-4908</unitid>
+      <unittitle>Harper's Ferry, Virginia scenery. (Jefferson Rock.)</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4907.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4911">
+     <did>
+      <unitid>STA-4911</unitid>
+      <unittitle>Natural Bridge, Virginia</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4910.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4915">
+     <did>
+      <unitid>STA-4915</unitid>
+      <unittitle>Natural Bridge, Virginia, from Robert N. Dennis collection of stereoscopic views 5</unittitle>
+      <unitdate normal="1906">1906</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4914.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4916">
+     <did>
+      <unitid>STA-4916</unitid>
+      <unittitle>Natural Bridge, Virginia, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4915.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4917">
+     <did>
+      <unitid>STA-4917</unitid>
+      <unittitle>Natural Bridge, Virginia, U.S, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4916.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4918">
+     <did>
+      <unitid>STA-4918</unitid>
+      <unittitle>Looking from the Natural Bridge, Virginia, U.S.A</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4917.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4919">
+     <did>
+      <unitid>STA-4919</unitid>
+      <unittitle>View of valley</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4918.jpg"/>
      </did>
     </c>
    </c>
@@ -34837,6 +34909,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4848.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4912">
+     <did>
+      <unitid>STA-4912</unitid>
+      <unittitle>A stylish Virginia turnout, U.S.A. (showing African American boy in goat cart)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4911.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-oddities">
     <did>
@@ -39216,6 +39296,38 @@
       <unittitle>Saw mill (sawmill) in Ogden, Utah Ter</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4900.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4907">
+     <did>
+      <unitid>STA-4907</unitid>
+      <unittitle>Coal Incline, Caperton, West Virginia</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4906.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4910">
+     <did>
+      <unitid>STA-4910</unitid>
+      <unittitle>Hydraulic mining near Virginia City Madison County, Montana 1871 (Stereoscopic view) (30492548051)</unittitle>
+      <unitdate normal="1871">1871</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4909.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4913">
+     <did>
+      <unitid>STA-4913</unitid>
+      <unittitle>Visitors at Naval Rendezvous, Hampton Roads, Virginia, U.S.A</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4912.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4914">
+     <did>
+      <unitid>STA-4914</unitid>
+      <unittitle>Scene at the Naval Rendezvous, Hampton Roads, Virginia, U.S.A</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4913.jpg"/>
      </did>
     </c>
    </c>

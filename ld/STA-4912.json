@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4912.json",
+ "name": "A stylish Virginia turnout, U.S.A. (showing African American boy in goat cart)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4911.jpg",
+ "identifier": "STA-4912",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Virginia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_stylish_Virginia_turnout,_U.S.A._(showing_African_American_boy_in_goat_cart),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

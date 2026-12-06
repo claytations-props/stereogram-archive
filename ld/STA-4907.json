@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4907.json",
+ "name": "Coal Incline, Caperton, West Virginia",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4906.jpg",
+ "identifier": "STA-4907",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Caperton, West Virginia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Coal_Incline,_Caperton,_West_Virginia,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

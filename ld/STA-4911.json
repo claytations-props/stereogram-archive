@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4911.json",
+ "name": "Natural Bridge, Virginia",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4910.jpg",
+ "identifier": "STA-4911",
+ "dateCreated": "1859",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Natural Bridge, Virginia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Natural_Bridge,_Virginia,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

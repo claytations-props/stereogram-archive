@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4910.json",
+ "name": "Hydraulic mining near Virginia City Madison County, Montana 1871 (Stereoscopic view) (30492548051)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4909.jpg",
+ "identifier": "STA-4910",
+ "dateCreated": "1871",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Virginia City, Montana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hydraulic_mining_near_Virginia_City_Madison_County,_Montana_1871_(Stereoscopic_view)_(30492548051).jpg"
+}
