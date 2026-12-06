@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4834</quantity>
+    <quantity>4846</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -34589,6 +34589,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4792.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4849">
+     <did>
+      <unitid>STA-4849</unitid>
+      <unittitle>Drying tobacco, Florida U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4848.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-oddities">
     <did>
@@ -38728,6 +38736,94 @@
       <unittitle>General view of the Pike, World's Fair, St. Louis</unittitle>
       <unitdate normal="1904">1904</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4842.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4845">
+     <did>
+      <unitid>STA-4845</unitid>
+      <unittitle>Cocoanut (Coconut) palms, Florida, by American Stereoscopic Company</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4844.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4846">
+     <did>
+      <unitid>STA-4846</unitid>
+      <unittitle>(Oranges) Florida</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4845.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4847">
+     <did>
+      <unitid>STA-4847</unitid>
+      <unittitle>Orange grove, Florida</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4846.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4848">
+     <did>
+      <unitid>STA-4848</unitid>
+      <unittitle>Banana plant, Florida</unittitle>
+      <unitdate normal="1885/1895">c. 1890</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4847.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4850">
+     <did>
+      <unitid>STA-4850</unitid>
+      <unittitle>Where the luscious pineapple grows, Florida, U.S.A. (Color view.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4849.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4851">
+     <did>
+      <unitid>STA-4851</unitid>
+      <unittitle>Under the orange trees, Florida</unittitle>
+      <unitdate normal="1885/1895">c. 1890</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4850.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4852">
+     <did>
+      <unitid>STA-4852</unitid>
+      <unittitle>The pine apple of Florida</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4851.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4853">
+     <did>
+      <unitid>STA-4853</unitid>
+      <unittitle>Cocoanut (coconut) trees in the white sands of Florida, U.S.A, from Robert N. Dennis collection of stereoscopic views 10</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4852.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4854">
+     <did>
+      <unitid>STA-4854</unitid>
+      <unittitle>Cocoanut (coconut) trees in the white sands of Florida, U.S.A, from Robert N. Dennis collection of stereoscopic views 6</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4853.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4855">
+     <did>
+      <unitid>STA-4855</unitid>
+      <unittitle>Cocoanut (coconut) trees in the white sands of Florida, U.S.A, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4854.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4856">
+     <did>
+      <unitid>STA-4856</unitid>
+      <unittitle>The cocoanut (coconut) palm, Florida</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4855.jpg"/>
      </did>
     </c>
    </c>
