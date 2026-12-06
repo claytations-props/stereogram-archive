@@ -291349,5 +291349,300 @@
   "date_start": 1887,
   "date_end": 1887,
   "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Humboldt Park, Chicago",
+  "place": "Chicago, Illinois",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Humboldt_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Humboldt_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Humboldt_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Humboldt_Park,_Chicago,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1412,
+  "id": "STA-4941",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4940.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.12,
+  "rot": 0.01,
+  "range": 1.83,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 0.7607,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Humboldt_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Humboldt_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7607,
+   "L": [
+    0.258333,
+    0.0,
+    0.13724,
+    0.0,
+    0.657921,
+    0.07114
+   ],
+   "R": [
+    0.260813,
+    -0.001712,
+    0.52151,
+    0.001115,
+    0.661839,
+    0.068207
+   ],
+   "g": [
+    1.0,
+    0.9705
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.01° of rotation. Depth measured moderate (1.83% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "View in Lincoln Park, Chicago, Ill",
+  "place": "Chicago, Illinois",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "oddities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/View_in_Lincoln_Park%2C_Chicago%2C_Ill%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-View_in_Lincoln_Park%2C_Chicago%2C_Ill%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/6d/View_in_Lincoln_Park%2C_Chicago%2C_Ill%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_in_Lincoln_Park,_Chicago,_Ill,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1458,
+  "id": "STA-4942",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4941.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.12,
+  "rot": 0.03,
+  "range": 3.67,
+  "f": 0.72,
+  "depth": "Deep",
+  "va": 1.2193,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/View_in_Lincoln_Park%2C_Chicago%2C_Ill%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-View_in_Lincoln_Park%2C_Chicago%2C_Ill%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.2193,
+   "L": [
+    0.35625,
+    0.0,
+    0.123177,
+    0.0,
+    0.548387,
+    0.289834
+   ],
+   "R": [
+    0.35696,
+    -0.005095,
+    0.526224,
+    0.007625,
+    0.549019,
+    0.274003
+   ],
+   "g": [
+    1.0,
+    0.9633
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.03° of rotation. Depth measured deep (3.67% of frame width); hung in the VR Parlor at 72% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Washington Park, Chicago",
+  "place": "Chicago, Illinois",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Washington_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Washington_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/3/30/Washington_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Washington_Park,_Chicago,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1427,
+  "id": "STA-4943",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4942.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.16,
+  "rot": 0.08,
+  "range": 1.29,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8715,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Washington_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Washington_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8715,
+   "L": [
+    0.339062,
+    0.0,
+    0.141927,
+    0.0,
+    0.746254,
+    0.19031
+   ],
+   "R": [
+    0.338426,
+    -0.017655,
+    0.525515,
+    -0.007435,
+    0.742262,
+    0.196564
+   ],
+   "g": [
+    0.9718,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.08° of rotation. Depth measured gentle (1.29% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Jefferson Park, Chicago",
+  "place": "Chicago, Illinois",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Jefferson_Park,_Chicago,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1371,
+  "id": "STA-4944",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4943.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.15,
+  "rot": 0.04,
+  "range": 0.95,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.2906,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.2906,
+   "L": [
+    0.393229,
+    0.0,
+    0.09349,
+    0.0,
+    0.608108,
+    0.298857
+   ],
+   "R": [
+    0.396125,
+    -0.0097,
+    0.517881,
+    0.013096,
+    0.611546,
+    0.287297
+   ],
+   "g": [
+    0.9738,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.04° of rotation. Depth measured gentle (0.95% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Lincoln Park, Chicago",
+  "place": "Chicago, Illinois",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lincoln_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Lincoln_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Lincoln_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Park,_Chicago,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1416,
+  "id": "STA-4945",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/4944.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.11,
+  "rot": 0.01,
+  "range": 2.13,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 0.9106,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Lincoln_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Lincoln_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9106,
+   "L": [
+    0.360938,
+    0.0,
+    0.11224,
+    0.0,
+    0.766365,
+    0.182779
+   ],
+   "R": [
+    0.359822,
+    -0.023914,
+    0.540956,
+    -0.002851,
+    0.768878,
+    0.16738
+   ],
+   "g": [
+    0.9248,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.01° of rotation. Depth measured moderate (2.13% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
  }
 ]

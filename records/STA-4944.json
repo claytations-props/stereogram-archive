@@ -1,0 +1,69 @@
+{
+ "title": "Jefferson Park, Chicago",
+ "place": "Chicago, Illinois",
+ "year": "1865",
+ "sy": 1865,
+ "era": "early",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Jefferson_Park,_Chicago,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1371,
+ "id": "STA-4944",
+ "rect": "rect/4943.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.15,
+ "rot": 0.04,
+ "range": 0.95,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.2906,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Jefferson_Park%2C_Chicago%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.2906,
+  "L": [
+   0.393229,
+   0.0,
+   0.09349,
+   0.0,
+   0.608108,
+   0.298857
+  ],
+  "R": [
+   0.396125,
+   -0.0097,
+   0.517881,
+   0.013096,
+   0.611546,
+   0.287297
+  ],
+  "g": [
+   0.9738,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.04° of rotation. Depth measured gentle (0.95% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1865",
+ "date_start": 1865,
+ "date_end": 1865,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7286749,
+ "source_revision_id": null,
+ "source_sha1": "61a178ec0b54c1f0b8918098c6c3452fe4a17479"
+}
