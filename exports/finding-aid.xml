@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>4846</quantity>
+    <quantity>4865</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -30574,6 +30574,30 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4840.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-4864">
+     <did>
+      <unitid>STA-4864</unitid>
+      <unittitle>A Florida residence with date trees</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4863.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4866">
+     <did>
+      <unitid>STA-4866</unitid>
+      <unittitle>Avenue of Cocoanut palms. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4865.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4872">
+     <did>
+      <unitid>STA-4872</unitid>
+      <unittitle>Fort Pan Marco, Florida</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4871.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -38824,6 +38848,134 @@
       <unittitle>The cocoanut (coconut) palm, Florida</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4855.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4857">
+     <did>
+      <unitid>STA-4857</unitid>
+      <unittitle>Cactus garden, 300 varieties. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4856.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4858">
+     <did>
+      <unitid>STA-4858</unitid>
+      <unittitle>Florida hammock</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4857.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4859">
+     <did>
+      <unitid>STA-4859</unitid>
+      <unittitle>Florida jungle</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4858.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4860">
+     <did>
+      <unitid>STA-4860</unitid>
+      <unittitle>Florida palm</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4859.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4861">
+     <did>
+      <unitid>STA-4861</unitid>
+      <unittitle>Mr. Hart's garden, Palatka, Florida</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4860.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4862">
+     <did>
+      <unitid>STA-4862</unitid>
+      <unittitle>Palm tree. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4861.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4863">
+     <did>
+      <unitid>STA-4863</unitid>
+      <unittitle>Pampas grass. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4862.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4865">
+     <did>
+      <unitid>STA-4865</unitid>
+      <unittitle>Pine forest. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4864.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4867">
+     <did>
+      <unitid>STA-4867</unitid>
+      <unittitle>Florida hammock, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4866.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4868">
+     <did>
+      <unitid>STA-4868</unitid>
+      <unittitle>Black rubber tree. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4867.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4869">
+     <did>
+      <unitid>STA-4869</unitid>
+      <unittitle>Century plant in bloom. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4868.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4870">
+     <did>
+      <unitid>STA-4870</unitid>
+      <unittitle>Fig, palmetto and cedar. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4869.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4871">
+     <did>
+      <unitid>STA-4871</unitid>
+      <unittitle>Date palm. St. Augustine, Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4870.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4873">
+     <did>
+      <unitid>STA-4873</unitid>
+      <unittitle>Hedge of Century plants. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4872.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4874">
+     <did>
+      <unitid>STA-4874</unitid>
+      <unittitle>Paw paw trees. Florida</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4873.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-4875">
+     <did>
+      <unitid>STA-4875</unitid>
+      <unittitle>Florida magnolias on Honl. A. Gilbert's place</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4874.jpg"/>
      </did>
     </c>
    </c>
