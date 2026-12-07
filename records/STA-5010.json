@@ -1,0 +1,69 @@
+{
+ "title": "Central Park garden, New York",
+ "place": "New York, New York",
+ "year": "1860",
+ "sy": 1860,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/8/84/Central_Park_garden%2C_New_York%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/8/84/Central_Park_garden%2C_New_York%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Central_Park_garden,_New_York,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 368,
+ "id": "STA-5010",
+ "rect": "rect/5009.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.31,
+ "rot": 0.02,
+ "range": 2.16,
+ "f": 1.0,
+ "depth": "Moderate",
+ "va": 1.0871,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/8/84/Central_Park_garden%2C_New_York%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 1.0871,
+  "L": [
+   0.344737,
+   0.0,
+   0.138816,
+   0.0,
+   0.654891,
+   0.308424
+  ],
+  "R": [
+   0.34288,
+   -0.016539,
+   0.554955,
+   0.00482,
+   0.664869,
+   0.29764
+  ],
+  "g": [
+   0.9178,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.31% vertical error and 0.02° of rotation. Depth measured moderate (2.16% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1860",
+ "date_start": 1860,
+ "date_end": 1860,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 12018942,
+ "source_revision_id": null,
+ "source_sha1": "d2d1e5415cfa897d47f868ac845b755f66cdcade"
+}

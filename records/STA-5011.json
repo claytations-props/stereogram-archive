@@ -1,0 +1,69 @@
+{
+ "title": "The Esplanade, Central Park, New York",
+ "place": "New York, New York",
+ "year": "1860",
+ "sy": 1860,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Esplanade%2C_Central_Park%2C_New_York%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Esplanade%2C_Central_Park%2C_New_York%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/f/f6/The_Esplanade%2C_Central_Park%2C_New_York%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:The_Esplanade,_Central_Park,_New_York,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2591,
+ "h": 1515,
+ "id": "STA-5011",
+ "rect": "rect/5010.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.16,
+ "rot": 0.03,
+ "range": 2.36,
+ "f": 0.93,
+ "depth": "Deep",
+ "va": 1.5,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/The_Esplanade%2C_Central_Park%2C_New_York%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Esplanade%2C_Central_Park%2C_New_York%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.5,
+  "L": [
+   0.371875,
+   0.0,
+   0.110156,
+   0.0,
+   0.423865,
+   0.397596
+  ],
+  "R": [
+   0.373037,
+   -0.003955,
+   0.511545,
+   0.002664,
+   0.425647,
+   0.410237
+  ],
+  "g": [
+   1.0,
+   0.9889
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.03° of rotation. Depth measured deep (2.36% of frame width); hung in the VR Parlor at 93% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1860",
+ "date_start": 1860,
+ "date_end": 1860,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 12011566,
+ "source_revision_id": null,
+ "source_sha1": "a01af9b52299e36808e05ca6134bf989a1e2d3b8"
+}
