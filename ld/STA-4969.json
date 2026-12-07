@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4969.json",
+ "name": "Natural bridge, with Camel's Hump in distance, Bolton, Vermont, by L. O. Churchill",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4968.jpg",
+ "identifier": "STA-4969",
+ "creator": {
+  "@type": "Person",
+  "name": "L. O. Churchill"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bolton, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Natural_bridge,_with_Camel%27s_Hump_in_distance,_Bolton,_Vermont,_by_L._O._Churchill.jpg"
+}

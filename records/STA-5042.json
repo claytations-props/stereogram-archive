@@ -65,5 +65,9 @@
  "license_url": null,
  "source_page_id": 10066769,
  "source_revision_id": null,
- "source_sha1": "cc7ec3c422c18af543b93e7a578558996a2c86cb"
+ "source_sha1": "cc7ec3c422c18af543b93e7a578558996a2c86cb",
+ "tags": [
+  "rapids",
+  "river"
+ ]
 }

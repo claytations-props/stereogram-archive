@@ -1,0 +1,155 @@
+{
+ "assignments": {
+  "STA-5024": {
+   "tags": [
+    "river",
+    "bridge",
+    "factory"
+   ],
+   "conf": "high"
+  },
+  "STA-5025": {
+   "tags": [
+    "storefront",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5026": {
+   "tags": [
+    "waterfall",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-5027": {
+   "tags": [
+    "river",
+    "watermill"
+   ],
+   "conf": "high"
+  },
+  "STA-5028": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5029": {
+   "tags": [
+    "main street",
+    "storefront",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-5030": {
+   "tags": [
+    "grist mill",
+    "lumber yard"
+   ],
+   "conf": "high"
+  },
+  "STA-5031": {
+   "tags": [
+    "portrait group",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5032": {
+   "tags": [
+    "lake",
+    "bridge",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5033": {
+   "tags": [
+    "grist mill",
+    "wagon"
+   ],
+   "conf": "high"
+  },
+  "STA-5034": {
+   "tags": [
+    "lake",
+    "beach",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5035": {
+   "tags": [
+    "cave",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-5036": {
+   "tags": [
+    "gorge",
+    "creek",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5037": {
+   "tags": [
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5038": {
+   "tags": [
+    "waterfall",
+    "river",
+    "dam"
+   ],
+   "conf": "high"
+  },
+  "STA-5039": {
+   "tags": [
+    "theater",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-5041": {
+   "tags": [
+    "church",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-5042": {
+   "tags": [
+    "rapids",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5043": {
+   "tags": [
+    "waterfall",
+    "cliff",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5044": {
+   "tags": [
+    "waterfall",
+    "bridge",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ },
+ "held_untagged": {
+  "STA-5040": "Howe's Cave interior only \u2014 dark cave passage, no second vocabulary term fits"
+ }
+}

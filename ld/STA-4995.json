@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4995.json",
+ "name": "'Wendel's Battery,' the 1st New york, leaving Grant's Tomb, Dewey Celebration, New York",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4994.jpg",
+ "identifier": "STA-4995",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New York, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%27Wendel%27s_Battery,%27_the_1st_New_york,_leaving_Grant%27s_Tomb,_Dewey_Celebration,_New_York,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

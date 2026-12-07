@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4953.json",
+ "name": "An Eastern Turn out, Field's Columbian Museum, Chicago, Ill., U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4952.jpg",
+ "identifier": "STA-4953",
+ "dateCreated": "1896",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Chicago, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:An_Eastern_Turn_out,_Field%27s_Columbian_Museum,_Chicago,_Ill.,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

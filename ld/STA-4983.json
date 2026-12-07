@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4983.json",
+ "name": "View of a parade in New York City",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4982.jpg",
+ "identifier": "STA-4983",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New York, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_parade_in_New_York_City,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

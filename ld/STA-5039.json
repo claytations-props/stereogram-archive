@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5039.json",
+ "name": "Bradley Opera House, Fort Edward, N.Y",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5038.jpg",
+ "identifier": "STA-5039",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Fort Edward, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bradley_Opera_House,_Fort_Edward,_N.Y,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

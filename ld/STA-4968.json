@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4968.json",
+ "name": "Among the cascades at Morrisville, Vt",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4967.jpg",
+ "identifier": "STA-4968",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Morrisville, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Among_the_cascades_at_Morrisville,_Vt,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

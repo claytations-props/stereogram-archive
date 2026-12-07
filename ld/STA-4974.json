@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4974.json",
+ "name": "Camel's Hump, from Bolton Falls, Waterbury",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4973.jpg",
+ "identifier": "STA-4974",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Waterbury, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Camel%27s_Hump,_from_Bolton_Falls,_Waterbury,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

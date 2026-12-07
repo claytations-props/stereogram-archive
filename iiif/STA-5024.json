@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5024.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Cohoes Village, N.Y. On the Mohawk River, eight miles from Albany, by New York Stereoscopic Co."
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "New York Stereoscopic Co."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1860"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Cohoes, New York"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5024.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5024/canvas/1",
+   "type": "Canvas",
+   "width": 1456,
+   "height": 616,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5024/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5024/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5023.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1456,
+        "height": 616,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Cohoes_Village%2C_N.Y._On_the_Mohawk_River%2C_eight_miles_from_Albany%2C_by_New_York_Stereoscopic_Co..jpg/1920px-Cohoes_Village%2C_N.Y._On_the_Mohawk_River%2C_eight_miles_from_Albany%2C_by_New_York_Stereoscopic_Co..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5024/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

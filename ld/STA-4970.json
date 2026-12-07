@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4970.json",
+ "name": "Williston Chapel",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4969.jpg",
+ "identifier": "STA-4970",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Williston, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Williston_Chapel,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

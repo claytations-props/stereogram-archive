@@ -1,0 +1,128 @@
+{
+ "assignments": {
+  "STA-5007": {
+   "tags": [
+    "creek",
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5008": {
+   "tags": [
+    "waterfall",
+    "creek",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5009": {
+   "tags": [
+    "fountain",
+    "garden",
+    "flowers"
+   ],
+   "conf": "high"
+  },
+  "STA-5010": {
+   "tags": [
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5011": {
+   "tags": [
+    "staircase",
+    "flowers",
+    "garden"
+   ],
+   "conf": "high"
+  },
+  "STA-5013": {
+   "tags": [
+    "fountain",
+    "garden"
+   ],
+   "conf": "high"
+  },
+  "STA-5014": {
+   "tags": [
+    "gazebo",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5015": {
+   "tags": [
+    "lake",
+    "trees",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5016": {
+   "tags": [
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5017": {
+   "tags": [
+    "fountain",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-5018": {
+   "tags": [
+    "tents",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5019": {
+   "tags": [
+    "staircase",
+    "flowers",
+    "garden"
+   ],
+   "conf": "high"
+  },
+  "STA-5020": {
+   "tags": [
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5021": {
+   "tags": [
+    "tents",
+    "pavilion",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5022": {
+   "tags": [
+    "staircase",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5023": {
+   "tags": [
+    "waterfall",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ },
+ "held_untagged": {
+  "STA-5012": "Terrace balustrade with a single man \u2014 no second vocabulary term fits the stonework subject"
+ }
+}

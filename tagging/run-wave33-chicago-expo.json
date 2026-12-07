@@ -1,0 +1,116 @@
+{
+ "assignments": {
+  "STA-4946": {
+   "tags": [
+    "exposition",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4947": {
+   "tags": [
+    "parade",
+    "bicycle",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-4948": {
+   "tags": [
+    "steamboat",
+    "pier",
+    "harbor"
+   ],
+   "conf": "high"
+  },
+  "STA-4949": {
+   "tags": [
+    "crowd",
+    "fountain",
+    "exposition"
+   ],
+   "conf": "high"
+  },
+  "STA-4950": {
+   "tags": [
+    "exposition",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-4951": {
+   "tags": [
+    "exposition",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-4952": {
+   "tags": [
+    "lake",
+    "bridge"
+   ],
+   "conf": "high"
+  },
+  "STA-4953": {
+   "tags": [
+    "ox",
+    "wagon",
+    "museum exhibit"
+   ],
+   "conf": "high"
+  },
+  "STA-4954": {
+   "tags": [
+    "crowd",
+    "exposition"
+   ],
+   "conf": "high"
+  },
+  "STA-4955": {
+   "tags": [
+    "skeleton",
+    "museum exhibit"
+   ],
+   "conf": "high"
+  },
+  "STA-4956": {
+   "tags": [
+    "locomotive",
+    "railroad tracks",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-4957": {
+   "tags": [
+    "crowd",
+    "horse-drawn carriage"
+   ],
+   "conf": "high"
+  },
+  "STA-4958": {
+   "tags": [
+    "garden",
+    "flowers"
+   ],
+   "conf": "high"
+  },
+  "STA-4959": {
+   "tags": [
+    "exposition",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-4960": {
+   "tags": [
+    "bridge",
+    "lake",
+    "rowboat"
+   ],
+   "conf": "high"
+  }
+ },
+ "held_untagged": {}
+}

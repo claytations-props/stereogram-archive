@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-4984.json",
+ "name": "Firemen's Parade on Labor Day, Broadway, New York",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/4983.jpg",
+ "identifier": "STA-4984",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New York, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Firemen%27s_Parade_on_Labor_Day,_Broadway,_New_York,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
