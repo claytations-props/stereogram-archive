@@ -1,0 +1,69 @@
+{
+ "title": "Dewey Arch, New York City",
+ "place": "New York, New York",
+ "year": "1859–1899",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Dewey_Arch%2C_New_York_City%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Dewey_Arch%2C_New_York_City%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Dewey_Arch,_New_York_City,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 381,
+ "id": "STA-4993",
+ "rect": "rect/4992.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.2,
+ "rot": 0.02,
+ "range": 1.31,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 0.8593,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Dewey_Arch%2C_New_York_City%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.8593,
+  "L": [
+   0.377632,
+   0.0,
+   0.094079,
+   0.0,
+   0.87664,
+   0.098425
+  ],
+  "R": [
+   0.379272,
+   -0.008544,
+   0.529524,
+   0.00032,
+   0.871295,
+   0.088616
+  ],
+  "g": [
+   0.9835,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.2% vertical error and 0.02° of rotation. Depth measured gentle (1.31% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859/1899",
+ "date_start": 1859,
+ "date_end": 1899,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7165751,
+ "source_revision_id": null,
+ "source_sha1": "078bfa80fd9dd41e18c1fc0c1c491f56ee86f205"
+}

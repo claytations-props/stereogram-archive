@@ -1,0 +1,69 @@
+{
+ "title": "Street Parade, New York City",
+ "place": "New York, New York",
+ "year": "1859–1899",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "people"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Street_Parade%2C_New_York_City%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Street_Parade%2C_New_York_City%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Street_Parade,_New_York_City,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 379,
+ "id": "STA-4985",
+ "rect": "rect/4984.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.2,
+ "rot": 0.03,
+ "range": 0.42,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.2905,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Street_Parade%2C_New_York_City%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 1.2905,
+  "L": [
+   0.409211,
+   0.0,
+   0.082237,
+   0.0,
+   0.635884,
+   0.283641
+  ],
+  "R": [
+   0.41299,
+   -0.004076,
+   0.510232,
+   0.002341,
+   0.640233,
+   0.283153
+  ],
+  "g": [
+   0.9306,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.2% vertical error and 0.03° of rotation. Depth measured gentle (0.42% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "people"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859/1899",
+ "date_start": 1859,
+ "date_end": 1899,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7165423,
+ "source_revision_id": null,
+ "source_sha1": "d6d061ee56e008e2ccb240e74562179a2f1c77ad"
+}
