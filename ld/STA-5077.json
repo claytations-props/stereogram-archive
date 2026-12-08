@@ -1,0 +1,12 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5077.json",
+ "name": "Fry's Ford at Mine Gap",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5076.jpg",
+ "identifier": "STA-5077",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fry%27s_Ford_at_Mine_Gap,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

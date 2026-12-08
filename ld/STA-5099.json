@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5099.json",
+ "name": "Crossing the Carry, Adirondacks, by Kilburn Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5098.jpg",
+ "identifier": "STA-5099",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn Brothers"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Adirondacks, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Crossing_the_Carry,_Adirondacks,_by_Kilburn_Brothers.jpg"
+}

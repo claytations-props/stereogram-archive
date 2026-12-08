@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5052.json",
+ "name": "Grammar School No. 3, New York City. (Dismission at 3 o'clock P.M.), by Pach, G. W. (Gustavus W.), 1845-1904",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5051.jpg",
+ "identifier": "STA-5052",
+ "creator": {
+  "@type": "Person",
+  "name": "Pach, G. W. (Gustavus W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New York, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Grammar_School_No._3,_New_York_City._(Dismission_at_3_o%27clock_P.M.),_by_Pach,_G._W._(Gustavus_W.),_1845-1904.jpg"
+}

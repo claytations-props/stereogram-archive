@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5062.json",
+ "name": "Aerial view of Towanda, Pa. and railroad bridge",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5061.jpg",
+ "identifier": "STA-5062",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Towanda, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Towanda,_Pa._and_railroad_bridge,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

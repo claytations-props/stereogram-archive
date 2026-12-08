@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5092.json",
+ "name": "The Adirondacks",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5091.jpg",
+ "identifier": "STA-5092",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Adirondacks, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Adirondacks,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

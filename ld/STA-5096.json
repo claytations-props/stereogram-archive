@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5096.json",
+ "name": "River view, Adirondacks, by R. A. Miller",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5095.jpg",
+ "identifier": "STA-5096",
+ "creator": {
+  "@type": "Person",
+  "name": "R. A. Miller"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Adirondacks, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:River_view,_Adirondacks,_by_R._A._Miller.jpg"
+}

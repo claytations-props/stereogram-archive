@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5097.json",
+ "name": "View of a lake in Adirondacks",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5096.jpg",
+ "identifier": "STA-5097",
+ "dateCreated": "1915",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Adirondacks, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_lake_in_Adirondacks,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

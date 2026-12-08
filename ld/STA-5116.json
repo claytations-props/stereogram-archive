@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5116.json",
+ "name": "Grasmere Mansion, Hudson River, N.Y, by American Stereoscopic Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5115.jpg",
+ "identifier": "STA-5116",
+ "creator": {
+  "@type": "Person",
+  "name": "American Stereoscopic Company"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hudson River, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Grasmere_Mansion,_Hudson_River,_N.Y,_by_American_Stereoscopic_Company.jpg"
+}

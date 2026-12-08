@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5143.json",
+ "name": "Stone Bridge at the Wissahickon Creek, near Philadelphia, Pa, by Christopher Bell",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5142.jpg",
+ "identifier": "STA-5143",
+ "creator": {
+  "@type": "Person",
+  "name": "Christopher Bell"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wissahickon Creek, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Stone_Bridge_at_the_Wissahickon_Creek,_near_Philadelphia,_Pa,_by_Christopher_Bell.jpg"
+}

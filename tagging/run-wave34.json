@@ -1,0 +1,740 @@
+{
+ "assignments": {
+  "STA-5045": {
+   "tags": [
+    "university",
+    "main street",
+    "storefront"
+   ],
+   "conf": "high"
+  },
+  "STA-5046": {
+   "tags": [
+    "snow",
+    "university"
+   ],
+   "conf": "high"
+  },
+  "STA-5047": {
+   "tags": [
+    "theater",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5048": {
+   "tags": [
+    "university",
+    "horse-drawn carriage",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5049": {
+   "tags": [
+    "university",
+    "main street",
+    "dog"
+   ],
+   "conf": "high"
+  },
+  "STA-5050": {
+   "tags": [
+    "theater",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5051": {
+   "tags": [
+    "children",
+    "crowd",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-5052": {
+   "tags": [
+    "children",
+    "crowd",
+    "schoolhouse"
+   ],
+   "conf": "high"
+  },
+  "STA-5053": {
+   "tags": [
+    "university",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5054": {
+   "tags": [
+    "university",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5055": {
+   "tags": [
+    "children",
+    "crowd",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-5056": {
+   "tags": [
+    "room interior",
+    "museum exhibit",
+    "exhibit hall"
+   ],
+   "conf": "high"
+  },
+  "STA-5057": {
+   "tags": [
+    "mine",
+    "mining",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-5058": {
+   "tags": [
+    "mine",
+    "mining",
+    "mule",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-5059": {
+   "tags": [
+    "mine",
+    "mining",
+    "mule",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-5060": {
+   "tags": [
+    "river",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-5061": {
+   "tags": [
+    "cemetery",
+    "gravestone"
+   ],
+   "conf": "high"
+  },
+  "STA-5062": {
+   "tags": [
+    "river",
+    "bridge",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  },
+  "STA-5063": {
+   "tags": [
+    "canal",
+    "canal boat"
+   ],
+   "conf": "high"
+  },
+  "STA-5064": {
+   "tags": [
+    "portrait group",
+    "palm tree"
+   ],
+   "conf": "high"
+  },
+  "STA-5065": {
+   "tags": [
+    "monument",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5066": {
+   "tags": [
+    "cottage",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5067": {
+   "tags": [
+    "waterfall",
+    "ice"
+   ],
+   "conf": "high"
+  },
+  "STA-5068": {
+   "tags": [
+    "storefront",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5069": {
+   "tags": [
+    "mountain",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5070": {
+   "tags": [
+    "ice",
+    "cave"
+   ],
+   "conf": "high"
+  },
+  "STA-5071": {
+   "tags": [
+    "waterfall",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5072": {
+   "tags": [
+    "rock formation",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5073": {
+   "tags": [
+    "ice",
+    "cave"
+   ],
+   "conf": "high"
+  },
+  "STA-5074": {
+   "tags": [
+    "waterfall",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5075": {
+   "tags": [
+    "cog railway",
+    "railroad tracks",
+    "mountain",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5076": {
+   "tags": [
+    "workers",
+    "factory"
+   ],
+   "conf": "high"
+  },
+  "STA-5078": {
+   "tags": [
+    "mine",
+    "mining",
+    "freight train"
+   ],
+   "conf": "high"
+  },
+  "STA-5079": {
+   "tags": [
+    "freight train",
+    "railroad tracks",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5080": {
+   "tags": [
+    "freight train",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  },
+  "STA-5081": {
+   "tags": [
+    "cemetery",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5082": {
+   "tags": [
+    "mine",
+    "mining",
+    "mule",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-5083": {
+   "tags": [
+    "waterfall",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5084": {
+   "tags": [
+    "river",
+    "valley",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5085": {
+   "tags": [
+    "house",
+    "monument"
+   ],
+   "conf": "high"
+  },
+  "STA-5086": {
+   "tags": [
+    "church",
+    "factory"
+   ],
+   "conf": "high"
+  },
+  "STA-5087": {
+   "tags": [
+    "mine",
+    "mining",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  },
+  "STA-5088": {
+   "tags": [
+    "river",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5089": {
+   "tags": [
+    "house",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5090": {
+   "tags": [
+    "church",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5091": {
+   "tags": [
+    "waterfall",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5092": {
+   "tags": [
+    "mountain",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-5093": {
+   "tags": [
+    "camping",
+    "tents",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-5094": {
+   "tags": [
+    "camping",
+    "tents",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-5095": {
+   "tags": [
+    "camping",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5096": {
+   "tags": [
+    "lake",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5097": {
+   "tags": [
+    "lake",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5098": {
+   "tags": [
+    "lake",
+    "mountain",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5099": {
+   "tags": [
+    "canoe",
+    "lake",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5100": {
+   "tags": [
+    "canoe",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-5101": {
+   "tags": [
+    "camping",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5102": {
+   "tags": [
+    "portrait group",
+    "camping"
+   ],
+   "conf": "high"
+  },
+  "STA-5103": {
+   "tags": [
+    "cottage",
+    "lake"
+   ],
+   "conf": "high"
+  },
+  "STA-5104": {
+   "tags": [
+    "boating",
+    "lake",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-5105": {
+   "tags": [
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5108": {
+   "tags": [
+    "valley",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5109": {
+   "tags": [
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5110": {
+   "tags": [
+    "railroad tracks",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5111": {
+   "tags": [
+    "fishing",
+    "river",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-5112": {
+   "tags": [
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5113": {
+   "tags": [
+    "river",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-5114": {
+   "tags": [
+    "railroad tracks",
+    "river",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-5115": {
+   "tags": [
+    "river",
+    "church"
+   ],
+   "conf": "high"
+  },
+  "STA-5116": {
+   "tags": [
+    "mansion",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5117": {
+   "tags": [
+    "train station",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  },
+  "STA-5118": {
+   "tags": [
+    "garden",
+    "gazebo"
+   ],
+   "conf": "high"
+  },
+  "STA-5119": {
+   "tags": [
+    "main street",
+    "factory"
+   ],
+   "conf": "high"
+  },
+  "STA-5121": {
+   "tags": [
+    "family",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5122": {
+   "tags": [
+    "mountain",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  },
+  "STA-5124": {
+   "tags": [
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5125": {
+   "tags": [
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5126": {
+   "tags": [
+    "river",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5127": {
+   "tags": [
+    "river",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-5128": {
+   "tags": [
+    "main street",
+    "storefront",
+    "horse"
+   ],
+   "conf": "high"
+  },
+  "STA-5129": {
+   "tags": [
+    "town square",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5131": {
+   "tags": [
+    "garden",
+    "flowers"
+   ],
+   "conf": "high"
+  },
+  "STA-5132": {
+   "tags": [
+    "schoolhouse",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5133": {
+   "tags": [
+    "wagon",
+    "horse",
+    "storefront",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5134": {
+   "tags": [
+    "bridge",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-5135": {
+   "tags": [
+    "creek",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5136": {
+   "tags": [
+    "trestle bridge",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-5137": {
+   "tags": [
+    "creek",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5138": {
+   "tags": [
+    "bridge",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-5139": {
+   "tags": [
+    "bridge",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-5140": {
+   "tags": [
+    "creek",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5141": {
+   "tags": [
+    "bridge",
+    "creek",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5142": {
+   "tags": [
+    "trestle bridge",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5143": {
+   "tags": [
+    "bridge",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-5144": {
+   "tags": [
+    "waterfall",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-5146": {
+   "tags": [
+    "bridge",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-5147": {
+   "tags": [
+    "creek",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5149": {
+   "tags": [
+    "creek",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5150": {
+   "tags": [
+    "creek",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5151": {
+   "tags": [
+    "bridge",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ },
+ "held": {
+  "STA-5077": "river only (man poling a raft; no raft term in vocabulary)",
+  "STA-5106": "house only (aerial town rooftops; no second fitting term)",
+  "STA-5107": "caricature drawing of a single figure; no vocabulary fit",
+  "STA-5120": "house only (stone gate; no gate term in vocabulary)",
+  "STA-5123": "lumber yard only (single-term fit)",
+  "STA-5130": "house only (rooftops and hills; no second fitting term)",
+  "STA-5145": "dirt road only; no road term in vocabulary",
+  "STA-5148": "fountain only (single-term fit)"
+ }
+}

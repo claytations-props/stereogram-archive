@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5098.json",
+ "name": "View of the Adirondacks and lake or river, by M. A. Morehouse",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5097.jpg",
+ "identifier": "STA-5098",
+ "creator": {
+  "@type": "Person",
+  "name": "M. A. Morehouse"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Adirondacks, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_the_Adirondacks_and_lake_or_river,_by_M._A._Morehouse.jpg"
+}
