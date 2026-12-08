@@ -1,0 +1,69 @@
+{
+ "title": "Hudson River",
+ "place": "Hudson River, New York",
+ "year": "c. 1855",
+ "sy": 1855,
+ "era": "early",
+ "cats": [
+  "mountains"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Hudson_River,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2595,
+ "h": 1293,
+ "id": "STA-5122",
+ "rect": "rect/5121.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.08,
+ "rot": 0.05,
+ "range": 0.91,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.1304,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Hudson_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.1304,
+  "L": [
+   0.419792,
+   0.0,
+   0.072656,
+   0.0,
+   0.745037,
+   0.083072
+  ],
+  "R": [
+   0.419887,
+   -0.000751,
+   0.505665,
+   -0.002434,
+   0.745155,
+   0.084733
+  ],
+  "g": [
+   0.9326,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.05° of rotation. Depth measured gentle (0.91% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "mountains"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1855~",
+ "date_start": 1850,
+ "date_end": 1860,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10069144,
+ "source_revision_id": null,
+ "source_sha1": "596ee21d60566a149a40944a48a8e764302c4cef"
+}

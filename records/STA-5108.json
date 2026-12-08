@@ -1,0 +1,71 @@
+{
+ "title": "Hudson River Valley, N.Y",
+ "place": "Hudson River, New York",
+ "year": "1902",
+ "sy": 1902,
+ "era": "late",
+ "cats": [
+  "water",
+  "mountains"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hudson_River_Valley%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Hudson_River_Valley%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Hudson_River_Valley%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Hudson_River_Valley,_N.Y,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2652,
+ "h": 1332,
+ "id": "STA-5108",
+ "rect": "rect/5107.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.08,
+ "rot": 0.07,
+ "range": 2.28,
+ "f": 1.0,
+ "depth": "Deep",
+ "va": 0.5463,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Hudson_River_Valley%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Hudson_River_Valley%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 0.5463,
+  "L": [
+   0.260937,
+   0.0,
+   0.151823,
+   0.0,
+   0.951245,
+   0.028527
+  ],
+  "R": [
+   0.263733,
+   -0.008228,
+   0.577068,
+   0.000142,
+   0.955419,
+   0.020358
+  ],
+  "g": [
+   0.9805,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.07° of rotation. Depth measured deep (2.28% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water",
+  "mountains"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1902",
+ "date_start": 1902,
+ "date_end": 1902,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10069489,
+ "source_revision_id": null,
+ "source_sha1": "d8f8b7b3f91f8c8d1a3fe1a8dc86338e2c42de6e"
+}
