@@ -300265,5 +300265,949 @@
   "date_start": 1860,
   "date_end": 1860,
   "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "The Adirondacks",
+  "place": "Adirondacks, New York",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/The_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/03/The_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Adirondacks,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2622,
+  "h": 1327,
+  "id": "STA-5092",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5091.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.04,
+  "range": 0.35,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9375,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/The_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9375,
+   "L": [
+    0.398438,
+    0.0,
+    0.090885,
+    0.0,
+    0.839506,
+    0.121914
+   ],
+   "R": [
+    0.401044,
+    -0.008729,
+    0.513807,
+    0.013444,
+    0.84503,
+    0.104859
+   ],
+   "g": [
+    1.0,
+    0.9774
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.04° of rotation. Depth measured gentle (0.35% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Camp Life in the Adirondacks",
+  "place": "Adirondacks, New York",
+  "year": "c. 1875",
+  "sy": 1875,
+  "era": "mid",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Camp_Life_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Camp_Life_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/11/Camp_Life_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Camp_Life_in_the_Adirondacks,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2631,
+  "h": 1321,
+  "id": "STA-5093",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5092.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.18,
+  "rot": 0.02,
+  "range": 1.62,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.0767,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Camp_Life_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Camp_Life_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0767,
+   "L": [
+    0.336458,
+    0.0,
+    0.089844,
+    0.0,
+    0.622407,
+    0.227697
+   ],
+   "R": [
+    0.337088,
+    -0.025284,
+    0.539742,
+    0.016922,
+    0.622616,
+    0.233078
+   ],
+   "g": [
+    0.9538,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.18% vertical error and 0.02° of rotation. Depth measured moderate (1.62% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1875~",
+  "date_start": 1870,
+  "date_end": 1880,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Camp scene in the Adirondacks",
+  "place": "Adirondacks, New York",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Camp_scene_in_the_Adirondacks,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2634,
+  "h": 1306,
+  "id": "STA-5094",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5093.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.04,
+  "range": 2.59,
+  "f": 1.0,
+  "depth": "Deep",
+  "va": 0.9467,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9467,
+   "L": [
+    0.407292,
+    0.0,
+    0.082552,
+    0.0,
+    0.867647,
+    0.050945
+   ],
+   "R": [
+    0.412212,
+    -0.024261,
+    0.531254,
+    0.027673,
+    0.865878,
+    0.053012
+   ],
+   "g": [
+    0.8871,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.04° of rotation. Depth measured deep (2.59% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Camp scene in the Adirondacks, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "Adirondacks, New York",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Camp_scene_in_the_Adirondacks,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg",
+  "license": "Public domain",
+  "w": 2622,
+  "h": 1333,
+  "id": "STA-5095",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5094.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.19,
+  "rot": 0.25,
+  "range": 4.56,
+  "f": 0.76,
+  "depth": "Deep",
+  "va": 0.9168,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Camp_scene_in_the_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9168,
+   "L": [
+    0.258333,
+    0.0,
+    0.140885,
+    0.0,
+    0.554303,
+    0.134734
+   ],
+   "R": [
+    0.253191,
+    -0.018721,
+    0.565505,
+    -0.003912,
+    0.551048,
+    0.127365
+   ],
+   "g": [
+    1.0,
+    0.915
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.19% vertical error and 0.25° of rotation. Depth measured deep (4.56% of frame width); hung in the VR Parlor at 76% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "River view, Adirondacks, by R. A. Miller",
+  "place": "Adirondacks, New York",
+  "year": "c. 1870",
+  "sy": 1870,
+  "era": "mid",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/River_view%2C_Adirondacks%2C_by_R._A._Miller.jpg/1920px-River_view%2C_Adirondacks%2C_by_R._A._Miller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/4c/River_view%2C_Adirondacks%2C_by_R._A._Miller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:River_view,_Adirondacks,_by_R._A._Miller.jpg",
+  "license": "Public domain",
+  "w": 2631,
+  "h": 1324,
+  "id": "STA-5096",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5095.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.08,
+  "rot": 0.0,
+  "range": 1.33,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9612,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/River_view%2C_Adirondacks%2C_by_R._A._Miller.jpg/1920px-River_view%2C_Adirondacks%2C_by_R._A._Miller.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9612,
+   "L": [
+    0.347917,
+    0.0,
+    0.11849,
+    0.0,
+    0.719462,
+    0.248965
+   ],
+   "R": [
+    0.345036,
+    -0.010924,
+    0.522298,
+    -0.000149,
+    0.719746,
+    0.240885
+   ],
+   "g": [
+    1.0,
+    0.9776
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.0° of rotation. Depth measured gentle (1.33% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "R. A. Miller",
+  "date_edtf": "1870~",
+  "date_start": 1865,
+  "date_end": 1875,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "View of a lake in Adirondacks",
+  "place": "Adirondacks, New York",
+  "year": "1915",
+  "sy": 1915,
+  "era": "late",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/View_of_a_lake_in_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-View_of_a_lake_in_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/ee/View_of_a_lake_in_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_a_lake_in_Adirondacks,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+  "license": "Public domain",
+  "w": 2644,
+  "h": 1331,
+  "id": "STA-5097",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5096.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.15,
+  "rot": 0.01,
+  "range": 0.93,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.5765,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/View_of_a_lake_in_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-View_of_a_lake_in_Adirondacks%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.5765,
+   "L": [
+    0.370312,
+    0.0,
+    0.09349,
+    0.0,
+    0.466391,
+    0.116339
+   ],
+   "R": [
+    0.374074,
+    -0.001973,
+    0.534398,
+    0.00151,
+    0.472977,
+    0.113372
+   ],
+   "g": [
+    0.9674,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.01° of rotation. Depth measured gentle (0.93% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1915",
+  "date_start": 1915,
+  "date_end": 1915,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "View of the Adirondacks and lake or river, by M. A. Morehouse",
+  "place": "Adirondacks, New York",
+  "year": "c. 1880",
+  "sy": 1880,
+  "era": "mid",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/View_of_the_Adirondacks_and_lake_or_river%2C_by_M._A._Morehouse.jpg/1920px-View_of_the_Adirondacks_and_lake_or_river%2C_by_M._A._Morehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/6e/View_of_the_Adirondacks_and_lake_or_river%2C_by_M._A._Morehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_the_Adirondacks_and_lake_or_river,_by_M._A._Morehouse.jpg",
+  "license": "Public domain",
+  "w": 2687,
+  "h": 1539,
+  "id": "STA-5098",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5097.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.15,
+  "rot": 0.01,
+  "range": 0.93,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.2453,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/View_of_the_Adirondacks_and_lake_or_river%2C_by_M._A._Morehouse.jpg/1920px-View_of_the_Adirondacks_and_lake_or_river%2C_by_M._A._Morehouse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.2453,
+   "L": [
+    0.415104,
+    0.0,
+    0.072656,
+    0.0,
+    0.581818,
+    0.385909
+   ],
+   "R": [
+    0.401729,
+    -0.003506,
+    0.515347,
+    -0.004507,
+    0.566506,
+    0.398156
+   ],
+   "g": [
+    0.9892,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.01° of rotation. Depth measured gentle (0.93% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "M. A. Morehouse",
+  "date_edtf": "1880~",
+  "date_start": 1875,
+  "date_end": 1885,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Crossing the Carry, Adirondacks, by Kilburn Brothers",
+  "place": "Adirondacks, New York",
+  "year": "c. 1872",
+  "sy": 1872,
+  "era": "mid",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Crossing_the_Carry%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg/1920px-Crossing_the_Carry%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Crossing_the_Carry%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Crossing_the_Carry,_Adirondacks,_by_Kilburn_Brothers.jpg",
+  "license": "Public domain",
+  "w": 2649,
+  "h": 1339,
+  "id": "STA-5099",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5098.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.13,
+  "rot": 0.07,
+  "range": 1.62,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 0.8603,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Crossing_the_Carry%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg/1920px-Crossing_the_Carry%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8603,
+   "L": [
+    0.407292,
+    0.0,
+    0.084635,
+    0.0,
+    0.936148,
+    0.031411
+   ],
+   "R": [
+    0.409632,
+    -0.009187,
+    0.514397,
+    -0.000145,
+    0.931281,
+    0.031843
+   ],
+   "g": [
+    1.0,
+    0.9575
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.07° of rotation. Depth measured moderate (1.62% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Kilburn Brothers",
+  "date_edtf": "1872~",
+  "date_start": 1867,
+  "date_end": 1877,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Our Fleet, Adirondacks, by Kilburn Brothers",
+  "place": "Adirondacks, New York",
+  "year": "c. 1872",
+  "sy": 1872,
+  "era": "mid",
+  "cats": [
+   "oddities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Our_Fleet%2C_Adirondacks%2C_by_Kilburn_Brothers.png/1920px-Our_Fleet%2C_Adirondacks%2C_by_Kilburn_Brothers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Our_Fleet%2C_Adirondacks%2C_by_Kilburn_Brothers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Our_Fleet,_Adirondacks,_by_Kilburn_Brothers.png",
+  "license": "Public domain",
+  "w": 2652,
+  "h": 1333,
+  "id": "STA-5100",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5099.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.11,
+  "rot": 0.01,
+  "range": 0.96,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8673,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Our_Fleet%2C_Adirondacks%2C_by_Kilburn_Brothers.png/1920px-Our_Fleet%2C_Adirondacks%2C_by_Kilburn_Brothers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8673,
+   "L": [
+    0.405208,
+    0.0,
+    0.08151,
+    0.0,
+    0.929534,
+    0.031606
+   ],
+   "R": [
+    0.407103,
+    -0.006639,
+    0.512509,
+    -0.008968,
+    0.928265,
+    0.036511
+   ],
+   "g": [
+    0.9849,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.01° of rotation. Depth measured gentle (0.96% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Kilburn Brothers",
+  "date_edtf": "1872~",
+  "date_start": 1867,
+  "date_end": 1877,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "A Home in the woods for me, Adirondacks, by Kilburn Brothers",
+  "place": "Adirondacks, New York",
+  "year": "c. 1872",
+  "sy": 1872,
+  "era": "mid",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/A_Home_in_the_woods_for_me%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg/1920px-A_Home_in_the_woods_for_me%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/cd/A_Home_in_the_woods_for_me%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:A_Home_in_the_woods_for_me,_Adirondacks,_by_Kilburn_Brothers.jpg",
+  "license": "Public domain",
+  "w": 2664,
+  "h": 1345,
+  "id": "STA-5101",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5100.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.12,
+  "rot": 0.01,
+  "range": 0.76,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8998,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/A_Home_in_the_woods_for_me%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg/1920px-A_Home_in_the_woods_for_me%2C_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8998,
+   "L": [
+    0.416146,
+    0.0,
+    0.06901,
+    0.0,
+    0.916409,
+    0.031476
+   ],
+   "R": [
+    0.413722,
+    -0.002271,
+    0.508562,
+    -0.010094,
+    0.914229,
+    0.049508
+   ],
+   "g": [
+    0.9994,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.01° of rotation. Depth measured gentle (0.76% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Kilburn Brothers",
+  "date_edtf": "1872~",
+  "date_start": 1867,
+  "date_end": 1877,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "The Bear story by the Camp-fire, by the Adirondacks, by Kilburn Brothers",
+  "place": "Adirondacks, New York",
+  "year": "c. 1872",
+  "sy": 1872,
+  "era": "mid",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_Bear_story_by_the_Camp-fire%2C_by_the_Adirondacks%2C_by_Kilburn_Brothers.jpg/1920px-The_Bear_story_by_the_Camp-fire%2C_by_the_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/01/The_Bear_story_by_the_Camp-fire%2C_by_the_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Bear_story_by_the_Camp-fire,_by_the_Adirondacks,_by_Kilburn_Brothers.jpg",
+  "license": "Public domain",
+  "w": 2658,
+  "h": 1342,
+  "id": "STA-5102",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5101.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.12,
+  "rot": 0.0,
+  "range": 1.64,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.0646,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/The_Bear_story_by_the_Camp-fire%2C_by_the_Adirondacks%2C_by_Kilburn_Brothers.jpg/1920px-The_Bear_story_by_the_Camp-fire%2C_by_the_Adirondacks%2C_by_Kilburn_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0646,
+   "L": [
+    0.386458,
+    0.0,
+    0.09349,
+    0.0,
+    0.719298,
+    0.047988
+   ],
+   "R": [
+    0.388532,
+    -0.003152,
+    0.513026,
+    0.001387,
+    0.719601,
+    0.046265
+   ],
+   "g": [
+    0.9385,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.0° of rotation. Depth measured moderate (1.64% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Kilburn Brothers",
+  "date_edtf": "1872~",
+  "date_start": 1867,
+  "date_end": 1877,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Corner view of Cottage",
+  "place": "Adirondacks, New York",
+  "year": "c. 1885",
+  "sy": 1885,
+  "era": "mid",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Corner_view_of_Cottage%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Corner_view_of_Cottage%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/6/60/Corner_view_of_Cottage%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Corner_view_of_Cottage,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2651,
+  "h": 1619,
+  "id": "STA-5103",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5102.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.07,
+  "rot": 0.01,
+  "range": 1.62,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 0.9501,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Corner_view_of_Cottage%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Corner_view_of_Cottage%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9501,
+   "L": [
+    0.40625,
+    0.0,
+    0.085156,
+    0.0,
+    0.699915,
+    0.033674
+   ],
+   "R": [
+    0.411102,
+    -0.007409,
+    0.516073,
+    0.007162,
+    0.709388,
+    0.026123
+   ],
+   "g": [
+    0.9553,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.01° of rotation. Depth measured moderate (1.62% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1885~",
+  "date_start": 1880,
+  "date_end": 1890,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Boat House, at Paul Smith's, Adirondacks, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917",
+  "place": "Paul Smiths, New York",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Boat_House%2C_at_Paul_Smith%27s%2C_Adirondacks%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.jpg/1920px-Boat_House%2C_at_Paul_Smith%27s%2C_Adirondacks%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/46/Boat_House%2C_at_Paul_Smith%27s%2C_Adirondacks%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Boat_House,_at_Paul_Smith%27s,_Adirondacks,_by_Stoddard,_Seneca_Ray,_1844-1917_,_1844-1917.jpg",
+  "license": "Public domain",
+  "w": 2659,
+  "h": 1531,
+  "id": "STA-5104",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5103.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.29,
+  "rot": 0.01,
+  "range": 1.52,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 2.1408,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Boat_House%2C_at_Paul_Smith%27s%2C_Adirondacks%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.jpg/1920px-Boat_House%2C_at_Paul_Smith%27s%2C_Adirondacks%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 2.1408,
+   "L": [
+    0.388021,
+    0.0,
+    0.089844,
+    0.0,
+    0.314932,
+    0.338914
+   ],
+   "R": [
+    0.399246,
+    -0.000545,
+    0.51189,
+    -0.004685,
+    0.318879,
+    0.335729
+   ],
+   "g": [
+    0.9142,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.29% vertical error and 0.01° of rotation. Depth measured moderate (1.52% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Stoddard, Seneca Ray",
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Lake view",
+  "place": "Adirondacks, New York",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "water"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lake_view%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Lake_view%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Lake_view%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Lake_view,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2649,
+  "h": 1303,
+  "id": "STA-5105",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5104.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.17,
+  "rot": 0.14,
+  "range": 1.72,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.3339,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Lake_view%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Lake_view%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3339,
+   "L": [
+    0.397396,
+    0.0,
+    0.090885,
+    0.0,
+    0.605932,
+    0.361758
+   ],
+   "R": [
+    0.395889,
+    -0.010747,
+    0.516125,
+    0.010029,
+    0.607837,
+    0.349921
+   ],
+   "g": [
+    0.972,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.17% vertical error and 0.14° of rotation. Depth measured moderate (1.72% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Bird's eye view of Malone, N.Y",
+  "place": "Malone, New York",
+  "year": "1860",
+  "sy": 1860,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bird%27s_eye_view_of_Malone%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Bird%27s_eye_view_of_Malone%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Bird%27s_eye_view_of_Malone%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_Malone,_N.Y,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2625,
+  "h": 1321,
+  "id": "STA-5106",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5105.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.15,
+  "rot": 0.02,
+  "range": 0.84,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.4632,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Bird%27s_eye_view_of_Malone%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Bird%27s_eye_view_of_Malone%2C_N.Y%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.4632,
+   "L": [
+    0.414583,
+    0.0,
+    0.064844,
+    0.0,
+    0.563147,
+    0.40735
+   ],
+   "R": [
+    0.413337,
+    -0.003989,
+    0.511371,
+    0.005688,
+    0.560412,
+    0.391869
+   ],
+   "g": [
+    1.0,
+    0.8635
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.02° of rotation. Depth measured gentle (0.84% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1860",
+  "date_start": 1860,
+  "date_end": 1860,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Affable Adirondacks Agent, 1880. - \"Hop\", by Stoddard, Seneca Ray, 1844-1917 , 1844-1917",
+  "place": "Adirondacks, New York",
+  "year": "1880",
+  "sy": 1880,
+  "era": "mid",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Affable_Adirondacks_Agent%2C_1880._-_%22Hop%22%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.png/1920px-Affable_Adirondacks_Agent%2C_1880._-_%22Hop%22%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Affable_Adirondacks_Agent%2C_1880._-_%22Hop%22%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Affable_Adirondacks_Agent,_1880._-_%22Hop%22,_by_Stoddard,_Seneca_Ray,_1844-1917_,_1844-1917.png",
+  "license": "Public domain",
+  "w": 2663,
+  "h": 1535,
+  "id": "STA-5107",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/5106.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.24,
+  "rot": 0.15,
+  "range": 1.14,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.5702,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Affable_Adirondacks_Agent%2C_1880._-_%22Hop%22%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.png/1920px-Affable_Adirondacks_Agent%2C_1880._-_%22Hop%22%2C_by_Stoddard%2C_Seneca_Ray%2C_1844-1917_%2C_1844-1917.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.5702,
+   "L": [
+    0.232813,
+    0.0,
+    0.179427,
+    0.0,
+    0.70822,
+    0.232611
+   ],
+   "R": [
+    0.241884,
+    -0.004254,
+    0.577183,
+    0.025241,
+    0.722158,
+    0.217519
+   ],
+   "g": [
+    0.9035,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.24% vertical error and 0.15° of rotation. Depth measured gentle (1.14% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Stoddard, Seneca Ray",
+  "date_edtf": "1880",
+  "date_start": 1880,
+  "date_end": 1880,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
  }
 ]
