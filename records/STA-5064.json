@@ -1,0 +1,69 @@
+{
+ "title": "Ellwood",
+ "place": "Place unrecorded",
+ "year": "1860",
+ "sy": 1860,
+ "era": "early",
+ "cats": [
+  "people"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ellwood%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ellwood%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Ellwood,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 442,
+ "id": "STA-5064",
+ "rect": "rect/5063.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.29,
+ "rot": 0.02,
+ "range": 4.2,
+ "f": 0.77,
+ "depth": "Deep",
+ "va": 0.9844,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Ellwood%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.9844,
+  "L": [
+   0.415789,
+   0.0,
+   0.054605,
+   0.0,
+   0.726244,
+   0.03733
+  ],
+  "R": [
+   0.413862,
+   0.000116,
+   0.505989,
+   -0.004119,
+   0.723874,
+   0.041032
+  ],
+  "g": [
+   0.9856,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.29% vertical error and 0.02° of rotation. Depth measured deep (4.2% of frame width); hung in the VR Parlor at 77% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "people"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1860",
+ "date_start": 1860,
+ "date_end": 1860,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7480173,
+ "source_revision_id": null,
+ "source_sha1": "90478eab9391714fe15e9d31bf0036cae320dcf5"
+}
