@@ -381567,7 +381567,12 @@
   "license_url": null,
   "source_page_id": 10081000,
   "source_revision_id": null,
-  "source_sha1": "247ca855831c93ebb4225341deba8d78b811bbc5"
+  "source_sha1": "247ca855831c93ebb4225341deba8d78b811bbc5",
+  "tags": [
+   "observatory",
+   "trees",
+   "rock formation"
+  ]
  },
  {
   "title": "View of Tower, Rocky Point, R.I, from Robert N. Dennis collection of stereoscopic views 2",
@@ -381636,7 +381641,11 @@
   "license_url": null,
   "source_page_id": 10081060,
   "source_revision_id": null,
-  "source_sha1": "859fb48b28a48281fda1fa6440c1ae644f66c2f7"
+  "source_sha1": "859fb48b28a48281fda1fa6440c1ae644f66c2f7",
+  "tags": [
+   "observatory",
+   "trees"
+  ]
  },
  {
   "title": "The Swings, Rocky Point",
@@ -381774,7 +381783,14 @@
   "license_url": null,
   "source_page_id": 10081048,
   "source_revision_id": null,
-  "source_sha1": "b18611df233137c248a2a3e6586a12f06628b4ef"
+  "source_sha1": "b18611df233137c248a2a3e6586a12f06628b4ef",
+  "tags": [
+   "hotel",
+   "pier",
+   "bay",
+   "observatory",
+   "crowd"
+  ]
  },
  {
   "title": "Hotel (at) Rocky Point, from Robert N. Dennis collection of stereoscopic views 2",
@@ -381843,7 +381859,14 @@
   "license_url": null,
   "source_page_id": 10081012,
   "source_revision_id": null,
-  "source_sha1": "f39864294ad0d2c3d26d9f3632b4ac1cf26aadae"
+  "source_sha1": "f39864294ad0d2c3d26d9f3632b4ac1cf26aadae",
+  "tags": [
+   "hotel",
+   "pier",
+   "bay",
+   "observatory",
+   "trees"
+  ]
  },
  {
   "title": "Clam Bake, Rocky Point, R.I",
@@ -381912,7 +381935,12 @@
   "license_url": null,
   "source_page_id": 10081140,
   "source_revision_id": null,
-  "source_sha1": "ebde77cb6937176552bd69f74c6cc0afc40ad25e"
+  "source_sha1": "ebde77cb6937176552bd69f74c6cc0afc40ad25e",
+  "tags": [
+   "crowd",
+   "trees",
+   "house"
+  ]
  },
  {
   "title": "Black Bear, Rocky Point, R.I",
@@ -381981,7 +382009,11 @@
   "license_url": null,
   "source_page_id": 10081151,
   "source_revision_id": null,
-  "source_sha1": "16ef5fc482e4d0065034c3fdeb8ebf83a80444d9"
+  "source_sha1": "16ef5fc482e4d0065034c3fdeb8ebf83a80444d9",
+  "tags": [
+   "bear",
+   "trees"
+  ]
  },
  {
   "title": "Inclined Railway, Rocky Point, R.I",
@@ -382050,7 +382082,12 @@
   "license_url": null,
   "source_page_id": 10081123,
   "source_revision_id": null,
-  "source_sha1": "31af7808e320ce9e914761ff93111127cd133075"
+  "source_sha1": "31af7808e320ce9e914761ff93111127cd133075",
+  "tags": [
+   "pavilion",
+   "crowd",
+   "trees"
+  ]
  },
  {
   "title": "Rock Cottage, Rocky Point, R.I",
@@ -382119,7 +382156,12 @@
   "license_url": null,
   "source_page_id": 10081192,
   "source_revision_id": null,
-  "source_sha1": "b1f4218f892e0e122d9750870609bdc36c203483"
+  "source_sha1": "b1f4218f892e0e122d9750870609bdc36c203483",
+  "tags": [
+   "cottage",
+   "rock formation",
+   "trees"
+  ]
  },
  {
   "title": "Steamboat River Queen, Rocky Point, R.I",
@@ -382188,7 +382230,14 @@
   "license_url": null,
   "source_page_id": 10081032,
   "source_revision_id": null,
-  "source_sha1": "f03f734e33b0fec48d547fc12fc8239d895742d2"
+  "source_sha1": "f03f734e33b0fec48d547fc12fc8239d895742d2",
+  "tags": [
+   "paddle steamer",
+   "pier",
+   "bay",
+   "crowd",
+   "rock formation"
+  ]
  },
  {
   "title": "Clam House Dining Room, Rocky Point, R.I",
@@ -382257,6 +382306,11 @@
   "license_url": null,
   "source_page_id": 10081068,
   "source_revision_id": null,
-  "source_sha1": "9fb21953d20c18132d75d62c2f72a3bb308d48f2"
+  "source_sha1": "9fb21953d20c18132d75d62c2f72a3bb308d48f2",
+  "tags": [
+   "room interior",
+   "crowd",
+   "workers"
+  ]
  }
 ]
