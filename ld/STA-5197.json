@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5197.json",
+ "name": "The Mountain rude with the step of gold towards the evening star expands, by Scripture, G. H. (George H.), 1839-1929",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5196.jpg",
+ "identifier": "STA-5197",
+ "creator": {
+  "@type": "Person",
+  "name": "Scripture, G. H. (George H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Monadnock Mountain, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Mountain_rude_with_the_step_of_gold_towards_the_evening_star_expands,_by_Scripture,_G._H._(George_H.),_1839-1929.png"
+}

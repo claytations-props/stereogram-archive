@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5183.json",
+ "name": "Monadnock Mountain. Visitors from Fitchburg, by G. W. Woodward",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5182.jpg",
+ "identifier": "STA-5183",
+ "creator": {
+  "@type": "Person",
+  "name": "G. W. Woodward"
+ },
+ "dateCreated": "1864",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Monadnock Mountain, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Monadnock_Mountain._Visitors_from_Fitchburg,_by_G._W._Woodward.jpg"
+}

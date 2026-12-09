@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5172</quantity>
+    <quantity>5188</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9868,6 +9868,22 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5181.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5188">
+     <did>
+      <unitid>STA-5188</unitid>
+      <unittitle>The Pool, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5187.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5189">
+     <did>
+      <unitid>STA-5189</unitid>
+      <unittitle>Reflections, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5188.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -13687,6 +13703,86 @@
       <unittitle>The Great Signal Rock, Summit of Lookout Mt. Chattanooga, Tenn, by Kilburn Brothers</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5170.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5184">
+     <did>
+      <unitid>STA-5184</unitid>
+      <unittitle>Giant Cliffs, Monadnock</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5183.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5185">
+     <did>
+      <unitid>STA-5185</unitid>
+      <unittitle>Patriarch of the Mountain, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5184.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5187">
+     <did>
+      <unitid>STA-5187</unitid>
+      <unittitle>Grand view of Mountain rocks, by W. F. Allen</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5186.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5190">
+     <did>
+      <unitid>STA-5190</unitid>
+      <unittitle>Grant's Peak, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5189.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5191">
+     <did>
+      <unitid>STA-5191</unitid>
+      <unittitle>Giant's cleft</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5190.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5193">
+     <did>
+      <unitid>STA-5193</unitid>
+      <unittitle>The Fortification</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5192.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5194">
+     <did>
+      <unitid>STA-5194</unitid>
+      <unittitle>On the Tip Top, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5193.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5196">
+     <did>
+      <unitid>STA-5196</unitid>
+      <unittitle>Mountain Gorge, by Scripture, G. H. (George H.), 1839-1929</unittitle>
+      <unitdate normal="1860/1877">1860–1877</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5195.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5197">
+     <did>
+      <unitid>STA-5197</unitid>
+      <unittitle>The Mountain rude with the step of gold towards the evening star expands, by Scripture, G. H. (George H.), 1839-1929</unittitle>
+      <unitdate normal="1860/1877">1860–1877</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5196.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5198">
+     <did>
+      <unitid>STA-5198</unitid>
+      <unittitle>South Western view, by Scripture, G. H. (George H.), 1839-1929</unittitle>
+      <unitdate normal="1860/1877">1860–1877</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5197.jpg"/>
      </did>
     </c>
    </c>
@@ -32486,6 +32582,30 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5167.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5186">
+     <did>
+      <unitid>STA-5186</unitid>
+      <unittitle>General view from East Jaffrey, by U.S. Stereoscopic Co. 2</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5185.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5192">
+     <did>
+      <unitid>STA-5192</unitid>
+      <unittitle>Half-Way House, by U.S. Stereoscopic Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5191.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5195">
+     <did>
+      <unitid>STA-5195</unitid>
+      <unittitle>Mountain House, by French, J. A., 1834-1898</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5194.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -36867,6 +36987,14 @@
       <unittitle>On the banks of the Hudson</unittitle>
       <unitdate normal="1885/1895">c. 1890</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5120.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5183">
+     <did>
+      <unitid>STA-5183</unitid>
+      <unittitle>Monadnock Mountain. Visitors from Fitchburg, by G. W. Woodward</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5182.jpg"/>
      </did>
     </c>
    </c>

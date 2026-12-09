@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5196.json",
+ "name": "Mountain Gorge, by Scripture, G. H. (George H.), 1839-1929",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5195.jpg",
+ "identifier": "STA-5196",
+ "creator": {
+  "@type": "Person",
+  "name": "Scripture, G. H. (George H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Monadnock Mountain, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mountain_Gorge,_by_Scripture,_G._H._(George_H.),_1839-1929.jpg"
+}

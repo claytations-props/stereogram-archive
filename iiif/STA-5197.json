@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5197.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "The Mountain rude with the step of gold towards the evening star expands, by Scripture, G. H. (George H.), 1839-1929"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Scripture, G. H. (George H.)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1839-1929"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1860–1877"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Monadnock Mountain, New Hampshire"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5197.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5197/canvas/1",
+   "type": "Canvas",
+   "width": 930,
+   "height": 851,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5197/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5197/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5196.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 930,
+        "height": 851,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/The_Mountain_rude_with_the_step_of_gold_towards_the_evening_star_expands%2C_by_Scripture%2C_G._H._%28George_H.%29%2C_1839-1929.png/1920px-The_Mountain_rude_with_the_step_of_gold_towards_the_evening_star_expands%2C_by_Scripture%2C_G._H._%28George_H.%29%2C_1839-1929.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5197/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

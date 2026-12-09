@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5187.json",
+ "name": "Grand view of Mountain rocks, by W. F. Allen",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5186.jpg",
+ "identifier": "STA-5187",
+ "creator": {
+  "@type": "Person",
+  "name": "W. F. Allen"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Monadnock Mountain, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Grand_view_of_Mountain_rocks,_by_W._F._Allen.jpg"
+}

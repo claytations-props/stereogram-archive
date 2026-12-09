@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5192.json",
+ "name": "Half-Way House, by U.S. Stereoscopic Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5191.jpg",
+ "identifier": "STA-5192",
+ "creator": {
+  "@type": "Person",
+  "name": "U.S. Stereoscopic Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Monadnock Mountain, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Half-Way_House,_by_U.S._Stereoscopic_Co..jpg"
+}
