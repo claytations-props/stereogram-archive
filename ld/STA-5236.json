@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5236.json",
+ "name": "Dry dock, Brooklyn",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5235.jpg",
+ "identifier": "STA-5236",
+ "dateCreated": "1862",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Brooklyn, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Dry_dock,_Brooklyn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

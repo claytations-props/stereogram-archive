@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5216</quantity>
+    <quantity>5233</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9930,6 +9930,78 @@
       <unittitle>Rye Beach</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5215.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5227">
+     <did>
+      <unitid>STA-5227</unitid>
+      <unittitle>Receiving ship, Brooklyn Navy Yard</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5226.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5232">
+     <did>
+      <unitid>STA-5232</unitid>
+      <unittitle>Deck of ship "Tennessee", Brooklyn Navy Yard</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5231.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5233">
+     <did>
+      <unitid>STA-5233</unitid>
+      <unittitle>Gun boat "Boston," Brooklyn Navy Yard</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5232.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5234">
+     <did>
+      <unitid>STA-5234</unitid>
+      <unittitle>Gun boat "Boston," Brooklyn Navy Yard, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1887">1887</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5233.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5235">
+     <did>
+      <unitid>STA-5235</unitid>
+      <unittitle>View at Atlantic Basin, Brooklyn</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5234.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5237">
+     <did>
+      <unitid>STA-5237</unitid>
+      <unittitle>Ferry boat running to Atlantic Street, Brooklyn</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5236.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5238">
+     <did>
+      <unitid>STA-5238</unitid>
+      <unittitle>Brooklyn ferry boat, New York</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5237.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5239">
+     <did>
+      <unitid>STA-5239</unitid>
+      <unittitle>Brooklyn ferry boat, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5238.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5241">
+     <did>
+      <unitid>STA-5241</unitid>
+      <unittitle>Brooklyn ferry boat, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5240.jpg"/>
      </did>
     </c>
    </c>
@@ -32796,6 +32868,70 @@
       <unittitle>Quaker Meeting House, used by Washington as Hospital after a skirmish near (Croton Lake)</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5225.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5228">
+     <did>
+      <unitid>STA-5228</unitid>
+      <unittitle>Brooklyn Navy Yard</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5227.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5229">
+     <did>
+      <unitid>STA-5229</unitid>
+      <unittitle>Brooklyn Navy Yard, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5228.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5230">
+     <did>
+      <unitid>STA-5230</unitid>
+      <unittitle>Brooklyn Navy Yard, Mustering Office</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5229.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5231">
+     <did>
+      <unitid>STA-5231</unitid>
+      <unittitle>Scene in the Brooklyn Navy Yard</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5230.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5236">
+     <did>
+      <unitid>STA-5236</unitid>
+      <unittitle>Dry dock, Brooklyn</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5235.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5240">
+     <did>
+      <unitid>STA-5240</unitid>
+      <unittitle>Fulton Ferry House, Brooklyn</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5239.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5242">
+     <did>
+      <unitid>STA-5242</unitid>
+      <unittitle>Fulton Ferry and Brooklyn, N.Y</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5241.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5243">
+     <did>
+      <unitid>STA-5243</unitid>
+      <unittitle>Foot of Montague Street, Brooklyn, Governor's Island in distance</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5242.jpg"/>
      </did>
     </c>
    </c>
