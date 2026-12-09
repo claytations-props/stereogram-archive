@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5201.json",
+ "name": "The Swings, Rocky Point",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5200.jpg",
+ "identifier": "STA-5201",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rocky Point, Rhode Island"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Swings,_Rocky_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

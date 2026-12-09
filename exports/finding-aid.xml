@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5188</quantity>
+    <quantity>5199</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9882,6 +9882,14 @@
       <unittitle>Reflections, by U.S. Stereoscopic Co.</unittitle>
       <unitdate normal="1870/1880">c. 1875</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5188.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5208">
+     <did>
+      <unitid>STA-5208</unitid>
+      <unittitle>Steamboat River Queen, Rocky Point, R.I</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5207.jpg"/>
      </did>
     </c>
    </c>
@@ -32606,6 +32614,62 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5194.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5199">
+     <did>
+      <unitid>STA-5199</unitid>
+      <unittitle>The Observatory, Rocky Point</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5198.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5200">
+     <did>
+      <unitid>STA-5200</unitid>
+      <unittitle>View of Tower, Rocky Point, R.I, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5199.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5202">
+     <did>
+      <unitid>STA-5202</unitid>
+      <unittitle>Rocky Point Hotel</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5201.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5203">
+     <did>
+      <unitid>STA-5203</unitid>
+      <unittitle>Hotel (at) Rocky Point, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5202.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5206">
+     <did>
+      <unitid>STA-5206</unitid>
+      <unittitle>Inclined Railway, Rocky Point, R.I</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5205.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5207">
+     <did>
+      <unitid>STA-5207</unitid>
+      <unittitle>Rock Cottage, Rocky Point, R.I</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5206.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5209">
+     <did>
+      <unitid>STA-5209</unitid>
+      <unittitle>Clam House Dining Room, Rocky Point, R.I</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5208.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -36995,6 +37059,22 @@
       <unittitle>Monadnock Mountain. Visitors from Fitchburg, by G. W. Woodward</unittitle>
       <unitdate normal="1864">1864</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5182.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5201">
+     <did>
+      <unitid>STA-5201</unitid>
+      <unittitle>The Swings, Rocky Point</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5200.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5204">
+     <did>
+      <unitid>STA-5204</unitid>
+      <unittitle>Clam Bake, Rocky Point, R.I</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5203.jpg"/>
      </did>
     </c>
    </c>
@@ -41560,6 +41640,14 @@
       <unittitle>Bouquet of Lookout Mountain Flowers, by E. &amp; H.T. Anthony (Firm)</unittitle>
       <unitdate normal="1877/1901">1877–1901</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5157.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5205">
+     <did>
+      <unitid>STA-5205</unitid>
+      <unittitle>Black Bear, Rocky Point, R.I</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5204.jpg"/>
      </did>
     </c>
    </c>
