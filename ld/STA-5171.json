@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5171.json",
+ "name": "The Great Signal Rock, Summit of Lookout Mt. Chattanooga, Tenn, by Kilburn Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5170.jpg",
+ "identifier": "STA-5171",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn Brothers"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lookout Mountain, Tennessee"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Great_Signal_Rock,_Summit_of_Lookout_Mt._Chattanooga,_Tenn,_by_Kilburn_Brothers.jpg"
+}

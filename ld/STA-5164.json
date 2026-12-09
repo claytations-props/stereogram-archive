@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5164.json",
+ "name": "Lake Seclusion and Lulu Falls on the top of Lookout Mountain Tenn",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5163.jpg",
+ "identifier": "STA-5164",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lookout Mountain, Tennessee"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lake_Seclusion_and_Lulu_Falls_on_the_top_of_Lookout_Mountain_Tenn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

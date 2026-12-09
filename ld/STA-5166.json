@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5166.json",
+ "name": "Pulpit Rock, Lookout Mountain, Tenn., the place where Jeff. Davis addressed the Rebel armies",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5165.jpg",
+ "identifier": "STA-5166",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lookout Mountain, Tennessee"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pulpit_Rock,_Lookout_Mountain,_Tenn.,_the_place_where_Jeff._Davis_addressed_the_Rebel_armies,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

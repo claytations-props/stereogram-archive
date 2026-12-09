@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5163.json",
+ "name": "'The Lookout', height 500 ft., near Beersheba Springs, Tenn",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5162.jpg",
+ "identifier": "STA-5163",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Beersheba Springs, Tennessee"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%27The_Lookout%27,_height_500_ft.,_near_Beersheba_Springs,_Tenn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5161.json",
+ "name": "Lulu Falls, on the top of Lookout Mountain, Tenn, by E. & H.T. Anthony (Firm)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5160.jpg",
+ "identifier": "STA-5161",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lookout Mountain, Tennessee"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lulu_Falls,_on_the_top_of_Lookout_Mountain,_Tenn,_by_E._%26_H.T._Anthony_(Firm).jpg"
+}

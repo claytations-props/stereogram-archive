@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5162.json",
+ "name": "View from the top of Lookout Mountain, looking down the Chattanooga Valley",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5161.jpg",
+ "identifier": "STA-5162",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lookout Mountain, Tennessee"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_from_the_top_of_Lookout_Mountain,_looking_down_the_Chattanooga_Valley,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
