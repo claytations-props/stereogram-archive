@@ -830,6 +830,14 @@ function drawSetPanel(){
     c.font='25px Georgia,serif';c.fillStyle='#d8cbaa';c.textAlign='right';c.fillText(String(s.indices.length),484,y+32);c.textAlign='left';
   });
   setTex.needsUpdate=true;
+  /* Round 24: the cabinet's page arrows never showed a spent state —
+     a tap at either end silently did nothing, while the flat wall
+     buttons disable at the ends (round 7). The arrow at a spent end
+     dims to a third of its brightness; drawSetPanel already runs on
+     every page change, so the dimming can never disagree with the
+     page. The disc style is untouched. */
+  setPagePrevBtn.userData.hit.userData.vis.material.opacity=setPanelPage<=0?0.35:1;
+  setPageNextBtn.userData.hit.userData.vis.material.opacity=setPanelPage>=pageCount-1?0.35:1;
 }
 // the cabinet's page buttons live INSIDE the frame, on the panel's
 // cleared bottom strip (rows end at 836px, panel y -0.38): disc and
