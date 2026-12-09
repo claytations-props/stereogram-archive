@@ -1,0 +1,20 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5226.json",
+ "name": "Quaker Meeting House, used by Washington as Hospital after a skirmish near (Croton Lake)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5225.jpg",
+ "identifier": "STA-5226",
+ "creator": {
+  "@type": "Person",
+  "name": "Washington as Hospital after a skirmish near (Croton Lake)"
+ },
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Westchester County, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Quaker_Meeting_House,_used_by_Washington_as_Hospital_after_a_skirmish_near_(Croton_Lake),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

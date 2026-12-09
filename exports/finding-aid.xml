@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5199</quantity>
+    <quantity>5216</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9890,6 +9890,46 @@
       <unittitle>Steamboat River Queen, Rocky Point, R.I</unittitle>
       <unitdate normal="1870/1880">c. 1875</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5207.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5211">
+     <did>
+      <unitid>STA-5211</unitid>
+      <unittitle>Views at Old Mill, Whitlockville, Westchester Co. N.Y</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5210.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5212">
+     <did>
+      <unitid>STA-5212</unitid>
+      <unittitle>View of the Harlem River from High Bridge, Westchester County</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5211.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5213">
+     <did>
+      <unitid>STA-5213</unitid>
+      <unittitle>View at Peekskill, Hudson River</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5212.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5214">
+     <did>
+      <unitid>STA-5214</unitid>
+      <unittitle>View off Mr. E. Scholl's veranda, looking east</unittitle>
+      <unitdate normal="1891">1891</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5213.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5216">
+     <did>
+      <unitid>STA-5216</unitid>
+      <unittitle>Rye Beach</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5215.jpg"/>
      </did>
     </c>
    </c>
@@ -32670,6 +32710,94 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5208.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5215">
+     <did>
+      <unitid>STA-5215</unitid>
+      <unittitle>E. Scholl esq. Rye, N.Y. 1891. (View of the house.)</unittitle>
+      <unitdate normal="1891">1891</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5214.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5217">
+     <did>
+      <unitid>STA-5217</unitid>
+      <unittitle>Peekskill on the Hudson</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5216.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5218">
+     <did>
+      <unitid>STA-5218</unitid>
+      <unittitle>Summer House and Rock</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5217.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5219">
+     <did>
+      <unitid>STA-5219</unitid>
+      <unittitle>Valley Green Hotel, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5218.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5220">
+     <did>
+      <unitid>STA-5220</unitid>
+      <unittitle>Hoyt Brothers, Katonah, N.Y. (Furniture Store.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5219.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5221">
+     <did>
+      <unitid>STA-5221</unitid>
+      <unittitle>Rev. Herny Ward Beecher's Cottage, Peekskill, N.Y</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5220.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5222">
+     <did>
+      <unitid>STA-5222</unitid>
+      <unittitle>Residence of R. Lathem, Esq. New Rochelle, N.Y</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5221.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5223">
+     <did>
+      <unitid>STA-5223</unitid>
+      <unittitle>View looking south-east on the Trestle Bridge, at East Tarry Town, N.Y. on the New York, Boston &amp; Montreal Railway, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1868/1878">c. 1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5222.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5224">
+     <did>
+      <unitid>STA-5224</unitid>
+      <unittitle>View looking south-east on the Trestle Bridge, at East Tarry Town, N.Y. on the New York, Boston &amp; Montreal Railway</unittitle>
+      <unitdate normal="1868/1878">c. 1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5223.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5225">
+     <did>
+      <unitid>STA-5225</unitid>
+      <unittitle>Looking West, from R.R. Whitlockville in distance</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5224.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5226">
+     <did>
+      <unitid>STA-5226</unitid>
+      <unittitle>Quaker Meeting House, used by Washington as Hospital after a skirmish near (Croton Lake)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5225.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -41648,6 +41776,14 @@
       <unittitle>Black Bear, Rocky Point, R.I</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5204.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5210">
+     <did>
+      <unitid>STA-5210</unitid>
+      <unittitle>Winter scene, Westchester County, N.Y</unittitle>
+      <unitdate normal="1862">1862</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5209.jpg"/>
      </did>
     </c>
    </c>

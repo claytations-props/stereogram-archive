@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5222.json",
+ "name": "Residence of R. Lathem, Esq. New Rochelle, N.Y",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5221.jpg",
+ "identifier": "STA-5222",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Rochelle, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_R._Lathem,_Esq._New_Rochelle,_N.Y,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

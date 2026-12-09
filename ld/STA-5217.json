@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5217.json",
+ "name": "Peekskill on the Hudson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5216.jpg",
+ "identifier": "STA-5217",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Peekskill, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Peekskill_on_the_Hudson,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

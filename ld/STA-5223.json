@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5223.json",
+ "name": "View looking south-east on the Trestle Bridge, at East Tarry Town, N.Y. on the New York, Boston & Montreal Railway, from Robert N. Dennis collection of stereoscopic views 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5222.jpg",
+ "identifier": "STA-5223",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Tarrytown, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_looking_south-east_on_the_Trestle_Bridge,_at_East_Tarry_Town,_N.Y._on_the_New_York,_Boston_%26_Montreal_Railway,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg"
+}
