@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5233</quantity>
+    <quantity>5243</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10002,6 +10002,38 @@
       <unittitle>Brooklyn ferry boat, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
       <unitdate normal="1862">1862</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5240.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5244">
+     <did>
+      <unitid>STA-5244</unitid>
+      <unittitle>Broad Cove, Isles of Shoals, by Davis Brothers</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5243.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5245">
+     <did>
+      <unitid>STA-5245</unitid>
+      <unittitle>Boats at Appledore, Isles of Shoals, by Davis Brothers</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5244.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5248">
+     <did>
+      <unitid>STA-5248</unitid>
+      <unittitle>South Gorge, Isles of Shoals (NYPL b11708085-G91F026 005F)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5247.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5252">
+     <did>
+      <unitid>STA-5252</unitid>
+      <unittitle>Isle of Shoals, N.H (NYPL b11708085-G91F026 001F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5251.jpg"/>
      </did>
     </c>
    </c>
@@ -32934,6 +32966,38 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5242.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5246">
+     <did>
+      <unitid>STA-5246</unitid>
+      <unittitle>Appledore House, Isles of Shoals (NYPL b11708085-G91F026 008F)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5245.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5247">
+     <did>
+      <unitid>STA-5247</unitid>
+      <unittitle>Appledore House, Isles of Shoals (NYPL b11708085-G91F026 003F)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5246.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5250">
+     <did>
+      <unitid>STA-5250</unitid>
+      <unittitle>Light House, White Island, East side, Isles of Shoals (NYPL b11708085-G91F026 006F)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5249.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5253">
+     <did>
+      <unitid>STA-5253</unitid>
+      <unittitle>Light House on White Island, by Davis Brothers 2</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5252.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -37339,6 +37403,22 @@
       <unittitle>Clam Bake, Rocky Point, R.I</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5203.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5249">
+     <did>
+      <unitid>STA-5249</unitid>
+      <unittitle>Group portrait, Isles of Shoals (NYPL b11708085-G91F026 033F)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5248.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5251">
+     <did>
+      <unitid>STA-5251</unitid>
+      <unittitle>Louis Wagner, the Isle of Shoal's murderer, with Sherif A.J. Cruton, of Farmington</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5250.jpg"/>
      </did>
     </c>
    </c>

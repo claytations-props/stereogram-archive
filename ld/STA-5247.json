@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5247.json",
+ "name": "Appledore House, Isles of Shoals (NYPL b11708085-G91F026 003F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5246.jpg",
+ "identifier": "STA-5247",
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Isles of Shoals, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Appledore_House,_Isles_of_Shoals_(NYPL_b11708085-G91F026_003F).tiff"
+}

@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5252.json",
+ "name": "Isle of Shoals, N.H (NYPL b11708085-G91F026 001F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5251.jpg",
+ "identifier": "STA-5252",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Isles of Shoals, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Isle_of_Shoals,_N.H_(NYPL_b11708085-G91F026_001F).tiff"
+}

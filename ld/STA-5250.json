@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5250.json",
+ "name": "Light House, White Island, East side, Isles of Shoals (NYPL b11708085-G91F026 006F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5249.jpg",
+ "identifier": "STA-5250",
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Isles of Shoals, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Light_House,_White_Island,_East_side,_Isles_of_Shoals_(NYPL_b11708085-G91F026_006F).tiff"
+}

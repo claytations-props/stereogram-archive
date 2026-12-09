@@ -1,0 +1,92 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5250.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Light House, White Island, East side, Isles of Shoals (NYPL b11708085-G91F026 006F)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1870"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Isles of Shoals, New Hampshire"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5250.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5250/canvas/1",
+   "type": "Canvas",
+   "width": 1252,
+   "height": 741,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5250/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5250/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5249.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1252,
+        "height": 741,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Light_House%2C_White_Island%2C_East_side%2C_Isles_of_Shoals_%28NYPL_b11708085-G91F026_006F%29.tiff/lossy-page1-1920px-Light_House%2C_White_Island%2C_East_side%2C_Isles_of_Shoals_%28NYPL_b11708085-G91F026_006F%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5250/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
