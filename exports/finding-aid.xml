@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5161</quantity>
+    <quantity>5172</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -9778,6 +9778,94 @@
       <unittitle>Point Lookout, with view of Battlefield and Tennessee River, by J. B. Linn</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5164.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5172">
+     <did>
+      <unitid>STA-5172</unitid>
+      <unittitle>Glen Ellis Falls, by Kilburn Brothers 3</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5171.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5173">
+     <did>
+      <unitid>STA-5173</unitid>
+      <unittitle>Glen Ellis Falls, by Kilburn Brothers 2</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5172.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5174">
+     <did>
+      <unitid>STA-5174</unitid>
+      <unittitle>Below Glen Ellis Falls, by John B. Heywood</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5173.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5175">
+     <did>
+      <unitid>STA-5175</unitid>
+      <unittitle>Glen Ellis Falls, near Glen House, White Mts, by Kilburn Brothers 3</unittitle>
+      <unitdate normal="1877/1889">1877–1889</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5174.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5176">
+     <did>
+      <unitid>STA-5176</unitid>
+      <unittitle>Glen Ellis Falls, White Mountains, N.H, by Bierstadt Brothers 2</unittitle>
+      <unitdate normal="1864/1866">1864–1866</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5175.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5177">
+     <did>
+      <unitid>STA-5177</unitid>
+      <unittitle>Glen Ellis Falls, by White, Franklin, 1813-1870</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5176.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5178">
+     <did>
+      <unitid>STA-5178</unitid>
+      <unittitle>Winter view at Glen Ellis Falls, White Mts. N.H, by Adams, S. F., b. 1844</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5177.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5179">
+     <did>
+      <unitid>STA-5179</unitid>
+      <unittitle>Glen Ellis Falls, White Mountains, N.H, by Adams, S. F., b. 1844</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5178.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5180">
+     <did>
+      <unitid>STA-5180</unitid>
+      <unittitle>Glen Ellis Falls (NYPL b11708214-G91F009 091F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5179.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5181">
+     <did>
+      <unitid>STA-5181</unitid>
+      <unittitle>Glen Ellis Falls (NYPL b11708214-G91F009 075F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5180.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5182">
+     <did>
+      <unitid>STA-5182</unitid>
+      <unittitle>Glen Ellis Falls, near Glen House, White Mts (NYPL b11708214-G91F009 120F)</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5181.jpg"/>
      </did>
     </c>
    </c>

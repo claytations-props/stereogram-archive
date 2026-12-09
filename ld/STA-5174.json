@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5174.json",
+ "name": "Below Glen Ellis Falls, by John B. Heywood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5173.jpg",
+ "identifier": "STA-5174",
+ "creator": {
+  "@type": "Person",
+  "name": "John B. Heywood"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Ellis Falls, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Below_Glen_Ellis_Falls,_by_John_B._Heywood.jpg"
+}

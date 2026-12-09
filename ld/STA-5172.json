@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5172.json",
+ "name": "Glen Ellis Falls, by Kilburn Brothers 3",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5171.jpg",
+ "identifier": "STA-5172",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn Brothers"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Ellis Falls, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Glen_Ellis_Falls,_by_Kilburn_Brothers_3.jpg"
+}

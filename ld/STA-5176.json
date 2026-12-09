@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5176.json",
+ "name": "Glen Ellis Falls, White Mountains, N.H, by Bierstadt Brothers 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5175.jpg",
+ "identifier": "STA-5176",
+ "creator": {
+  "@type": "Person",
+  "name": "Bierstadt Brothers"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Ellis Falls, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Glen_Ellis_Falls,_White_Mountains,_N.H,_by_Bierstadt_Brothers_2.jpg"
+}

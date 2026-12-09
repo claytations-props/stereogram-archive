@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5178.json",
+ "name": "Winter view at Glen Ellis Falls, White Mts. N.H, by Adams, S. F., b. 1844",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5177.jpg",
+ "identifier": "STA-5178",
+ "creator": {
+  "@type": "Person",
+  "name": "Adams, S. F."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Ellis Falls, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Winter_view_at_Glen_Ellis_Falls,_White_Mts._N.H,_by_Adams,_S._F.,_b._1844.jpg"
+}
