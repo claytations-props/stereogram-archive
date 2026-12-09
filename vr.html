@@ -111,6 +111,7 @@ a{color:var(--brass)}
       <button id="browseBtn">Browse the shelves</button>
       <button id="recBtn">Catalogue card: off</button>
       <button id="saveBtn" aria-pressed="false">♡ Save</button>
+      <button id="flatSoundBtn">Sound: On</button>
     </div>
     <div class="kbdhint" id="kbdHint">Arrow keys step &middot; Shift + Arrow jumps &middot; Home / End first / last &middot; / focuses Find</div>
   </div>
@@ -1304,9 +1305,19 @@ function navShow(pos){
   showPos(pos);
 }
 vrBtn.addEventListener('click',()=>ensureProjAudio());
+/* Round 24: the projector slide-change sound fires on the flat page
+   too — startProjChange calls ensureProjAudio and playProjSound on
+   every card step — but its only mute control lived inside the VR
+   landing, which startFlat hides, so a flat visitor heard the clunk
+   from the second step onward with no way to silence it short of
+   muting the tab. The flat control bar gets the same switch, on the
+   same localStorage key, so the two buttons can never disagree. */
 const soundBtn=document.getElementById('soundBtn');
-function syncSoundBtn(){if(soundBtn)soundBtn.textContent='Sound: '+(projSoundOn()?'On':'Off');}
-if(soundBtn)soundBtn.onclick=()=>{try{localStorage.setItem('stereoSound',projSoundOn()?'0':'1');}catch(e){}syncSoundBtn();ensureProjAudio();};
+const flatSoundBtn=document.getElementById('flatSoundBtn');
+function syncSoundBtn(){const t='Sound: '+(projSoundOn()?'On':'Off');if(soundBtn)soundBtn.textContent=t;if(flatSoundBtn)flatSoundBtn.textContent=t;}
+function toggleSound(){try{localStorage.setItem('stereoSound',projSoundOn()?'0':'1');}catch(e){}syncSoundBtn();ensureProjAudio();}
+if(soundBtn)soundBtn.onclick=toggleSound;
+if(flatSoundBtn)flatSoundBtn.onclick=toggleSound;
 syncSoundBtn();
 const next=()=>navShow(curPos+1),prev=()=>navShow(curPos-1);
 /* The flat buttons follow the state they are in, like the keyboard
