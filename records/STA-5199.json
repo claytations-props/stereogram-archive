@@ -1,0 +1,69 @@
+{
+ "title": "The Observatory, Rocky Point",
+ "place": "Rocky Point, Rhode Island",
+ "year": "c. 1870",
+ "sy": 1870,
+ "era": "mid",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Observatory%2C_Rocky_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-The_Observatory%2C_Rocky_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/8/83/The_Observatory%2C_Rocky_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:The_Observatory,_Rocky_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1373,
+ "id": "STA-5199",
+ "rect": "rect/5198.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.1,
+ "rot": 0.01,
+ "range": 1.73,
+ "f": 1.0,
+ "depth": "Moderate",
+ "va": 1.0695,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/The_Observatory%2C_Rocky_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-The_Observatory%2C_Rocky_Point%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.0695,
+  "L": [
+   0.36875,
+   0.0,
+   0.11276,
+   0.0,
+   0.687435,
+   0.213396
+  ],
+  "R": [
+   0.369483,
+   0.000893,
+   0.505167,
+   -0.004584,
+   0.690121,
+   0.216714
+  ],
+  "g": [
+   1.0,
+   0.9612
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.01° of rotation. Depth measured moderate (1.73% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1870~",
+ "date_start": 1865,
+ "date_end": 1875,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10081000,
+ "source_revision_id": null,
+ "source_sha1": "247ca855831c93ebb4225341deba8d78b811bbc5"
+}
