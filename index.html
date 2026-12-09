@@ -1019,7 +1019,7 @@ $("#prevB").onclick=()=>step(-1);$("#nextB").onclick=()=>step(1);
    time through a long result list; the Parlor got jump buttons in
    round 4, the gallery viewer gets the same ten-card jump here. */
 $("#vPrev10").onclick=()=>step(-10);$("#vNext10").onclick=()=>step(10);
-function closeViewer(){$("#viewer").classList.remove("open");document.body.style.overflow="";stopWig();setFs(false);try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}if(lastFocus&&lastFocus.focus)lastFocus.focus();}
+function closeViewer(){$("#viewer").classList.remove("open");document.body.style.overflow="";stopWig();setFs(false);try{history.replaceState(null,"",location.pathname+location.search)}catch(e){}/* Round 24: saving from the viewer rebuilds the grid underneath, so the element focus was on can be detached by the time the viewer closes — focusing it then is a silent no-op and Tab restarts at the top (the grid's own save toggle already re-focuses this way, round 14). A detached opener falls back to the current card in the current view, or the card that slid into its place. */if(lastFocus&&lastFocus.isConnected)lastFocus.focus();else{const scope=document.getElementById(state.view==="timeline"?"tlm":"grid");const cards=scope?[...scope.querySelectorAll(".card")]:[];const d=cur();const el=(d&&cards.find(x=>x.dataset.id===d.id))||cards[Math.min(vi,cards.length-1)];if(el)el.focus();}}
 $("#vClose").onclick=closeViewer;
 /* Full-screen focus: the picture fills the screen and the header, the
    mode row, and the record below all get out of the way. The button,
