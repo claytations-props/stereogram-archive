@@ -500,3 +500,27 @@ scout's substring match missed it); still thin against 145 files.
 186. **Los Angeles and Ventura Counties and vicinity** — `Category:NYPL Stereoscopic views of Los Angeles and Ventura Counties and vicinity` — 145 files — `--query "Los Angeles stereoscopic view" --count 40` — 21 existing cards; downtown, missions, coast, Dennis provenance — status: RUN 2026-12-08 (wave34-losangeles): harvested 40 candidates, 6 passed, 2 held (Crop of Main Street jpg+png — photo boxes not found), 41 duplicates, 0 license skips, 1 error (Crop of Main Street jpg — OpenCV resize on empty image); thin vein, search pool mostly exhausted; merged 6 as STA-5128–STA-5133; years 1870–1909 kept (CreatedDate/Coverage range); places → Los Angeles, California; shelves: CAND-04/07/10 → cities; 5 tagged, 1 held untagged (STA-5130 house only)
 187. **Wissahickon Creek, Philadelphia** — `Category:NYPL Stereoscopic views of Wissahickon Creek, Philadelphia` — 109 files — `--query "Wissahickon Creek stereoscopic view" --count 40` — 0 existing cards; creek, gorge, bridges, Dennis provenance — status: RUN 2026-12-08 (wave34-wissahickon): harvested 40 candidates, 24 passed, 1 held (Wissahickon Creek — rotation 0.65°), 15 duplicates, 0 errors; review dropped 6 (CAND-09/23/25 same double-bridge view as CAND-10; CAND-12 same mill-bridge view as CAND-07; CAND-29 same Wissahickon Hall view as CAND-36; CAND-11 review hold — rect is the card-mount text 'American Scenery', not the photo); merged 18 as STA-5134–STA-5151; years 1860 kept (Coverage 1860?–1885?); date-guard: CAND-39 → Undated (Moran 1831–1903 life dates); places: creek views → Wissahickon Creek, Pennsylvania, Hall/Lane → Philadelphia, Pennsylvania; shelves: CAND-15/33/36/37/38 → water, CAND-31/40 → cities; 16 tagged, 2 held untagged (STA-5145 road only; STA-5148 fountain only)
 188. **Lookout Mountain, Tennessee, and vicinity** — `Category:NYPL Stereoscopic views of Lookout Mountain, Tennessee, and vicinity` — 100 files — `--query "Lookout Mountain stereoscopic view" --count 40` — 0 existing cards; mountain, Civil War battlefield, Chattanooga area, Dennis provenance — status: QUEUED
+
+Scouted 2026-12-09 (nightly run, queue at 1 vein, below the 5-vein
+threshold): eight more Dennis-provenance place veins. Fresh scout run
+(staging/scout_wave35.py, output staging/scout-wave35.json): 461 NYPL
+"Stereoscopic views of" categories, 122 fresh veins with >=10 files and
+0 existing cards after excluding the 169 categories already in the
+queue. Skipped as veins for now: arches, bridges and tunnels in Central
+Park (286) and Bethesda Fountain and the Terrace, Central Park (229) —
+both overlap the Central Park cards already merged (waves 18/33);
+Yellowstone National Park, Wyoming (140) — overlaps Yellowstone;
+Sierra Nevada Mountain locales (118) — overlaps Yosemite; Bethlehem,
+N.H. (142) — overlaps wave14-bethlehem's mostly-NH pull; "New York and
+other locations" (146) — vague. Also verified but not yet queued:
+Hawaii (83), Wellesley MA (76), Western Massachusetts (95), western
+New York State (94).
+
+189. **Glen Ellis Falls** — `Category:NYPL Stereoscopic views of Glen Ellis Falls` — 101 files — `--query "Glen Ellis Falls stereoscopic view" --count 40` — 0 existing cards; falls, gorge, White Mountains, Dennis provenance — status: QUEUED
+190. **Monadnock Mountain, N.H.** — `Category:NYPL Stereoscopic views of Monadnock Mountain, N.H.` — 92 files — `--query "Monadnock Mountain stereoscopic view" --count 40` — 0 existing cards; mountain, summit views, Dennis provenance — status: QUEUED
+191. **Rocky Point (Warwick township), Rhode Island** — `Category:NYPL Stereoscopic views of Rocky Point (Warwick township), Rhode Island` — 92 files — `--query "Rocky Point stereoscopic view" --count 40` — 0 existing cards; shore resort, Narragansett Bay, Dennis provenance — status: QUEUED
+192. **Westchester County, N.Y** — `Category:NYPL Stereoscopic views of Westchester County, N.Y` — 91 files — `--query "Westchester County stereoscopic view" --count 40` — 0 existing cards; Hudson River towns, downtowns, Dennis provenance — status: QUEUED
+193. **Brooklyn Navy Yard and harbor scenes** — `Category:NYPL Stereoscopic views of Brooklyn Navy Yard and harbor scenes` — 94 files — `--query "Brooklyn Navy Yard stereoscopic view" --count 40` — 0 existing cards; navy yard, harbor, ships, Dennis provenance — status: QUEUED
+194. **The Isles of Shoals** — `Category:NYPL Stereoscopic views of the Isles of Shoals` — 84 files — `--query "Isles of Shoals stereoscopic view" --count 40` — 0 existing cards; islands, lighthouse, shore, Dennis provenance — status: QUEUED
+195. **Orange, New Jersey and vicinity** — `Category:NYPL Stereoscopic views of Orange, New Jersey and vicinity` — 86 files — `--query "Orange New Jersey stereoscopic view" --count 40` — 0 existing cards; downtown, suburbs, Dennis provenance — status: QUEUED
+196. **Litchfield County, Connecticut** — `Category:NYPL Stereoscopic views of Litchfield County, Connecticut` — 77 files — `--query "Litchfield County stereoscopic view" --count 40` — 0 existing cards; towns, hills, Dennis provenance — status: QUEUED
