@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5314.json",
+ "name": "(A view of) date palms, Queens Hospital, Honolulu",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5313.jpg",
+ "identifier": "STA-5314",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Honolulu, Hawaii"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:(A_view_of)_date_palms,_Queens_Hospital,_Honolulu,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

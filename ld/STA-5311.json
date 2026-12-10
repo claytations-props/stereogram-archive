@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5311.json",
+ "name": "A sugar-cane mill, Hawaii. (Geo. Unit no. 19A), by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5310.jpg",
+ "identifier": "STA-5311",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1920",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hawaii"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_sugar-cane_mill,_Hawaii._(Geo._Unit_no._19A),_by_Keystone_View_Company.jpg"
+}

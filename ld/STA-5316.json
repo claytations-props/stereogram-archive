@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5316.json",
+ "name": "The crater of Mauna Loa, Hawaii. (Geo. Unit no. 19A), by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5315.jpg",
+ "identifier": "STA-5316",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1920",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mauna Loa, Hawaii"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_crater_of_Mauna_Loa,_Hawaii._(Geo._Unit_no._19A),_by_Keystone_View_Company.jpg"
+}

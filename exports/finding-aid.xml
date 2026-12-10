@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5293</quantity>
+    <quantity>5310</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10132,6 +10132,14 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5300.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5306">
+     <did>
+      <unitid>STA-5306</unitid>
+      <unittitle>On the beautiful Mauna Loa Creek, Hawaii</unittitle>
+      <unitdate normal="1886/1896">c. 1891</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5305.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -14031,6 +14039,30 @@
       <unittitle>South Western view, by Scripture, G. H. (George H.), 1839-1929</unittitle>
       <unitdate normal="1860/1877">1860–1877</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5197.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5307">
+     <did>
+      <unitid>STA-5307</unitid>
+      <unittitle>Papaia (papaya) trees in the Mauna Loa Valley, Hawaii</unittitle>
+      <unitdate normal="1896/1906">c. 1901</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5306.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5316">
+     <did>
+      <unitid>STA-5316</unitid>
+      <unittitle>The crater of Mauna Loa, Hawaii. (Geo. Unit no. 19A), by Keystone View Company</unittitle>
+      <unitdate normal="1920">1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5315.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5318">
+     <did>
+      <unitid>STA-5318</unitid>
+      <unittitle>Stones and lava thrown upwards - eruption of Mokuaweoweo volcano, Hawaii, July 4-21, 1899, by Underwood &amp; Underwood</unittitle>
+      <unitdate normal="1899">1899</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5317.jpg"/>
      </did>
     </c>
    </c>
@@ -33374,6 +33406,38 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5302.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5313">
+     <did>
+      <unitid>STA-5313</unitid>
+      <unittitle>Avenue of date palms, Honolulu, Hawaii, by Atlas View Co.</unittitle>
+      <unitdate normal="1915/1925">c. 1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5312.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5314">
+     <did>
+      <unitid>STA-5314</unitid>
+      <unittitle>(A view of) date palms, Queens Hospital, Honolulu</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5313.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5315">
+     <did>
+      <unitid>STA-5315</unitid>
+      <unittitle>Palace?</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5314.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5320">
+     <did>
+      <unitid>STA-5320</unitid>
+      <unittitle>Iolani Palace and grounds, Honolulu, H.I</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5319.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -37811,6 +37875,22 @@
       <unittitle>A parade with wagons, men dressed as militia and a band, by Sheldon, K. T. (King T.)</unittitle>
       <unitdate normal="1875/1885">c. 1880</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5294.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5305">
+     <did>
+      <unitid>STA-5305</unitid>
+      <unittitle>Chinamen harvesting rice, Hawaii, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1905/1915">c. 1910</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5304.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5309">
+     <did>
+      <unitid>STA-5309</unitid>
+      <unittitle>Hawaiian school children</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5308.jpg"/>
      </did>
     </c>
    </c>
@@ -42400,6 +42480,62 @@
       <unittitle>West end from the north, by Landon, S. C. (Seth C.)</unittitle>
       <unitdate normal="1865/1875">1865–1875</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5295.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5304">
+     <did>
+      <unitid>STA-5304</unitid>
+      <unittitle>Rice fields near Honolulu, Hawaii</unittitle>
+      <unitdate normal="1896/1906">c. 1901</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5303.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5308">
+     <did>
+      <unitid>STA-5308</unitid>
+      <unittitle>Banana trees, Hawaii, by Keystone View Company</unittitle>
+      <unitdate normal="1920">1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5307.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5310">
+     <did>
+      <unitid>STA-5310</unitid>
+      <unittitle>In the heart of a banana plantation, Hawaiian Islands</unittitle>
+      <unitdate normal="1891/1901">c. 1896</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5309.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5311">
+     <did>
+      <unitid>STA-5311</unitid>
+      <unittitle>A sugar-cane mill, Hawaii. (Geo. Unit no. 19A), by Keystone View Company</unittitle>
+      <unitdate normal="1920">1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5310.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5312">
+     <did>
+      <unitid>STA-5312</unitid>
+      <unittitle>A picturesque Hawaiian railway scene</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5311.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5317">
+     <did>
+      <unitid>STA-5317</unitid>
+      <unittitle>A cocoanut (coconut) grove, Honolulu</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5316.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5319">
+     <did>
+      <unitid>STA-5319</unitid>
+      <unittitle>A night blooming flower of the Sandwich Islands</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5318.jpg"/>
      </did>
     </c>
    </c>

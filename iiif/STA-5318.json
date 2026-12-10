@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5318.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Stones and lava thrown upwards - eruption of Mokuaweoweo volcano, Hawaii, July 4-21, 1899, by Underwood & Underwood"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Underwood & Underwood"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1899"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Mokuaweoweo, Hawaii"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5318.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5318/canvas/1",
+   "type": "Canvas",
+   "width": 1512,
+   "height": 499,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5318/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5318/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5317.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1512,
+        "height": 499,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Stones_and_lava_thrown_upwards_-_eruption_of_Mokuaweoweo_volcano%2C_Hawaii%2C_July_4-21%2C_1899%2C_by_Underwood_%26_Underwood.png/1920px-Stones_and_lava_thrown_upwards_-_eruption_of_Mokuaweoweo_volcano%2C_Hawaii%2C_July_4-21%2C_1899%2C_by_Underwood_%26_Underwood.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5318/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

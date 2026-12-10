@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5313.json",
+ "name": "Avenue of date palms, Honolulu, Hawaii, by Atlas View Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5312.jpg",
+ "identifier": "STA-5313",
+ "creator": {
+  "@type": "Person",
+  "name": "Atlas View Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Honolulu, Hawaii"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Avenue_of_date_palms,_Honolulu,_Hawaii,_by_Atlas_View_Co..jpg"
+}

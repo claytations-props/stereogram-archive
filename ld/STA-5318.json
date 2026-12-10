@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5318.json",
+ "name": "Stones and lava thrown upwards - eruption of Mokuaweoweo volcano, Hawaii, July 4-21, 1899, by Underwood & Underwood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5317.jpg",
+ "identifier": "STA-5318",
+ "creator": {
+  "@type": "Person",
+  "name": "Underwood & Underwood"
+ },
+ "dateCreated": "1899",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mokuaweoweo, Hawaii"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Stones_and_lava_thrown_upwards_-_eruption_of_Mokuaweoweo_volcano,_Hawaii,_July_4-21,_1899,_by_Underwood_%26_Underwood.png"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5308.json",
+ "name": "Banana trees, Hawaii, by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5307.jpg",
+ "identifier": "STA-5308",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1920",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hawaii"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Banana_trees,_Hawaii,_by_Keystone_View_Company.jpg"
+}
