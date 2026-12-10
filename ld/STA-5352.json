@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5352.json",
+ "name": "View of a residential house, by Charles R. Barton",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5351.jpg",
+ "identifier": "STA-5352",
+ "creator": {
+  "@type": "Person",
+  "name": "Charles R. Barton"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_residential_house,_by_Charles_R._Barton.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5343.json",
+ "name": "High school, Hancock",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5342.jpg",
+ "identifier": "STA-5343",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hancock, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:High_school,_Hancock,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

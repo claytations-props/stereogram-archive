@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5327</quantity>
+    <quantity>5343</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10138,6 +10138,38 @@
       <unittitle>On the beautiful Mauna Loa Creek, Hawaii</unittitle>
       <unitdate normal="1886/1896">c. 1891</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5305.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5339">
+     <did>
+      <unitid>STA-5339</unitid>
+      <unittitle>View of a covered bridge</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5338.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5345">
+     <did>
+      <unitid>STA-5345</unitid>
+      <unittitle>Mill River cascade, Leeds, Mass</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5344.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5347">
+     <did>
+      <unitid>STA-5347</unitid>
+      <unittitle>A boy standing inside a frozen fountain, Chicopee Falls</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5346.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5348">
+     <did>
+      <unitid>STA-5348</unitid>
+      <unittitle>Mt. Tom from the Connecticut River</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5347.jpg"/>
      </did>
     </c>
    </c>
@@ -33574,6 +33606,94 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5336.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5338">
+     <did>
+      <unitid>STA-5338</unitid>
+      <unittitle>General view along the Housatonic</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5337.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5340">
+     <did>
+      <unitid>STA-5340</unitid>
+      <unittitle>View down South St. in the winter</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5339.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5341">
+     <did>
+      <unitid>STA-5341</unitid>
+      <unittitle>View of a commercial store</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5340.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5342">
+     <did>
+      <unitid>STA-5342</unitid>
+      <unittitle>Chair shop</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5341.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5343">
+     <did>
+      <unitid>STA-5343</unitid>
+      <unittitle>High school, Hancock</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5342.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5344">
+     <did>
+      <unitid>STA-5344</unitid>
+      <unittitle>Cheney &amp; Waite's block</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5343.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5349">
+     <did>
+      <unitid>STA-5349</unitid>
+      <unittitle>"Two tenement" in Thorndike with owners at gate, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5348.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5350">
+     <did>
+      <unitid>STA-5350</unitid>
+      <unittitle>Interior of Marcus H. Rogers' residence, furniture, light fixtures, layout of rooms visible</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5349.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5351">
+     <did>
+      <unitid>STA-5351</unitid>
+      <unittitle>View of a commerical street, by Milan P. Warner (2)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5350.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5352">
+     <did>
+      <unitid>STA-5352</unitid>
+      <unittitle>View of a residential house, by Charles R. Barton</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5351.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5353">
+     <did>
+      <unitid>STA-5353</unitid>
+      <unittitle>View of a commerical street, by Milan P. Warner</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5352.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -42672,6 +42792,14 @@
       <unittitle>A night blooming flower of the Sandwich Islands</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5318.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5346">
+     <did>
+      <unitid>STA-5346</unitid>
+      <unittitle>Mill yard</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5345.jpg"/>
      </did>
     </c>
    </c>

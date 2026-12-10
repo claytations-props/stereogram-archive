@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5338.json",
+ "name": "General view along the Housatonic",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5337.jpg",
+ "identifier": "STA-5338",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Housatonic River, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_along_the_Housatonic,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
