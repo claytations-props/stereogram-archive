@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5271.json",
+ "name": "Entrance to Llwellyn Park, Orange, N.J, from Robert N. Dennis collection of stereoscopic views 3",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5270.jpg",
+ "identifier": "STA-5271",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Orange, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Entrance_to_Llwellyn_Park,_Orange,_N.J,_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg"
+}

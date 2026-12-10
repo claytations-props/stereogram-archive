@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5273.json",
+ "name": "Conrad's (?) Cottage, Llewellyn Park, Orange Mts",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5272.jpg",
+ "identifier": "STA-5273",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Orange, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Conrad%27s_(%3F)_Cottage,_Llewellyn_Park,_Orange_Mts,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

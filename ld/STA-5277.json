@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5277.json",
+ "name": "Summer House at Mr. Pillot's, Orange, N.J",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5276.jpg",
+ "identifier": "STA-5277",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Orange, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Summer_House_at_Mr._Pillot%27s,_Orange,_N.J,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5243</quantity>
+    <quantity>5267</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10034,6 +10034,38 @@
       <unittitle>Isle of Shoals, N.H (NYPL b11708085-G91F026 001F)</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5251.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5255">
+     <did>
+      <unitid>STA-5255</unitid>
+      <unittitle>View in the Orange Mts. showing a bridge crossing a creek</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5254.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5262">
+     <did>
+      <unitid>STA-5262</unitid>
+      <unittitle>Kimber's Gulch, near Unionville, Orange County, N.Y. (from below the New Jersey Midland R.R.)</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5261.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5266">
+     <did>
+      <unitid>STA-5266</unitid>
+      <unittitle>Entrance to Llwellyn Park, Orange, N.J, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5265.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5271">
+     <did>
+      <unitid>STA-5271</unitid>
+      <unittitle>Entrance to Llwellyn Park, Orange, N.J, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5270.jpg"/>
      </did>
     </c>
    </c>
@@ -32996,6 +33028,166 @@
       <unittitle>Light House on White Island, by Davis Brothers 2</unittitle>
       <unitdate normal="1865/1875">c. 1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5252.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5254">
+     <did>
+      <unitid>STA-5254</unitid>
+      <unittitle>View of a home in Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5253.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5256">
+     <did>
+      <unitid>STA-5256</unitid>
+      <unittitle>'The Eyrie.' Eagle Rock, Orange Mts., N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5255.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5257">
+     <did>
+      <unitid>STA-5257</unitid>
+      <unittitle>Llewellyn Park view, Orange Mts. View of a home</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5256.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5258">
+     <did>
+      <unitid>STA-5258</unitid>
+      <unittitle>Mr. Saxton's Residence, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5257.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5259">
+     <did>
+      <unitid>STA-5259</unitid>
+      <unittitle>Entrance to Llwellyn Park, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5258.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5260">
+     <did>
+      <unitid>STA-5260</unitid>
+      <unittitle>Residence of Mr. Greenleaf, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5259.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5261">
+     <did>
+      <unitid>STA-5261</unitid>
+      <unittitle>Residence of Mr. Judson, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5260.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5263">
+     <did>
+      <unitid>STA-5263</unitid>
+      <unittitle>Sycamore Cottage, Valley Road, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5262.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5264">
+     <did>
+      <unitid>STA-5264</unitid>
+      <unittitle>Mr. Sheldon's Residence, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5263.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5265">
+     <did>
+      <unitid>STA-5265</unitid>
+      <unittitle>Residence of Mr. Jas. Trippe, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5264.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5267">
+     <did>
+      <unitid>STA-5267</unitid>
+      <unittitle>Mr. Heckster's Residence, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5266.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5268">
+     <did>
+      <unitid>STA-5268</unitid>
+      <unittitle>Residence of Mr. Aborn, Prospect St. Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5267.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5269">
+     <did>
+      <unitid>STA-5269</unitid>
+      <unittitle>Mr. Martin's Residence, Llwellyn Park, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5268.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5270">
+     <did>
+      <unitid>STA-5270</unitid>
+      <unittitle>Mr. Smallwood's Residence, Centre St., Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5269.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5272">
+     <did>
+      <unitid>STA-5272</unitid>
+      <unittitle>Residence of Mr. Allen, Main St. Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5271.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5273">
+     <did>
+      <unitid>STA-5273</unitid>
+      <unittitle>Conrad's (?) Cottage, Llewellyn Park, Orange Mts</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5272.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5274">
+     <did>
+      <unitid>STA-5274</unitid>
+      <unittitle>Residence of Mr. Tompkins, Prospect St. Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5273.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5275">
+     <did>
+      <unitid>STA-5275</unitid>
+      <unittitle>Residence of Mr. Gilmore, Fremont Ave., Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5274.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5276">
+     <did>
+      <unitid>STA-5276</unitid>
+      <unittitle>Residence of Mr. E. Hooker, Fremont Ave., Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5275.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5277">
+     <did>
+      <unitid>STA-5277</unitid>
+      <unittitle>Summer House at Mr. Pillot's, Orange, N.J</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5276.jpg"/>
      </did>
     </c>
    </c>
