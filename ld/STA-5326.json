@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5326.json",
+ "name": "View of a residence(?) at Wellesley College, by Lewis, Thomas, d. 1901",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5325.jpg",
+ "identifier": "STA-5326",
+ "creator": {
+  "@type": "Person",
+  "name": "Lewis, Thomas"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wellesley, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_residence(%3F)_at_Wellesley_College,_by_Lewis,_Thomas,_d._1901.jpg"
+}

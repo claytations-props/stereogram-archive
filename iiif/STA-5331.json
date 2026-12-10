@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5331.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Avenue, Hunnewell's French Garden, Wellesley, Mass, by Littleton View Co."
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Littleton View Co."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1870"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Wellesley, Massachusetts"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5331.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5331/canvas/1",
+   "type": "Canvas",
+   "width": 1508,
+   "height": 836,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5331/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5331/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5330.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1508,
+        "height": 836,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Avenue%2C_Hunnewell%27s_French_Garden%2C_Wellesley%2C_Mass%2C_by_Littleton_View_Co..jpg/1920px-Avenue%2C_Hunnewell%27s_French_Garden%2C_Wellesley%2C_Mass%2C_by_Littleton_View_Co..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5331/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5310</quantity>
+    <quantity>5327</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -33436,6 +33436,142 @@
       <unittitle>Iolani Palace and grounds, Honolulu, H.I</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5319.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5321">
+     <did>
+      <unitid>STA-5321</unitid>
+      <unittitle>Hunnewell's residence, Wellesley, Mass</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5320.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5322">
+     <did>
+      <unitid>STA-5322</unitid>
+      <unittitle>Hunnewell's Italian Gardens, Wellesley, Mass, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5321.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5323">
+     <did>
+      <unitid>STA-5323</unitid>
+      <unittitle>Hunnewell's Italian Gardens, Wellesley, Mass</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5322.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5324">
+     <did>
+      <unitid>STA-5324</unitid>
+      <unittitle>Hunnewell Jr.'s residence, Wellesley, Mass</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5323.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5325">
+     <did>
+      <unitid>STA-5325</unitid>
+      <unittitle>View of Wellesley College campus, by Lewis, Thomas, d. 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5324.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5326">
+     <did>
+      <unitid>STA-5326</unitid>
+      <unittitle>View of a residence(?) at Wellesley College, by Lewis, Thomas, d. 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5325.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5327">
+     <did>
+      <unitid>STA-5327</unitid>
+      <unittitle>The Wellesley College from Hunnewell's Italian Gardens, Mass, by Littleton View Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5326.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5328">
+     <did>
+      <unitid>STA-5328</unitid>
+      <unittitle>Hunnewell's Italian Gardens, Wellesley, Mass, by Littleton View Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5327.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5329">
+     <did>
+      <unitid>STA-5329</unitid>
+      <unittitle>View in Hunnewell's French Garden, Wellesley, Mass, by Littleton View Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5328.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5330">
+     <did>
+      <unitid>STA-5330</unitid>
+      <unittitle>View of an interior courtyard and archways at Wellesley College, by Lewis, Thomas, d. 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5329.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5331">
+     <did>
+      <unitid>STA-5331</unitid>
+      <unittitle>Avenue, Hunnewell's French Garden, Wellesley, Mass, by Littleton View Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5330.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5332">
+     <did>
+      <unitid>STA-5332</unitid>
+      <unittitle>View in Mr. Hunnewell's grounds, Wellesley, Mass, by Kilburn Brothers</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5331.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5333">
+     <did>
+      <unitid>STA-5333</unitid>
+      <unittitle>A poem in trees, Hunnewell's ground's, Wellesley, Mass., U.S.A, by Underwood &amp; Underwood 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5332.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5334">
+     <did>
+      <unitid>STA-5334</unitid>
+      <unittitle>Hunnewell's Gardens</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5333.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5335">
+     <did>
+      <unitid>STA-5335</unitid>
+      <unittitle>The artist's dream, Hunnewell's Gardens, Wellesley, Mass, by Jarvis, J. F. (John F.), b. 1850</unittitle>
+      <unitdate normal="1884">1884</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5334.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5336">
+     <did>
+      <unitid>STA-5336</unitid>
+      <unittitle>A sweet memory of a summer day, Hunnewell's Gardens, Wellesley, Mass, by Chase, W. M. (William M.), 1818 - 9-1905</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5335.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5337">
+     <did>
+      <unitid>STA-5337</unitid>
+      <unittitle>Hunnewell's Gardens, Lake Waban, Wellesley, Mass, by Chase, W. M. (William M.), 1818 - 9-1905</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5336.jpg"/>
      </did>
     </c>
    </c>

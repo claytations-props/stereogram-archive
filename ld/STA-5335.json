@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5335.json",
+ "name": "The artist's dream, Hunnewell's Gardens, Wellesley, Mass, by Jarvis, J. F. (John F.), b. 1850",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5334.jpg",
+ "identifier": "STA-5335",
+ "creator": {
+  "@type": "Person",
+  "name": "Jarvis, J. F. (John F.)"
+ },
+ "dateCreated": "1884",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wellesley, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_artist%27s_dream,_Hunnewell%27s_Gardens,_Wellesley,_Mass,_by_Jarvis,_J._F._(John_F.),_b._1850.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5330.json",
+ "name": "View of an interior courtyard and archways at Wellesley College, by Lewis, Thomas, d. 1901",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5329.jpg",
+ "identifier": "STA-5330",
+ "creator": {
+  "@type": "Person",
+  "name": "Lewis, Thomas"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wellesley, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_an_interior_courtyard_and_archways_at_Wellesley_College,_by_Lewis,_Thomas,_d._1901.jpg"
+}

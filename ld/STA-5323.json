@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5323.json",
+ "name": "Hunnewell's Italian Gardens, Wellesley, Mass",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5322.jpg",
+ "identifier": "STA-5323",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wellesley, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hunnewell%27s_Italian_Gardens,_Wellesley,_Mass,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

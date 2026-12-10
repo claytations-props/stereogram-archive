@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5336.json",
+ "name": "A sweet memory of a summer day, Hunnewell's Gardens, Wellesley, Mass, by Chase, W. M. (William M.), 1818 - 9-1905",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5335.jpg",
+ "identifier": "STA-5336",
+ "creator": {
+  "@type": "Person",
+  "name": "Chase, W. M. (William M.), 1818 - 9-1905"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wellesley, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_sweet_memory_of_a_summer_day,_Hunnewell%27s_Gardens,_Wellesley,_Mass,_by_Chase,_W._M._(William_M.),_1818_-_9-1905.jpg"
+}
