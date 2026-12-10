@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5282.json",
+ "name": "Home of C.W. Bidwell, Watertown, Conn",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5281.jpg",
+ "identifier": "STA-5282",
+ "dateCreated": "1876",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Watertown, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Home_of_C.W._Bidwell,_Watertown,_Conn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

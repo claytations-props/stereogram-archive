@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5267</quantity>
+    <quantity>5293</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10066,6 +10066,70 @@
       <unittitle>Entrance to Llwellyn Park, Orange, N.J, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
       <unitdate normal="1858">1858</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5270.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5279">
+     <did>
+      <unitid>STA-5279</unitid>
+      <unittitle>Browns Falls, Cornwall, Conn</unittitle>
+      <unitdate normal="1880">1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5278.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5288">
+     <did>
+      <unitid>STA-5288</unitid>
+      <unittitle>Below the old saw mill near New Milford, (Conn.), by H. Ropes &amp; Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5287.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5289">
+     <did>
+      <unitid>STA-5289</unitid>
+      <unittitle>A portion of Bantam Falls (NYPL b11707677-G90F069 021ZF)</unittitle>
+      <unitdate normal="1880">1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5288.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5290">
+     <did>
+      <unitid>STA-5290</unitid>
+      <unittitle>Abram F. Palmer's mill dam, south of Cornwall Plain, by Seward J. Barnes</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5289.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5293">
+     <did>
+      <unitid>STA-5293</unitid>
+      <unittitle>South shore from the west, by Landon, S. C. (Seth C.)</unittitle>
+      <unitdate normal="1865/1875">1865–1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5292.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5297">
+     <did>
+      <unitid>STA-5297</unitid>
+      <unittitle>Bantam Falls, by Judd, J. L. (Jesse L.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5296.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5298">
+     <did>
+      <unitid>STA-5298</unitid>
+      <unittitle>Above the old saw mill near New Milford, Conn, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5297.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5301">
+     <did>
+      <unitid>STA-5301</unitid>
+      <unittitle>Bantam Lake, looking east - towards Island Hotel, by Landon, S. C. (Seth C.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5300.jpg"/>
      </did>
     </c>
    </c>
@@ -33190,6 +33254,126 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5276.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5278">
+     <did>
+      <unitid>STA-5278</unitid>
+      <unittitle>View of Watertown, Conn</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5277.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5280">
+     <did>
+      <unitid>STA-5280</unitid>
+      <unittitle>Cornwall Plain - church and Alger Institute</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5279.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5282">
+     <did>
+      <unitid>STA-5282</unitid>
+      <unittitle>Home of C.W. Bidwell, Watertown, Conn</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5281.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5283">
+     <did>
+      <unitid>STA-5283</unitid>
+      <unittitle>View of a general store at Thomaston, by James A. McDonald</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5282.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5284">
+     <did>
+      <unitid>STA-5284</unitid>
+      <unittitle>View on Main Street, West Winsted, by Sheldon, K. T. (King T.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5283.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5285">
+     <did>
+      <unitid>STA-5285</unitid>
+      <unittitle>View of a streets and large buildings, New Milford, by Landon, S. C. (Seth C.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5284.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5286">
+     <did>
+      <unitid>STA-5286</unitid>
+      <unittitle>View of house still standing (1876,) in Woodbury, Conn., formerly occupied by Rev. John Rutgers Marshall, Missionary and First Rector of St. Paul's Church. (...), by Heman Botsford</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5285.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5287">
+     <did>
+      <unitid>STA-5287</unitid>
+      <unittitle>View of a rural road at West Winsted, by Sheldon, K. T. (King T.)</unittitle>
+      <unitdate normal="1880/1890">c. 1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5286.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5291">
+     <did>
+      <unitid>STA-5291</unitid>
+      <unittitle>(Abram F. Palmer's shop in the pines below, south of Cornwall Plain or Pine Street, Andrew K. Palmer, s(t)anding on the back shop, by Seward J. Barnes</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5290.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5292">
+     <did>
+      <unitid>STA-5292</unitid>
+      <unittitle>Cong(regational) Church, Washington Green, by Landon, S. C. (Seth C.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5291.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5294">
+     <did>
+      <unitid>STA-5294</unitid>
+      <unittitle>North end of Main Street, N.M. (New Milford), by Landon, S. C. (Seth C.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5293.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5299">
+     <did>
+      <unitid>STA-5299</unitid>
+      <unittitle>Old school house, Main St., N.M. (New Milford), by Landon, S. C. (Seth C.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5298.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5300">
+     <did>
+      <unitid>STA-5300</unitid>
+      <unittitle>House, So. (south) Main St., N.M. (New Milford), by Landon, S. C. (Seth C.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5299.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5302">
+     <did>
+      <unitid>STA-5302</unitid>
+      <unittitle>A factory at West Winsted, by Sheldon, K. T. (King T.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5301.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5303">
+     <did>
+      <unitid>STA-5303</unitid>
+      <unittitle>Episcopal Church, South Street, by Judd, J. L. (Jesse L.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5302.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -37611,6 +37795,22 @@
       <unittitle>Louis Wagner, the Isle of Shoal's murderer, with Sherif A.J. Cruton, of Farmington</unittitle>
       <unitdate normal="1873">1873</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5250.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5281">
+     <did>
+      <unitid>STA-5281</unitid>
+      <unittitle>Group portrait of a men, two women and three girls</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5280.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5295">
+     <did>
+      <unitid>STA-5295</unitid>
+      <unittitle>A parade with wagons, men dressed as militia and a band, by Sheldon, K. T. (King T.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5294.jpg"/>
      </did>
     </c>
    </c>
@@ -42192,6 +42392,14 @@
       <unittitle>Winter scene, Westchester County, N.Y</unittitle>
       <unitdate normal="1862">1862</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5209.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5296">
+     <did>
+      <unitid>STA-5296</unitid>
+      <unittitle>West end from the north, by Landon, S. C. (Seth C.)</unittitle>
+      <unitdate normal="1865/1875">1865–1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5295.jpg"/>
      </did>
     </c>
    </c>

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5286.json",
+ "name": "View of house still standing (1876,) in Woodbury, Conn., formerly occupied by Rev. John Rutgers Marshall, Missionary and First Rector of St. Paul's Church. (...), by Heman Botsford",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5285.jpg",
+ "identifier": "STA-5286",
+ "creator": {
+  "@type": "Person",
+  "name": "Heman Botsford"
+ },
+ "dateCreated": "1876",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Woodbury, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_house_still_standing_(1876,)_in_Woodbury,_Conn.,_formerly_occupied_by_Rev._John_Rutgers_Marshall,_Missionary_and_First_Rector_of_St._Paul%27s_Church._(...),_by_Heman_Botsford.jpg"
+}

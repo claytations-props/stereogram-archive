@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5284.json",
+ "name": "View on Main Street, West Winsted, by Sheldon, K. T. (King T.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5283.jpg",
+ "identifier": "STA-5284",
+ "creator": {
+  "@type": "Person",
+  "name": "Sheldon, K. T. (King T.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "West Winsted, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_on_Main_Street,_West_Winsted,_by_Sheldon,_K._T._(King_T.).jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5300.json",
+ "name": "House, So. (south) Main St., N.M. (New Milford), by Landon, S. C. (Seth C.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5299.jpg",
+ "identifier": "STA-5300",
+ "creator": {
+  "@type": "Person",
+  "name": "Landon, S. C. (Seth C.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Milford, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:House,_So._(south)_Main_St.,_N.M._(New_Milford),_by_Landon,_S._C._(Seth_C.).jpg"
+}

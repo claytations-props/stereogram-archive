@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5283.json",
+ "name": "View of a general store at Thomaston, by James A. McDonald",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5282.jpg",
+ "identifier": "STA-5283",
+ "creator": {
+  "@type": "Person",
+  "name": "James A. McDonald"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Thomaston, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_general_store_at_Thomaston,_by_James_A._McDonald.jpg"
+}

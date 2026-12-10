@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5294.json",
+ "name": "North end of Main Street, N.M. (New Milford), by Landon, S. C. (Seth C.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5293.jpg",
+ "identifier": "STA-5294",
+ "creator": {
+  "@type": "Person",
+  "name": "Landon, S. C. (Seth C.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Milford, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:North_end_of_Main_Street,_N.M._(New_Milford),_by_Landon,_S._C._(Seth_C.).jpg"
+}

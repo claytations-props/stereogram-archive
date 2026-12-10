@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5287.json",
+ "name": "View of a rural road at West Winsted, by Sheldon, K. T. (King T.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5286.jpg",
+ "identifier": "STA-5287",
+ "creator": {
+  "@type": "Person",
+  "name": "Sheldon, K. T. (King T.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "West Winsted, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_rural_road_at_West_Winsted,_by_Sheldon,_K._T._(King_T.).jpg"
+}

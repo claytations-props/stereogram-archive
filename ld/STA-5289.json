@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5289.json",
+ "name": "A portion of Bantam Falls (NYPL b11707677-G90F069 021ZF)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5288.jpg",
+ "identifier": "STA-5289",
+ "dateCreated": "1880",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bantam Falls, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_portion_of_Bantam_Falls_(NYPL_b11707677-G90F069_021ZF).tiff"
+}

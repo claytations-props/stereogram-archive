@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5291.json",
+ "name": "(Abram F. Palmer's shop in the pines below, south of Cornwall Plain or Pine Street, Andrew K. Palmer, s(t)anding on the back shop, by Seward J. Barnes",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5290.jpg",
+ "identifier": "STA-5291",
+ "creator": {
+  "@type": "Person",
+  "name": "Seward J. Barnes"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cornwall, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:(Abram_F._Palmer%27s_shop_in_the_pines_below,_south_of_Cornwall_Plain_or_Pine_Street,_Andrew_K._Palmer,_s(t)anding_on_the_back_shop,_by_Seward_J._Barnes.jpg"
+}

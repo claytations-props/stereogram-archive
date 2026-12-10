@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5292.json",
+ "name": "Cong(regational) Church, Washington Green, by Landon, S. C. (Seth C.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5291.jpg",
+ "identifier": "STA-5292",
+ "creator": {
+  "@type": "Person",
+  "name": "Landon, S. C. (Seth C.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Washington, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cong(regational)_Church,_Washington_Green,_by_Landon,_S._C._(Seth_C.).jpg"
+}

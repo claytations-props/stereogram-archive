@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5303.json",
+ "name": "Episcopal Church, South Street, by Judd, J. L. (Jesse L.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5302.jpg",
+ "identifier": "STA-5303",
+ "creator": {
+  "@type": "Person",
+  "name": "Judd, J. L. (Jesse L.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Episcopal_Church,_South_Street,_by_Judd,_J._L._(Jesse_L.).jpg"
+}
