@@ -1,0 +1,115 @@
+{
+ "assignments": {
+  "STA-5338": {
+   "tags": [
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-5339": {
+   "tags": [
+    "covered bridge",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5340": {
+   "tags": [
+    "snow",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5341": {
+   "tags": [
+    "storefront",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5342": {
+   "tags": [
+    "factory",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5343": {
+   "tags": [
+    "schoolhouse",
+    "children"
+   ],
+   "conf": "high"
+  },
+  "STA-5344": {
+   "tags": [
+    "storefront",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5345": {
+   "tags": [
+    "waterfall",
+    "covered bridge"
+   ],
+   "conf": "high"
+  },
+  "STA-5346": {
+   "tags": [
+    "lumber yard",
+    "bridge",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-5347": {
+   "tags": [
+    "fountain",
+    "ice",
+    "snow"
+   ],
+   "conf": "high"
+  },
+  "STA-5348": {
+   "tags": [
+    "river",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-5349": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5351": {
+   "tags": [
+    "main street",
+    "storefront"
+   ],
+   "conf": "high"
+  },
+  "STA-5352": {
+   "tags": [
+    "house",
+    "storefront"
+   ],
+   "conf": "high"
+  },
+  "STA-5353": {
+   "tags": [
+    "main street",
+    "storefront"
+   ],
+   "conf": "high"
+  }
+ },
+ "held": {
+  "STA-5350": "room interior only, single term"
+ }
+}
