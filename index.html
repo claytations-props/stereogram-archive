@@ -878,9 +878,13 @@ function showCurrent(keepMode){
  /* Round 12: in a one-item result list the step arrows are no-ops that
     look live, so they read disabled there instead of silently doing
     nothing. The keyboard arrows still wrap, with the position line
-    ("Result 1 of 1") saying where they landed. */
+    ("Result 1 of 1") saying where they landed.
+    Round 25: the same fault one size up — in a list of ten or fewer
+    the ten-item jumps land exactly where they started, so they read
+    disabled there too (the Parlor flat row got the same rule). */
  const oneItem=currentList.length<=1;
- ["prevB","nextB","vPrev10","vNext10"].forEach(id=>{document.getElementById(id).disabled=oneItem;});
+ ["prevB","nextB"].forEach(id=>{document.getElementById(id).disabled=oneItem;});
+ ["vPrev10","vNext10"].forEach(id=>{document.getElementById(id).disabled=currentList.length<=10;});
  setMode(keepMode?mode:"pair");
  getRecord(b.id).then(rec=>{
   if(tk!==viewToken||!rec)return;
