@@ -937,6 +937,14 @@ function renderWall(){
   const total=curSet.indices.length;
   const pages=Math.max(1,Math.ceil(total/PAGE));
   wallPage=Math.max(0,Math.min(wallPage,pages-1));
+  /* Round 25: the wall's own page arrows were the last pair with no
+     spent state — a tap at either end silently did nothing, while the
+     flat buttons disable at the ends (round 7) and the cabinet arrows
+     dim (round 24). The arrow at a spent end dims the same way;
+     renderWall already runs on every page, set, and search change, so
+     the dimming can never disagree with the page. */
+  pagePrevBtn.userData.hit.userData.vis.material.opacity=wallPage<=0?0.35:1;
+  pageNextBtn.userData.hit.userData.vis.material.opacity=wallPage>=pages-1?0.35:1;
   drawIndicator();
   const start=wallPage*PAGE;
   for(let slot=0;slot<PAGE&&start+slot<total;slot++){
