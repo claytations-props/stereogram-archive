@@ -1031,8 +1031,20 @@ $("#vClose").onclick=closeViewer;
    them back. Esc leaves full screen first, then closes on a second
    press. */
 function setFs(on){
- const v=$("#viewer");v.classList.toggle("fs",on);
+ const v=$("#viewer");
+ /* Round 25: entering full screen hides the header — including the
+    focused Full screen button — and leaving hides the floating exit
+    button, so keyboard focus fell to the body either way and the next
+    Tab walked into the background page behind the modal viewer (the
+    round-8 trap only cycles while focus is already inside). Focus
+    moves to the control that replaces the hidden one: the exit button
+    on the way in, the Full screen button on the way out. Focus that
+    stays visible (the stage arrows) is left where it is. */
+ const ae=document.activeElement;
+ const stranded=!ae||ae===document.body||(on?!!ae.closest(".vhead,.vbot"):ae.id==="vFsExit");
+ v.classList.toggle("fs",on);
  const b=$("#vFs");b.textContent=on?"⛶ Exit full screen":"⛶ Full screen";b.setAttribute("aria-pressed",on?"true":"false");
+ if(stranded&&v.classList.contains("open"))(on?$("#vFsExit"):b).focus();
 }
 function toggleFs(){setFs(!$("#viewer").classList.contains("fs"))}
 $("#vFs").onclick=toggleFs;
