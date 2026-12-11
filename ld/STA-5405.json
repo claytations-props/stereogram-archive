@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5405.json",
+ "name": "Lower Glenerie Falls, Saugerties, N.Y, by New York Stereoscopic Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5404.jpg",
+ "identifier": "STA-5405",
+ "creator": {
+  "@type": "Person",
+  "name": "New York Stereoscopic Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Saugerties, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lower_Glenerie_Falls,_Saugerties,_N.Y,_by_New_York_Stereoscopic_Co..jpg"
+}

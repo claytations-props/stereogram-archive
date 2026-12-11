@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5395.json",
+ "name": "Residence of Geo. B. Sherman, Weathersfield, Vermont, Aug. 1885, by C. S. Sherman",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5394.jpg",
+ "identifier": "STA-5395",
+ "creator": {
+  "@type": "Person",
+  "name": "C. S. Sherman"
+ },
+ "dateCreated": "1885",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Weathersfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_Geo._B._Sherman,_Weathersfield,_Vermont,_Aug._1885,_by_C._S._Sherman.jpg"
+}

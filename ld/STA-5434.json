@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5434.json",
+ "name": "Dalles of the St. Croix River, Wisconsin. Devil's Chair, by Whitney's Gallery",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5433.jpg",
+ "identifier": "STA-5434",
+ "creator": {
+  "@type": "Person",
+  "name": "Whitney's Gallery"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Dalles of the St. Croix River, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Dalles_of_the_St._Croix_River,_Wisconsin._Devil%27s_Chair,_by_Whitney%27s_Gallery.jpg"
+}

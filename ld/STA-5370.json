@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5370.json",
+ "name": "Granite House, Rock City",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5369.jpg",
+ "identifier": "STA-5370",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rock City, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Granite_House,_Rock_City,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

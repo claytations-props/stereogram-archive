@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5446.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Interior view - Dining room of the Orphan's Home, Davenport, Iowa, by J. G. Evans"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "J. G. Evans"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "c. 1870"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Davenport, Iowa"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5446.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5446/canvas/1",
+   "type": "Canvas",
+   "width": 1502,
+   "height": 246,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5446/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5446/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5445.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1502,
+        "height": 246,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Interior_view_-_Dining_room_of_the_Orphan%27s_Home%2C_Davenport%2C_Iowa%2C_by_J._G._Evans.jpg/1920px-Interior_view_-_Dining_room_of_the_Orphan%27s_Home%2C_Davenport%2C_Iowa%2C_by_J._G._Evans.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5446/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

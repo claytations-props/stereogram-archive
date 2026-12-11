@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5416.json",
+ "name": "Aqueduct of the Delaware and Hudson Canal, over Rondout Creek, by E. & H.T. Anthony (Firm)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5415.jpg",
+ "identifier": "STA-5416",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rondout Creek, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Aqueduct_of_the_Delaware_and_Hudson_Canal,_over_Rondout_Creek,_by_E._%26_H.T._Anthony_(Firm).jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5444.json",
+ "name": "View of canal and locks, Keokuk, Iowa, by E. P. Libby 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5443.jpg",
+ "identifier": "STA-5444",
+ "creator": {
+  "@type": "Person",
+  "name": "E. P. Libby"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Keokuk, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_canal_and_locks,_Keokuk,_Iowa,_by_E._P._Libby_2.jpg"
+}

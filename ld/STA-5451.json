@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5451.json",
+ "name": "Couple sitting in front of their home, Waterloo, Iowa, by Hickox & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5450.jpg",
+ "identifier": "STA-5451",
+ "creator": {
+  "@type": "Person",
+  "name": "Hickox & Co."
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Waterloo, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Couple_sitting_in_front_of_their_home,_Waterloo,_Iowa,_by_Hickox_%26_Co..jpg"
+}

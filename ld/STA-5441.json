@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5441.json",
+ "name": "General view of New Richmond, by Jr. C. H.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5440.jpg",
+ "identifier": "STA-5441",
+ "creator": {
+  "@type": "Person",
+  "name": "Jr. C. H."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Richmond, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_of_New_Richmond,_by_Jr._C._H..jpg"
+}

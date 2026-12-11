@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5432.json",
+ "name": "Apple River Falls, Wisconsin, by F. E. Loomis",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5431.jpg",
+ "identifier": "STA-5432",
+ "creator": {
+  "@type": "Person",
+  "name": "F. E. Loomis"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Apple River Falls, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Apple_River_Falls,_Wisconsin,_by_F._E._Loomis.jpg"
+}

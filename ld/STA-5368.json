@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5368.json",
+ "name": "Cottages at 'Our Home,' Dansville, N.Y. - (Clover Nook.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5367.jpg",
+ "identifier": "STA-5368",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Dansville, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cottages_at_%27Our_Home,%27_Dansville,_N.Y._-_(Clover_Nook.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

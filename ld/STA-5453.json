@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5453.json",
+ "name": "Views of the Great Snow Blockade, near Lawler, on the Iowa & Dakota Division of the M. & St. P.R.R, by J. E. Rich",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5452.jpg",
+ "identifier": "STA-5453",
+ "creator": {
+  "@type": "Person",
+  "name": "J. E. Rich"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lawler, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Views_of_the_Great_Snow_Blockade,_near_Lawler,_on_the_Iowa_%26_Dakota_Division_of_the_M._%26_St._P.R.R,_by_J._E._Rich.jpg"
+}

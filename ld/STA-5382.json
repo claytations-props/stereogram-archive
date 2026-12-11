@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5382.json",
+ "name": "Windsor village, Main Street, looking south",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5381.jpg",
+ "identifier": "STA-5382",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Windsor, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Windsor_village,_Main_Street,_looking_south,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

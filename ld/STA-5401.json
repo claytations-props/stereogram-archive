@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5401.json",
+ "name": "View at Lake Mohunk (i.e. Mohonk), Ulster County, N.Y, by Vail Bros.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5400.jpg",
+ "identifier": "STA-5401",
+ "creator": {
+  "@type": "Person",
+  "name": "Vail Bros."
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Mohonk, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_at_Lake_Mohunk_(i.e._Mohonk),_Ulster_County,_N.Y,_by_Vail_Bros..jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5396.json",
+ "name": "Residence of F.W. Anderson, Bethel, Vt",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5395.jpg",
+ "identifier": "STA-5396",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bethel, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_F.W._Anderson,_Bethel,_Vt,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

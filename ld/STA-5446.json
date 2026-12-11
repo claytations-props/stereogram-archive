@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5446.json",
+ "name": "Interior view - Dining room of the Orphan's Home, Davenport, Iowa, by J. G. Evans",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5445.jpg",
+ "identifier": "STA-5446",
+ "creator": {
+  "@type": "Person",
+  "name": "J. G. Evans"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Davenport, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_view_-_Dining_room_of_the_Orphan%27s_Home,_Davenport,_Iowa,_by_J._G._Evans.jpg"
+}

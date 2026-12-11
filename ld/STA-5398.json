@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5398.json",
+ "name": "View of men standing among foundations of buildings (destroyed by fire?), by Sparhawk, L. T. (Luther T.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5397.jpg",
+ "identifier": "STA-5398",
+ "creator": {
+  "@type": "Person",
+  "name": "Sparhawk, L. T. (Luther T.)"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_men_standing_among_foundations_of_buildings_(destroyed_by_fire%3F),_by_Sparhawk,_L._T._(Luther_T.).jpg"
+}

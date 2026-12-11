@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5412.json",
+ "name": "View at Rondout, by E. & H.T. Anthony (Firm)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5411.jpg",
+ "identifier": "STA-5412",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rondout, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_at_Rondout,_by_E._%26_H.T._Anthony_(Firm).jpg"
+}

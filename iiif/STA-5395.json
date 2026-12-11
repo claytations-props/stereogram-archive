@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5395.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Residence of Geo. B. Sherman, Weathersfield, Vermont, Aug. 1885, by C. S. Sherman"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "C. S. Sherman"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1885"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Weathersfield, Vermont"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5395.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5395/canvas/1",
+   "type": "Canvas",
+   "width": 1474,
+   "height": 667,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5395/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5395/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5394.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1474,
+        "height": 667,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Residence_of_Geo._B._Sherman%2C_Weathersfield%2C_Vermont%2C_Aug._1885%2C_by_C._S._Sherman.jpg/1920px-Residence_of_Geo._B._Sherman%2C_Weathersfield%2C_Vermont%2C_Aug._1885%2C_by_C._S._Sherman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5395/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5398.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "View of men standing among foundations of buildings (destroyed by fire?), by Sparhawk, L. T. (Luther T.)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Sparhawk, L. T. (Luther T.)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1865"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Place unrecorded"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5398.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5398/canvas/1",
+   "type": "Canvas",
+   "width": 1514,
+   "height": 1110,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5398/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5398/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5397.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1514,
+        "height": 1110,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/View_of_men_standing_among_foundations_of_buildings_%28destroyed_by_fire%3F%29%2C_by_Sparhawk%2C_L._T._%28Luther_T.%29.jpg/1920px-View_of_men_standing_among_foundations_of_buildings_%28destroyed_by_fire%3F%29%2C_by_Sparhawk%2C_L._T._%28Luther_T.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5398/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

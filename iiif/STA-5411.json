@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5411.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Corner of Wall and North Front Sts. (View of a Tailor Shop.), by Lewis, Edward, fl. 1860-1880"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Lewis, Edward, fl. 1860-1880"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Place unrecorded"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5411.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5411/canvas/1",
+   "type": "Canvas",
+   "width": 1516,
+   "height": 549,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5411/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5411/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5410.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1516,
+        "height": 549,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Corner_of_Wall_and_North_Front_Sts._%28View_of_a_Tailor_Shop.%29%2C_by_Lewis%2C_Edward%2C_fl._1860-1880.jpg/1920px-Corner_of_Wall_and_North_Front_Sts._%28View_of_a_Tailor_Shop.%29%2C_by_Lewis%2C_Edward%2C_fl._1860-1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5411/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

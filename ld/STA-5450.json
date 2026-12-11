@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5450.json",
+ "name": "Workers at the canal locks, Keokuk, Iowa, by E. P. Libby",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5449.jpg",
+ "identifier": "STA-5450",
+ "creator": {
+  "@type": "Person",
+  "name": "E. P. Libby"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Keokuk, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Workers_at_the_canal_locks,_Keokuk,_Iowa,_by_E._P._Libby.jpg"
+}

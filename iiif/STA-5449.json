@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5449.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Couple sitting in front of their home with child standing, Waterloo, Iowa, by Buser, Joseph S., 1845-"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Buser, Joseph S."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1845-"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Waterloo, Iowa"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5449.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5449/canvas/1",
+   "type": "Canvas",
+   "width": 1390,
+   "height": 875,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5449/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5449/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5448.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1390,
+        "height": 875,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Couple_sitting_in_front_of_their_home_with_child_standing%2C_Waterloo%2C_Iowa%2C_by_Buser%2C_Joseph_S.%2C_1845-.jpg/1920px-Couple_sitting_in_front_of_their_home_with_child_standing%2C_Waterloo%2C_Iowa%2C_by_Buser%2C_Joseph_S.%2C_1845-.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5449/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

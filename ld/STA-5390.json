@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5390.json",
+ "name": "View of interior of Congregational Church, Chelsea, Vt. Easter day, 1879",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5389.jpg",
+ "identifier": "STA-5390",
+ "dateCreated": "1879",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Chelsea, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_interior_of_Congregational_Church,_Chelsea,_Vt._Easter_day,_1879,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

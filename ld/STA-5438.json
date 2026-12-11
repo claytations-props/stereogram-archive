@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5438.json",
+ "name": "Pulpit Rock, Wisconsin, by Carbutt, John, 1832-1905",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5437.jpg",
+ "identifier": "STA-5438",
+ "creator": {
+  "@type": "Person",
+  "name": "Carbutt, John"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Pulpit Rock, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pulpit_Rock,_Wisconsin,_by_Carbutt,_John,_1832-1905.jpg"
+}

@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5409.json",
+ "name": "Overlook Mountain House, distant view, by D. J. Auchmoody 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5408.jpg",
+ "identifier": "STA-5409",
+ "creator": {
+  "@type": "Person",
+  "name": "D. J. Auchmoody"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Overlook_Mountain_House,_distant_view,_by_D._J._Auchmoody_2.jpg"
+}

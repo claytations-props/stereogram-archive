@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5410.json",
+ "name": "View of a Church in Kingston, N.Y, by Lewis, Edward, fl. 1860-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5409.jpg",
+ "identifier": "STA-5410",
+ "creator": {
+  "@type": "Person",
+  "name": "Lewis, Edward, fl. 1860-1880"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Kingston, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_Church_in_Kingston,_N.Y,_by_Lewis,_Edward,_fl._1860-1880.jpg"
+}

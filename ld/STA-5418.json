@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5418.json",
+ "name": "High Falls, taken Oct. 4, 1869, during the Great Freshet, by E. & H.T. Anthony (Firm)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5417.jpg",
+ "identifier": "STA-5418",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "High Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:High_Falls,_taken_Oct._4,_1869,_during_the_Great_Freshet,_by_E._%26_H.T._Anthony_(Firm).jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5449.json",
+ "name": "Couple sitting in front of their home with child standing, Waterloo, Iowa, by Buser, Joseph S., 1845-",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5448.jpg",
+ "identifier": "STA-5449",
+ "creator": {
+  "@type": "Person",
+  "name": "Buser, Joseph S."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Waterloo, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Couple_sitting_in_front_of_their_home_with_child_standing,_Waterloo,_Iowa,_by_Buser,_Joseph_S.,_1845-.jpg"
+}
