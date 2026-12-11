@@ -840,6 +840,13 @@ function openViewer(i,fromAll){
  if(fromAll){vi=i;currentList=DATA.slice();viewerContext="All items";viewerParlorSet=null}else{vi=i;viewerContext=listContext();viewerParlorSet=state.cat==="favs"?"favs":state.coll!=="all"?"coll:"+state.coll:state.cat!=="all"?"series:"+state.cat:null}
  const d=cur();if(!d)return;
  lastFocus=document.activeElement;
+ /* Round 25: the close button always read "Back to results", even for
+    opens with no results behind them — the hero, the Featured shelf,
+    and a #STA-#### link (including the Parlor's back link) open into
+    All items, so closing lands on the full gallery, not on results
+    the visitor never saw (live walk, round 25). It names the actual
+    destination now. */
+ $("#vClose").textContent=fromAll?"✕ Close":"✕ Back to results";
  $("#viewer").classList.add("open");document.body.style.overflow="hidden";
  showCurrent(false);
  $("#vClose").focus();
