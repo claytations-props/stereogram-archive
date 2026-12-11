@@ -1475,11 +1475,20 @@ function updateHtmlButtons(){
    while browsing; in reading the same buttons wrap, so they stay live. */
 function syncFlatWallButtons(){
   const browsing=uiState==='browse';
-  const pages=curSet?Math.max(1,Math.ceil(curSet.indices.length/PAGE)):1;
-  document.getElementById('prevBtn').disabled=browsing&&wallPage<=0;
-  document.getElementById('prev10Btn').disabled=browsing&&wallPage<=0;
-  document.getElementById('nextBtn').disabled=browsing&&wallPage>=pages-1;
-  document.getElementById('next10Btn').disabled=browsing&&wallPage>=pages-1;
+  const total=curSet?curSet.indices.length:0;
+  const pages=Math.max(1,Math.ceil(total/PAGE));
+  /* Round 25: while reading, the buttons wrap — but in a one-card set
+     (a one-match search, a one-card Reading List) Prev/Next wrap onto
+     the same card, and in any set of ten or fewer the ten-card jumps
+     land exactly where they started (Recent Accessions is always ten,
+     so its jumps were permanently dead). They read disabled there
+     instead of silently doing nothing; the keyboard still wraps, with
+     the crumb naming the card. The gallery viewer got the one-item
+     half in round 12. */
+  document.getElementById('prevBtn').disabled=browsing?wallPage<=0:total<=1;
+  document.getElementById('prev10Btn').disabled=browsing?wallPage<=0:total<=10;
+  document.getElementById('nextBtn').disabled=browsing?wallPage>=pages-1:total<=1;
+  document.getElementById('next10Btn').disabled=browsing?wallPage>=pages-1:total<=10;
   /* Round 23: the same buttons page the wall while browsing and step
      cards while reading, but they read only "‹ Prev" / "Next ›" and
      "«" / "»" in both states, and the hint said "Arrow keys step"
