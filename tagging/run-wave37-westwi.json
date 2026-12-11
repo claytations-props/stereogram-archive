@@ -1,0 +1,167 @@
+{
+ "assignments": {
+  "STA-5423": {
+   "tags": [
+    "house",
+    "river",
+    "steamboat",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5424": {
+   "tags": [
+    "meadow",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5425": {
+   "tags": [
+    "cottage",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5426": {
+   "tags": [
+    "cliff",
+    "trees",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-5427": {
+   "tags": [
+    "creek",
+    "rapids",
+    "rock formation",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5428": {
+   "tags": [
+    "bridge",
+    "river",
+    "cliff",
+    "pine tree"
+   ],
+   "conf": "high"
+  },
+  "STA-5429": {
+   "tags": [
+    "cliff",
+    "rock formation",
+    "trees",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5430": {
+   "tags": [
+    "logging",
+    "workers",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5431": {
+   "tags": [
+    "cliff",
+    "river",
+    "fishing",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5432": {
+   "tags": [
+    "waterfall",
+    "river",
+    "rock formation",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5433": {
+   "tags": [
+    "logging",
+    "waterfall",
+    "river",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5434": {
+   "tags": [
+    "rock formation",
+    "cliff",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5435": {
+   "tags": [
+    "river",
+    "cliff",
+    "forest",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5436": {
+   "tags": [
+    "ruins",
+    "crowd",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5437": {
+   "tags": [
+    "river",
+    "bridge",
+    "ruins",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5438": {
+   "tags": [
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5439": {
+   "tags": [
+    "waterfall",
+    "river",
+    "pine tree",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5440": {
+   "tags": [
+    "ice",
+    "crowd",
+    "snow"
+   ],
+   "conf": "high"
+  },
+  "STA-5441": {
+   "tags": [
+    "main street",
+    "storefront",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ }
+}

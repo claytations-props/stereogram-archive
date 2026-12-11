@@ -1,0 +1,97 @@
+{
+ "assignments": {
+  "STA-5442": {
+   "tags": [
+    "canal",
+    "canal lock",
+    "construction",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-5443": {
+   "tags": [
+    "bridge",
+    "river",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5444": {
+   "tags": [
+    "canal",
+    "canal lock",
+    "construction",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  },
+  "STA-5445": {
+   "tags": [
+    "river",
+    "bridge",
+    "trees",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5447": {
+   "tags": [
+    "schoolhouse",
+    "trees",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-5448": {
+   "tags": [
+    "workers",
+    "canal lock",
+    "construction"
+   ],
+   "conf": "high"
+  },
+  "STA-5449": {
+   "tags": [
+    "house",
+    "family",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5450": {
+   "tags": [
+    "workers",
+    "canal lock",
+    "construction"
+   ],
+   "conf": "high"
+  },
+  "STA-5451": {
+   "tags": [
+    "house",
+    "family",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5452": {
+   "tags": [
+    "cave",
+    "forest",
+    "trees",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-5453": {
+   "tags": [
+    "snow",
+    "locomotive",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  }
+ }
+}

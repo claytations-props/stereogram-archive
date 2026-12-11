@@ -1,0 +1,172 @@
+{
+ "assignments": {
+  "STA-5380": {
+   "tags": [
+    "hotel",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5381": {
+   "tags": [
+    "house",
+    "trees",
+    "town square"
+   ],
+   "conf": "high"
+  },
+  "STA-5382": {
+   "tags": [
+    "main street",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5383": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5384": {
+   "tags": [
+    "church",
+    "trees",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5385": {
+   "tags": [
+    "house",
+    "valley",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5386": {
+   "tags": [
+    "cottage",
+    "garden",
+    "trees",
+    "flowers"
+   ],
+   "conf": "high"
+  },
+  "STA-5387": {
+   "tags": [
+    "house",
+    "trees",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-5388": {
+   "tags": [
+    "gorge",
+    "cliff",
+    "forest",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5389": {
+   "tags": [
+    "house",
+    "barn",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-5390": {
+   "tags": [
+    "church interior",
+    "flowers"
+   ],
+   "conf": "high"
+  },
+  "STA-5391": {
+   "tags": [
+    "main street",
+    "storefront",
+    "horse-drawn carriage"
+   ],
+   "conf": "high"
+  },
+  "STA-5392": {
+   "tags": [
+    "schoolhouse",
+    "portrait group",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5393": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5394": {
+   "tags": [
+    "storefront",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5395": {
+   "tags": [
+    "house",
+    "barn",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5396": {
+   "tags": [
+    "house",
+    "trees",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5397": {
+   "tags": [
+    "house",
+    "barn",
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5398": {
+   "tags": [
+    "fire damage",
+    "ruins",
+    "portrait group",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5399": {
+   "tags": [
+    "valley",
+    "river",
+    "meadow",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5400": {
+   "tags": [
+    "gorge",
+    "forest",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ }
+}

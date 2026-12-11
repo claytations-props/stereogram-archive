@@ -67,5 +67,10 @@
  "license_url": null,
  "source_page_id": 7305590,
  "source_revision_id": null,
- "source_sha1": "8435f4fb433c86b5f52e734edda1317d706da906"
+ "source_sha1": "8435f4fb433c86b5f52e734edda1317d706da906",
+ "tags": [
+  "workers",
+  "canal lock",
+  "construction"
+ ]
 }
