@@ -1,0 +1,69 @@
+{
+ "title": "Liberty Falls Bridge",
+ "place": "Liberty Falls, New York",
+ "year": "1860",
+ "sy": 1860,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Liberty_Falls_Bridge%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Liberty_Falls_Bridge%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Liberty_Falls_Bridge%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Liberty_Falls_Bridge,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2611,
+ "h": 1305,
+ "id": "STA-5481",
+ "rect": "rect/5480.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.25,
+ "rot": 0.02,
+ "range": 0.86,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.9972,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Liberty_Falls_Bridge%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Liberty_Falls_Bridge%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.9972,
+  "L": [
+   0.366146,
+   0.0,
+   0.075781,
+   0.0,
+   0.366667,
+   0.352604
+  ],
+  "R": [
+   0.364507,
+   -0.001504,
+   0.509383,
+   0.002908,
+   0.366834,
+   0.350709
+  ],
+  "g": [
+   0.8658,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.25% vertical error and 0.02° of rotation. Depth measured gentle (0.86% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1860",
+ "date_start": 1860,
+ "date_end": 1860,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10067466,
+ "source_revision_id": null,
+ "source_sha1": "32e9ae89e11d2d3d69c99d4d57e2dea2f9b590b4"
+}
