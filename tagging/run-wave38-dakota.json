@@ -1,0 +1,136 @@
+{
+ "assignments": {
+  "STA-5454": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5455": {
+   "tags": [
+    "crowd",
+    "horse-drawn carriage",
+    "wagon",
+    "horse"
+   ],
+   "conf": "high"
+  },
+  "STA-5456": {
+   "tags": [
+    "hunting",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-5457": {
+   "tags": [
+    "horse",
+    "farmers"
+   ],
+   "conf": "high"
+  },
+  "STA-5458": {
+   "tags": [
+    "house",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-5459": {
+   "tags": [
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5460": {
+   "tags": [
+    "house",
+    "trees",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-5461": {
+   "tags": [
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5462": {
+   "tags": [
+    "tents",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-5463": {
+   "tags": [
+    "mining",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5464": {
+   "tags": [
+    "hotel",
+    "crowd"
+   ],
+   "conf": "high"
+  },
+  "STA-5465": {
+   "tags": [
+    "storefront",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-5466": {
+   "tags": [
+    "fort",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5467": {
+   "tags": [
+    "horse",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-5469": {
+   "tags": [
+    "farmers",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-5470": {
+   "tags": [
+    "crowd",
+    "tents",
+    "mountain",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-5471": {
+   "tags": [
+    "crowd",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-5472": {
+   "tags": [
+    "horse",
+    "farmers"
+   ],
+   "conf": "high"
+  }
+ }
+}

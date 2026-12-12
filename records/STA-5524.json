@@ -65,5 +65,10 @@
  "license_url": null,
  "source_page_id": 7473287,
  "source_revision_id": null,
- "source_sha1": "6b5fc01d9516c5eac6bc090f5e85cdff87570ce3"
+ "source_sha1": "6b5fc01d9516c5eac6bc090f5e85cdff87570ce3",
+ "tags": [
+  "workers",
+  "logging",
+  "trees"
+ ]
 }

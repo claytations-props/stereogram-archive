@@ -1,0 +1,73 @@
+{
+ "assignments": {
+  "STA-5545": {
+   "tags": [
+    "cemetery",
+    "gravestone",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5546": {
+   "tags": [
+    "church",
+    "university",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5547": {
+   "tags": [
+    "church",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5548": {
+   "tags": [
+    "prison",
+    "crowd",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-5549": {
+   "tags": [
+    "prison",
+    "wagon",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-5550": {
+   "tags": [
+    "prison",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-5551": {
+   "tags": [
+    "university",
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-5552": {
+   "tags": [
+    "trees",
+    "meadow",
+    "garden"
+   ],
+   "conf": "high"
+  },
+  "STA-5553": {
+   "tags": [
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  }
+ }
+}
