@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5464.json",
+ "name": "The Grand Central Hotel at Hope, D.T. (Dakota Territory), the end of the Manatoba (Manitoba) west branch in August 1882. About 70 miles from Larimore south-west, by Haynes, Frederick E., b. 1861",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5463.jpg",
+ "identifier": "STA-5464",
+ "creator": {
+  "@type": "Person",
+  "name": "Haynes, Frederick E."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Dakota Territory"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Grand_Central_Hotel_at_Hope,_D.T._(Dakota_Territory),_the_end_of_the_Manatoba_(Manitoba)_west_branch_in_August_1882._About_70_miles_from_Larimore_south-west,_by_Haynes,_Frederick_E.,_b._1861.png"
+}

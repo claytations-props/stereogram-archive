@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5443</quantity>
+    <quantity>5543</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10412,6 +10412,102 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5449.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5461">
+     <did>
+      <unitid>STA-5461</unitid>
+      <unittitle>At Vermillion, Dakota. Old channel of Mo. (Missouri) River and Nebraska in the distance</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5460.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5488">
+     <did>
+      <unitid>STA-5488</unitid>
+      <unittitle>Odell Lake</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5487.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5489">
+     <did>
+      <unitid>STA-5489</unitid>
+      <unittitle>Pleasant Lake</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5488.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5490">
+     <did>
+      <unitid>STA-5490</unitid>
+      <unittitle>Pleasant Lake, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5489.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5505">
+     <did>
+      <unitid>STA-5505</unitid>
+      <unittitle>Danville - a view of a man walking along a creek - "bound for the coal underneath the ground", by Joslin &amp; Phillips</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5504.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5518">
+     <did>
+      <unitid>STA-5518</unitid>
+      <unittitle>French Broad (River). Bridge at Warm Springs</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5517.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5519">
+     <did>
+      <unitid>STA-5519</unitid>
+      <unittitle>French Broad (River). View on Paint Creek, by Rufus Morgan</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5518.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5522">
+     <did>
+      <unitid>STA-5522</unitid>
+      <unittitle>Lover's Leap, on the French Broad River</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5521.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5525">
+     <did>
+      <unitid>STA-5525</unitid>
+      <unittitle>Painted rocks on the French Broad River</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5524.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5533">
+     <did>
+      <unitid>STA-5533</unitid>
+      <unittitle>Great Ocean Liners at the Docks, Hoboken, N.J</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5532.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5537">
+     <did>
+      <unitid>STA-5537</unitid>
+      <unittitle>Mineral park, dunnellen, New Jersey</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5536.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5538">
+     <did>
+      <unitid>STA-5538</unitid>
+      <unittitle>New York, from Hoboken</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5537.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -14479,6 +14575,46 @@
       <unittitle>Burt's Cave, near Maquoketa River, Jackson County, Iowa, by R. G. Gardner</unittitle>
       <unitdate normal="1865/1875">c. 1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5451.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5463">
+     <did>
+      <unitid>STA-5463</unitid>
+      <unittitle>Deadwood Gulch</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5462.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5477">
+     <did>
+      <unitid>STA-5477</unitid>
+      <unittitle>Kirkner Villa, Delaware Valley</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5476.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5487">
+     <did>
+      <unitid>STA-5487</unitid>
+      <unittitle>Morgan Lake</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5486.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5517">
+     <did>
+      <unitid>STA-5517</unitid>
+      <unittitle>Down the mountain side, South Mountains, by Rufus Morgan</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5516.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5535">
+     <did>
+      <unitid>STA-5535</unitid>
+      <unittitle>Looking north across the meadows from near the brow of the (Bergen) Hill. Weehawken in the distance</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5534.jpg"/>
      </did>
     </c>
    </c>
@@ -34494,6 +34630,438 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5452.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5454">
+     <did>
+      <unitid>STA-5454</unitid>
+      <unittitle>General view of a town on Dakota territory, by Gilbert &amp; Miller</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5453.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5455">
+     <did>
+      <unitid>STA-5455</unitid>
+      <unittitle>Landing of the Villard and Rufus Hatch party at Bismarck, D.T. (Dakota Territory), Sept. 5 - 83</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5454.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5458">
+     <did>
+      <unitid>STA-5458</unitid>
+      <unittitle>Central City, South Dakota</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5457.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5460">
+     <did>
+      <unitid>STA-5460</unitid>
+      <unittitle>At Vermille (Vermillion), Dakota. Old town site</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5459.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5464">
+     <did>
+      <unitid>STA-5464</unitid>
+      <unittitle>The Grand Central Hotel at Hope, D.T. (Dakota Territory), the end of the Manatoba (Manitoba) west branch in August 1882. About 70 miles from Larimore south-west, by Haynes, Frederick E., b. 1861</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5463.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5465">
+     <did>
+      <unitid>STA-5465</unitid>
+      <unittitle>View of a business block with a druggist and a hardware store</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5464.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5470">
+     <did>
+      <unitid>STA-5470</unitid>
+      <unittitle>Deadwood City, in Whitewood Gulch</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5469.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5474">
+     <did>
+      <unitid>STA-5474</unitid>
+      <unittitle>Cold Spring House, A.L. Churchill, Proprietor</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5473.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5475">
+     <did>
+      <unitid>STA-5475</unitid>
+      <unittitle>East side, Main Street, Franklin, N.Y</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5474.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5476">
+     <did>
+      <unitid>STA-5476</unitid>
+      <unittitle>Iron Bridge, Sidney Centre, looking east</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5475.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5478">
+     <did>
+      <unitid>STA-5478</unitid>
+      <unittitle>Kirkner Villa, Delaware Valley, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5477.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5479">
+     <did>
+      <unitid>STA-5479</unitid>
+      <unittitle>Lake House, Pleasant Lake, Sullivan Co. N.Y</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5478.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5480">
+     <did>
+      <unitid>STA-5480</unitid>
+      <unittitle>Laurel's Boarding House, Franklin N.Y</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5479.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5481">
+     <did>
+      <unitid>STA-5481</unitid>
+      <unittitle>Liberty Falls Bridge</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5480.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5482">
+     <did>
+      <unitid>STA-5482</unitid>
+      <unittitle>M.E. Church &amp; Old Academy, by Maurice Farrington</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5481.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5483">
+     <did>
+      <unitid>STA-5483</unitid>
+      <unittitle>Main St. Franklin, looking north from centre of the village</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5482.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5484">
+     <did>
+      <unitid>STA-5484</unitid>
+      <unittitle>Main St. looking west</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5483.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5485">
+     <did>
+      <unitid>STA-5485</unitid>
+      <unittitle>Main St. looking west, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5484.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5486">
+     <did>
+      <unitid>STA-5486</unitid>
+      <unittitle>Main Street, Franklin, north east - south west, looking down the street</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5485.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5491">
+     <did>
+      <unitid>STA-5491</unitid>
+      <unittitle>Pleasant Lake House</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5490.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5493">
+     <did>
+      <unitid>STA-5493</unitid>
+      <unittitle>R.R. Bridge, Liberty Falls, N.Y</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5492.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5496">
+     <did>
+      <unitid>STA-5496</unitid>
+      <unittitle>April in Springfield, by J. H. Abbott</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5495.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5497">
+     <did>
+      <unitid>STA-5497</unitid>
+      <unittitle>Aurora - interior of the German Catholic church</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5496.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5498">
+     <did>
+      <unitid>STA-5498</unitid>
+      <unittitle>Bloomington - the Normal School building, by Miller &amp; Tankersly</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5497.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5499">
+     <did>
+      <unitid>STA-5499</unitid>
+      <unittitle>Bloomington - view of the town after a sleet storm, Jan. 1871, by Miller &amp; Tankersly</unittitle>
+      <unitdate normal="1871">1871</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5498.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5500">
+     <did>
+      <unitid>STA-5500</unitid>
+      <unittitle>Bloomington - view of the town after a sleet storm, Jan. 1871</unittitle>
+      <unitdate normal="1871">1871</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5499.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5501">
+     <did>
+      <unitid>STA-5501</unitid>
+      <unittitle>Clinton - carriages on Washington street and icy trees, after sleet storm, 1883, by F . O. Pease</unittitle>
+      <unitdate normal="1883">1883</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5500.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5504">
+     <did>
+      <unitid>STA-5504</unitid>
+      <unittitle>Crowd gathered for unknown event on the street in Morris, by W. B. Field</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5503.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5506">
+     <did>
+      <unitid>STA-5506</unitid>
+      <unittitle>Danville - view of the interior of a millinery shop, by Joslin &amp; Phillips</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5505.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5507">
+     <did>
+      <unitid>STA-5507</unitid>
+      <unittitle>Elgin - a home with trees in the yard in bloom, by Adams, J. M. (John Manley) 2</unittitle>
+      <unitdate normal="1878">1878</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5506.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5508">
+     <did>
+      <unitid>STA-5508</unitid>
+      <unittitle>Elgin - a street view showing covered wagon, by Adams, J. M. (John Manley)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5507.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5509">
+     <did>
+      <unitid>STA-5509</unitid>
+      <unittitle>General view of W. Aurora showing homes, the river, train yards, by Reiff &amp; Arenson</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5508.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5510">
+     <did>
+      <unitid>STA-5510</unitid>
+      <unittitle>Illinois Central R.R. bridge, La Salle, Ill, by Rawson, D. W. S., d. 1869</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5509.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5511">
+     <did>
+      <unitid>STA-5511</unitid>
+      <unittitle>Jacksonville - a covered bridge, by A. W. Cadman</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5510.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5514">
+     <did>
+      <unitid>STA-5514</unitid>
+      <unittitle>Cotton Depot (showing cotton bales in a yard)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5513.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5516">
+     <did>
+      <unitid>STA-5516</unitid>
+      <unittitle>Country teams, by Rufus Morgan</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5515.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5520">
+     <did>
+      <unitid>STA-5520</unitid>
+      <unittitle>Hancock Street, (New Bern, North Carolina), by E. S. Wormell</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5519.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5526">
+     <did>
+      <unitid>STA-5526</unitid>
+      <unittitle>Cable Road, Hoboken, New Jersey</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5525.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5528">
+     <did>
+      <unitid>STA-5528</unitid>
+      <unittitle>Chas. C. Wells, Druggist, New Brunswick, N.J. Interior of the Drugstore</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5527.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5530">
+     <did>
+      <unitid>STA-5530</unitid>
+      <unittitle>Decoration of the Plainfield M.E. Church</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5529.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5531">
+     <did>
+      <unitid>STA-5531</unitid>
+      <unittitle>Entrance to Cedar Lawn Cemetery, Dundee Lake</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5530.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5532">
+     <did>
+      <unitid>STA-5532</unitid>
+      <unittitle>Farm House, Maywood Station No</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5531.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5534">
+     <did>
+      <unitid>STA-5534</unitid>
+      <unittitle>Hotel Northwood, from the West, Plainfield, N.J</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5533.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5536">
+     <did>
+      <unitid>STA-5536</unitid>
+      <unittitle>Manunka Chunk, Warren County, New Jersey</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5535.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5539">
+     <did>
+      <unitid>STA-5539</unitid>
+      <unittitle>Old Meeting House, the day before it was taken down, 1861</unittitle>
+      <unitdate normal="1861">1861</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5538.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5540">
+     <did>
+      <unitid>STA-5540</unitid>
+      <unittitle>Presbyterian Church, Jersey City</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5539.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5541">
+     <did>
+      <unitid>STA-5541</unitid>
+      <unittitle>Residence of C.A. Wortendyke, at Wortendyke, N.Y</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5540.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5544">
+     <did>
+      <unitid>STA-5544</unitid>
+      <unittitle>Steven's Castle, Hoboken, N.J. Home of Gen. McClellan, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5543.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5546">
+     <did>
+      <unitid>STA-5546</unitid>
+      <unittitle>Chapel, Hamilton College, Clinton, N.Y. (side view), by Walker, L. E., 1826-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5545.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5547">
+     <did>
+      <unitid>STA-5547</unitid>
+      <unittitle>Church, by Charles Holt</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5546.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5548">
+     <did>
+      <unitid>STA-5548</unitid>
+      <unittitle>Clinton prison, "The march of the convicts.", by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5547.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5549">
+     <did>
+      <unitid>STA-5549</unitid>
+      <unittitle>Clinton prison, hall. Length 530 feet, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5548.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5550">
+     <did>
+      <unitid>STA-5550</unitid>
+      <unittitle>Clinton prison hall. Length 530 feet, number of cells, 540, by Stoddard, Seneca Ray, 1844-1917 , 1844-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5549.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5551">
+     <did>
+      <unitid>STA-5551</unitid>
+      <unittitle>Dexter Hall, by Seward, H. W. (H. Walton), d. 1871</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5550.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -35593,6 +36161,30 @@
       <unittitle>The Chapel Dungeon, Fort Marion. Florida</unittitle>
       <unitdate normal="1868">1868</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/4590.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5466">
+     <did>
+      <unitid>STA-5466</unitid>
+      <unittitle>Fort Berthold, D.T</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5465.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5468">
+     <did>
+      <unitid>STA-5468</unitid>
+      <unittitle>Distant view, Fort Lincoln. (Showing a buffalo skull on the prairie in foreground.)</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5467.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5473">
+     <did>
+      <unitid>STA-5473</unitid>
+      <unittitle>Camp at White Bear Den, D.T</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5472.jpg"/>
      </did>
     </c>
    </c>
@@ -38947,6 +39539,150 @@
       <unittitle>Hawaiian school children</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5308.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5456">
+     <did>
+      <unitid>STA-5456</unitid>
+      <unittitle>A day's sport in Dakota</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5455.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5457">
+     <did>
+      <unitid>STA-5457</unitid>
+      <unittitle>Breaking. Grandin Farm, Dakota</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5456.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5462">
+     <did>
+      <unitid>STA-5462</unitid>
+      <unittitle>Summer view. (Showing Indian tipis.)</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5461.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5467">
+     <did>
+      <unitid>STA-5467</unitid>
+      <unittitle>Sheriff of Billings Co</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5466.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5469">
+     <did>
+      <unitid>STA-5469</unitid>
+      <unittitle>Plowing rich prairie soil with tractor, S. Dak</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5468.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5471">
+     <did>
+      <unitid>STA-5471</unitid>
+      <unittitle>Issuing supply</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5470.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5472">
+     <did>
+      <unitid>STA-5472</unitid>
+      <unittitle>Ready for plowing with a pair of horses</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5471.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5492">
+     <did>
+      <unitid>STA-5492</unitid>
+      <unittitle>Portrait of a theatrical group</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5491.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5494">
+     <did>
+      <unitid>STA-5494</unitid>
+      <unittitle>4th of July (1896) celebration in Marengo showing clowns with cannon, simple ferris wheel, by S. L. Platt</unittitle>
+      <unitdate normal="1896">1896</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5493.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5502">
+     <did>
+      <unitid>STA-5502</unitid>
+      <unittitle>Clinton - group of young men and women posing on steps of a school (?)</unittitle>
+      <unitdate normal="1883/1886">1883–1886</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5501.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5503">
+     <did>
+      <unitid>STA-5503</unitid>
+      <unittitle>Corner of room in Charles Emory's house. Decatur, Ill</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5502.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5512">
+     <did>
+      <unitid>STA-5512</unitid>
+      <unittitle>A cabin door on Sunday morning</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5511.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5513">
+     <did>
+      <unitid>STA-5513</unitid>
+      <unittitle>A turpentine still, N.C, by Littleton View Co.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5512.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5515">
+     <did>
+      <unitid>STA-5515</unitid>
+      <unittitle>Cotton cart</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5514.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5521">
+     <did>
+      <unitid>STA-5521</unitid>
+      <unittitle>In the great pine forest, collecting turpentine, North Carolina</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5520.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5523">
+     <did>
+      <unitid>STA-5523</unitid>
+      <unittitle>Negro boatmen at lunch, by Rufus Morgan</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5522.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5524">
+     <did>
+      <unitid>STA-5524</unitid>
+      <unittitle>One to do the work ... (African American men chopping wood at the side of the road.), by Rufus Morgan</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5523.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5543">
+     <did>
+      <unitid>STA-5543</unitid>
+      <unittitle>St. Joseph's School, Madison, N.J. (Group portrait of students.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5542.jpg"/>
      </did>
     </c>
    </c>
@@ -43600,6 +44336,70 @@
       <unittitle>Mill yard</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5345.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5459">
+     <did>
+      <unitid>STA-5459</unitid>
+      <unittitle>In the park at Vermillion, Dakota</unittitle>
+      <unitdate normal="1866/1920">1866–1920</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5458.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5495">
+     <did>
+      <unitid>STA-5495</unitid>
+      <unittitle>An orchard in the valley of the Illinois, near Peru, by Rawson, D. W. S., d. 1869</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5494.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5527">
+     <did>
+      <unitid>STA-5527</unitid>
+      <unittitle>Carey's Place, Mt. Clair, N.J, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5526.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5529">
+     <did>
+      <unitid>STA-5529</unitid>
+      <unittitle>Chestnut Lawn, Residence of Gen. Alexander Shaler, Ridgefield, N.J</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5528.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5542">
+     <did>
+      <unitid>STA-5542</unitid>
+      <unittitle>Shield's Farm, Beatteystown, N.J</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5541.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5545">
+     <did>
+      <unitid>STA-5545</unitid>
+      <unittitle>Cemetery, by Seward, H. W. (H. Walton), d. 1871</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5544.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5552">
+     <did>
+      <unitid>STA-5552</unitid>
+      <unittitle>Hamilton College Campus view no. 3, by Seward, H. W. (H. Walton), d. 1871</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5551.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5553">
+     <did>
+      <unitid>STA-5553</unitid>
+      <unittitle>Hamilton College campus view no. 10, by Seward, H. W. (H. Walton), d. 1871</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5552.jpg"/>
      </did>
     </c>
    </c>

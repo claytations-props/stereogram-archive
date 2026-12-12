@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5514.json",
+ "name": "Cotton Depot (showing cotton bales in a yard)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5513.jpg",
+ "identifier": "STA-5514",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "North Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cotton_Depot_(showing_cotton_bales_in_a_yard),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

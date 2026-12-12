@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5494.json",
+ "name": "4th of July (1896) celebration in Marengo showing clowns with cannon, simple ferris wheel, by S. L. Platt",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5493.jpg",
+ "identifier": "STA-5494",
+ "creator": {
+  "@type": "Person",
+  "name": "S. L. Platt"
+ },
+ "dateCreated": "1896",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Marengo, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:4th_of_July_(1896)_celebration_in_Marengo_showing_clowns_with_cannon,_simple_ferris_wheel,_by_S._L._Platt.jpg"
+}

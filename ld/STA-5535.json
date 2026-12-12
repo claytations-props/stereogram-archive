@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5535.json",
+ "name": "Looking north across the meadows from near the brow of the (Bergen) Hill. Weehawken in the distance",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5534.jpg",
+ "identifier": "STA-5535",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Weehawken, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Looking_north_across_the_meadows_from_near_the_brow_of_the_(Bergen)_Hill._Weehawken_in_the_distance,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

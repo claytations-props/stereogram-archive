@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5499.json",
+ "name": "Bloomington - view of the town after a sleet storm, Jan. 1871, by Miller & Tankersly",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5498.jpg",
+ "identifier": "STA-5499",
+ "creator": {
+  "@type": "Person",
+  "name": "Miller & Tankersly"
+ },
+ "dateCreated": "1871",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bloomington, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bloomington_-_view_of_the_town_after_a_sleet_storm,_Jan._1871,_by_Miller_%26_Tankersly.jpg"
+}

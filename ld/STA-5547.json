@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5547.json",
+ "name": "Church, by Charles Holt",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5546.jpg",
+ "identifier": "STA-5547",
+ "creator": {
+  "@type": "Person",
+  "name": "Charles Holt"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clinton, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Church,_by_Charles_Holt.jpg"
+}

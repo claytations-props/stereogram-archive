@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5476.json",
+ "name": "Iron Bridge, Sidney Centre, looking east",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5475.jpg",
+ "identifier": "STA-5476",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sidney Centre, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Iron_Bridge,_Sidney_Centre,_looking_east,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

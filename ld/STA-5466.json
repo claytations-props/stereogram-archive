@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5466.json",
+ "name": "Fort Berthold, D.T",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5465.jpg",
+ "identifier": "STA-5466",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Fort Berthold, Dakota Territory"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fort_Berthold,_D.T,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

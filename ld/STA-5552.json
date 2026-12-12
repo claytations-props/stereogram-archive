@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5552.json",
+ "name": "Hamilton College Campus view no. 3, by Seward, H. W. (H. Walton), d. 1871",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5551.jpg",
+ "identifier": "STA-5552",
+ "creator": {
+  "@type": "Person",
+  "name": "Seward, H. W. (H. Walton)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clinton, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hamilton_College_Campus_view_no._3,_by_Seward,_H._W._(H._Walton),_d._1871.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5501.json",
+ "name": "Clinton - carriages on Washington street and icy trees, after sleet storm, 1883, by F . O. Pease",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5500.jpg",
+ "identifier": "STA-5501",
+ "creator": {
+  "@type": "Person",
+  "name": "F . O. Pease"
+ },
+ "dateCreated": "1883",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clinton, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Clinton_-_carriages_on_Washington_street_and_icy_trees,_after_sleet_storm,_1883,_by_F_._O._Pease.jpg"
+}

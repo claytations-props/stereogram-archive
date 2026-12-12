@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5470.json",
+ "name": "Deadwood City, in Whitewood Gulch",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5469.jpg",
+ "identifier": "STA-5470",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Deadwood, Dakota Territory"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Deadwood_City,_in_Whitewood_Gulch,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

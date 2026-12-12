@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5495.json",
+ "name": "An orchard in the valley of the Illinois, near Peru, by Rawson, D. W. S., d. 1869",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5494.jpg",
+ "identifier": "STA-5495",
+ "creator": {
+  "@type": "Person",
+  "name": "Rawson, D. W. S."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Peru, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:An_orchard_in_the_valley_of_the_Illinois,_near_Peru,_by_Rawson,_D._W._S.,_d._1869.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5543.json",
+ "name": "St. Joseph's School, Madison, N.J. (Group portrait of students.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5542.jpg",
+ "identifier": "STA-5543",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Madison, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:St._Joseph%27s_School,_Madison,_N.J._(Group_portrait_of_students.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5521.json",
+ "name": "In the great pine forest, collecting turpentine, North Carolina",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5520.jpg",
+ "identifier": "STA-5521",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "North Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:In_the_great_pine_forest,_collecting_turpentine,_North_Carolina,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

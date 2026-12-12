@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5498.json",
+ "name": "Bloomington - the Normal School building, by Miller & Tankersly",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5497.jpg",
+ "identifier": "STA-5498",
+ "creator": {
+  "@type": "Person",
+  "name": "Miller & Tankersly"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bloomington, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bloomington_-_the_Normal_School_building,_by_Miller_%26_Tankersly.jpg"
+}

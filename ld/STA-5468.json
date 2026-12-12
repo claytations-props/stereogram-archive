@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5468.json",
+ "name": "Distant view, Fort Lincoln. (Showing a buffalo skull on the prairie in foreground.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5467.jpg",
+ "identifier": "STA-5468",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Fort Lincoln, Dakota Territory"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Distant_view,_Fort_Lincoln._(Showing_a_buffalo_skull_on_the_prairie_in_foreground.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

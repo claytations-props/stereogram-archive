@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5528.json",
+ "name": "Chas. C. Wells, Druggist, New Brunswick, N.J. Interior of the Drugstore",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5527.jpg",
+ "identifier": "STA-5528",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Brunswick, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Chas._C._Wells,_Druggist,_New_Brunswick,_N.J._Interior_of_the_Drugstore,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

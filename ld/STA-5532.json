@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5532.json",
+ "name": "Farm House, Maywood Station No",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5531.jpg",
+ "identifier": "STA-5532",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Maywood, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Farm_House,_Maywood_Station_No,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5534.json",
+ "name": "Hotel Northwood, from the West, Plainfield, N.J",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5533.jpg",
+ "identifier": "STA-5534",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Plainfield, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hotel_Northwood,_from_the_West,_Plainfield,_N.J,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

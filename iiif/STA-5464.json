@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5464.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "The Grand Central Hotel at Hope, D.T. (Dakota Territory), the end of the Manatoba (Manitoba) west branch in August 1882. About 70 miles from Larimore south-west, by Haynes, Frederick E., b. 1861"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Haynes, Frederick E."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "b. 1861"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1866–1920"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Hope, Dakota Territory"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5464.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5464/canvas/1",
+   "type": "Canvas",
+   "width": 1500,
+   "height": 721,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5464/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5464/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5463.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1500,
+        "height": 721,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/The_Grand_Central_Hotel_at_Hope%2C_D.T._%28Dakota_Territory%29%2C_the_end_of_the_Manatoba_%28Manitoba%29_west_branch_in_August_1882._About_70_miles_from_Larimore_south-west%2C_by_Haynes%2C_Frederick_E.%2C_b._1861.png/1920px-thumbnail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5464/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

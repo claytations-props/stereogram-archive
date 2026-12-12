@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5520.json",
+ "name": "Hancock Street, (New Bern, North Carolina), by E. S. Wormell",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5519.jpg",
+ "identifier": "STA-5520",
+ "creator": {
+  "@type": "Person",
+  "name": "E. S. Wormell"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Bern, North Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hancock_Street,_(New_Bern,_North_Carolina),_by_E._S._Wormell.jpg"
+}

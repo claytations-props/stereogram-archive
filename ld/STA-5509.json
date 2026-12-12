@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5509.json",
+ "name": "General view of W. Aurora showing homes, the river, train yards, by Reiff & Arenson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5508.jpg",
+ "identifier": "STA-5509",
+ "creator": {
+  "@type": "Person",
+  "name": "Reiff & Arenson"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Aurora, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_of_W._Aurora_showing_homes,_the_river,_train_yards,_by_Reiff_%26_Arenson.jpg"
+}

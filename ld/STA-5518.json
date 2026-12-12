@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5518.json",
+ "name": "French Broad (River). Bridge at Warm Springs",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5517.jpg",
+ "identifier": "STA-5518",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Warm Springs, North Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:French_Broad_(River)._Bridge_at_Warm_Springs,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

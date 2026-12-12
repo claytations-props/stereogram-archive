@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5544.json",
+ "name": "Steven's Castle, Hoboken, N.J. Home of Gen. McClellan, from Robert N. Dennis collection of stereoscopic views 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5543.jpg",
+ "identifier": "STA-5544",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hoboken, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Steven%27s_Castle,_Hoboken,_N.J._Home_of_Gen._McClellan,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5548.json",
+ "name": "Clinton prison, \"The march of the convicts.\", by Stoddard, Seneca Ray, 1844-1917 , 1844-1917",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5547.jpg",
+ "identifier": "STA-5548",
+ "creator": {
+  "@type": "Person",
+  "name": "Stoddard, Seneca Ray"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clinton, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Clinton_prison,_%22The_march_of_the_convicts.%22,_by_Stoddard,_Seneca_Ray,_1844-1917_,_1844-1917.jpg"
+}

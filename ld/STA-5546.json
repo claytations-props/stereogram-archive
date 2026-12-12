@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5546.json",
+ "name": "Chapel, Hamilton College, Clinton, N.Y. (side view), by Walker, L. E., 1826-1916",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5545.jpg",
+ "identifier": "STA-5546",
+ "creator": {
+  "@type": "Person",
+  "name": "Walker, L. E."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clinton, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Chapel,_Hamilton_College,_Clinton,_N.Y._(side_view),_by_Walker,_L._E.,_1826-1916.jpg"
+}

@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5505.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Danville - a view of a man walking along a creek - \"bound for the coal underneath the ground\", by Joslin & Phillips"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Joslin & Phillips"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1865"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Danville, Illinois"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5505.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5505/canvas/1",
+   "type": "Canvas",
+   "width": 1322,
+   "height": 989,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5505/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5505/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5504.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1322,
+        "height": 989,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Danville_-_a_view_of_a_man_walking_along_a_creek_-_%22bound_for_the_coal_underneath_the_ground%22%2C_by_Joslin_%26_Phillips.jpg/1920px-Danville_-_a_view_of_a_man_walking_along_a_creek_-_%22bound_for_the_coal_underneath_the_ground%22%2C_by_Joslin_%26_Phillips.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5505/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

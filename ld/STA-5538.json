@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5538.json",
+ "name": "New York, from Hoboken",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5537.jpg",
+ "identifier": "STA-5538",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hoboken, New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:New_York,_from_Hoboken,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

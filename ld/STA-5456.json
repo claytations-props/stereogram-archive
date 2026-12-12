@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5456.json",
+ "name": "A day's sport in Dakota",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5455.jpg",
+ "identifier": "STA-5456",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Dakota Territory"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_day%27s_sport_in_Dakota,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

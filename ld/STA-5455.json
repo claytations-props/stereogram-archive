@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5455.json",
+ "name": "Landing of the Villard and Rufus Hatch party at Bismarck, D.T. (Dakota Territory), Sept. 5 - 83",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5454.jpg",
+ "identifier": "STA-5455",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bismarck, Dakota Territory"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Landing_of_the_Villard_and_Rufus_Hatch_party_at_Bismarck,_D.T._(Dakota_Territory),_Sept._5_-_83,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

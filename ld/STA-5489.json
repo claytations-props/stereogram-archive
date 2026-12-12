@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5489.json",
+ "name": "Pleasant Lake",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5488.jpg",
+ "identifier": "STA-5489",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Pleasant Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pleasant_Lake,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

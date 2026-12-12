@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5454.json",
+ "name": "General view of a town on Dakota territory, by Gilbert & Miller",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5453.jpg",
+ "identifier": "STA-5454",
+ "creator": {
+  "@type": "Person",
+  "name": "Gilbert & Miller"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Dakota Territory"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_of_a_town_on_Dakota_territory,_by_Gilbert_%26_Miller.png"
+}

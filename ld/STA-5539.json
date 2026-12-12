@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5539.json",
+ "name": "Old Meeting House, the day before it was taken down, 1861",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5538.jpg",
+ "identifier": "STA-5539",
+ "dateCreated": "1861",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Jersey"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Old_Meeting_House,_the_day_before_it_was_taken_down,_1861,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
