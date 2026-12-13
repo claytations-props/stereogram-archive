@@ -357,7 +357,11 @@ canvas#ana.show{display:block}
      and the Parlor keeps its own Recent Accessions set. -->
 
 <main>
-<div class="count" id="count">Loading the archive…</div>
+<!-- Round 26: the count line is where a search or filter result is
+     announced visually, but it was silent to a screen reader, which
+     heard the grid rebuild with no result count. It is a polite live
+     region now, so "Showing N of M" is spoken after each change. -->
+<div class="count" id="count" role="status" aria-live="polite">Loading the archive…</div>
 <div class="grid" id="grid"></div>
 <div id="reg" style="display:none"></div>
 <div id="tlm" style="display:none"></div>
