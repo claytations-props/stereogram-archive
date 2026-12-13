@@ -85,7 +85,7 @@ a{color:var(--brass)}
   <div id="landMeta"></div>
   <div id="landSet"></div>
   <button id="enterVrBtn">Enter VR</button>
-  <button id="soundBtn">Sound: On</button>
+  <button id="soundBtn" aria-pressed="true">Sound: On</button>
   <div id="landHint">One tap takes you into the room, on this card. The shelves, the catalogue card, and the button row are all inside.</div>
   <div id="landCredit">Slide projector sound: <a href="https://freesound.org/people/designerschoice/sounds/837655/">"Slide projector changes" by designerschoice</a> — freesound.org — <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div>
 </div>
@@ -109,9 +109,9 @@ a{color:var(--brass)}
       <button id="nextBtn">Next ›</button>
       <button id="next10Btn" aria-label="Jump forward">»</button>
       <button id="browseBtn">Browse the shelves</button>
-      <button id="recBtn">Catalogue card: off</button>
+      <button id="recBtn" aria-pressed="false">Catalogue card: off</button>
       <button id="saveBtn" aria-pressed="false">♡ Save</button>
-      <button id="flatSoundBtn">Sound: On</button>
+      <button id="flatSoundBtn" aria-pressed="true">Sound: On</button>
     </div>
     <div class="kbdhint" id="kbdHint">Arrow keys step &middot; Shift + Arrow jumps &middot; Home / End first / last &middot; / focuses Find</div>
   </div>
@@ -1330,7 +1330,11 @@ vrBtn.addEventListener('click',()=>ensureProjAudio());
    same localStorage key, so the two buttons can never disagree. */
 const soundBtn=document.getElementById('soundBtn');
 const flatSoundBtn=document.getElementById('flatSoundBtn');
-function syncSoundBtn(){const t='Sound: '+(projSoundOn()?'On':'Off');if(soundBtn)soundBtn.textContent=t;if(flatSoundBtn)flatSoundBtn.textContent=t;}
+/* Round 26: the sound and catalogue-card toggles named their state in
+   text only; a screen reader got no pressed state, unlike Save beside
+   them. Both sound buttons and the record button carry aria-pressed
+   now, synced wherever their text is. */
+function syncSoundBtn(){const on=projSoundOn();const t='Sound: '+(on?'On':'Off');if(soundBtn){soundBtn.textContent=t;soundBtn.setAttribute('aria-pressed',on?'true':'false');}if(flatSoundBtn){flatSoundBtn.textContent=t;flatSoundBtn.setAttribute('aria-pressed',on?'true':'false');}}
 function toggleSound(){try{localStorage.setItem('stereoSound',projSoundOn()?'0':'1');}catch(e){}syncSoundBtn();ensureProjAudio();}
 if(soundBtn)soundBtn.onclick=toggleSound;
 if(flatSoundBtn)flatSoundBtn.onclick=toggleSound;
@@ -1528,7 +1532,7 @@ function setState(s){
 function toggleRecord(){
   recordOn=!recordOn;
   recordBtn3d.userData.hit.userData.redraw('RECORD',!recordOn);
-  document.getElementById('recBtn').textContent='Catalogue card: '+(recordOn?'on':'off');
+  const rb=document.getElementById('recBtn');rb.textContent='Catalogue card: '+(recordOn?'on':'off');rb.setAttribute('aria-pressed',recordOn?'true':'false');
   applyVis();
 }
 function selectSet(key){
