@@ -595,7 +595,16 @@ $("#vTimeline").onclick=()=>setView("timeline");
    sort year of 1900, so a decade read from sy alone would lie. */
 function tlBand(d){return d.era==="undated"?"Undated":(Math.floor(d.sy/10)*10)+"s"}
 function tlBandOrder(b){return b==="Undated"?9999:parseInt(b,10)}
-$("#moreBtn").onclick=()=>{shown+=48;pendingAppend=true;render()};
+/* Round 26: Show more and the Clear buttons hide themselves when
+   their work is done — the last Show more reveals the final cards and
+   vanishes, Clear vanishes once nothing is filtered — and a keyboard
+   visitor standing on the button lost focus to the body, so the next
+   Tab restarted at the top of the page (the round-14/24/25 focus
+   family). A keyboard Show more that spends the button lands focus on
+   the first newly revealed card (or register row); a keyboard Clear
+   lands it back in the search box, ready for the next search. Mouse
+   clicks leave focus alone, as in round 14. */
+$("#moreBtn").onclick=e=>{const wasShown=shown;shown+=48;pendingAppend=true;render();if(e.detail===0&&$("#moreBtn").style.display==="none"){const scope=document.getElementById(state.view==="timeline"?"tlm":state.view==="reg"?"reg":"grid");const items=scope?[...scope.querySelectorAll(state.view==="reg"?"tbody tr":".card")]:[];const t=items[Math.min(wasShown,items.length-1)];if(t)t.focus();}};
 /* Round 18: the toolbar scrolls away with the page since round 16,
    so deep in the grid — after Show more a few times — there is no
    control in reach to get back to the search and sort. The button
@@ -803,8 +812,8 @@ $("#era").onchange=e=>{state.era=e.target.value;revealNext=true;render()};
    including leaving the list (round 5 holds). */
 function clearSearchEraColl(){state.q="";state.era="all";state.coll="all";$("#q").value="";$("#era").value="all";document.querySelectorAll("#collList .arow").forEach((r,i)=>r.classList.toggle("on",i===0));}
 function clearAllFilters(){clearSearchEraColl();setCat("all")}
-$("#clearFilters").onclick=clearAllFilters;
-$("#emptyClear").onclick=()=>{if(state.cat==="favs"&&favs.size){clearSearchEraColl();render();}else clearAllFilters();};
+$("#clearFilters").onclick=e=>{clearAllFilters();if(e.detail===0)$("#q").focus();};
+$("#emptyClear").onclick=e=>{if(state.cat==="favs"&&favs.size){clearSearchEraColl();render();}else clearAllFilters();if(e.detail===0)$("#q").focus();};
 $("#sort").onchange=e=>{state.sort=e.target.value;shuffleRank=null;render()};
 /* Round 13: choosing Shuffle in the dropdown reorders once, but
    choosing it again is a no-op — the select already holds that value,
