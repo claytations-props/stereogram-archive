@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5580.json",
+ "name": "Bird's-eye view from M.E. Church, by H. N. Gale & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5579.jpg",
+ "identifier": "STA-5580",
+ "creator": {
+  "@type": "Person",
+  "name": "H. N. Gale & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hartford County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_view_from_M.E._Church,_by_H._N._Gale_%26_Co..jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5601.json",
+ "name": "View of dwelling house. (New brick house), by Goldsmith & Lazelle",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5600.jpg",
+ "identifier": "STA-5601",
+ "creator": {
+  "@type": "Person",
+  "name": "Goldsmith & Lazelle"
+ },
+ "dateCreated": "1876",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hartford County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_dwelling_house._(New_brick_house),_by_Goldsmith_%26_Lazelle.jpg"
+}

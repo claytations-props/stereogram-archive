@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5565.json",
+ "name": "Near Gate of the Winds, by J. Loeffler",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5564.jpg",
+ "identifier": "STA-5565",
+ "creator": {
+  "@type": "Person",
+  "name": "J. Loeffler"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Mohonk, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Near_Gate_of_the_Winds,_by_J._Loeffler.jpg"
+}

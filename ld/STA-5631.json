@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5631.json",
+ "name": "A home in Newton, Jasper County",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5630.jpg",
+ "identifier": "STA-5631",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newton, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_home_in_Newton,_Jasper_County,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5613.json",
+ "name": "Public celebration of the Rag Rorums at St. Johnsbury, Vt., July 4, 1859, by Gage, F. B. (Franklin Benjamin), 1824-1874",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5612.jpg",
+ "identifier": "STA-5613",
+ "creator": {
+  "@type": "Person",
+  "name": "Gage, F. B. (Franklin Benjamin)"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Johnsbury, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Public_celebration_of_the_Rag_Rorums_at_St._Johnsbury,_Vt.,_July_4,_1859,_by_Gage,_F._B._(Franklin_Benjamin),_1824-1874.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5570.json",
+ "name": "The Labyrinth, by J. Loeffler",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5569.jpg",
+ "identifier": "STA-5570",
+ "creator": {
+  "@type": "Person",
+  "name": "J. Loeffler"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Mohonk, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Labyrinth,_by_J._Loeffler.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5642.json",
+ "name": "Rowboats pulled up on the beach. Spirit Lake, Iowa, by Frank F. Roblin",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5641.jpg",
+ "identifier": "STA-5642",
+ "creator": {
+  "@type": "Person",
+  "name": "Frank F. Roblin"
+ },
+ "dateCreated": "1883",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Spirit Lake, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rowboats_pulled_up_on_the_beach._Spirit_Lake,_Iowa,_by_Frank_F._Roblin.jpg"
+}

@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5626.json",
+ "name": "Willoughby Lake, from the south, Westmore, Vt",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5625.jpg",
+ "identifier": "STA-5626",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Westmore, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Willoughby_Lake,_from_the_south,_Westmore,_Vt,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

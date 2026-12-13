@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5641.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Passengers leaving the 'Hiawatha' at Arnold's Park, West Okobji Lake, by Frank F. Roblin 2"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Frank F. Roblin"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1883"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Arnold's Park, Iowa"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5641.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5641/canvas/1",
+   "type": "Canvas",
+   "width": 1416,
+   "height": 776,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5641/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5641/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5640.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1416,
+        "height": 776,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Passengers_leaving_the_%27Hiawatha%27_at_Arnold%27s_Park%2C_West_Okobji_Lake%2C_by_Frank_F._Roblin_2.jpg/1920px-Passengers_leaving_the_%27Hiawatha%27_at_Arnold%27s_Park%2C_West_Okobji_Lake%2C_by_Frank_F._Roblin_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5641/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5592.json",
+ "name": "Several young women in a horse-drawn omnibus at the tower on Talcott Mountain, by De Lamater, R. S. (Richard S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5591.jpg",
+ "identifier": "STA-5592",
+ "creator": {
+  "@type": "Person",
+  "name": "De Lamater, R. S. (Richard S.)"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hartford County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Several_young_women_in_a_horse-drawn_omnibus_at_the_tower_on_Talcott_Mountain,_by_De_Lamater,_R._S._(Richard_S.).jpg"
+}

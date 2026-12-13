@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5593.json",
+ "name": "Terryville, by H. N. Gale & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5592.jpg",
+ "identifier": "STA-5593",
+ "creator": {
+  "@type": "Person",
+  "name": "H. N. Gale & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Terryville, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Terryville,_by_H._N._Gale_%26_Co..jpg"
+}

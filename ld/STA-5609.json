@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5609.json",
+ "name": "Interior of St. Johnsbury Athenaeum. General library, towards Art Gallery, by Clifford, D. A., d. 1889",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5608.jpg",
+ "identifier": "STA-5609",
+ "creator": {
+  "@type": "Person",
+  "name": "Clifford, D. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Johnsbury, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_St._Johnsbury_Athenaeum._General_library,_towards_Art_Gallery,_by_Clifford,_D._A.,_d._1889.jpg"
+}

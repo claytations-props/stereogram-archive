@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5628.json",
+ "name": "Willoughby Lake, west side, by Webster, J. N. (Joseph N.), 1838-1920",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5627.jpg",
+ "identifier": "STA-5628",
+ "creator": {
+  "@type": "Person",
+  "name": "Webster, J. N. (Joseph N.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Willoughby Lake, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Willoughby_Lake,_west_side,_by_Webster,_J._N._(Joseph_N.),_1838-1920.jpg"
+}

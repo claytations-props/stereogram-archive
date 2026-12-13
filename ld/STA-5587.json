@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5587.json",
+ "name": "Norton's saw mill, by H. N. Gale & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5586.jpg",
+ "identifier": "STA-5587",
+ "creator": {
+  "@type": "Person",
+  "name": "H. N. Gale & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hartford County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Norton%27s_saw_mill,_by_H._N._Gale_%26_Co..jpg"
+}

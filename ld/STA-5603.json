@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5603.json",
+ "name": "A hard job, Barton, Vt",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5602.jpg",
+ "identifier": "STA-5603",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Barton, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_hard_job,_Barton,_Vt,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

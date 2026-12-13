@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5578.json",
+ "name": "A frozen fountain in the square, with a church and other buildings visible beyond in New Britain, by Worden, N. R. (Nicholas R.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5577.jpg",
+ "identifier": "STA-5578",
+ "creator": {
+  "@type": "Person",
+  "name": "Worden, N. R. (Nicholas R.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Britain, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_frozen_fountain_in_the_square,_with_a_church_and_other_buildings_visible_beyond_in_New_Britain,_by_Worden,_N._R._(Nicholas_R.).jpg"
+}

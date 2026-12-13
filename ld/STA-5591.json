@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5591.json",
+ "name": "Railroad wreck on Tariffville bridge, January 15, 1878, by Worden, N. R. (Nicholas R.) 4",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5590.jpg",
+ "identifier": "STA-5591",
+ "creator": {
+  "@type": "Person",
+  "name": "Worden, N. R. (Nicholas R.)"
+ },
+ "dateCreated": "1878",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Tariffville, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Railroad_wreck_on_Tariffville_bridge,_January_15,_1878,_by_Worden,_N._R._(Nicholas_R.)_4.jpg"
+}

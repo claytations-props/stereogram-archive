@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5644.json",
+ "name": "Union Pacific Railroad bridge to Omaha, by Everett & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5643.jpg",
+ "identifier": "STA-5644",
+ "creator": {
+  "@type": "Person",
+  "name": "Everett & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Council Bluffs, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Union_Pacific_Railroad_bridge_to_Omaha,_by_Everett_%26_Co..jpg"
+}

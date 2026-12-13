@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5618.json",
+ "name": "The Passumpsic at St. Johnsbury, Vt. The village in the distance, by Gage, F. B. (Franklin Benjamin), 1824-1874",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5617.jpg",
+ "identifier": "STA-5618",
+ "creator": {
+  "@type": "Person",
+  "name": "Gage, F. B. (Franklin Benjamin)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Johnsbury, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Passumpsic_at_St._Johnsbury,_Vt._The_village_in_the_distance,_by_Gage,_F._B._(Franklin_Benjamin),_1824-1874.jpg"
+}

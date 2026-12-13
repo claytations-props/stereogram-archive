@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5596.json",
+ "name": "View of a street in Southington (with a church in background), by Hazard, E. W. (Emerson W.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5595.jpg",
+ "identifier": "STA-5596",
+ "creator": {
+  "@type": "Person",
+  "name": "Hazard, E. W. (Emerson W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Southington, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_street_in_Southington_(with_a_church_in_background),_by_Hazard,_E._W._(Emerson_W.).jpg"
+}

@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5618.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "The Passumpsic at St. Johnsbury, Vt. The village in the distance, by Gage, F. B. (Franklin Benjamin), 1824-1874"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Gage, F. B. (Franklin Benjamin)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1824-1874"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "St. Johnsbury, Vermont"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5618.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5618/canvas/1",
+   "type": "Canvas",
+   "width": 1614,
+   "height": 618,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5618/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5618/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5617.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1614,
+        "height": 618,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/The_Passumpsic_at_St._Johnsbury%2C_Vt._The_village_in_the_distance%2C_by_Gage%2C_F._B._%28Franklin_Benjamin%29%2C_1824-1874.jpg/1920px-The_Passumpsic_at_St._Johnsbury%2C_Vt._The_village_in_the_distance%2C_by_Gage%2C_F._B._%28Franklin_Benjamin%29%2C_1824-1874.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5618/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

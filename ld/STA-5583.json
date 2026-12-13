@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5583.json",
+ "name": "Farmington River, by De Lamater, R. S. (Richard S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5582.jpg",
+ "identifier": "STA-5583",
+ "creator": {
+  "@type": "Person",
+  "name": "De Lamater, R. S. (Richard S.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hartford County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Farmington_River,_by_De_Lamater,_R._S._(Richard_S.).jpg"
+}

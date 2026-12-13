@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5633.json",
+ "name": "Baxter House. Spirit Lake, Iowa, by Frank F. Roblin",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5632.jpg",
+ "identifier": "STA-5633",
+ "creator": {
+  "@type": "Person",
+  "name": "Frank F. Roblin"
+ },
+ "dateCreated": "1883",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Spirit Lake, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Baxter_House._Spirit_Lake,_Iowa,_by_Frank_F._Roblin.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5641.json",
+ "name": "Passengers leaving the 'Hiawatha' at Arnold's Park, West Okobji Lake, by Frank F. Roblin 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5640.jpg",
+ "identifier": "STA-5641",
+ "creator": {
+  "@type": "Person",
+  "name": "Frank F. Roblin"
+ },
+ "dateCreated": "1883",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Arnold's Park, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Passengers_leaving_the_%27Hiawatha%27_at_Arnold%27s_Park,_West_Okobji_Lake,_by_Frank_F._Roblin_2.jpg"
+}

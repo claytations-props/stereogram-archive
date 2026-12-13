@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5627.json",
+ "name": "Willoughby Lake, looking north from hotel, by Webster, J. N. (Joseph N.), 1838-1920",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5626.jpg",
+ "identifier": "STA-5627",
+ "creator": {
+  "@type": "Person",
+  "name": "Webster, J. N. (Joseph N.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Willoughby Lake, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Willoughby_Lake,_looking_north_from_hotel,_by_Webster,_J._N._(Joseph_N.),_1838-1920.jpg"
+}

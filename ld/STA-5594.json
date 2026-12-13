@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5594.json",
+ "name": "The effect of a wind storm, by Worden, N. R. (Nicholas R.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5593.jpg",
+ "identifier": "STA-5594",
+ "creator": {
+  "@type": "Person",
+  "name": "Worden, N. R. (Nicholas R.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hartford County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_effect_of_a_wind_storm,_by_Worden,_N._R._(Nicholas_R.).jpg"
+}

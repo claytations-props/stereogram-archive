@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5646.json",
+ "name": "View of a building containing the Daily Nonpareil and a job printer, Council Bluffs, Iowa, by J. F. Barke",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5645.jpg",
+ "identifier": "STA-5646",
+ "creator": {
+  "@type": "Person",
+  "name": "J. F. Barke"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Council Bluffs, Iowa"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_building_containing_the_Daily_Nonpareil_and_a_job_printer,_Council_Bluffs,_Iowa,_by_J._F._Barke.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5614.json",
+ "name": "R.R. shop used for concerts during festival at Lyndonville, Vt, by Weller, F. G. (Franklin G.),, 1833-1877",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5613.jpg",
+ "identifier": "STA-5614",
+ "creator": {
+  "@type": "Person",
+  "name": "Weller, F. G. (Franklin G.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lyndonville, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:R.R._shop_used_for_concerts_during_festival_at_Lyndonville,_Vt,_by_Weller,_F._G._(Franklin_G.),,_1833-1877.jpg"
+}
