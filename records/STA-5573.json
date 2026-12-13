@@ -1,0 +1,71 @@
+{
+ "title": "View from Labyrinth, by J. Loeffler 2",
+ "place": "Lake Mohonk, New York",
+ "year": "1865",
+ "sy": 1865,
+ "era": "early",
+ "cats": [
+  "water",
+  "mountains"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/View_from_Labyrinth%2C_by_J._Loeffler_2.jpg/1920px-View_from_Labyrinth%2C_by_J._Loeffler_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/d/d5/View_from_Labyrinth%2C_by_J._Loeffler_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:View_from_Labyrinth,_by_J._Loeffler_2.jpg",
+ "license": "Public domain",
+ "w": 2663,
+ "h": 1366,
+ "id": "STA-5573",
+ "rect": "rect/5572.jpg",
+ "coll": "Source unrecorded",
+ "vert": 0.1,
+ "rot": 0.02,
+ "range": 1.95,
+ "f": 1.0,
+ "depth": "Moderate",
+ "va": 0.5263,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/View_from_Labyrinth%2C_by_J._Loeffler_2.jpg/1920px-View_from_Labyrinth%2C_by_J._Loeffler_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 0.5263,
+  "L": [
+   0.234896,
+   0.0,
+   0.184115,
+   0.0,
+   0.870051,
+   0.043147
+  ],
+  "R": [
+   0.233901,
+   -0.000943,
+   0.575587,
+   0.005035,
+   0.868437,
+   0.046679
+  ],
+  "g": [
+   0.9306,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.02° of rotation. Depth measured moderate (1.95% of frame width); hung in the VR Parlor at full size.",
+ "repository": null,
+ "collection_name": null,
+ "publisher": null,
+ "creator": "J. Loeffler",
+ "creator_dates": null,
+ "facets": [
+  "water",
+  "mountains"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1865",
+ "date_start": 1865,
+ "date_end": 1865,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10067265,
+ "source_revision_id": null,
+ "source_sha1": "bea61cb2d7e2f1594bca7d5fe90af334df7fd8d3"
+}
