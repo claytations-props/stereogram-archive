@@ -1,0 +1,69 @@
+{
+ "title": "Binney",
+ "place": "Mt. Auburn, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Binney%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Binney%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Binney,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 403,
+ "id": "STA-5649",
+ "rect": "rect/5648.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.24,
+ "rot": 0.11,
+ "range": 3.32,
+ "f": 0.75,
+ "depth": "Deep",
+ "va": 1.3,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Binney%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 1.3,
+  "L": [
+   0.376316,
+   0.0,
+   0.0875,
+   0.0,
+   0.545906,
+   0.038462
+  ],
+  "R": [
+   0.380415,
+   0.006782,
+   0.506686,
+   -0.007842,
+   0.550866,
+   0.048646
+  ],
+  "g": [
+   1.0,
+   0.9959
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.24% vertical error and 0.11° of rotation. Depth measured deep (3.32% of frame width); hung in the VR Parlor at 75% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7441712,
+ "source_revision_id": null,
+ "source_sha1": "a0cff8a92a1edb0243ea706d1e04d90f811d7280"
+}
