@@ -561,13 +561,20 @@ function buildAid(){
     It opens in a new tab now, like Research Notes, while the main
     "Enter the VR Parlor" button keeps its same-tab navigation. */
  const vrA=key=>` · <a href="vr.html?set=${encodeURIComponent(key)}" target="_blank" rel="noopener" onclick="event.stopPropagation()">Browse in VR</a>`;
- const mk=(label,n,span,fn,on,vrKey)=>{const r=document.createElement("div");r.className="arow"+(on?" on":"");r.tabIndex=0;r.setAttribute("role","button");r.innerHTML=`<span>${label}</span><span class="n">${n} ${n===1?"item":"items"} · ${span}${vrKey?vrA(vrKey):""}</span>`;r.onclick=fn;r.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fn()}};cl.appendChild(r);return r};
+ const mk=(label,n,span,fn,on,vrKey)=>{const r=document.createElement("div");r.className="arow"+(on?" on":"");r.tabIndex=0;r.setAttribute("role","button");r.setAttribute("aria-pressed",on?"true":"false");r.innerHTML=`<span>${label}</span><span class="n">${n} ${n===1?"item":"items"} · ${span}${vrKey?vrA(vrKey):""}</span>`;r.onclick=fn;r.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fn()}};cl.appendChild(r);return r};
  const span=a=>{const lo=Math.min(...a.map(d=>d.sy)),hi=Math.max(...a.map(d=>d.sy));return lo===hi?""+lo:lo+"–"+hi};
  mk("All holdings",DATA.length,span(DATA),()=>{state.coll="all";cl.querySelectorAll(".arow").forEach((r,i)=>r.classList.toggle("on",i===0));setCat("all")},true,"all");
  [...new Set(DATA.map(d=>d.coll))].forEach(name=>{const items=DATA.filter(d=>d.coll===name);const r=mk(name,items.length,span(items),()=>{state.coll=name;cl.querySelectorAll(".arow").forEach(x=>x.classList.remove("on"));r.classList.add("on");revealNext=true;render()},"","coll:"+name)});
  const sl=$("#seriesList");
- CATS.filter(([k])=>k!=="all"&&k!=="favs").forEach(([k,l])=>{const n=DATA.filter(d=>d.cats.includes(k)).length;const r=document.createElement("div");r.className="arow";r.tabIndex=0;r.setAttribute("role","button");r.dataset.k=k;r.innerHTML=`<span>${l}</span><span class="n">${n} ${n===1?"item":"items"}${vrA("series:"+k)}</span>`;r.onclick=()=>setCat(state.cat===k?"all":k);r.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setCat(state.cat===k?"all":k)}};sl.appendChild(r)});
+ CATS.filter(([k])=>k!=="all"&&k!=="favs").forEach(([k,l])=>{const n=DATA.filter(d=>d.cats.includes(k)).length;const r=document.createElement("div");r.className="arow";r.tabIndex=0;r.setAttribute("role","button");r.setAttribute("aria-pressed","false");r.dataset.k=k;r.innerHTML=`<span>${l}</span><span class="n">${n} ${n===1?"item":"items"}${vrA("series:"+k)}</span>`;r.onclick=()=>setCat(state.cat===k?"all":k);r.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();setCat(state.cat===k?"all":k)}};sl.appendChild(r)});
 }
+/* Round 26: a finding-aid row's active state was class-only, so a
+   screen reader heard every collection and series row as an unpressed
+   button even while it was the filter in force — the chips beside it
+   have carried aria-pressed since round 10. render() runs after every
+   filter change, so syncing there keeps the rows honest however the
+   state changed (row tap, chip, or Clear). */
+function syncAidPressed(){document.querySelectorAll("#collList .arow,#seriesList .arow").forEach(r=>r.setAttribute("aria-pressed",r.classList.contains("on")?"true":"false"))}
 $("#aidToggle").setAttribute("aria-expanded","false");
 $("#aidToggle").onclick=()=>{const sec=$("#aidSec");sec.classList.toggle("open");const open=sec.classList.contains("open");$("#aidToggle").textContent=open?"Finding Aid · tap to close":"Finding Aid · tap to open";$("#aidToggle").setAttribute("aria-expanded",open?"true":"false")};
 /* Round 9: one view switch for Shelves, Register, and Timeline; the
@@ -705,6 +712,7 @@ function render(){
  $("#sort").value=state.view==="timeline"?"timeline":state.sort;
  $("#count").textContent="Showing "+currentList.length+" of "+DATA.length+" items"+(ctx!=="All items"?" · "+ctx:"")+sortTxt;
  $("#clearFilters").hidden=!isFiltered();
+ syncAidPressed();
  /* Round 6: "Surprise me" on an empty result list silently did nothing,
     a dead tap. It is disabled while there is nothing to pick from, and
     re-enabled as soon as results exist. */
