@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5674.json",
+ "name": "Wilgus Opera House, Ithaca, N.Y., as draped at Pres. Garfield's death, Sept. 19th, 1881, by Eagles, J. D., 1837-1907",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5673.jpg",
+ "identifier": "STA-5674",
+ "creator": {
+  "@type": "Person",
+  "name": "Eagles, J. D."
+ },
+ "dateCreated": "1881",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Wilgus_Opera_House,_Ithaca,_N.Y.,_as_draped_at_Pres._Garfield%27s_death,_Sept._19th,_1881,_by_Eagles,_J._D.,_1837-1907.jpg"
+}

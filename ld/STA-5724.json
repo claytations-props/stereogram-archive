@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5724.json",
+ "name": "Crocker slate quarry, Brownville, by Hinds, A. L., fl. 1870-1879",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5723.jpg",
+ "identifier": "STA-5724",
+ "creator": {
+  "@type": "Person",
+  "name": "Hinds, A. L., fl. 1870-1879"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Brownville, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Crocker_slate_quarry,_Brownville,_by_Hinds,_A._L.,_fl._1870-1879.jpg"
+}

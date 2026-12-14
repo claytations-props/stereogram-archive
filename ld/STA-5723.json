@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5723.json",
+ "name": "Characteristic camp scene - preparing for supper and the night",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5722.jpg",
+ "identifier": "STA-5723",
+ "dateCreated": "1903",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Aroostock and Piscataquis Counties, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Characteristic_camp_scene_-_preparing_for_supper_and_the_night,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

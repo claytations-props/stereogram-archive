@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5712.json",
+ "name": "Temple of Isis, Williams Canon, by Thurlow, J., 1831-1878",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5711.jpg",
+ "identifier": "STA-5712",
+ "creator": {
+  "@type": "Person",
+  "name": "Thurlow, J."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Williams Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Temple_of_Isis,_Williams_Canon,_by_Thurlow,_J.,_1831-1878.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5722.json",
+ "name": "Before casting Katadin (Katahdin) Ironworks",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5721.jpg",
+ "identifier": "STA-5722",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Katahdin Ironworks, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Before_casting_Katadin_(Katahdin)_Ironworks,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

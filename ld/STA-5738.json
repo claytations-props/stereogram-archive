@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5738.json",
+ "name": "Chapel at Mt. Auburn, by John B. Heywood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5737.jpg",
+ "identifier": "STA-5738",
+ "creator": {
+  "@type": "Person",
+  "name": "John B. Heywood"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mt. Auburn, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Chapel_at_Mt._Auburn,_by_John_B._Heywood.jpg"
+}

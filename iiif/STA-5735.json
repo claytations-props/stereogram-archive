@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5735.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "View of the eastern peak and \"chimney,\" with Katahdin Lake in the distance, looking east-northeast from \"Excelsior\" peak, by John Bryson"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "John Bryson"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1870"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Katahdin Lake, Maine"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5735.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5735/canvas/1",
+   "type": "Canvas",
+   "width": 762,
+   "height": 461,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5735/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5735/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5734.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 762,
+        "height": 461,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/View_of_the_eastern_peak_and_%22chimney%2C%22_with_Katahdin_Lake_in_the_distance%2C_looking_east-northeast_from_%22Excelsior%22_peak%2C_by_John_Bryson.jpg/1920px-View_of_the_eastern_peak_and_%22chimney%2C%22_with_Katahdin_Lake_in_the_distance%2C_looking_east-northeast_from_%22Excelsior%22_peak%2C_by_John_Bryson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5735/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

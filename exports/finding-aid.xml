@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5643</quantity>
+    <quantity>5743</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10788,6 +10788,54 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5647.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5655">
+     <did>
+      <unitid>STA-5655</unitid>
+      <unittitle>4th, or Rocky Falls, Ithaca Gorge, Ithaca, N.Y, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5654.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5675">
+     <did>
+      <unitid>STA-5675</unitid>
+      <unittitle>Willow Pond, Cascadilla place, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5674.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5704">
+     <did>
+      <unitid>STA-5704</unitid>
+      <unittitle>Bridal Veil Falls, Williams Canyon, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5703.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5705">
+     <did>
+      <unitid>STA-5705</unitid>
+      <unittitle>Bridal Veil Falls, Williams Cañon, by H. Hemenway</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5704.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5745">
+     <did>
+      <unitid>STA-5745</unitid>
+      <unittitle>Forest Pond, Mt. Auburn</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5744.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5753">
+     <did>
+      <unitid>STA-5753</unitid>
+      <unittitle>Mt. Auburn cemetery, by French, J. A., 1834-1898</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5752.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -14983,6 +15031,238 @@
       <unittitle>The glen, by Webster, J. N. (Joseph N.), 1838-1920</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5618.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5688">
+     <did>
+      <unitid>STA-5688</unitid>
+      <unittitle>Buckskin Joe mine</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5687.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5691">
+     <did>
+      <unitid>STA-5691</unitid>
+      <unittitle>Druidical stones, Manitou Park, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5690.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5692">
+     <did>
+      <unitid>STA-5692</unitid>
+      <unittitle>Hydraulic mining, at Alma, S. Park, Colorado</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5691.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5693">
+     <did>
+      <unitid>STA-5693</unitid>
+      <unittitle>Keaosha (Kenosha?), looking down near Webster, by Jackson, William Henry, 1843-1942</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5692.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5694">
+     <did>
+      <unitid>STA-5694</unitid>
+      <unittitle>Old mining work at Mongomery, Col. Tr, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5693.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5698">
+     <did>
+      <unitid>STA-5698</unitid>
+      <unittitle>Scene on the road from Denver to South Park. St. Louis Hotel in the distance, by Duhem Brothers</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5697.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5699">
+     <did>
+      <unitid>STA-5699</unitid>
+      <unittitle>The first settlers, Manitou Park, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5698.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5700">
+     <did>
+      <unitid>STA-5700</unitid>
+      <unittitle>The happy family, Manitou Park, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5699.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5701">
+     <did>
+      <unitid>STA-5701</unitid>
+      <unittitle>The mountain demon, Manitou Park, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5700.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5702">
+     <did>
+      <unitid>STA-5702</unitid>
+      <unittitle>The oldest inhabitant, Manitou Park, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5701.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5703">
+     <did>
+      <unitid>STA-5703</unitid>
+      <unittitle>Valley of the Platte, below Montgomery, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5702.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5706">
+     <did>
+      <unitid>STA-5706</unitid>
+      <unittitle>Cave of the Winds, Stalactites Alabaster Avenue, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5705.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5707">
+     <did>
+      <unitid>STA-5707</unitid>
+      <unittitle>From the Cave trail, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5706.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5708">
+     <did>
+      <unitid>STA-5708</unitid>
+      <unittitle>Leaning Tower, Williams Canon, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5707.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5709">
+     <did>
+      <unitid>STA-5709</unitid>
+      <unittitle>Room for one more, Williams Canyon, Colorado, U.S.A, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5708.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5710">
+     <did>
+      <unitid>STA-5710</unitid>
+      <unittitle>Room for one more, Williams Canyon, Colorado, U.S.A, from Robert N. Dennis collection of stereoscopic views 6</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5709.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5711">
+     <did>
+      <unitid>STA-5711</unitid>
+      <unittitle>Stalactites in the Bridal Chamber, Cave of the Winds, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5710.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5712">
+     <did>
+      <unitid>STA-5712</unitid>
+      <unittitle>Temple of Isis, Williams Canon, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5711.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5713">
+     <did>
+      <unitid>STA-5713</unitid>
+      <unittitle>The Studio, one mile from Manitou House, Manitou, Colorado, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5712.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5714">
+     <did>
+      <unitid>STA-5714</unitid>
+      <unittitle>View in Williams Canyon, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5713.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5715">
+     <did>
+      <unitid>STA-5715</unitid>
+      <unittitle>Williams Canon, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5714.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5716">
+     <did>
+      <unitid>STA-5716</unitid>
+      <unittitle>Williams Canon, by W. H. Jackson &amp; Co. 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5715.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5717">
+     <did>
+      <unitid>STA-5717</unitid>
+      <unittitle>Williams Canyon - the narrows, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5716.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5718">
+     <did>
+      <unitid>STA-5718</unitid>
+      <unittitle>Young explorers, Williams Canyon, Colorado</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5717.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5724">
+     <did>
+      <unitid>STA-5724</unitid>
+      <unittitle>Crocker slate quarry, Brownville, by Hinds, A. L., fl. 1870-1879</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5723.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5725">
+     <did>
+      <unitid>STA-5725</unitid>
+      <unittitle>Crocker slate quarry, Brownville, by Hinds, A. L., fl. 1870-1879 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5724.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5730">
+     <did>
+      <unitid>STA-5730</unitid>
+      <unittitle>Merrill slate quarry, Brownville, by Hinds, A. L., fl. 1870-1879</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5729.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5731">
+     <did>
+      <unitid>STA-5731</unitid>
+      <unittitle>Sand Ridge at Mapleton, foot of Jack's Mountain</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5730.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5735">
+     <did>
+      <unitid>STA-5735</unitid>
+      <unittitle>View of the eastern peak and "chimney," with Katahdin Lake in the distance, looking east-northeast from "Excelsior" peak, by John Bryson</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5734.jpg"/>
      </did>
     </c>
    </c>
@@ -35742,6 +36022,446 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5652.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5654">
+     <did>
+      <unitid>STA-5654</unitid>
+      <unittitle>"Glen Side." The residence of J. T. Earl, Ithaca, N.Y. (porch view), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5653.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5656">
+     <did>
+      <unitid>STA-5656</unitid>
+      <unittitle>A sketch from Hon. Henry W. Sage's grounds, Ithaca, N.Y, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5655.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5657">
+     <did>
+      <unitid>STA-5657</unitid>
+      <unittitle>A sketch from campus, Cornell University, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5656.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5658">
+     <did>
+      <unitid>STA-5658</unitid>
+      <unittitle>At Library Hall, Kappa Alpha reception, June 12, '82, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate normal="1882">1882</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5657.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5659">
+     <did>
+      <unitid>STA-5659</unitid>
+      <unittitle>Hon. H. W. Sage's Mansion, East State Street, Ithaca, N.Y. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5658.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5660">
+     <did>
+      <unitid>STA-5660</unitid>
+      <unittitle>Interior of St. John's Church, Ithaca, N.Y. (Easter, 1882), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate normal="1882">1882</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5659.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5661">
+     <did>
+      <unitid>STA-5661</unitid>
+      <unittitle>Interior of the McGraw-Fiske Mansion, Ithaca, N.Y. Ancient Spanish tapestry (1619) in art gallery, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5660.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5662">
+     <did>
+      <unitid>STA-5662</unitid>
+      <unittitle>Interior of the McGraw-Fiske Mansion, Ithaca, N.Y. Blind Man's Buff, from a painting in art gallery, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5661.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5663">
+     <did>
+      <unitid>STA-5663</unitid>
+      <unittitle>Interior of the McGraw-Fiske Mansion, Ithaca, N.Y. Carved mantlepiece and tapestries in guest chamber. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5662.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5664">
+     <did>
+      <unitid>STA-5664</unitid>
+      <unittitle>Interior of the McGraw-Fiske Mansion, Ithaca, N.Y. Carved wedding chest in Drawing room. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5663.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5665">
+     <did>
+      <unitid>STA-5665</unitid>
+      <unittitle>Interior of the McGraw-Fiske Mansion, Ithaca, N.Y. Japanese tapestry in guest chamber. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5664.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5666">
+     <did>
+      <unitid>STA-5666</unitid>
+      <unittitle>Interior of the McGraw-Fiske Mansion, Ithaca, N.Y. Roman laces and placque in breakfast room. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5665.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5667">
+     <did>
+      <unitid>STA-5667</unitid>
+      <unittitle>Interior of the McGraw-Fiske Mansion, Ithaca, N.Y., "Merope" the Lost Pleaide (sic) in art gallery. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5666.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5668">
+     <did>
+      <unitid>STA-5668</unitid>
+      <unittitle>Interior of the McGraw-Fiske Mansion, Ithaca, N.Y., from grand entrance through rotonda to art gallery. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5667.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5669">
+     <did>
+      <unitid>STA-5669</unitid>
+      <unittitle>Residence of F. P. Randolph, (cor. Sears and Cascadilla Avenue,) Ithaca, N.Y, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5668.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5670">
+     <did>
+      <unitid>STA-5670</unitid>
+      <unittitle>Residence of F. P. Randolph, (cor. Sears and Cascadilla Avenue,) Ithaca, N.Y, by Eagles, J. D., 1837-1907 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5669.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5671">
+     <did>
+      <unitid>STA-5671</unitid>
+      <unittitle>Residence of F. P. Randolph, (cor. Sears and Cascadilla Avenue,) Ithaca, N.Y, by Eagles, J. D., 1837-1907 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5670.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5672">
+     <did>
+      <unitid>STA-5672</unitid>
+      <unittitle>The McGraw-Fiske Mansion, East Hill, University Avenue, Ithaca, N.Y. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5671.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5673">
+     <did>
+      <unitid>STA-5673</unitid>
+      <unittitle>Venetian chimney piece in Drawing room. (W. H. Miller, architect), by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5672.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5674">
+     <did>
+      <unitid>STA-5674</unitid>
+      <unittitle>Wilgus Opera House, Ithaca, N.Y., as draped at Pres. Garfield's death, Sept. 19th, 1881, by Eagles, J. D., 1837-1907</unittitle>
+      <unitdate normal="1881">1881</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5673.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5676">
+     <did>
+      <unitid>STA-5676</unitid>
+      <unittitle>Beaming, winding warp from large reel on to loom beam. Silk industry, South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5675.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5677">
+     <did>
+      <unitid>STA-5677</unitid>
+      <unittitle>Combed silk as it appears when coming from the dressing machine. Silk industry (spun silk), South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5676.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5678">
+     <did>
+      <unitid>STA-5678</unitid>
+      <unittitle>Designing room for cloth to be woven on Jacquard looms. Silk industry, South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5677.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5679">
+     <did>
+      <unitid>STA-5679</unitid>
+      <unittitle>Drawing machines for combing out and straightening the fibres. Silk industry (spun silk), South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5678.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5680">
+     <did>
+      <unitid>STA-5680</unitid>
+      <unittitle>Dressing machine which practically completes the combimg process. Silk industry (spun silk), South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5679.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5681">
+     <did>
+      <unitid>STA-5681</unitid>
+      <unittitle>First drawing or straightening of fibres. Silk industry (spun silk), South Manchester, Conn., U.S.A, by Keystone View Company 2</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5680.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5682">
+     <did>
+      <unitid>STA-5682</unitid>
+      <unittitle>General view of a weaving room. Silk industry, South Manchester, Conn., U.S.A (NYPL b11707678-G90F070 022F)</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5681.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5683">
+     <did>
+      <unitid>STA-5683</unitid>
+      <unittitle>Opening bales of raw silk as it arrives from China, Japan and Italy. Silk industry (reeled silk), South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5682.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5684">
+     <did>
+      <unitid>STA-5684</unitid>
+      <unittitle>Ribbon loom weaving tubular silk neckties. Silk industry, South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5683.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5685">
+     <did>
+      <unitid>STA-5685</unitid>
+      <unittitle>The pierced cocoons as they arrive in bales. Silk industry (spun silk), South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5684.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5686">
+     <did>
+      <unitid>STA-5686</unitid>
+      <unittitle>View of electric stop motion, a mechanism enabling a weaver to produce perfect cloth. Silk industry, South Manchester, Conn., U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5685.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5687">
+     <did>
+      <unitid>STA-5687</unitid>
+      <unittitle>Weighing and sorting raw silk skeins. Silk industry (reeled silk), South Manchester, Conn., U.S.A, by Keystone View Company 2</unittitle>
+      <unitdate normal="1914">1914</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5686.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5689">
+     <did>
+      <unitid>STA-5689</unitid>
+      <unittitle>Colorado, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5688.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5690">
+     <did>
+      <unitid>STA-5690</unitid>
+      <unittitle>Cripple Creek, Col., richest gold mining camp in the world</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5689.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5695">
+     <did>
+      <unitid>STA-5695</unitid>
+      <unittitle>Park hotel, Manitou Park, by Gurnsey, B. H. (Byron H.), 1833-1880 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5694.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5697">
+     <did>
+      <unitid>STA-5697</unitid>
+      <unittitle>Rural cottage, Manitou Park, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5696.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5721">
+     <did>
+      <unitid>STA-5721</unitid>
+      <unittitle>After casting Katadin (Katahdin) Ironworks</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5720.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5722">
+     <did>
+      <unitid>STA-5722</unitid>
+      <unittitle>Before casting Katadin (Katahdin) Ironworks</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5721.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5727">
+     <did>
+      <unitid>STA-5727</unitid>
+      <unittitle>Foxcroft Academy, Maine</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5726.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5736">
+     <did>
+      <unitid>STA-5736</unitid>
+      <unittitle>Chapel, by O. R. Wilkinson</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5735.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5737">
+     <did>
+      <unitid>STA-5737</unitid>
+      <unittitle>Chapel</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5736.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5738">
+     <did>
+      <unitid>STA-5738</unitid>
+      <unittitle>Chapel at Mt. Auburn, by John B. Heywood</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5737.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5739">
+     <did>
+      <unitid>STA-5739</unitid>
+      <unittitle>Decoration Day at the Mt. Auburn cemetery</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5738.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5740">
+     <did>
+      <unitid>STA-5740</unitid>
+      <unittitle>Draper</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5739.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5741">
+     <did>
+      <unitid>STA-5741</unitid>
+      <unittitle>Entrance to Mt. Auburn, Cambridge, Mass, by E. L. Allen</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5740.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5742">
+     <did>
+      <unitid>STA-5742</unitid>
+      <unittitle>Fanny Fern</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5741.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5743">
+     <did>
+      <unitid>STA-5743</unitid>
+      <unittitle>Fanny Fern, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5742.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5744">
+     <did>
+      <unitid>STA-5744</unitid>
+      <unittitle>Fanny Fern monument, Mt. Auburn</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5743.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5746">
+     <did>
+      <unitid>STA-5746</unitid>
+      <unittitle>Gardner monument, by O. R. Wilkinson</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5745.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5747">
+     <did>
+      <unitid>STA-5747</unitid>
+      <unittitle>Gateway--Mt. Auburn</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5746.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5748">
+     <did>
+      <unitid>STA-5748</unitid>
+      <unittitle>General view, Mt. Auburn cemetery, by Union View Co.</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5747.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5749">
+     <did>
+      <unitid>STA-5749</unitid>
+      <unittitle>General view of Mt. Auburn, by O. R. Wilkinson</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5748.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5750">
+     <did>
+      <unitid>STA-5750</unitid>
+      <unittitle>Hazel Dell, Mt. Auburn</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5749.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5751">
+     <did>
+      <unitid>STA-5751</unitid>
+      <unittitle>Hazel Dell, Mt. Auburn cemetery, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5750.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5752">
+     <did>
+      <unitid>STA-5752</unitid>
+      <unittitle>Laurence monument, Mt. Auburn, by Kilburn Brothers</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5751.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -40387,6 +41107,78 @@
       <unittitle>Man in a buggy. Spirit Lake, Iowa, by Frank F. Roblin</unittitle>
       <unitdate normal="1883">1883</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5639.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5696">
+     <did>
+      <unitid>STA-5696</unitid>
+      <unittitle>Park hotel, Manitou Park. (A hunter with his gun, dog and a wild fowl he has shot.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5695.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5719">
+     <did>
+      <unitid>STA-5719</unitid>
+      <unittitle>"There's where I hit 'im.", from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1899">1899</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5718.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5720">
+     <did>
+      <unitid>STA-5720</unitid>
+      <unittitle>A lunch by the wayside - weary and hungry, but happy</unittitle>
+      <unitdate normal="1899">1899</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5719.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5723">
+     <did>
+      <unitid>STA-5723</unitid>
+      <unittitle>Characteristic camp scene - preparing for supper and the night</unittitle>
+      <unitdate normal="1903">1903</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5722.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5728">
+     <did>
+      <unitid>STA-5728</unitid>
+      <unittitle>Glory enough for one day, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1899">1899</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5727.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5729">
+     <did>
+      <unitid>STA-5729</unitid>
+      <unittitle>Interior of a hunter's cabin, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1899">1899</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5728.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5732">
+     <did>
+      <unitid>STA-5732</unitid>
+      <unittitle>Seven and one hanging. Team in the woods for more</unittitle>
+      <unitdate normal="1903">1903</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5731.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5733">
+     <did>
+      <unitid>STA-5733</unitid>
+      <unittitle>The hunter's prize - New Brunswick moose</unittitle>
+      <unitdate normal="1899">1899</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5732.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5734">
+     <did>
+      <unitid>STA-5734</unitid>
+      <unittitle>The hunter's return - result of the chase</unittitle>
+      <unitdate normal="1899">1899</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5733.jpg"/>
      </did>
     </c>
    </c>
@@ -45200,6 +45992,14 @@
       <unittitle>The stone pile that marks the grave of the Gardner family, massacared in 1857 and the cabin in the background, by Frank F. Roblin</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5642.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5726">
+     <did>
+      <unitid>STA-5726</unitid>
+      <unittitle>Flashlight of wild moose in the Maine forest</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5725.jpg"/>
      </did>
     </c>
    </c>

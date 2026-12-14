@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5733.json",
+ "name": "The hunter's prize - New Brunswick moose",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5732.jpg",
+ "identifier": "STA-5733",
+ "dateCreated": "1899",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Brunswick"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_hunter%27s_prize_-_New_Brunswick_moose,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

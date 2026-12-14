@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5671.json",
+ "name": "Residence of F. P. Randolph, (cor. Sears and Cascadilla Avenue,) Ithaca, N.Y, by Eagles, J. D., 1837-1907 3",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5670.jpg",
+ "identifier": "STA-5671",
+ "creator": {
+  "@type": "Person",
+  "name": "Eagles, J. D."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_F._P._Randolph,_(cor._Sears_and_Cascadilla_Avenue,)_Ithaca,_N.Y,_by_Eagles,_J._D.,_1837-1907_3.jpg"
+}

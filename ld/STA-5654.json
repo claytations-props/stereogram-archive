@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5654.json",
+ "name": "\"Glen Side.\" The residence of J. T. Earl, Ithaca, N.Y. (porch view), by Eagles, J. D., 1837-1907",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5653.jpg",
+ "identifier": "STA-5654",
+ "creator": {
+  "@type": "Person",
+  "name": "Eagles, J. D."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%22Glen_Side.%22_The_residence_of_J._T._Earl,_Ithaca,_N.Y._(porch_view),_by_Eagles,_J._D.,_1837-1907.jpg"
+}

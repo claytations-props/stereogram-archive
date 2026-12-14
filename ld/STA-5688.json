@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5688.json",
+ "name": "Buckskin Joe mine",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5687.jpg",
+ "identifier": "STA-5688",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Park and Teller Counties, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Buckskin_Joe_mine,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

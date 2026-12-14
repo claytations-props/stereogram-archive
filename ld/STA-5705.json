@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5705.json",
+ "name": "Bridal Veil Falls, Williams Cañon, by H. Hemenway",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5704.jpg",
+ "identifier": "STA-5705",
+ "creator": {
+  "@type": "Person",
+  "name": "H. Hemenway"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Williams Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bridal_Veil_Falls,_Williams_Ca%C3%B1on,_by_H._Hemenway.jpg"
+}

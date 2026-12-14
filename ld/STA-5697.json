@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5697.json",
+ "name": "Rural cottage, Manitou Park, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5696.jpg",
+ "identifier": "STA-5697",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manitou Park, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rural_cottage,_Manitou_Park,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

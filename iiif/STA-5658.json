@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5658.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "At Library Hall, Kappa Alpha reception, June 12, '82, by Eagles, J. D., 1837-1907"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Eagles, J. D."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1837-1907"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1882"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Ithaca, New York"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5658.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5658/canvas/1",
+   "type": "Canvas",
+   "width": 1624,
+   "height": 732,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5658/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5658/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5657.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1624,
+        "height": 732,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/At_Library_Hall%2C_Kappa_Alpha_reception%2C_June_12%2C_%2782%2C_by_Eagles%2C_J._D.%2C_1837-1907.jpg/1920px-At_Library_Hall%2C_Kappa_Alpha_reception%2C_June_12%2C_%2782%2C_by_Eagles%2C_J._D.%2C_1837-1907.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5658/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

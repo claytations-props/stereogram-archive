@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5667.json",
+ "name": "Interior of the McGraw-Fiske Mansion, Ithaca, N.Y., \"Merope\" the Lost Pleaide (sic) in art gallery. (W. H. Miller, architect), by Eagles, J. D., 1837-1907",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5666.jpg",
+ "identifier": "STA-5667",
+ "creator": {
+  "@type": "Person",
+  "name": "Eagles, J. D."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_the_McGraw-Fiske_Mansion,_Ithaca,_N.Y.,_%22Merope%22_the_Lost_Pleaide_(sic)_in_art_gallery._(W._H._Miller,_architect),_by_Eagles,_J._D.,_1837-1907.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5749.json",
+ "name": "General view of Mt. Auburn, by O. R. Wilkinson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5748.jpg",
+ "identifier": "STA-5749",
+ "creator": {
+  "@type": "Person",
+  "name": "O. R. Wilkinson"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mt. Auburn, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_of_Mt._Auburn,_by_O._R._Wilkinson.jpg"
+}

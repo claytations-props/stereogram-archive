@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5662.json",
+ "name": "Interior of the McGraw-Fiske Mansion, Ithaca, N.Y. Blind Man's Buff, from a painting in art gallery, by Eagles, J. D., 1837-1907",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5661.jpg",
+ "identifier": "STA-5662",
+ "creator": {
+  "@type": "Person",
+  "name": "Eagles, J. D."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_the_McGraw-Fiske_Mansion,_Ithaca,_N.Y._Blind_Man%27s_Buff,_from_a_painting_in_art_gallery,_by_Eagles,_J._D.,_1837-1907.png"
+}

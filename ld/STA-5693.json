@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5693.json",
+ "name": "Keaosha (Kenosha?), looking down near Webster, by Jackson, William Henry, 1843-1942",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5692.jpg",
+ "identifier": "STA-5693",
+ "creator": {
+  "@type": "Person",
+  "name": "Jackson, William Henry"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Webster, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Keaosha_(Kenosha%3F),_looking_down_near_Webster,_by_Jackson,_William_Henry,_1843-1942.jpg"
+}

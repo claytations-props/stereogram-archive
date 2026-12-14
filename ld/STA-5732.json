@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5732.json",
+ "name": "Seven and one hanging. Team in the woods for more",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5731.jpg",
+ "identifier": "STA-5732",
+ "dateCreated": "1903",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Aroostock and Piscataquis Counties, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Seven_and_one_hanging._Team_in_the_woods_for_more,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

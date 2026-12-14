@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5660.json",
+ "name": "Interior of St. John's Church, Ithaca, N.Y. (Easter, 1882), by Eagles, J. D., 1837-1907",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5659.jpg",
+ "identifier": "STA-5660",
+ "creator": {
+  "@type": "Person",
+  "name": "Eagles, J. D."
+ },
+ "dateCreated": "1882",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_St._John%27s_Church,_Ithaca,_N.Y._(Easter,_1882),_by_Eagles,_J._D.,_1837-1907.jpg"
+}

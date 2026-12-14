@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5741.json",
+ "name": "Entrance to Mt. Auburn, Cambridge, Mass, by E. L. Allen",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5740.jpg",
+ "identifier": "STA-5741",
+ "creator": {
+  "@type": "Person",
+  "name": "E. L. Allen"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mt. Auburn, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Entrance_to_Mt._Auburn,_Cambridge,_Mass,_by_E._L._Allen.jpg"
+}

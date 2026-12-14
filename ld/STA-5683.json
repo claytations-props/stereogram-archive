@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5683.json",
+ "name": "Opening bales of raw silk as it arrives from China, Japan and Italy. Silk industry (reeled silk), South Manchester, Conn., U.S.A, by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5682.jpg",
+ "identifier": "STA-5683",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1914",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "South Manchester, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Opening_bales_of_raw_silk_as_it_arrives_from_China,_Japan_and_Italy._Silk_industry_(reeled_silk),_South_Manchester,_Conn.,_U.S.A,_by_Keystone_View_Company.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5673.json",
+ "name": "Venetian chimney piece in Drawing room. (W. H. Miller, architect), by Eagles, J. D., 1837-1907",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5672.jpg",
+ "identifier": "STA-5673",
+ "creator": {
+  "@type": "Person",
+  "name": "Eagles, J. D."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Venetian_chimney_piece_in_Drawing_room._(W._H._Miller,_architect),_by_Eagles,_J._D.,_1837-1907.jpg"
+}

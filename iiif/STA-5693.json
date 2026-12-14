@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5693.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Keaosha (Kenosha?), looking down near Webster, by Jackson, William Henry, 1843-1942"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Jackson, William Henry"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1843-1942"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Webster, Colorado"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5693.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5693/canvas/1",
+   "type": "Canvas",
+   "width": 1408,
+   "height": 653,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5693/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5693/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5692.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1408,
+        "height": 653,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Keaosha_%28Kenosha%3F%29%2C_looking_down_near_Webster%2C_by_Jackson%2C_William_Henry%2C_1843-1942.jpg/1920px-Keaosha_%28Kenosha%3F%29%2C_looking_down_near_Webster%2C_by_Jackson%2C_William_Henry%2C_1843-1942.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5693/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

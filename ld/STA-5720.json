@@ -1,0 +1,20 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5720.json",
+ "name": "A lunch by the wayside - weary and hungry, but happy",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5719.jpg",
+ "identifier": "STA-5720",
+ "creator": {
+  "@type": "Person",
+  "name": "the wayside - weary and hungry, but happy"
+ },
+ "dateCreated": "1899",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Aroostock and Piscataquis Counties, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_lunch_by_the_wayside_-_weary_and_hungry,_but_happy,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

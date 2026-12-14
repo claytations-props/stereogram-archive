@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5690.json",
+ "name": "Cripple Creek, Col., richest gold mining camp in the world",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5689.jpg",
+ "identifier": "STA-5690",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cripple Creek, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cripple_Creek,_Col.,_richest_gold_mining_camp_in_the_world,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

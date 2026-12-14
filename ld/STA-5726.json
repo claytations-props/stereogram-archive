@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5726.json",
+ "name": "Flashlight of wild moose in the Maine forest",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5725.jpg",
+ "identifier": "STA-5726",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Flashlight_of_wild_moose_in_the_Maine_forest,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
