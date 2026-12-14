@@ -1,0 +1,69 @@
+{
+ "title": "Forest Pond, Mt. Auburn",
+ "place": "Mt. Auburn, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/6/66/Forest_Pond%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/6/66/Forest_Pond%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Forest_Pond,_Mt._Auburn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 400,
+ "id": "STA-5745",
+ "rect": "rect/5744.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.16,
+ "rot": 0.01,
+ "range": 2.45,
+ "f": 1.0,
+ "depth": "Deep",
+ "va": 0.7564,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/6/66/Forest_Pond%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.7564,
+  "L": [
+   0.347368,
+   0.0,
+   0.111184,
+   0.0,
+   0.8725,
+   0.05125
+  ],
+  "R": [
+   0.351997,
+   -0.014693,
+   0.52647,
+   0.003718,
+   0.870826,
+   0.059054
+  ],
+  "g": [
+   1.0,
+   0.8489
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.01° of rotation. Depth measured deep (2.45% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7441700,
+ "source_revision_id": null,
+ "source_sha1": "f16ae540db7a698d5870a96eda3c5e49f45e3606"
+}

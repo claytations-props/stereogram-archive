@@ -1,0 +1,69 @@
+{
+ "title": "Hazel Dell, Mt. Auburn",
+ "place": "Mt. Auburn, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hazel_Dell%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hazel_Dell%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Hazel_Dell,_Mt._Auburn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 382,
+ "id": "STA-5750",
+ "rect": "rect/5749.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.15,
+ "rot": 0.02,
+ "range": 2.0,
+ "f": 1.0,
+ "depth": "Moderate",
+ "va": 0.8941,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Hazel_Dell%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.8941,
+  "L": [
+   0.377632,
+   0.0,
+   0.105921,
+   0.0,
+   0.840314,
+   0.045812
+  ],
+  "R": [
+   0.374851,
+   0.004073,
+   0.509457,
+   0.00669,
+   0.845929,
+   0.037456
+  ],
+  "g": [
+   1.0,
+   0.9459
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.02° of rotation. Depth measured moderate (2.0% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7441718,
+ "source_revision_id": null,
+ "source_sha1": "b42021a24b1eae20efb3f28189a58b53fa5caa36"
+}
