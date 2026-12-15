@@ -307,7 +307,7 @@ canvas#ana.show{display:block}
 <header>
 <svg width="52" height="34" viewBox="0 0 52 34" style="margin-bottom:12px" aria-hidden="true"><g fill="none" stroke="#c9a86a" stroke-width="1.6"><rect x="3" y="5" width="21" height="24" rx="2"/><rect x="28" y="5" width="21" height="24" rx="2"/><circle cx="13.5" cy="17" r="5.5"/><circle cx="38.5" cy="17" r="5.5"/></g></svg>
 <div class="kicker">Public Domain &middot; 1840s — 1920s</div>
-<h1>The Stereograph Archive</h1>
+<h1 id="pageTop" tabindex="-1">The Stereograph Archive</h1>
 <p class="sub">A public archive of stereoscopic photographs. Every view is <b>catalogued</b>, and every pair has been <b>measured and rectified</b> for comfortable viewing.</p>
 <p class="holdings" id="holdings"></p>
 </header>
@@ -612,7 +612,12 @@ $("#moreBtn").onclick=e=>{const wasShown=shown;shown+=48;pendingAppend=true;rend
    back to the top. */
 function syncTopBtn(){document.getElementById("topBtn").classList.toggle("show",window.scrollY>800);}
 addEventListener("scroll",syncTopBtn,{passive:true});
-document.getElementById("topBtn").onclick=()=>window.scrollTo({top:0,behavior:"smooth"});
+/* Round 27: the button hides itself once the page is back near the
+   top, so a keyboard visitor standing on it lost focus to the body
+   as it vanished — the round-26 spent-button fault, one control
+   later. A keyboard press lands focus on the page title (the top it
+   asked for); mouse clicks leave focus alone, as in round 14. */
+document.getElementById("topBtn").onclick=e=>{window.scrollTo({top:0,behavior:"smooth"});if(e.detail===0){const h=document.getElementById("pageTop");if(h)h.focus({preventScroll:true});}};
 function filtered(){
  let a=DATA.filter(d=>{
    if(state.cat==="favs"&&!favs.has(d.id))return false;
