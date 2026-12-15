@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5766.json",
+ "name": "Handy Andy mine--tunnel, Los Cerrillos mining district, by Bennett & Brown",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5765.jpg",
+ "identifier": "STA-5766",
+ "creator": {
+  "@type": "Person",
+  "name": "Bennett & Brown"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Los Cerrillos, New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Handy_Andy_mine--tunnel,_Los_Cerrillos_mining_district,_by_Bennett_%26_Brown.jpg"
+}

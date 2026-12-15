@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5786.json",
+ "name": "Hotel Wentworth, New Castle, N.H, by Davis Bros.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5785.jpg",
+ "identifier": "STA-5786",
+ "creator": {
+  "@type": "Person",
+  "name": "Davis Bros."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Castle, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hotel_Wentworth,_New_Castle,_N.H,_by_Davis_Bros..jpg"
+}

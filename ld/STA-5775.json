@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5775.json",
+ "name": "Surveying party on French creek, by Continent Stereoscopic Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5774.jpg",
+ "identifier": "STA-5775",
+ "creator": {
+  "@type": "Person",
+  "name": "Continent Stereoscopic Company"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "French Creek, New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Surveying_party_on_French_creek,_by_Continent_Stereoscopic_Company.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5780.json",
+ "name": "Clark's Block, Main St., New Market, N.H, by O. H. Copeland",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5779.jpg",
+ "identifier": "STA-5780",
+ "creator": {
+  "@type": "Person",
+  "name": "O. H. Copeland"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Market, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Clark%27s_Block,_Main_St.,_New_Market,_N.H,_by_O._H._Copeland.jpg"
+}

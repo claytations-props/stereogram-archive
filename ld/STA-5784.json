@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5784.json",
+ "name": "Group in front of an Academy,(?) in Great Falls, N.H, by W.A. Prescott & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5783.jpg",
+ "identifier": "STA-5784",
+ "creator": {
+  "@type": "Person",
+  "name": "W.A. Prescott & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Great Falls, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_in_front_of_an_Academy,(%3F)_in_Great_Falls,_N.H,_by_W.A._Prescott_%26_Co..jpg"
+}

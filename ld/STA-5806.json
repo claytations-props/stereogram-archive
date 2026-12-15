@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5806.json",
+ "name": "View of Residence, Great Falls, N.H, by E. J. Deland",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5805.jpg",
+ "identifier": "STA-5806",
+ "creator": {
+  "@type": "Person",
+  "name": "E. J. Deland"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Great Falls, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Residence,_Great_Falls,_N.H,_by_E._J._Deland.jpg"
+}

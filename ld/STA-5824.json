@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5824.json",
+ "name": "View of men sawing a tree in the forest, by Whitney's Gallery",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5823.jpg",
+ "identifier": "STA-5824",
+ "creator": {
+  "@type": "Person",
+  "name": "Whitney's Gallery"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Minnesota"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_men_sawing_a_tree_in_the_forest,_by_Whitney%27s_Gallery.jpg"
+}

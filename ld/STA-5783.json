@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5783.json",
+ "name": "Family gathering, New Market, N.H, by O. H. Copeland",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5782.jpg",
+ "identifier": "STA-5783",
+ "creator": {
+  "@type": "Person",
+  "name": "O. H. Copeland"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Market, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Family_gathering,_New_Market,_N.H,_by_O._H._Copeland.jpg"
+}

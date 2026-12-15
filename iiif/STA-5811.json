@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5811.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "View of a woman and a boy, sitting on covered bench called 'Flora's Bower.', by A. J. Whittemore"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "A. J. Whittemore"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1865"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "New Hampshire"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5811.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5811/canvas/1",
+   "type": "Canvas",
+   "width": 1330,
+   "height": 1134,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5811/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5811/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5810.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1330,
+        "height": 1134,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/View_of_a_woman_and_a_boy%2C_sitting_on_covered_bench_called_%27Flora%27s_Bower.%27%2C_by_A._J._Whittemore.jpg/1920px-View_of_a_woman_and_a_boy%2C_sitting_on_covered_bench_called_%27Flora%27s_Bower.%27%2C_by_A._J._Whittemore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5811/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

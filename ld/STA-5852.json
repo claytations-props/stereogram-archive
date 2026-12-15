@@ -1,0 +1,20 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5852.json",
+ "name": "Neath majestic granite walls and by the rushing mountain stream, Boulder county, Colo., U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5851.jpg",
+ "identifier": "STA-5852",
+ "creator": {
+  "@type": "Person",
+  "name": "the rushing mountain stream, Boulder county, Colo., U.S.A"
+ },
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Boulder County, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Neath_majestic_granite_walls_and_by_the_rushing_mountain_stream,_Boulder_county,_Colo.,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

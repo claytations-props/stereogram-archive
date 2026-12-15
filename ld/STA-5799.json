@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5799.json",
+ "name": "Log jam, looking up the dalles, Taylor's Falls, by F. E. Loomis",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5798.jpg",
+ "identifier": "STA-5799",
+ "creator": {
+  "@type": "Person",
+  "name": "F. E. Loomis"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Taylor's Falls, Minnesota"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Log_jam,_looking_up_the_dalles,_Taylor%27s_Falls,_by_F._E._Loomis.jpg"
+}

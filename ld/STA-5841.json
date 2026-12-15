@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5841.json",
+ "name": "Black Cañon of the Gunnison, by Martin, Alexander, d. 1929",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5840.jpg",
+ "identifier": "STA-5841",
+ "creator": {
+  "@type": "Person",
+  "name": "Martin, Alexander"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gunnison, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Black_Ca%C3%B1on_of_the_Gunnison,_by_Martin,_Alexander,_d._1929.jpg"
+}

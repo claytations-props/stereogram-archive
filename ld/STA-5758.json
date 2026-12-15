@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5758.json",
+ "name": "A visit to Los Cerrillos mining district, \"home made shaft,\" \"millionares in it\", by Brown, William Henry, 1928-",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5757.jpg",
+ "identifier": "STA-5758",
+ "creator": {
+  "@type": "Person",
+  "name": "Brown, William Henry"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Los Cerrillos, New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_visit_to_Los_Cerrillos_mining_district,_%22home_made_shaft,%22_%22millionares_in_it%22,_by_Brown,_William_Henry,_1928-.jpg"
+}

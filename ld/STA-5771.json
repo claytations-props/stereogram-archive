@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5771.json",
+ "name": "Our bug-catchers, by Wittick, Ben, 1845-1903",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5770.jpg",
+ "identifier": "STA-5771",
+ "creator": {
+  "@type": "Person",
+  "name": "Wittick, Ben"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Our_bug-catchers,_by_Wittick,_Ben,_1845-1903.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5763.json",
+ "name": "Group of cowboys, New Mexico, U.S.A, by Jarvis, J. F. (John F.), b. 1850",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5762.jpg",
+ "identifier": "STA-5763",
+ "creator": {
+  "@type": "Person",
+  "name": "Jarvis, J. F. (John F.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_of_cowboys,_New_Mexico,_U.S.A,_by_Jarvis,_J._F._(John_F.),_b._1850.jpg"
+}

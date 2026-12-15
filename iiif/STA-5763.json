@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5763.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Group of cowboys, New Mexico, U.S.A, by Jarvis, J. F. (John F.), b. 1850"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Jarvis, J. F. (John F.)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "b. 1850"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "New Mexico"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5763.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5763/canvas/1",
+   "type": "Canvas",
+   "width": 858,
+   "height": 397,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5763/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5763/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5762.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 858,
+        "height": 397,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Group_of_cowboys%2C_New_Mexico%2C_U.S.A%2C_by_Jarvis%2C_J._F._%28John_F.%29%2C_b._1850.jpg/1920px-Group_of_cowboys%2C_New_Mexico%2C_U.S.A%2C_by_Jarvis%2C_J._F._%28John_F.%29%2C_b._1850.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5763/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

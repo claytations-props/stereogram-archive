@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5776.json",
+ "name": "Trip to New Mexico, D. & R.G. R.R., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5775.jpg",
+ "identifier": "STA-5776",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn, B. W. (Benjamin West)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Trip_to_New_Mexico,_D._%26_R.G._R.R.,_U.S.A,_by_Kilburn,_B._W._(Benjamin_West),_1827-1909.jpg"
+}

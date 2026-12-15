@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5772.json",
+ "name": "Pine Tree gulch, by F. E. Evans",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5771.jpg",
+ "identifier": "STA-5772",
+ "creator": {
+  "@type": "Person",
+  "name": "F. E. Evans"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pine_Tree_gulch,_by_F._E._Evans.jpg"
+}

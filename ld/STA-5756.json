@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5756.json",
+ "name": "A.T. & S.Fe R.R., among the summits at Levy station, by Henry W. Brown",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5755.jpg",
+ "identifier": "STA-5756",
+ "creator": {
+  "@type": "Person",
+  "name": "Henry W. Brown"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Levy, New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A.T._%26_S.Fe_R.R.,_among_the_summits_at_Levy_station,_by_Henry_W._Brown.jpg"
+}

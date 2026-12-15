@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5811.json",
+ "name": "View of a woman and a boy, sitting on covered bench called 'Flora's Bower.', by A. J. Whittemore",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5810.jpg",
+ "identifier": "STA-5811",
+ "creator": {
+  "@type": "Person",
+  "name": "A. J. Whittemore"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_woman_and_a_boy,_sitting_on_covered_bench_called_%27Flora%27s_Bower.%27,_by_A._J._Whittemore.jpg"
+}

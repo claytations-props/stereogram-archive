@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5743</quantity>
+    <quantity>5843</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10836,6 +10836,118 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5752.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5775">
+     <did>
+      <unitid>STA-5775</unitid>
+      <unittitle>Surveying party on French creek, by Continent Stereoscopic Company</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5774.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5778">
+     <did>
+      <unitid>STA-5778</unitid>
+      <unittitle>Back Bay, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5777.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5779">
+     <did>
+      <unitid>STA-5779</unitid>
+      <unittitle>Canal, Great Falls, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5778.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5791">
+     <did>
+      <unitid>STA-5791</unitid>
+      <unittitle>A Mississippi lumber raft, by Carbutt, John, 1832-1905</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5790.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5799">
+     <did>
+      <unitid>STA-5799</unitid>
+      <unittitle>Log jam, looking up the dalles, Taylor's Falls, by F. E. Loomis</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5798.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5812">
+     <did>
+      <unitid>STA-5812</unitid>
+      <unittitle>View of the Lake, Derry, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5811.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5813">
+     <did>
+      <unitid>STA-5813</unitid>
+      <unittitle>View of the bridge and river, New Market, N.H, by O. H. Copeland</unittitle>
+      <unitdate normal="1872/1876">1872–1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5812.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5826">
+     <did>
+      <unitid>STA-5826</unitid>
+      <unittitle>Boulder Canyon, falls, by George W. Kirkland</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5825.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5830">
+     <did>
+      <unitid>STA-5830</unitid>
+      <unittitle>Boulder falls, Colorado, by Reed &amp; McKenney</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5829.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5835">
+     <did>
+      <unitid>STA-5835</unitid>
+      <unittitle>Falls of North Boulder, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5834.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5836">
+     <did>
+      <unitid>STA-5836</unitid>
+      <unittitle>Foot hills from Boulder City, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5835.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5838">
+     <did>
+      <unitid>STA-5838</unitid>
+      <unittitle>Arkansas River at Buena Vista, 50 miles from its head, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5837.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5844">
+     <did>
+      <unitid>STA-5844</unitid>
+      <unittitle>Chipeta Falls, Black Canon (Canyon), by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5843.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5852">
+     <did>
+      <unitid>STA-5852</unitid>
+      <unittitle>Neath majestic granite walls and by the rushing mountain stream, Boulder county, Colo., U.S.A</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5851.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -15263,6 +15375,150 @@
       <unittitle>View of the eastern peak and "chimney," with Katahdin Lake in the distance, looking east-northeast from "Excelsior" peak, by John Bryson</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5734.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5754">
+     <did>
+      <unitid>STA-5754</unitid>
+      <unittitle>A.T. &amp; S.Fe R.R., Apache Canon, by Henry W. Brown</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5753.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5756">
+     <did>
+      <unitid>STA-5756</unitid>
+      <unittitle>A.T. &amp; S.Fe R.R., among the summits at Levy station, by Henry W. Brown</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5755.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5757">
+     <did>
+      <unitid>STA-5757</unitid>
+      <unittitle>A.T. &amp; S.Fe R.R., the devil's throne, Los Carrillos, N.M, by Henry W. Brown</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5756.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5760">
+     <did>
+      <unitid>STA-5760</unitid>
+      <unittitle>Bear Creek canyon, by Wittick, Ben, 1845-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5759.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5769">
+     <did>
+      <unitid>STA-5769</unitid>
+      <unittitle>Natural bridge near Raton</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5768.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5770">
+     <did>
+      <unitid>STA-5770</unitid>
+      <unittitle>Navajo church rock, by Wittick, Ben, 1845-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5769.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5772">
+     <did>
+      <unitid>STA-5772</unitid>
+      <unittitle>Pine Tree gulch, by F. E. Evans</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5771.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5781">
+     <did>
+      <unitid>STA-5781</unitid>
+      <unittitle>Devil's fort, New Durham, N.H, by E. T. Brigham</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5780.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5789">
+     <did>
+      <unitid>STA-5789</unitid>
+      <unittitle>Pathway leading to Devil's Den, New Durham, N.H, by E. T. Brigham</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5788.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5825">
+     <did>
+      <unitid>STA-5825</unitid>
+      <unittitle>A ranch from a high rocky vantage, by Martin, Alexander, d. 1929</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5824.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5831">
+     <did>
+      <unitid>STA-5831</unitid>
+      <unittitle>Caribou, by Reed &amp; McKenney</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5830.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5834">
+     <did>
+      <unitid>STA-5834</unitid>
+      <unittitle>Entrance to Boulder Canyon, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5833.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5839">
+     <did>
+      <unitid>STA-5839</unitid>
+      <unittitle>Black Canon (Canyon) of the Gunnison, by Robert M. Davis</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5838.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5840">
+     <did>
+      <unitid>STA-5840</unitid>
+      <unittitle>Black Canyon. Gunnison River, by Charles Goodman</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5839.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5841">
+     <did>
+      <unitid>STA-5841</unitid>
+      <unittitle>Black Cañon of the Gunnison, by Martin, Alexander, d. 1929</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5840.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5843">
+     <did>
+      <unitid>STA-5843</unitid>
+      <unittitle>Castle Peak from R. R. (railroad) around Crystal Peak</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5842.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5845">
+     <did>
+      <unitid>STA-5845</unitid>
+      <unittitle>Cimarron Canyon, Colorado, U.S.A</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5844.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5853">
+     <did>
+      <unitid>STA-5853</unitid>
+      <unittitle>Opposite the Dome, looking down, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5852.jpg"/>
      </did>
     </c>
    </c>
@@ -36462,6 +36718,158 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5751.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5755">
+     <did>
+      <unitid>STA-5755</unitid>
+      <unittitle>A.T. &amp; S.Fe R.R., Raton summit, altitude 6,688 feet</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5754.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5768">
+     <did>
+      <unitid>STA-5768</unitid>
+      <unittitle>Los Cerrillos mining district--Carbonateville from the S.E</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5767.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5780">
+     <did>
+      <unitid>STA-5780</unitid>
+      <unittitle>Clark's Block, Main St., New Market, N.H, by O. H. Copeland</unittitle>
+      <unitdate normal="1872/1876">1872–1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5779.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5782">
+     <did>
+      <unitid>STA-5782</unitid>
+      <unittitle>Evan's House at Derry Depot, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5781.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5786">
+     <did>
+      <unitid>STA-5786</unitid>
+      <unittitle>Hotel Wentworth, New Castle, N.H, by Davis Bros.</unittitle>
+      <unitdate normal="1874/1885">1874–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5785.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5787">
+     <did>
+      <unitid>STA-5787</unitid>
+      <unittitle>Interior of a church, by A. W. Shackford</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5786.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5788">
+     <did>
+      <unitid>STA-5788</unitid>
+      <unittitle>John Hall, Hampton Falls, N.H, by Hobbs, W. N. (William N.), 1830-1881</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5787.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5790">
+     <did>
+      <unitid>STA-5790</unitid>
+      <unittitle>Road to a private house, New Market, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5789.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5803">
+     <did>
+      <unitid>STA-5803</unitid>
+      <unittitle>Street scene, Farmington, N.H, by A. W. Shackford</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5802.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5805">
+     <did>
+      <unitid>STA-5805</unitid>
+      <unittitle>View of Barber Shop, Great Falls, Stafford Co., N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5804.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5806">
+     <did>
+      <unitid>STA-5806</unitid>
+      <unittitle>View of Residence, Great Falls, N.H, by E. J. Deland</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5805.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5808">
+     <did>
+      <unitid>STA-5808</unitid>
+      <unittitle>View of a hotel?</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5807.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5809">
+     <did>
+      <unitid>STA-5809</unitid>
+      <unittitle>View of a house in New Market, N.H, by O. H. Copeland</unittitle>
+      <unitdate normal="1872/1876">1872–1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5808.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5810">
+     <did>
+      <unitid>STA-5810</unitid>
+      <unittitle>View of a residence at New Market, N.H, by O. H. Copeland</unittitle>
+      <unitdate normal="1872/1876">1872–1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5809.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5814">
+     <did>
+      <unitid>STA-5814</unitid>
+      <unittitle>Wentworth House, by Davis Bros.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5813.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5827">
+     <did>
+      <unitid>STA-5827</unitid>
+      <unittitle>Boulder City. No. 1, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5826.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5828">
+     <did>
+      <unitid>STA-5828</unitid>
+      <unittitle>Boulder City from the West, by Martin, Alexander, d. 1929</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5827.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5829">
+     <did>
+      <unitid>STA-5829</unitid>
+      <unittitle>Boulder House, by Martin, Alexander, d. 1929</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5828.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5849">
+     <did>
+      <unitid>STA-5849</unitid>
+      <unittitle>Dwellings on the foot of the mountain</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5848.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -41179,6 +41587,94 @@
       <unittitle>The hunter's return - result of the chase</unittitle>
       <unitdate normal="1899">1899</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5733.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5758">
+     <did>
+      <unitid>STA-5758</unitid>
+      <unittitle>A visit to Los Cerrillos mining district, "home made shaft," "millionares in it", by Brown, William Henry, 1928-</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5757.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5759">
+     <did>
+      <unitid>STA-5759</unitid>
+      <unittitle>A visit to the Los Cerrillos mining district, "a prospecting" party, by Brown, William Henry, 1928-</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5758.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5763">
+     <did>
+      <unitid>STA-5763</unitid>
+      <unittitle>Group of cowboys, New Mexico, U.S.A, by Jarvis, J. F. (John F.), b. 1850</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5762.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5764">
+     <did>
+      <unitid>STA-5764</unitid>
+      <unittitle>Group of men in front of a log cabin, by F. E. Evans</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5763.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5765">
+     <did>
+      <unitid>STA-5765</unitid>
+      <unittitle>Group of men near a mine shaft, by F. E. Evans</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5764.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5783">
+     <did>
+      <unitid>STA-5783</unitid>
+      <unittitle>Family gathering, New Market, N.H, by O. H. Copeland</unittitle>
+      <unitdate normal="1872/1876">1872–1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5782.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5784">
+     <did>
+      <unitid>STA-5784</unitid>
+      <unittitle>Group in front of an Academy,(?) in Great Falls, N.H, by W.A. Prescott &amp; Co.</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5783.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5785">
+     <did>
+      <unitid>STA-5785</unitid>
+      <unittitle>Group of women in the garden, New Market, N.H, by O. H. Copeland</unittitle>
+      <unitdate normal="1872/1876">1872–1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5784.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5804">
+     <did>
+      <unitid>STA-5804</unitid>
+      <unittitle>The Wentworth Dining Hall, New Castle, N.H, by Kilburn Brothers</unittitle>
+      <unitdate normal="1869/1879">c. 1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5803.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5811">
+     <did>
+      <unitid>STA-5811</unitid>
+      <unittitle>View of a woman and a boy, sitting on covered bench called 'Flora's Bower.', by A. J. Whittemore</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5810.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5847">
+     <did>
+      <unitid>STA-5847</unitid>
+      <unittitle>Dillon's mob, by Mellen &amp; Harper</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5846.jpg"/>
      </did>
     </c>
    </c>
@@ -46000,6 +46496,310 @@
       <unittitle>Flashlight of wild moose in the Maine forest</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5725.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5761">
+     <did>
+      <unitid>STA-5761</unitid>
+      <unittitle>Burros packed with wool</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5760.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5762">
+     <did>
+      <unitid>STA-5762</unitid>
+      <unittitle>Cactus near Raton</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5761.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5766">
+     <did>
+      <unitid>STA-5766</unitid>
+      <unittitle>Handy Andy mine--tunnel, Los Cerrillos mining district, by Bennett &amp; Brown</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5765.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5767">
+     <did>
+      <unitid>STA-5767</unitid>
+      <unittitle>Lizard of New Mexico, by Continent Stereoscopic Company</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5766.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5771">
+     <did>
+      <unitid>STA-5771</unitid>
+      <unittitle>Our bug-catchers, by Wittick, Ben, 1845-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5770.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5773">
+     <did>
+      <unitid>STA-5773</unitid>
+      <unittitle>Raton tunnel on the A.T. &amp; S.F. R.R. N.M</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5772.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5774">
+     <did>
+      <unitid>STA-5774</unitid>
+      <unittitle>Raton tunnel on the A.T. &amp; S.F. R.R. N.M, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5773.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5776">
+     <did>
+      <unitid>STA-5776</unitid>
+      <unittitle>Trip to New Mexico, D. &amp; R.G. R.R., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5775.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5777">
+     <did>
+      <unitid>STA-5777</unitid>
+      <unittitle>Whip tailed lizard, by Wittick, Ben, 1845-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5776.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5792">
+     <did>
+      <unitid>STA-5792</unitid>
+      <unittitle>A load of logs at the Kettle river landing, Minnesota pineries, U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5791.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5793">
+     <did>
+      <unitid>STA-5793</unitid>
+      <unittitle>Among the pines, Minn, by Zimmerman, Charles A., 1844-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5792.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5794">
+     <did>
+      <unitid>STA-5794</unitid>
+      <unittitle>Among the pines, Minnesota</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5793.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5795">
+     <did>
+      <unitid>STA-5795</unitid>
+      <unittitle>Among the pines, by Zimmerman, Charles A., 1844-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5794.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5796">
+     <did>
+      <unitid>STA-5796</unitid>
+      <unittitle>Among the pines, by Zimmerman, Charles A., 1844-1909 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5795.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5797">
+     <did>
+      <unitid>STA-5797</unitid>
+      <unittitle>Among the pines, by Zimmerman, Charles A., 1844-1909 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5796.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5798">
+     <did>
+      <unitid>STA-5798</unitid>
+      <unittitle>In the pineries of Minnesota, by Zimmerman, Charles A., 1844-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5797.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5800">
+     <did>
+      <unitid>STA-5800</unitid>
+      <unittitle>Morrison's(?) camp -- west view, by Gaylord &amp; Thompson</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5799.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5801">
+     <did>
+      <unitid>STA-5801</unitid>
+      <unittitle>Ruins of shoe factory, Derry, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5800.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5802">
+     <did>
+      <unitid>STA-5802</unitid>
+      <unittitle>Ruins of shoe factory at Derry, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5801.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5807">
+     <did>
+      <unitid>STA-5807</unitid>
+      <unittitle>View of a fireplace and rifles above, Farmington, N.H, by A. W. Shackford</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5806.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5815">
+     <did>
+      <unitid>STA-5815</unitid>
+      <unittitle>Pineries of Minnesota, (on the drive), by R. N. Fearon</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5814.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5816">
+     <did>
+      <unitid>STA-5816</unitid>
+      <unittitle>Pineries of Minnesota, (on the drive), by R. N. Fearon 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5815.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5817">
+     <did>
+      <unitid>STA-5817</unitid>
+      <unittitle>Pineries of Minnesota, (on the drive), by Upton, B. F. (Benjamin Franklin), 1818 or 1824-after 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5816.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5818">
+     <did>
+      <unitid>STA-5818</unitid>
+      <unittitle>Pineries of Minnesota, by R. N. Fearon</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5817.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5819">
+     <did>
+      <unitid>STA-5819</unitid>
+      <unittitle>Pineries of Minnesota, by R. N. Fearon 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5818.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5820">
+     <did>
+      <unitid>STA-5820</unitid>
+      <unittitle>Pineries of Minnesota, by R. N. Fearon 3</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5819.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5821">
+     <did>
+      <unitid>STA-5821</unitid>
+      <unittitle>Pineries of Minnesota, by Upton, B. F. (Benjamin Franklin), 1818 or 1824-after 1901 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5820.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5822">
+     <did>
+      <unitid>STA-5822</unitid>
+      <unittitle>Pineries of Minnesota -- camp, by Upton, B. F. (Benjamin Franklin), 1818 or 1824-after 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5821.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5823">
+     <did>
+      <unitid>STA-5823</unitid>
+      <unittitle>Pineries of Minnesota -- unloading, by Upton, B. F. (Benjamin Franklin), 1818 or 1824-after 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5822.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5824">
+     <did>
+      <unitid>STA-5824</unitid>
+      <unittitle>View of men sawing a tree in the forest, by Whitney's Gallery</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5823.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5832">
+     <did>
+      <unitid>STA-5832</unitid>
+      <unittitle>Caribou mill, Nederland, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5831.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5833">
+     <did>
+      <unitid>STA-5833</unitid>
+      <unittitle>Coal drift, Boulder county, Colorado</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5832.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5837">
+     <did>
+      <unitid>STA-5837</unitid>
+      <unittitle>A mountain lion in the wild, by D. D. Burnham</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5836.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5842">
+     <did>
+      <unitid>STA-5842</unitid>
+      <unittitle>Bullion at Buena Vista, by Jackson, William Henry, 1843-1942</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5841.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5846">
+     <did>
+      <unitid>STA-5846</unitid>
+      <unittitle>Coal mine near Montrose (...)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5845.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5848">
+     <did>
+      <unitid>STA-5848</unitid>
+      <unittitle>Don't be frightened, Old Jenny is true, Aspen, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5847.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5850">
+     <did>
+      <unitid>STA-5850</unitid>
+      <unittitle>Ivy Baldwin breaking the record for tight-rope walking-rope 580 feet high and 555 feet long, near Boulder, Colo</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5849.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5851">
+     <did>
+      <unitid>STA-5851</unitid>
+      <unittitle>Mill on South Boulder, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5850.jpg"/>
      </did>
     </c>
    </c>

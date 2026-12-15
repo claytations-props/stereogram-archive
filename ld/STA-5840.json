@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5840.json",
+ "name": "Black Canyon. Gunnison River, by Charles Goodman",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5839.jpg",
+ "identifier": "STA-5840",
+ "creator": {
+  "@type": "Person",
+  "name": "Charles Goodman"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gunnison, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Black_Canyon._Gunnison_River,_by_Charles_Goodman.jpg"
+}
