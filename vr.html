@@ -97,7 +97,11 @@ a{color:var(--brass)}
     <div id="status">Loading the parlor…</div>
   </div>
   <div class="bottom">
-    <div class="cardinfo"><div class="setcrumb" id="setCrumb"></div><h2 id="ciTitle"></h2><div id="ciMeta"></div><div><a id="backLink" href="index.html">← Back to the flat gallery</a></div></div>
+    <!-- Round 27: the crumb names the set, card position, and wall page
+       visually, but a screen reader heard none of it change while
+       stepping cards or paging the wall. It is a polite live region
+       now, like the gallery count line since round 26. -->
+    <div class="cardinfo"><div class="setcrumb" id="setCrumb" role="status" aria-live="polite"></div><h2 id="ciTitle"></h2><div id="ciMeta"></div><div><a id="backLink" href="index.html">← Back to the flat gallery</a></div></div>
     <div class="controls">
       <label class="setpick">Set <select id="setSelect" aria-label="Choose a set"></select></label>
       <label class="setpick">Find <input type="search" id="parlorSearch" aria-label="Search the parlor by title, place or year" placeholder="Title, place, year…" title="Press / to focus Find"></label>
