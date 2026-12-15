@@ -833,7 +833,15 @@ $("#reshuffle").onclick=()=>{shuffleRank=null;render()};
    buttons. One sync per shelf; since round 17 the Featured shelf is
    the only shelf left, after the Recent Accessions shelf was removed
    for duplicating the grid. */
-function syncShelfBtns(shId,pId,nId){const sh=document.getElementById(shId);if(!sh)return;const p=document.getElementById(pId),n=document.getElementById(nId);if(!p||!n)return;p.disabled=sh.scrollLeft<=0;n.disabled=sh.scrollLeft+sh.clientWidth>=sh.scrollWidth-2;}
+function syncShelfBtns(shId,pId,nId){const sh=document.getElementById(shId);if(!sh)return;const p=document.getElementById(pId),n=document.getElementById(nId);if(!p||!n)return;p.disabled=sh.scrollLeft<=0;n.disabled=sh.scrollLeft+sh.clientWidth>=sh.scrollWidth-2;
+/* Round 27: an arrow that disables itself under keyboard focus —
+   paging the Featured shelf to its end by repeated Enter — dropped
+   focus to the body, so the next Tab restarted at the top. The
+   spent arrow hands focus to its counterpart (or the first shelf
+   item when the whole shelf fits and both arrows are spent). */
+const ae=document.activeElement;
+if(ae===p&&p.disabled){if(!n.disabled)n.focus();else{const f=sh.querySelector(".sitem");if(f)f.focus();}}
+else if(ae===n&&n.disabled){if(!p.disabled)p.focus();else{const f=sh.querySelector(".sitem");if(f)f.focus();}}}
 function wireShelfBtns(shId,pId,nId){document.getElementById(pId).onclick=()=>{document.getElementById(shId).scrollBy({left:-170,behavior:"smooth"});};document.getElementById(nId).onclick=()=>{document.getElementById(shId).scrollBy({left:170,behavior:"smooth"});};document.getElementById(shId).addEventListener("scroll",()=>syncShelfBtns(shId,pId,nId));}
 wireShelfBtns("featShelf","featPrev","featNext");
 addEventListener("resize",()=>{syncShelfBtns("featShelf","featPrev","featNext");});
