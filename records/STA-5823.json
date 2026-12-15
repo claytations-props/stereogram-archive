@@ -65,5 +65,11 @@
  "license_url": null,
  "source_page_id": 7462779,
  "source_revision_id": null,
- "source_sha1": "f45ff2bdff2a33d2a67cb13145a2418dace9958b"
+ "source_sha1": "f45ff2bdff2a33d2a67cb13145a2418dace9958b",
+ "tags": [
+  "logging",
+  "workers",
+  "snow",
+  "forest"
+ ]
 }
