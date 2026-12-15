@@ -1384,7 +1384,13 @@ document.getElementById('parlorSearch').addEventListener('input',e=>{
   document.getElementById('parlorSearchClear').hidden=!v;
   if(!v)clearParlorSearch();
 });
-document.getElementById('parlorSearchClear').onclick=()=>clearParlorSearch();
+/* Round 27: the clear button hides itself once the search is gone,
+   so a keyboard visitor standing on it lost focus to the body and
+   the next Tab restarted at the top of the control bar — the
+   gallery Clear fault fixed in round 26, in the Parlor. A keyboard
+   press lands focus back in the Find box, ready for the next
+   search; mouse clicks leave focus alone. */
+document.getElementById('parlorSearchClear').onclick=e=>{clearParlorSearch();if(e.detail===0)document.getElementById('parlorSearch').focus();};
 /* Round 17: the flat Parlor keyboard had no ten-card jump — Shift+arrows
    stepped one card while reading and paged one wall while browsing,
    and Home/End did nothing, while the gallery viewer jumps ten with
