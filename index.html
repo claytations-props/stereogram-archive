@@ -385,7 +385,11 @@ All photographs are public domain or CC0, via Wikimedia Commons, from collection
 
 <button class="btn" id="topBtn" aria-label="Back to top">↑ Top</button>
 
-<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="Item viewer">
+<!-- Round 27: the dialog named itself only "Item viewer", so a screen
+     reader opening a card heard the generic label, not which card.
+     It is labelled by the card title now, which showCurrent sets
+     before focus lands on the close button. -->
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="vTitle">
   <button class="xbtn" id="vFsExit" aria-label="Exit full screen">✕ Exit full screen</button>
   <div class="vhead">
   <div class="vtop">
