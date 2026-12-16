@@ -436872,5 +436872,74 @@
   "source_page_id": 7440911,
   "source_revision_id": null,
   "source_sha1": "672fb0208465655058dd1ec94f8b7946b794a329"
+ },
+ {
+  "title": "View of a church, obscured by trees, by Lovell, J. L. (John Lyman), 1825-1903",
+  "place": "Amherst, Massachusetts",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/4/4c/View_of_a_church%2C_obscured_by_trees%2C_by_Lovell%2C_J._L._%28John_Lyman%29%2C_1825-1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/4c/View_of_a_church%2C_obscured_by_trees%2C_by_Lovell%2C_J._L._%28John_Lyman%29%2C_1825-1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_a_church,_obscured_by_trees,_by_Lovell,_J._L._(John_Lyman),_1825-1903.jpg",
+  "license": "Public domain",
+  "w": 760,
+  "h": 392,
+  "id": "STA-5953",
+  "rect": "rect/5952.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.17,
+  "rot": 0.04,
+  "range": 0.93,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8827,
+  "px": {
+   "s": "https://upload.wikimedia.org/wikipedia/commons/4/4c/View_of_a_church%2C_obscured_by_trees%2C_by_Lovell%2C_J._L._%28John_Lyman%29%2C_1825-1903.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "ar": 0.8827,
+   "L": [
+    0.396053,
+    0.0,
+    0.090132,
+    0.0,
+    0.869898,
+    0.047194
+   ],
+   "R": [
+    0.394762,
+    0.011506,
+    0.502887,
+    -0.021448,
+    0.873986,
+    0.066649
+   ],
+   "g": [
+    0.9445,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.17% vertical error and 0.04° of rotation. Depth measured gentle (0.93% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Lovell, J. L. (John Lyman)",
+  "creator_dates": "1825-1903",
+  "facets": [
+   "cities"
+  ],
+  "publisher_series": null,
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 7441074,
+  "source_revision_id": null,
+  "source_sha1": "81b13cb8318bc565bce1d372b9a8d472062937f1"
  }
 ]
