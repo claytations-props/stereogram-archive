@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5907.json",
+ "name": "Boulders on Santa Barbara Beach, by Hayward & Muzzall",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5906.jpg",
+ "identifier": "STA-5907",
+ "creator": {
+  "@type": "Person",
+  "name": "Hayward & Muzzall"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Santa Barbara, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Boulders_on_Santa_Barbara_Beach,_by_Hayward_%26_Muzzall.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5855.json",
+ "name": "A man and burros at the top of Grey's Peak",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5854.jpg",
+ "identifier": "STA-5855",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Grey's Peak, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_man_and_burros_at_the_top_of_Grey%27s_Peak,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

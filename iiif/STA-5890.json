@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5890.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Snowy Range (in Aug.) and Alpine Lake, Boulder county, Col. Ter, by Chamberlain, W. G. (William Gunnison)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Chamberlain, W. G. (William Gunnison)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1865"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Boulder County, Colorado"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5890.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5890/canvas/1",
+   "type": "Canvas",
+   "width": 1530,
+   "height": 840,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5890/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5890/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5889.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1530,
+        "height": 840,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Snowy_Range_%28in_Aug.%29_and_Alpine_Lake%2C_Boulder_county%2C_Col._Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg/1920px-Snowy_Range_%28in_Aug.%29_and_Alpine_Lake%2C_Boulder_county%2C_Col._Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5890/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

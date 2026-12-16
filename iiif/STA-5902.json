@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5902.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "View in Cimarron Canon, near the Black Canon of the Gunnison, Col. D. & R. G. Ry, by Savage, C. R. (Charles Roscoe), 1832-1909 2"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Savage, C. R. (Charles Roscoe)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1832-1909"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Cimarron Canyon, Colorado"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5902.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5902/canvas/1",
+   "type": "Canvas",
+   "width": 1472,
+   "height": 1002,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5902/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5902/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5901.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1472,
+        "height": 1002,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/View_in_Cimarron_Canon%2C_near_the_Black_Canon_of_the_Gunnison%2C_Col._D._%26_R._G._Ry%2C_by_Savage%2C_C._R._%28Charles_Roscoe%29%2C_1832-1909_2.jpg/1920px-View_in_Cimarron_Canon%2C_near_the_Black_Canon_of_the_Gunnison%2C_Col._D._%26_R._G._Ry%2C_by_Savage%2C_C._R._%28Charles_Roscoe%29%2C_1832-1909_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5902/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

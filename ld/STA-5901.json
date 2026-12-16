@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5901.json",
+ "name": "View in Cimarron Canon, near the Black Canon of the Gunnison, Col. D. & R. G. Ry, by Savage, C. R. (Charles Roscoe), 1832-1909",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5900.jpg",
+ "identifier": "STA-5901",
+ "creator": {
+  "@type": "Person",
+  "name": "Savage, C. R. (Charles Roscoe)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cimarron Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_in_Cimarron_Canon,_near_the_Black_Canon_of_the_Gunnison,_Col._D._%26_R._G._Ry,_by_Savage,_C._R._(Charles_Roscoe),_1832-1909.jpg"
+}

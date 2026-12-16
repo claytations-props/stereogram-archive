@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5843</quantity>
+    <quantity>5943</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -10948,6 +10948,70 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5851.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5872">
+     <did>
+      <unitid>STA-5872</unitid>
+      <unittitle>Mt. Auburn cemetery--the lake, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5871.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5874">
+     <did>
+      <unitid>STA-5874</unitid>
+      <unittitle>Mt. Auburn lake, Cambridge, Mass</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5873.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5882">
+     <did>
+      <unitid>STA-5882</unitid>
+      <unittitle>The lake, Mt. Auburn cememtery, by Moulton, John S., b. 1820 or 1</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5881.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5883">
+     <did>
+      <unitid>STA-5883</unitid>
+      <unittitle>The lake, Mt. Auburn cemetery</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5882.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5897">
+     <did>
+      <unitid>STA-5897</unitid>
+      <unittitle>On Lake Creek, (or, View up Lake Creek), by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5896.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5899">
+     <did>
+      <unitid>STA-5899</unitid>
+      <unittitle>Rapids in the Black Canon (Canyon), by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5898.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5907">
+     <did>
+      <unitid>STA-5907</unitid>
+      <unittitle>Boulders on Santa Barbara Beach, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5906.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5948">
+     <did>
+      <unitid>STA-5948</unitid>
+      <unittitle>Mill Valley Bridge, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5947.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -15519,6 +15583,182 @@
       <unittitle>Opposite the Dome, looking down, by James Collier</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5852.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5855">
+     <did>
+      <unitid>STA-5855</unitid>
+      <unittitle>A man and burros at the top of Grey's Peak</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5854.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5856">
+     <did>
+      <unitid>STA-5856</unitid>
+      <unittitle>Argentine Pass, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5855.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5859">
+     <did>
+      <unitid>STA-5859</unitid>
+      <unittitle>Decatur Mountain from Peru Fork, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5858.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5860">
+     <did>
+      <unitid>STA-5860</unitid>
+      <unittitle>Gray's Peak from the summit of Glacier Mountain, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5859.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5861">
+     <did>
+      <unitid>STA-5861</unitid>
+      <unittitle>Grey's Peak. Brown and Sherman Mountains, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5860.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5862">
+     <did>
+      <unitid>STA-5862</unitid>
+      <unittitle>Grey's Peak from Argentine Pass, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5861.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5863">
+     <did>
+      <unitid>STA-5863</unitid>
+      <unittitle>Grey's Peak from gorge above Bakerville, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5862.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5866">
+     <did>
+      <unitid>STA-5866</unitid>
+      <unittitle>Keystone Peak from Gray's Peak, Continental Divide, Colorado, U.S.A</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5865.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5867">
+     <did>
+      <unitid>STA-5867</unitid>
+      <unittitle>Looking west from Bald Mountain, Colorado, U.S.A</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5866.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5870">
+     <did>
+      <unitid>STA-5870</unitid>
+      <unittitle>Summit of Grey's Peak, by Chamberlain, W. G. (William Gunnison) 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5869.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5871">
+     <did>
+      <unitid>STA-5871</unitid>
+      <unittitle>View of Gray's (Grey's) Peak looking through the Pinery above Huntsville, by Duhem Brothers</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5870.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5890">
+     <did>
+      <unitid>STA-5890</unitid>
+      <unittitle>Snowy Range (in Aug.) and Alpine Lake, Boulder county, Col. Ter, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5889.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5891">
+     <did>
+      <unitid>STA-5891</unitid>
+      <unittitle>Sugar Loaf Mountain, Boulder Canyon, Colorado, by Duhem Brothers</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5890.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5892">
+     <did>
+      <unitid>STA-5892</unitid>
+      <unittitle>The Dome, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5891.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5893">
+     <did>
+      <unitid>STA-5893</unitid>
+      <unittitle>The Dome, looking down, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5892.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5894">
+     <did>
+      <unitid>STA-5894</unitid>
+      <unittitle>The lion's head, Boulder Canyon, Colorado, by Duhem Brothers</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5893.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5895">
+     <did>
+      <unitid>STA-5895</unitid>
+      <unittitle>Under the Dome, looking down, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5894.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5896">
+     <did>
+      <unitid>STA-5896</unitid>
+      <unittitle>Elk Lake and snow mass, Elk Mountains, by Jackson, William Henry, 1843-1942</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5895.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5900">
+     <did>
+      <unitid>STA-5900</unitid>
+      <unittitle>Trail over Alpine Pass, by Jackson, William Henry, 1843-1942</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5899.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5901">
+     <did>
+      <unitid>STA-5901</unitid>
+      <unittitle>View in Cimarron Canon, near the Black Canon of the Gunnison, Col. D. &amp; R. G. Ry, by Savage, C. R. (Charles Roscoe), 1832-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5900.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5902">
+     <did>
+      <unitid>STA-5902</unitid>
+      <unittitle>View in Cimarron Canon, near the Black Canon of the Gunnison, Col. D. &amp; R. G. Ry, by Savage, C. R. (Charles Roscoe), 1832-1909 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5901.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5927">
+     <did>
+      <unitid>STA-5927</unitid>
+      <unittitle>View of the mountains, Santa Barbara, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5926.jpg"/>
      </did>
     </c>
    </c>
@@ -36870,6 +37110,454 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5848.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5865">
+     <did>
+      <unitid>STA-5865</unitid>
+      <unittitle>Kelso cabin, by Chamberlain, W. G. (William Gunnison) 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5864.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5868">
+     <did>
+      <unitid>STA-5868</unitid>
+      <unittitle>Montezuma and Teller Mountain, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5867.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5873">
+     <did>
+      <unitid>STA-5873</unitid>
+      <unittitle>Mt. Auburn from the tower</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5872.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5875">
+     <did>
+      <unitid>STA-5875</unitid>
+      <unittitle>Mt. Auburn tower</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5874.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5876">
+     <did>
+      <unitid>STA-5876</unitid>
+      <unittitle>Perkins dog, Mt. Auburn</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5875.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5877">
+     <did>
+      <unitid>STA-5877</unitid>
+      <unittitle>Residence at Mt. Auburn</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5876.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5878">
+     <did>
+      <unitid>STA-5878</unitid>
+      <unittitle>Sphinx</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5877.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5879">
+     <did>
+      <unitid>STA-5879</unitid>
+      <unittitle>Spurgheim monument, Mt. Auburn, Mass</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5878.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5880">
+     <did>
+      <unitid>STA-5880</unitid>
+      <unittitle>The Gardner boy, Mt. Auburn, Mass</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5879.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5881">
+     <did>
+      <unitid>STA-5881</unitid>
+      <unittitle>The fountain, Mt. Auburn cemetery, by Union View Co.</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5880.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5884">
+     <did>
+      <unitid>STA-5884</unitid>
+      <unittitle>Tomb</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5883.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5885">
+     <did>
+      <unitid>STA-5885</unitid>
+      <unittitle>Tower, by O. R. Wilkinson</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5884.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5886">
+     <did>
+      <unitid>STA-5886</unitid>
+      <unittitle>View in Mt. Auburn, by Kilburn Brothers</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5885.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5887">
+     <did>
+      <unitid>STA-5887</unitid>
+      <unittitle>View of a gazebo</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5886.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5888">
+     <did>
+      <unitid>STA-5888</unitid>
+      <unittitle>View of large houses</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5887.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5889">
+     <did>
+      <unitid>STA-5889</unitid>
+      <unittitle>William Ellery Channing monument, Mt. Auburn</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5888.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5898">
+     <did>
+      <unitid>STA-5898</unitid>
+      <unittitle>Park City. A new mining camp, up Stray Horse Gulch, two miles east of Leadville, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5897.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5903">
+     <did>
+      <unitid>STA-5903</unitid>
+      <unittitle>A Pleasant retreat from the world, Gardens of the Old Santa Barbara Mission, California</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5902.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5904">
+     <did>
+      <unitid>STA-5904</unitid>
+      <unittitle>A Reminder of Spanish rule, quaint Santa Barbara Mission, California</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5903.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5905">
+     <did>
+      <unitid>STA-5905</unitid>
+      <unittitle>Arlington Hotel, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5904.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5910">
+     <did>
+      <unitid>STA-5910</unitid>
+      <unittitle>General view of Hot Springs, Santa Barbara, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5909.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5912">
+     <did>
+      <unitid>STA-5912</unitid>
+      <unittitle>Interior, Franciscan Mission, Santa Barbara</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5911.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5913">
+     <did>
+      <unitid>STA-5913</unitid>
+      <unittitle>Interior of church or auditorium with some speakers on the stage, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5912.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5914">
+     <did>
+      <unitid>STA-5914</unitid>
+      <unittitle>Interior of the Old Spanish Mission, Santa Barbara, California</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5913.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5915">
+     <did>
+      <unitid>STA-5915</unitid>
+      <unittitle>Looking west from Episcopal Church, Santa Barbara, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5914.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5916">
+     <did>
+      <unitid>STA-5916</unitid>
+      <unittitle>Mission Santa Barbara, Established Dec. 4, 1786</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5915.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5921">
+     <did>
+      <unitid>STA-5921</unitid>
+      <unittitle>Rear of house showing pepper trees. Judge Halls, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5920.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5922">
+     <did>
+      <unitid>STA-5922</unitid>
+      <unittitle>Roadway approaching Col. Hollister's (home), by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5921.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5923">
+     <did>
+      <unitid>STA-5923</unitid>
+      <unittitle>Santa Barbara northwest from Episcopal Church, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5922.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5924">
+     <did>
+      <unitid>STA-5924</unitid>
+      <unittitle>View looking up State Street, Santa Barbara, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5923.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5925">
+     <did>
+      <unitid>STA-5925</unitid>
+      <unittitle>View looking up State Street, Santa Barbara, by Hayward &amp; Muzzall 2</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5924.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5926">
+     <did>
+      <unitid>STA-5926</unitid>
+      <unittitle>View of a church, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5925.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5929">
+     <did>
+      <unitid>STA-5929</unitid>
+      <unittitle>Appleton cabinet, Amherst College, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5928.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5930">
+     <did>
+      <unitid>STA-5930</unitid>
+      <unittitle>Barrett Gymnasium, Amherst College, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5929.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5931">
+     <did>
+      <unitid>STA-5931</unitid>
+      <unittitle>Barrett Gymnasium, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5930.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5932">
+     <did>
+      <unitid>STA-5932</unitid>
+      <unittitle>Cahpel, north and south college, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5931.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5933">
+     <did>
+      <unitid>STA-5933</unitid>
+      <unittitle>Chapel, north and south college, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5932.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5934">
+     <did>
+      <unitid>STA-5934</unitid>
+      <unittitle>Church interior, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5933.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5935">
+     <did>
+      <unitid>STA-5935</unitid>
+      <unittitle>College Avenue, north, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5934.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5936">
+     <did>
+      <unitid>STA-5936</unitid>
+      <unittitle>College Avenue, south, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5935.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5937">
+     <did>
+      <unitid>STA-5937</unitid>
+      <unittitle>College well, by Lovell, J. L. (John Lyman), 1825-1903 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5936.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5938">
+     <did>
+      <unitid>STA-5938</unitid>
+      <unittitle>East College, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5937.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5939">
+     <did>
+      <unitid>STA-5939</unitid>
+      <unittitle>First Congregational Church and parsonage, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5938.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5940">
+     <did>
+      <unitid>STA-5940</unitid>
+      <unittitle>From college tower, looking north, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5939.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5941">
+     <did>
+      <unitid>STA-5941</unitid>
+      <unittitle>From college tower, looking northwest, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5940.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5942">
+     <did>
+      <unitid>STA-5942</unitid>
+      <unittitle>From college tower, looking west by north, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5941.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5943">
+     <did>
+      <unitid>STA-5943</unitid>
+      <unittitle>Grace church, by Lovell, J. L. (John Lyman), 1825-1903 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5942.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5944">
+     <did>
+      <unitid>STA-5944</unitid>
+      <unittitle>Grace church interior, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5943.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5945">
+     <did>
+      <unitid>STA-5945</unitid>
+      <unittitle>Grace church porch, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5944.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5946">
+     <did>
+      <unitid>STA-5946</unitid>
+      <unittitle>Grace church, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5945.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5947">
+     <did>
+      <unitid>STA-5947</unitid>
+      <unittitle>Grace church, by Lovell, J. L. (John Lyman), 1825-1903 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5946.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5949">
+     <did>
+      <unitid>STA-5949</unitid>
+      <unittitle>New chapel, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5948.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5950">
+     <did>
+      <unitid>STA-5950</unitid>
+      <unittitle>New chapel, interior, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5949.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5951">
+     <did>
+      <unitid>STA-5951</unitid>
+      <unittitle>Sabrina, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5950.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5952">
+     <did>
+      <unitid>STA-5952</unitid>
+      <unittitle>South college, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5951.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5953">
+     <did>
+      <unitid>STA-5953</unitid>
+      <unittitle>View of a church, obscured by trees, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5952.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -41675,6 +42363,14 @@
       <unittitle>Dillon's mob, by Mellen &amp; Harper</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5846.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5911">
+     <did>
+      <unitid>STA-5911</unitid>
+      <unittitle>Group of Franciscan Friars, Mission, Santa Barbara</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5910.jpg"/>
      </did>
     </c>
    </c>
@@ -46800,6 +47496,110 @@
       <unittitle>Mill on South Boulder, by James Collier</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5850.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5854">
+     <did>
+      <unitid>STA-5854</unitid>
+      <unittitle>"Gold Run." Hydraulic mining, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5853.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5857">
+     <did>
+      <unitid>STA-5857</unitid>
+      <unittitle>Burro packed for Montezuma, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5856.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5858">
+     <did>
+      <unitid>STA-5858</unitid>
+      <unittitle>Comstock tramway, St. John's</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5857.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5864">
+     <did>
+      <unitid>STA-5864</unitid>
+      <unittitle>Hoosier Lode, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5863.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5869">
+     <did>
+      <unitid>STA-5869</unitid>
+      <unittitle>St. Lawrence Works, Montezuma, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5868.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5906">
+     <did>
+      <unitid>STA-5906</unitid>
+      <unittitle>Big Grape Vine</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5905.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5908">
+     <did>
+      <unitid>STA-5908</unitid>
+      <unittitle>Fig tree, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5907.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5909">
+     <did>
+      <unitid>STA-5909</unitid>
+      <unittitle>Fountain Head, Hot Springs, Santa Barbara</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5908.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5917">
+     <did>
+      <unitid>STA-5917</unitid>
+      <unittitle>Mission grapes, by Hayward &amp; Muzzall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5916.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5918">
+     <did>
+      <unitid>STA-5918</unitid>
+      <unittitle>Old Mammoth Grape Vine, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5917.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5919">
+     <did>
+      <unitid>STA-5919</unitid>
+      <unittitle>Old Mammoth Grape Vine of Santa Barbara, Cal</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5918.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5920">
+     <did>
+      <unitid>STA-5920</unitid>
+      <unittitle>Old Mammoth Grape Vine</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5919.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5928">
+     <did>
+      <unitid>STA-5928</unitid>
+      <unittitle>Young Mammoth Grape Vine</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5927.jpg"/>
      </did>
     </c>
    </c>

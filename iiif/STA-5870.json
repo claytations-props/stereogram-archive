@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-5870.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Summit of Grey's Peak, by Chamberlain, W. G. (William Gunnison) 2"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Chamberlain, W. G. (William Gunnison)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1865"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Grey's Peak, Colorado"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-5870.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-5870/canvas/1",
+   "type": "Canvas",
+   "width": 1302,
+   "height": 581,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-5870/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-5870/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/5869.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1302,
+        "height": 581,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Summit_of_Grey%27s_Peak%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29_2.jpg/1920px-Summit_of_Grey%27s_Peak%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-5870/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

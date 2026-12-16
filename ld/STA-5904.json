@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5904.json",
+ "name": "A Reminder of Spanish rule, quaint Santa Barbara Mission, California",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5903.jpg",
+ "identifier": "STA-5904",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Santa Barbara, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_Reminder_of_Spanish_rule,_quaint_Santa_Barbara_Mission,_California,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

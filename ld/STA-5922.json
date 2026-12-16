@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5922.json",
+ "name": "Roadway approaching Col. Hollister's (home), by Hayward & Muzzall",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5921.jpg",
+ "identifier": "STA-5922",
+ "creator": {
+  "@type": "Person",
+  "name": "Hayward & Muzzall"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Santa Barbara, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Roadway_approaching_Col._Hollister%27s_(home),_by_Hayward_%26_Muzzall.jpg"
+}

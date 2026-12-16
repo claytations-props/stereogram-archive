@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5896.json",
+ "name": "Elk Lake and snow mass, Elk Mountains, by Jackson, William Henry, 1843-1942",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5895.jpg",
+ "identifier": "STA-5896",
+ "creator": {
+  "@type": "Person",
+  "name": "Jackson, William Henry"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Elk Mountains, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Elk_Lake_and_snow_mass,_Elk_Mountains,_by_Jackson,_William_Henry,_1843-1942.jpg"
+}

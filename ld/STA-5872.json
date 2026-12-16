@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5872.json",
+ "name": "Mt. Auburn cemetery--the lake, by Woodward, C. W. (Charles Warren)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5871.jpg",
+ "identifier": "STA-5872",
+ "creator": {
+  "@type": "Person",
+  "name": "Woodward, C. W. (Charles Warren)"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mt. Auburn, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mt._Auburn_cemetery--the_lake,_by_Woodward,_C._W._(Charles_Warren).jpg"
+}

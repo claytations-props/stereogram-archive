@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5926.json",
+ "name": "View of a church, by Hayward & Muzzall",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5925.jpg",
+ "identifier": "STA-5926",
+ "creator": {
+  "@type": "Person",
+  "name": "Hayward & Muzzall"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Santa Barbara, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_church,_by_Hayward_%26_Muzzall.jpg"
+}

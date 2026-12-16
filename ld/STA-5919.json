@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5919.json",
+ "name": "Old Mammoth Grape Vine of Santa Barbara, Cal",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5918.jpg",
+ "identifier": "STA-5919",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Santa Barbara, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Old_Mammoth_Grape_Vine_of_Santa_Barbara,_Cal,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

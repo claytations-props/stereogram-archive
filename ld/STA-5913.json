@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5913.json",
+ "name": "Interior of church or auditorium with some speakers on the stage, by Hayward & Muzzall",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5912.jpg",
+ "identifier": "STA-5913",
+ "creator": {
+  "@type": "Person",
+  "name": "Hayward & Muzzall"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Santa Barbara, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_church_or_auditorium_with_some_speakers_on_the_stage,_by_Hayward_%26_Muzzall.jpg"
+}

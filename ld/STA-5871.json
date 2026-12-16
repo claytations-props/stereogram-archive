@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5871.json",
+ "name": "View of Gray's (Grey's) Peak looking through the Pinery above Huntsville, by Duhem Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5870.jpg",
+ "identifier": "STA-5871",
+ "creator": {
+  "@type": "Person",
+  "name": "Duhem Brothers"
+ },
+ "dateCreated": "1872",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Huntsville, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Gray%27s_(Grey%27s)_Peak_looking_through_the_Pinery_above_Huntsville,_by_Duhem_Brothers.jpg"
+}

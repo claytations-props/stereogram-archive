@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5906.json",
+ "name": "Big Grape Vine",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5905.jpg",
+ "identifier": "STA-5906",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Santa Barbara, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Big_Grape_Vine,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

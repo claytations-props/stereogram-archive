@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5885.json",
+ "name": "Tower, by O. R. Wilkinson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5884.jpg",
+ "identifier": "STA-5885",
+ "creator": {
+  "@type": "Person",
+  "name": "O. R. Wilkinson"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mt. Auburn, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Tower,_by_O._R._Wilkinson.jpg"
+}

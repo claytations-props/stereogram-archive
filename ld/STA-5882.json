@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5882.json",
+ "name": "The lake, Mt. Auburn cememtery, by Moulton, John S., b. 1820 or 1",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5881.jpg",
+ "identifier": "STA-5882",
+ "creator": {
+  "@type": "Person",
+  "name": "Moulton, John S."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mt. Auburn, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_lake,_Mt._Auburn_cememtery,_by_Moulton,_John_S.,_b._1820_or_1.jpg"
+}

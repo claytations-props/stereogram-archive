@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5950.json",
+ "name": "New chapel, interior, by Lovell, J. L. (John Lyman), 1825-1903",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5949.jpg",
+ "identifier": "STA-5950",
+ "creator": {
+  "@type": "Person",
+  "name": "Lovell, J. L. (John Lyman)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Amherst, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:New_chapel,_interior,_by_Lovell,_J._L._(John_Lyman),_1825-1903.jpg"
+}

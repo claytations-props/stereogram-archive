@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5903.json",
+ "name": "A Pleasant retreat from the world, Gardens of the Old Santa Barbara Mission, California",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5902.jpg",
+ "identifier": "STA-5903",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Santa Barbara, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_Pleasant_retreat_from_the_world,_Gardens_of_the_Old_Santa_Barbara_Mission,_California,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

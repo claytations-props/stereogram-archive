@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5867.json",
+ "name": "Looking west from Bald Mountain, Colorado, U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5866.jpg",
+ "identifier": "STA-5867",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bald Mountain, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Looking_west_from_Bald_Mountain,_Colorado,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

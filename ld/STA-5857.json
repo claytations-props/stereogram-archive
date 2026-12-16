@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5857.json",
+ "name": "Burro packed for Montezuma, by W. H. Jackson & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5856.jpg",
+ "identifier": "STA-5857",
+ "creator": {
+  "@type": "Person",
+  "name": "W. H. Jackson & Co."
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Montezuma, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Burro_packed_for_Montezuma,_by_W._H._Jackson_%26_Co..jpg"
+}
