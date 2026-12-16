@@ -1,0 +1,69 @@
+{
+ "title": "Mt. Auburn tower",
+ "place": "Mt. Auburn, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mt._Auburn_tower%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mt._Auburn_tower%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Mt._Auburn_tower,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 374,
+ "id": "STA-5875",
+ "rect": "rect/5874.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.2,
+ "rot": 0.01,
+ "range": 5.16,
+ "f": 0.71,
+ "depth": "Deep",
+ "va": 0.8654,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mt._Auburn_tower%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.8654,
+  "L": [
+   0.372368,
+   0.0,
+   0.115132,
+   0.0,
+   0.874332,
+   0.06016
+  ],
+  "R": [
+   0.377273,
+   0.003797,
+   0.50883,
+   -0.014877,
+   0.883075,
+   0.058136
+  ],
+  "g": [
+   0.961,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.2% vertical error and 0.01° of rotation. Depth measured deep (5.16% of frame width); hung in the VR Parlor at 71% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7441741,
+ "source_revision_id": null,
+ "source_sha1": "54c044da58b2ec39428acb0909c4ff92b4d01241"
+}

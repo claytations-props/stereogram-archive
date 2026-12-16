@@ -1,0 +1,69 @@
+{
+ "title": "Perkins dog, Mt. Auburn",
+ "place": "Mt. Auburn, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/9/95/Perkins_dog%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/9/95/Perkins_dog%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Perkins_dog,_Mt._Auburn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 385,
+ "id": "STA-5876",
+ "rect": "rect/5875.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.22,
+ "rot": 0.05,
+ "range": 2.04,
+ "f": 1.0,
+ "depth": "Moderate",
+ "va": 0.7748,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/9/95/Perkins_dog%2C_Mt._Auburn%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.7748,
+  "L": [
+   0.339474,
+   0.0,
+   0.130921,
+   0.0,
+   0.864935,
+   0.071429
+  ],
+  "R": [
+   0.340181,
+   -0.014377,
+   0.540197,
+   -0.00707,
+   0.86627,
+   0.066355
+  ],
+  "g": [
+   1.0,
+   0.9878
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.22% vertical error and 0.05° of rotation. Depth measured moderate (2.04% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7441729,
+ "source_revision_id": null,
+ "source_sha1": "12c28a19212154d50070cbe498f284a6a318d3a2"
+}

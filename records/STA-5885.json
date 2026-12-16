@@ -1,0 +1,69 @@
+{
+ "title": "Tower, by O. R. Wilkinson",
+ "place": "Mt. Auburn, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Tower%2C_by_O._R._Wilkinson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Tower%2C_by_O._R._Wilkinson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Tower,_by_O._R._Wilkinson.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 388,
+ "id": "STA-5885",
+ "rect": "rect/5884.jpg",
+ "coll": "Source unrecorded",
+ "vert": 0.17,
+ "rot": 0.06,
+ "range": 1.52,
+ "f": 1.0,
+ "depth": "Moderate",
+ "va": 0.806,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Tower%2C_by_O._R._Wilkinson.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.806,
+  "L": [
+   0.355263,
+   0.0,
+   0.136184,
+   0.0,
+   0.863402,
+   0.055412
+  ],
+  "R": [
+   0.350728,
+   0.00765,
+   0.517904,
+   -0.007163,
+   0.863683,
+   0.062484
+  ],
+  "g": [
+   1.0,
+   0.9485
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.17% vertical error and 0.06° of rotation. Depth measured moderate (1.52% of frame width); hung in the VR Parlor at full size.",
+ "repository": null,
+ "collection_name": null,
+ "publisher": null,
+ "creator": "O. R. Wilkinson",
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7441785,
+ "source_revision_id": null,
+ "source_sha1": "fe682bb2b4975949e647876646e857f5f4c779fd"
+}
