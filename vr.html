@@ -1119,7 +1119,11 @@ function syncSaveUI(){
   const d=cur>=0&&DATA[cur]?DATA[cur]:null;
   const saved=!!(d&&isSaved(d.id));
   const b=document.getElementById('saveBtn');
-  if(b){b.textContent=saved?'♥ Saved':'♡ Save';b.setAttribute('aria-pressed',saved?'true':'false');}
+  /* Round 28: the flat Save named no card — a screen reader heard
+     only "Save" beside a card it had to infer, while the gallery
+     viewer's Save has named its card since round 10. It names the
+     card on display now, synced wherever the button already syncs. */
+  if(b){b.textContent=saved?'♥ Saved':'♡ Save';b.setAttribute('aria-pressed',saved?'true':'false');if(d)b.setAttribute('aria-label',(saved?'Remove ':'Save ')+d.t+(saved?' from':' to')+' the reading list');}
   saveBtn3d.userData.hit.userData.redraw(saved?'SAVED':'SAVE',!saved);
 }
 function buildSetOptions(){
