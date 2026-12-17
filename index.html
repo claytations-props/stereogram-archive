@@ -244,6 +244,13 @@ canvas#ana.show{display:block}
 .card:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 .sitem:focus-visible,.arow:focus-visible,.regwrap tbody tr:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
 .btn:focus-visible,.chip:focus-visible,.mode:focus-visible,.xbtn:focus-visible,.navbtn:focus-visible,select:focus-visible,.fav:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+/* Round 28: a keyboard visitor's first Tab stops were the hero buttons
+   and all twelve Featured shelf items before the search box — the
+   gallery's front door was sixteen stops in (the "/" shortcut exists,
+   but nothing on screen names it). A skip link is the first stop now,
+   hidden until focused, and lands focus in the search box. */
+.skiplink{position:absolute;left:-9999px;top:0;z-index:20;background:var(--brass);color:var(--inkbtn);padding:11px 16px;font-size:12px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;text-decoration:none;border-radius:0 0 3px 0}
+.skiplink:focus{left:0}
 @media(max-width:640px){
  header{padding:18px 12px 0}
  header>svg{width:40px;height:26px;margin-bottom:8px !important}
@@ -304,6 +311,7 @@ canvas#ana.show{display:block}
 </style>
 </head>
 <body>
+<a class="skiplink" href="#q" id="skipSearch">Skip to search</a>
 <header>
 <svg width="52" height="34" viewBox="0 0 52 34" style="margin-bottom:12px" aria-hidden="true"><g fill="none" stroke="#c9a86a" stroke-width="1.6"><rect x="3" y="5" width="21" height="24" rx="2"/><rect x="28" y="5" width="21" height="24" rx="2"/><circle cx="13.5" cy="17" r="5.5"/><circle cx="38.5" cy="17" r="5.5"/></g></svg>
 <div class="kicker">Public Domain &middot; 1840s — 1920s</div>
@@ -813,6 +821,9 @@ document.addEventListener("keydown",e=>{
  if(e.target.closest&&e.target.closest("input,textarea"))return;
  e.preventDefault();document.getElementById("q").focus();
 });
+/* Round 28: the skip link points at the search box; following the
+   anchor alone would only scroll, so the press focuses the box too. */
+document.getElementById("skipSearch").addEventListener("click",e=>{e.preventDefault();const q=document.getElementById("q");q.focus({preventScroll:true});if(q.scrollIntoView)q.scrollIntoView({behavior:"smooth",block:"center"});});
 $("#era").onchange=e=>{state.era=e.target.value;revealNext=true;render()};
 /* Round 5: one reset shared by the toolbar button and the empty-state button. Sort is still not reset: sort is not a filter (round 4 holds). */
 /* Round 15: the empty-state clear in a filtered Reading List clears
