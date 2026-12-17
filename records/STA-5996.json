@@ -67,5 +67,11 @@
  "license_url": null,
  "source_page_id": 7463414,
  "source_revision_id": null,
- "source_sha1": "f49a551e6832be0ef3d0772db3933f2943a4d439"
+ "source_sha1": "f49a551e6832be0ef3d0772db3933f2943a4d439",
+ "tags": [
+  "logging",
+  "river",
+  "workers",
+  "forest"
+ ]
 }
