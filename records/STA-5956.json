@@ -1,0 +1,69 @@
+{
+ "title": "Berlin Falls",
+ "place": "Berlin, New Hampshire",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Berlin_Falls%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Berlin_Falls%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Berlin_Falls%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Berlin_Falls,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1383,
+ "id": "STA-5956",
+ "rect": "rect/5955.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.13,
+ "rot": 0.01,
+ "range": 2.07,
+ "f": 1.0,
+ "depth": "Moderate",
+ "va": 1.3571,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Berlin_Falls%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Berlin_Falls%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.3571,
+  "L": [
+   0.376042,
+   0.0,
+   0.10599,
+   0.0,
+   0.548454,
+   0.197423
+  ],
+  "R": [
+   0.375825,
+   -0.004426,
+   0.517723,
+   0.009139,
+   0.548806,
+   0.195461
+  ],
+  "g": [
+   0.9504,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.13% vertical error and 0.01° of rotation. Depth measured moderate (2.07% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10020019,
+ "source_revision_id": null,
+ "source_sha1": "2efbc4e14b3206fa3cd4b80f799853d19a4ad969"
+}
