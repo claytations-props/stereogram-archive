@@ -1503,6 +1503,17 @@ function syncFlatWallButtons(){
   document.getElementById('prev10Btn').disabled=browsing?wallPage<=0:total<=10;
   document.getElementById('nextBtn').disabled=browsing?wallPage>=pages-1:total<=1;
   document.getElementById('next10Btn').disabled=browsing?wallPage>=pages-1:total<=10;
+  /* Round 28: Random was the last flat button that could be a live
+     no-op — while reading a one-card set (a one-match search, a
+     one-card Reading List) it could only land on the card already
+     showing, the round-25 fault the step buttons shed. It reads
+     disabled there; while browsing it stays live, because there it
+     still opens the card. If it disables itself under focus (Random
+     pressed on the shelves of a one-card set opens the card and
+     spends itself), focus hands to Browse, the way back. */
+  const randBtn=document.getElementById('randBtn');
+  if(randBtn){randBtn.disabled=!browsing&&total<=1;
+    if(randBtn.disabled&&document.activeElement===randBtn){const bb=document.getElementById('browseBtn');if(bb)bb.focus();}}
   /* Round 23: the same buttons page the wall while browsing and step
      cards while reading, but they read only "‹ Prev" / "Next ›" and
      "«" / "»" in both states, and the hint said "Arrow keys step"
