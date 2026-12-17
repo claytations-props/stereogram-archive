@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6008.json",
+ "name": "Rock formations on the side of the St. Croix river",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6007.jpg",
+ "identifier": "STA-6008",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Saint Croix River, Minnesota and Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rock_formations_on_the_side_of_the_St._Croix_river,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

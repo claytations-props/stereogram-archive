@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5978.json",
+ "name": "Under the Bridge, Berlin Falls, White Mts., N.H, by Adams, S. F., 1844-1876",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5977.jpg",
+ "identifier": "STA-5978",
+ "creator": {
+  "@type": "Person",
+  "name": "Adams, S. F."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Berlin, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Under_the_Bridge,_Berlin_Falls,_White_Mts.,_N.H,_by_Adams,_S._F.,_1844-1876.jpg"
+}

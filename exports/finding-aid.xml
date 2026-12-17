@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>5943</quantity>
+    <quantity>6043</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -11012,6 +11012,374 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5947.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5954">
+     <did>
+      <unitid>STA-5954</unitid>
+      <unittitle>Alpine Cascade, Gorham, N.H, by Adams, S. F., 1844-1876</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5953.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5955">
+     <did>
+      <unitid>STA-5955</unitid>
+      <unittitle>Berlin Falls, White Mountains, N.H, by Adams, S. F., 1844-1876</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5954.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5956">
+     <did>
+      <unitid>STA-5956</unitid>
+      <unittitle>Berlin Falls</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5955.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5957">
+     <did>
+      <unitid>STA-5957</unitid>
+      <unittitle>Cascade in the Flume, Dixville Notch, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5956.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5960">
+     <did>
+      <unitid>STA-5960</unitid>
+      <unittitle>Flume, Dixville Notch, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5959.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5968">
+     <did>
+      <unitid>STA-5968</unitid>
+      <unittitle>On the Mohawk River, Colbrook, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5967.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5969">
+     <did>
+      <unitid>STA-5969</unitid>
+      <unittitle>On the Mohawk River, Colbrook, N.H, by Bierstadt Brothers 3</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5968.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5970">
+     <did>
+      <unitid>STA-5970</unitid>
+      <unittitle>Portage, Lake Umbagog</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5969.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5977">
+     <did>
+      <unitid>STA-5977</unitid>
+      <unittitle>The Lead Mine Flume, Shelburne, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5976.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5978">
+     <did>
+      <unitid>STA-5978</unitid>
+      <unittitle>Under the Bridge, Berlin Falls, White Mts., N.H, by Adams, S. F., 1844-1876</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5977.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5981">
+     <did>
+      <unitid>STA-5981</unitid>
+      <unittitle>View in Dixville Notch, N.H, by Bierstadt Brothers 2</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5980.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5983">
+     <did>
+      <unitid>STA-5983</unitid>
+      <unittitle>Cascade on the St. Croix, by Upton, B. F. (Benjamin Franklin), 1818 or 1824-after 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5982.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5984">
+     <did>
+      <unitid>STA-5984</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5983.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5985">
+     <did>
+      <unitid>STA-5985</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 10</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5984.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5986">
+     <did>
+      <unitid>STA-5986</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5985.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5987">
+     <did>
+      <unitid>STA-5987</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5986.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5988">
+     <did>
+      <unitid>STA-5988</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 4</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5987.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5989">
+     <did>
+      <unitid>STA-5989</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 5</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5988.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5990">
+     <did>
+      <unitid>STA-5990</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 6</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5989.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5991">
+     <did>
+      <unitid>STA-5991</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 7</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5990.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5992">
+     <did>
+      <unitid>STA-5992</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 8</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5991.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5993">
+     <did>
+      <unitid>STA-5993</unitid>
+      <unittitle>Dale pictures of the St. Croix, by Whitney's Gallery 9</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5992.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5994">
+     <did>
+      <unitid>STA-5994</unitid>
+      <unittitle>Dales of the St. Croix river, by Zimmerman, Charles A., 1844-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5993.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5995">
+     <did>
+      <unitid>STA-5995</unitid>
+      <unittitle>Dalles of the Saint Croix, by Martin's Art Gallery</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5994.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5996">
+     <did>
+      <unitid>STA-5996</unitid>
+      <unittitle>Dells of St. Croix, by Upton, B. F. (Benjamin Franklin), 1818 or 1824-after 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5995.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5997">
+     <did>
+      <unitid>STA-5997</unitid>
+      <unittitle>Dells of the St. Croix, by Upton, B. F. (Benjamin Franklin), 1818 or 1824-after 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5996.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5998">
+     <did>
+      <unitid>STA-5998</unitid>
+      <unittitle>Dells of the St. Croix, by Upton, B. F. (Benjamin Franklin), 1818 or 1824-after 1901 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5997.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5999">
+     <did>
+      <unitid>STA-5999</unitid>
+      <unittitle>Devil's chair--on the St. Croix</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5998.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6000">
+     <did>
+      <unitid>STA-6000</unitid>
+      <unittitle>Echo rock, dalles of the St. Croix, Minn. U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5999.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6002">
+     <did>
+      <unitid>STA-6002</unitid>
+      <unittitle>Marina on St. Croix</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6001.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6003">
+     <did>
+      <unitid>STA-6003</unitid>
+      <unittitle>Natural well at Taylor's Falls, by James Sinclair</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6002.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6004">
+     <did>
+      <unitid>STA-6004</unitid>
+      <unittitle>Natural wells--dales, St. Croix, by W. H. Jacoby</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6003.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6005">
+     <did>
+      <unitid>STA-6005</unitid>
+      <unittitle>Old man of the dalles, on St. Croix river, Minn, by Ingersoll, T. W. (Truman Ward), 1862-1922</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6004.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6006">
+     <did>
+      <unitid>STA-6006</unitid>
+      <unittitle>On the dalles of the St. Croix, by Illingworth, W. H. (William H.), 1842-1893</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6005.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6007">
+     <did>
+      <unitid>STA-6007</unitid>
+      <unittitle>Rafting driftwood, lower falls of St. Croix river, Minn</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6006.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6008">
+     <did>
+      <unitid>STA-6008</unitid>
+      <unittitle>Rock formations on the side of the St. Croix river</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6007.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6009">
+     <did>
+      <unitid>STA-6009</unitid>
+      <unittitle>The dalles of the St. Croix, by Whitney's Gallery</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6008.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6010">
+     <did>
+      <unitid>STA-6010</unitid>
+      <unittitle>View in the dalles of the Saint Croix, by Martin's Art Gallery 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6009.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6012">
+     <did>
+      <unitid>STA-6012</unitid>
+      <unittitle>View in the dalles of the St. Croix, by Beal's Gallery 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6011.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6013">
+     <did>
+      <unitid>STA-6013</unitid>
+      <unittitle>View in the dalles of the St. Croix, by Beal's Gallery 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6012.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6014">
+     <did>
+      <unitid>STA-6014</unitid>
+      <unittitle>View in the dalles of the St. Croix, by Beal's Gallery 4</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6013.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6015">
+     <did>
+      <unitid>STA-6015</unitid>
+      <unittitle>View in the dalles of the St. Croix, by Illingworth, W. H. (William H.), 1842-1893</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6014.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6023">
+     <did>
+      <unitid>STA-6023</unitid>
+      <unittitle>General view, Mandarin, Florida</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6022.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6039">
+     <did>
+      <unitid>STA-6039</unitid>
+      <unittitle>Residence of Prof. &amp; Mrs. H.B. Stowe, from landing</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6038.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6040">
+     <did>
+      <unitid>STA-6040</unitid>
+      <unittitle>St. Johns River, Florida</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6039.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6046">
+     <did>
+      <unitid>STA-6046</unitid>
+      <unittitle>Devil's Den and Falls, Purgatory, Mount Vernon, N.H, by Bugbee, F. E. (Freeman E.), 1846-1899</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6045.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -15759,6 +16127,86 @@
       <unittitle>View of the mountains, Santa Barbara, by Hayward &amp; Muzzall</unittitle>
       <unitdate normal="1870/1880">c. 1875</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5926.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5958">
+     <did>
+      <unitid>STA-5958</unitid>
+      <unittitle>Dixville Notch, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5957.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5959">
+     <did>
+      <unitid>STA-5959</unitid>
+      <unittitle>Dixville Notch, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5958.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5961">
+     <did>
+      <unitid>STA-5961</unitid>
+      <unittitle>Gates of Dixville Notch</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5960.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5967">
+     <did>
+      <unitid>STA-5967</unitid>
+      <unittitle>Mt. Moriah (from Suspension Bridge, Gorham, N.H.), by Kilburn Brothers</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5966.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5971">
+     <did>
+      <unitid>STA-5971</unitid>
+      <unittitle>Profile in Dixville Notch, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5970.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5972">
+     <did>
+      <unitid>STA-5972</unitid>
+      <unittitle>Rocky Gorge, Berlin, White Mountains, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5971.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5975">
+     <did>
+      <unitid>STA-5975</unitid>
+      <unittitle>Table Rock, Dixville Notch</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5974.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5979">
+     <did>
+      <unitid>STA-5979</unitid>
+      <unittitle>View from Columnar Heights, Dixville Notch, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5978.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5980">
+     <did>
+      <unitid>STA-5980</unitid>
+      <unittitle>View in Dixville Notch, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5979.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5982">
+     <did>
+      <unitid>STA-5982</unitid>
+      <unittitle>View in Dixville Notch, White Mountains</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5981.jpg"/>
      </did>
     </c>
    </c>
@@ -37558,6 +38006,246 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5952.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-5962">
+     <did>
+      <unitid>STA-5962</unitid>
+      <unittitle>Hotel, Brunswick Springs, North Stratford, N.H</unittitle>
+      <unitdate normal="1877/1885">1877–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5961.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5963">
+     <did>
+      <unitid>STA-5963</unitid>
+      <unittitle>Lead Mine Bridge, Shelburne, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5962.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5964">
+     <did>
+      <unitid>STA-5964</unitid>
+      <unittitle>Main Street, Colbrook, N.H, by Kilburn Brothers</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5963.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5965">
+     <did>
+      <unitid>STA-5965</unitid>
+      <unittitle>Main Street, Colbrook, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5964.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5966">
+     <did>
+      <unitid>STA-5966</unitid>
+      <unittitle>Mountain View House (Dodge's), Whitefield, N.H, by White, Franklin, 1813-1870</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5965.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5973">
+     <did>
+      <unitid>STA-5973</unitid>
+      <unittitle>Siotiow (?) of Main St. Colbrook, N.H</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5972.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5974">
+     <did>
+      <unitid>STA-5974</unitid>
+      <unittitle>Street view, Gorham, N.H, by Kilburn Brothers</unittitle>
+      <unitdate normal="1877/1885">1877–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5973.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-5976">
+     <did>
+      <unitid>STA-5976</unitid>
+      <unittitle>The Alpine House, Gorham, White Mountains</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5975.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6020">
+     <did>
+      <unitid>STA-6020</unitid>
+      <unittitle>Florida residence of Mrs. H.B. Stowe</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6019.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6021">
+     <did>
+      <unitid>STA-6021</unitid>
+      <unittitle>Florida residence of Prof. &amp; Mrs. H.B. Stowe</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6020.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6022">
+     <did>
+      <unitid>STA-6022</unitid>
+      <unittitle>Florida residence of Prof. &amp; Mrs. H.B. Stowe, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6021.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6024">
+     <did>
+      <unitid>STA-6024</unitid>
+      <unittitle>General view, Residence of Prof. &amp; Mrs. H.B. Stowe</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6023.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6027">
+     <did>
+      <unitid>STA-6027</unitid>
+      <unittitle>Mrs. H.B. Stowe's Place at Mandarin</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6026.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6028">
+     <did>
+      <unitid>STA-6028</unitid>
+      <unittitle>Mrs. H.B. Stowe's Place at Mandarin, on St. Johns River</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6027.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6032">
+     <did>
+      <unitid>STA-6032</unitid>
+      <unittitle>Rear view, Residence of Prof. &amp; Mrs. H.B. Stowe</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6031.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6033">
+     <did>
+      <unitid>STA-6033</unitid>
+      <unittitle>Residence of Harriet Beecher Stowe, Florida, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6032.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6034">
+     <did>
+      <unitid>STA-6034</unitid>
+      <unittitle>Residence of Harriet Beecher Stowe, Florida, from Robert N. Dennis collection of stereoscopic views 4</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6033.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6035">
+     <did>
+      <unitid>STA-6035</unitid>
+      <unittitle>Residence of Harriet Beecher Stowe, Florida, from Robert N. Dennis collection of stereoscopic views 5</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6034.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6036">
+     <did>
+      <unitid>STA-6036</unitid>
+      <unittitle>Residence of Harriet Beecher Stowe, Florida, from Robert N. Dennis collection of stereoscopic views 6</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6035.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6037">
+     <did>
+      <unitid>STA-6037</unitid>
+      <unittitle>Residence of Mr. &amp; Mrs. H.B. Stowe, St. Johns River, Fla</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6036.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6038">
+     <did>
+      <unitid>STA-6038</unitid>
+      <unittitle>Residence of Prof. &amp; Mrs. H.B. Stowe, Mandarin, Fla, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6037.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6043">
+     <did>
+      <unitid>STA-6043</unitid>
+      <unittitle>Birth Place of Horace Greeley, Amherst, N.H</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6042.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6044">
+     <did>
+      <unitid>STA-6044</unitid>
+      <unittitle>Churches &amp; Parsonage, Antrim, N.H, by S. A. Putnam</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6043.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6047">
+     <did>
+      <unitid>STA-6047</unitid>
+      <unittitle>Francestown Academy, Francestown, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6046.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6048">
+     <did>
+      <unitid>STA-6048</unitid>
+      <unittitle>Francestown Village, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6047.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6049">
+     <did>
+      <unitid>STA-6049</unitid>
+      <unittitle>Franciscan Cemetery, Wilton, N.H, by Bugbee, F. E. (Freeman E.), 1846-1899</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6048.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6050">
+     <did>
+      <unitid>STA-6050</unitid>
+      <unittitle>Glass Works, So. Lyndeborough, Hillsborough, N.H, by W. J. Bradbury</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6049.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6051">
+     <did>
+      <unitid>STA-6051</unitid>
+      <unittitle>Granite Bridge, Main Street, by Scripture, G. H. (George H.), 1839-1929</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6050.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6052">
+     <did>
+      <unitid>STA-6052</unitid>
+      <unittitle>Granite Bridge, Peterborough, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6051.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6053">
+     <did>
+      <unitid>STA-6053</unitid>
+      <unittitle>Grove Street, Peterborough, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6052.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -42371,6 +43059,38 @@
       <unittitle>Group of Franciscan Friars, Mission, Santa Barbara</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5910.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6001">
+     <did>
+      <unitid>STA-6001</unitid>
+      <unittitle>Group of people on the bank of the St. Croix river, by F. E. Loomis</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6000.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6011">
+     <did>
+      <unitid>STA-6011</unitid>
+      <unittitle>View in the dalles of the St. Croix, by Beal's Gallery</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6010.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6019">
+     <did>
+      <unitid>STA-6019</unitid>
+      <unittitle>Dr. Stowe &amp; Mrs. Harriet Beecher Stowe</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6018.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6029">
+     <did>
+      <unitid>STA-6029</unitid>
+      <unittitle>Mrs. H.B. Stowe &amp; family, St. Johns River, Fla</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6028.jpg"/>
      </did>
     </c>
    </c>
@@ -47600,6 +48320,86 @@
       <unittitle>Young Mammoth Grape Vine</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5927.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6016">
+     <did>
+      <unitid>STA-6016</unitid>
+      <unittitle>Date palm, Estate of M.J. Brown, Esq</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6015.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6017">
+     <did>
+      <unitid>STA-6017</unitid>
+      <unittitle>Date palm, residence of M.J. Brown, Esq</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6016.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6018">
+     <did>
+      <unitid>STA-6018</unitid>
+      <unittitle>Date tree, on Mrs Harriet Beecher Stowe's Place</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6017.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6025">
+     <did>
+      <unitid>STA-6025</unitid>
+      <unittitle>Live oaks covered with moss on the St. Johns River, near Mandarin, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6024.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6026">
+     <did>
+      <unitid>STA-6026</unitid>
+      <unittitle>Live oaks covered with moss on the St. Johns River, near Mandarin, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6025.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6030">
+     <did>
+      <unitid>STA-6030</unitid>
+      <unittitle>Orange tree, Stowe Estate</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6029.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6031">
+     <did>
+      <unitid>STA-6031</unitid>
+      <unittitle>Orange tree on Stowe Estate</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6030.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6041">
+     <did>
+      <unitid>STA-6041</unitid>
+      <unittitle>St. Johns River, Florida, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6040.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6042">
+     <did>
+      <unitid>STA-6042</unitid>
+      <unittitle>A Frosty Morn, by Moulton, John S., b. 1820 or 1</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6041.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6045">
+     <did>
+      <unitid>STA-6045</unitid>
+      <unittitle>Devil's Bean Pot, Purgatory, Mount Vernon, N.H, by Bugbee, F. E. (Freeman E.), 1846-1899</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6044.jpg"/>
      </did>
     </c>
    </c>

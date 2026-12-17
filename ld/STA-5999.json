@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5999.json",
+ "name": "Devil's chair--on the St. Croix",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5998.jpg",
+ "identifier": "STA-5999",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Saint Croix River, Minnesota and Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Devil%27s_chair--on_the_St._Croix,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

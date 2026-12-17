@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6044.json",
+ "name": "Churches & Parsonage, Antrim, N.H, by S. A. Putnam",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6043.jpg",
+ "identifier": "STA-6044",
+ "creator": {
+  "@type": "Person",
+  "name": "S. A. Putnam"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Antrim, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Churches_%26_Parsonage,_Antrim,_N.H,_by_S._A._Putnam.jpg"
+}

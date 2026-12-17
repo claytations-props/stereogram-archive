@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5955.json",
+ "name": "Berlin Falls, White Mountains, N.H, by Adams, S. F., 1844-1876",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5954.jpg",
+ "identifier": "STA-5955",
+ "creator": {
+  "@type": "Person",
+  "name": "Adams, S. F."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Berlin, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Berlin_Falls,_White_Mountains,_N.H,_by_Adams,_S._F.,_1844-1876.jpg"
+}

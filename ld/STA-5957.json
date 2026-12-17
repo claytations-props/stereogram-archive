@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5957.json",
+ "name": "Cascade in the Flume, Dixville Notch, N.H, by Bierstadt Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5956.jpg",
+ "identifier": "STA-5957",
+ "creator": {
+  "@type": "Person",
+  "name": "Bierstadt Brothers"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Dixville Notch, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cascade_in_the_Flume,_Dixville_Notch,_N.H,_by_Bierstadt_Brothers.jpg"
+}

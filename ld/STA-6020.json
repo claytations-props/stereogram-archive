@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6020.json",
+ "name": "Florida residence of Mrs. H.B. Stowe",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6019.jpg",
+ "identifier": "STA-6020",
+ "dateCreated": "1873",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mandarin, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Florida_residence_of_Mrs._H.B._Stowe,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

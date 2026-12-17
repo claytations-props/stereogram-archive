@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6026.json",
+ "name": "Live oaks covered with moss on the St. Johns River, near Mandarin, from Robert N. Dennis collection of stereoscopic views 3",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6025.jpg",
+ "identifier": "STA-6026",
+ "dateCreated": "1873",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mandarin, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Live_oaks_covered_with_moss_on_the_St._Johns_River,_near_Mandarin,_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg"
+}

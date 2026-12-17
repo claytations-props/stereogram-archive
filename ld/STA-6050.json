@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6050.json",
+ "name": "Glass Works, So. Lyndeborough, Hillsborough, N.H, by W. J. Bradbury",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6049.jpg",
+ "identifier": "STA-6050",
+ "creator": {
+  "@type": "Person",
+  "name": "W. J. Bradbury"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "South Lyndeborough, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Glass_Works,_So._Lyndeborough,_Hillsborough,_N.H,_by_W._J._Bradbury.jpg"
+}

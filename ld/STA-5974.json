@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-5974.json",
+ "name": "Street view, Gorham, N.H, by Kilburn Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/5973.jpg",
+ "identifier": "STA-5974",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn Brothers"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gorham, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Street_view,_Gorham,_N.H,_by_Kilburn_Brothers.jpg"
+}

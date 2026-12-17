@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6018.json",
+ "name": "Date tree, on Mrs Harriet Beecher Stowe's Place",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6017.jpg",
+ "identifier": "STA-6018",
+ "dateCreated": "1873",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mandarin, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Date_tree,_on_Mrs_Harriet_Beecher_Stowe%27s_Place,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

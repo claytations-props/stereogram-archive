@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6023.json",
+ "name": "General view, Mandarin, Florida",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6022.jpg",
+ "identifier": "STA-6023",
+ "dateCreated": "1873",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mandarin, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view,_Mandarin,_Florida,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
