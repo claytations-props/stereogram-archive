@@ -469,7 +469,11 @@ function buildFeatured(){
  const sh=document.getElementById('featShelf');if(!sh)return;
  const byId=new Map(DATA.map(d=>[d.id,d]));
  sh.innerHTML=FEATURED.map(id=>{const d=byId.get(id);if(!d)return "";const i=DATA.indexOf(d);return `<div class="sitem" data-i="${i}" tabindex="0" role="button"><img loading="lazy" decoding="async" src="${thumb(d,250)}" data-full="${d.img}" ${FB} alt="${d.title}"><div class="sid">${d.id}</div><div class="stt">${d.title}</div></div>`}).join('');
- sh.querySelectorAll('.sitem').forEach(el=>{el.onclick=()=>openViewer(+el.dataset.i,true);el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openViewer(+el.dataset.i,true)}}});
+ /* Round 28: a Featured item is a role=button div whose name was
+    everything inside it read in a row — image alt, accession number,
+    title — with nothing saying it opens the record. It names itself
+    now, like the grid cards below. */
+ sh.querySelectorAll('.sitem').forEach(el=>{const d=DATA[+el.dataset.i];if(d)el.setAttribute('aria-label',d.title+' — '+d.place+', '+d.year+'. Open the record');el.onclick=()=>openViewer(+el.dataset.i,true);el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openViewer(+el.dataset.i,true)}}});
  syncShelfBtns("featShelf","featPrev","featNext");
 }
 /* One-time migration (Phase 0): reading-list favorites were keyed by title;
@@ -686,7 +690,14 @@ function cardEl(d,i){
     their cards in the DOM while hidden, so an unscoped query could
     hand focus to a card the visitor cannot see. */
  fb.onclick=e=>{e.stopPropagation();const viaKeyboard=e.detail===0;toggleFav(d.id);render();if(viaKeyboard){const scope=document.getElementById(state.view==="timeline"?"tlm":"grid");const cards=[...(scope?scope.querySelectorAll(".card"):[])];const same=cards.find(x=>x.dataset.id===d.id);const target=same||cards[Math.min(i,cards.length-1)];const btn=target&&target.querySelector(".fav");if(btn)btn.focus();else{const chip=document.querySelector('.chip[data-k="favs"]');if(chip)chip.focus();}}};
- c.tabIndex=0;c.setAttribute("role","button");c.onkeydown=e=>{if(e.target!==c)return;if(e.key==="Enter"||e.key===" "){e.preventDefault();openViewer(i)}};
+ c.tabIndex=0;c.setAttribute("role","button");
+ /* Round 28: same fault on the grid card — a screen reader heard the
+    whole card read out (image, accession, title, place, series, heart)
+    as the button's name, with no word that pressing it opens the
+    record. The card names itself in one line now; the heart inside
+    keeps its own label. */
+ c.setAttribute("aria-label",d.title+" — "+d.place+", "+d.year+". Open the record");
+ c.onkeydown=e=>{if(e.target!==c)return;if(e.key==="Enter"||e.key===" "){e.preventDefault();openViewer(i)}};
  c.onclick=()=>openViewer(i);
  return c;
 }
