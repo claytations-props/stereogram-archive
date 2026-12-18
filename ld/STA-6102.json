@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6102.json",
+ "name": "Gen. Palmer's residence, Glen Eyrie, Colorado, by James Collier",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6101.jpg",
+ "identifier": "STA-6102",
+ "creator": {
+  "@type": "Person",
+  "name": "James Collier"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gen._Palmer%27s_residence,_Glen_Eyrie,_Colorado,_by_James_Collier.jpg"
+}

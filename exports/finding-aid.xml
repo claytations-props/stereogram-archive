@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>6043</quantity>
+    <quantity>6143</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -11380,6 +11380,94 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6045.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6074">
+     <did>
+      <unitid>STA-6074</unitid>
+      <unittitle>Five Pound Island, Gloucester harbor (NYPL b11707512-G90F236 040ZF)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6073.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6075">
+     <did>
+      <unitid>STA-6075</unitid>
+      <unittitle>From ocean side house, showing harbor, by Procter Brothers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6074.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6084">
+     <did>
+      <unitid>STA-6084</unitid>
+      <unittitle>Harbor cove, from Steamboat Wharf, looking north, by Procter Brothers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6083.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6088">
+     <did>
+      <unitid>STA-6088</unitid>
+      <unittitle>Pavilion and Beach, from old Fort, by Procter Brothers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6087.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6089">
+     <did>
+      <unitid>STA-6089</unitid>
+      <unittitle>Pavilion beach, Gloucester, Mass, by Moulton, John S., b. 1820 or 1</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6088.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6090">
+     <did>
+      <unitid>STA-6090</unitid>
+      <unittitle>Pavilion beach, Gloucester, by E. G. Rollins</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6089.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6092">
+     <did>
+      <unitid>STA-6092</unitid>
+      <unittitle>View from poles, by John S. E. Rogers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6091.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6109">
+     <did>
+      <unitid>STA-6109</unitid>
+      <unittitle>Glen Eyrie. The Punch Bowl, by Thomas Hine</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6108.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6120">
+     <did>
+      <unitid>STA-6120</unitid>
+      <unittitle>The Devil's Punch Bowl, Glen Eyrie, Colorado, by Kilburn Brothers</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6119.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6121">
+     <did>
+      <unitid>STA-6121</unitid>
+      <unittitle>The Punch Bowl, Queens Canon, Glen Eyrie, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6120.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6122">
+     <did>
+      <unitid>STA-6122</unitid>
+      <unittitle>The Punch Bowl, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6121.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -16207,6 +16295,198 @@
       <unittitle>View in Dixville Notch, White Mountains</unittitle>
       <unitdate normal="1859">1859</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5981.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6094">
+     <did>
+      <unitid>STA-6094</unitid>
+      <unittitle>"Major Domo," 127 feet high, Glen Eyrie, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6093.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6095">
+     <did>
+      <unitid>STA-6095</unitid>
+      <unittitle>A rift in the rocks, Glen Eyrie, by James Collier</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6094.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6096">
+     <did>
+      <unitid>STA-6096</unitid>
+      <unittitle>Devil's Playground, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6095.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6097">
+     <did>
+      <unitid>STA-6097</unitid>
+      <unittitle>Eagle Rock, Glen Eyrie, Colorado, by Duhem Brothers</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6096.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6098">
+     <did>
+      <unitid>STA-6098</unitid>
+      <unittitle>Echo Rock, Glen Eyrie, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6097.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6099">
+     <did>
+      <unitid>STA-6099</unitid>
+      <unittitle>Echo Rocks, Glen Eyrie, by James Collier</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6098.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6100">
+     <did>
+      <unitid>STA-6100</unitid>
+      <unittitle>El Major Domo, Glen Eyrie, by Duhem Brothers</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6099.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6103">
+     <did>
+      <unitid>STA-6103</unitid>
+      <unittitle>General view of Glen Eyrie, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6102.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6104">
+     <did>
+      <unitid>STA-6104</unitid>
+      <unittitle>Glen Eyrie, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6103.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6105">
+     <did>
+      <unitid>STA-6105</unitid>
+      <unittitle>Glen Eyrie, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6104.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6106">
+     <did>
+      <unitid>STA-6106</unitid>
+      <unittitle>Glen Eyrie from Echo Rock, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6105.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6107">
+     <did>
+      <unitid>STA-6107</unitid>
+      <unittitle>Glen Eyrie rocks, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6106.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6108">
+     <did>
+      <unitid>STA-6108</unitid>
+      <unittitle>Glen Eyrie. Five miles from Colorado Springs. Echo Rock, 200 feet high, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6107.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6110">
+     <did>
+      <unitid>STA-6110</unitid>
+      <unittitle>Major Domo group, Glen Eyrie, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6109.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6111">
+     <did>
+      <unitid>STA-6111</unitid>
+      <unittitle>Melrose Abbey, Glen Eyrie, by James Collier</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6110.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6112">
+     <did>
+      <unitid>STA-6112</unitid>
+      <unittitle>Melrose Abbey, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6111.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6144">
+     <did>
+      <unitid>STA-6144</unitid>
+      <unittitle>Entrance to Box Canyon, Col., U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6143.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6145">
+     <did>
+      <unitid>STA-6145</unitid>
+      <unittitle>In the heart of Box Canyon, Colo., U.S.A, from Robert N. Dennis collection of stereoscopic views 4</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6144.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6146">
+     <did>
+      <unitid>STA-6146</unitid>
+      <unittitle>In the majestic mountain world of Colorado - Ouray from the heights, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6145.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6147">
+     <did>
+      <unitid>STA-6147</unitid>
+      <unittitle>Marshall Pass, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6146.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6148">
+     <did>
+      <unitid>STA-6148</unitid>
+      <unittitle>Marshall Pass, under Mt. Ouray, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6147.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6149">
+     <did>
+      <unitid>STA-6149</unitid>
+      <unittitle>Marshall Pass and Mt. Ouray, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6148.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6150">
+     <did>
+      <unitid>STA-6150</unitid>
+      <unittitle>Mount Oura (Ouray), from Marshall Pass, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6149.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6153">
+     <did>
+      <unitid>STA-6153</unitid>
+      <unittitle>Ouray, Colorado, looking north, by Kuykendall &amp; Whitney</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6152.jpg"/>
      </did>
     </c>
    </c>
@@ -38246,6 +38526,430 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6052.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6054">
+     <did>
+      <unitid>STA-6054</unitid>
+      <unittitle>View of Amherst College, by Lovell, J. L. (John Lyman), 1825-1903 4</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6053.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6055">
+     <did>
+      <unitid>STA-6055</unitid>
+      <unittitle>View of Amherst College, by Lovell, J. L. (John Lyman), 1825-1903 7</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6054.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6056">
+     <did>
+      <unitid>STA-6056</unitid>
+      <unittitle>View of Amherst College, by Lovell, J. L. (John Lyman), 1825-1903 9</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6055.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6057">
+     <did>
+      <unitid>STA-6057</unitid>
+      <unittitle>View of Amherst College, from Kellogg, by Lovell, J. L. (John Lyman), 1825-1903 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6056.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6058">
+     <did>
+      <unitid>STA-6058</unitid>
+      <unittitle>View of Amherst College from tower, by Lovell, J. L. (John Lyman), 1825-1903 4</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6057.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6059">
+     <did>
+      <unitid>STA-6059</unitid>
+      <unittitle>View of Amherst College from tower, by Lovell, J. L. (John Lyman), 1825-1903 5</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6058.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6060">
+     <did>
+      <unitid>STA-6060</unitid>
+      <unittitle>View of Amherst College from tower, by Lovell, J. L. (John Lyman), 1825-1903 7</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6059.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6061">
+     <did>
+      <unitid>STA-6061</unitid>
+      <unittitle>View of Pleasant Street, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6060.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6062">
+     <did>
+      <unitid>STA-6062</unitid>
+      <unittitle>View of Walker Hall, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6061.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6064">
+     <did>
+      <unitid>STA-6064</unitid>
+      <unittitle>View of new chapel, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6063.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6065">
+     <did>
+      <unitid>STA-6065</unitid>
+      <unittitle>View of street with church in backgorund, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6064.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6066">
+     <did>
+      <unitid>STA-6066</unitid>
+      <unittitle>View of the Amherst House, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6065.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6067">
+     <did>
+      <unitid>STA-6067</unitid>
+      <unittitle>View of the Massachusetts Agricultural College, showing fields and the plant house, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6066.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6069">
+     <did>
+      <unitid>STA-6069</unitid>
+      <unittitle>Walker Hall, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6068.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6070">
+     <did>
+      <unitid>STA-6070</unitid>
+      <unittitle>Walker Hall, by Lovell, J. L. (John Lyman), 1825-1903 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6069.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6071">
+     <did>
+      <unitid>STA-6071</unitid>
+      <unittitle>Wood's cabinet, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6070.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6076">
+     <did>
+      <unitid>STA-6076</unitid>
+      <unittitle>Front St., east from Sea St, by Procter Brothers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6075.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6077">
+     <did>
+      <unitid>STA-6077</unitid>
+      <unittitle>Front Street, west from Hancock St, by John S. E. Rogers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6076.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6078">
+     <did>
+      <unitid>STA-6078</unitid>
+      <unittitle>General view of Gloucester, by C. A. Beckford</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6077.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6079">
+     <did>
+      <unitid>STA-6079</unitid>
+      <unittitle>General view of Gloucester, by E. G. Rollins 2</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6078.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6080">
+     <did>
+      <unitid>STA-6080</unitid>
+      <unittitle>General view showing buildings, by Procter Brothers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6079.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6081">
+     <did>
+      <unitid>STA-6081</unitid>
+      <unittitle>Gloucester from East Gloucester, by John S. E. Rogers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6080.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6082">
+     <did>
+      <unitid>STA-6082</unitid>
+      <unittitle>Gloucester from new town hall, south (NYPL b11707512-G90F236 001F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6081.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6086">
+     <did>
+      <unitid>STA-6086</unitid>
+      <unittitle>Methodist church and wheeler's point, Riverdale, by Procter Brothers</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6085.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6091">
+     <did>
+      <unitid>STA-6091</unitid>
+      <unittitle>View from Beacon Hill, by Procter Brothers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6090.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6093">
+     <did>
+      <unitid>STA-6093</unitid>
+      <unittitle>View looking down a tree-lined street, showing men standing and a buggy, by E. G. Rollins</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6092.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6101">
+     <did>
+      <unitid>STA-6101</unitid>
+      <unittitle>Gen. Palmer's home, Glen Eyrie, by Martin, Alexander, d. 1929</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6100.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6102">
+     <did>
+      <unitid>STA-6102</unitid>
+      <unittitle>Gen. Palmer's residence, Glen Eyrie, Colorado, by James Collier</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6101.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6113">
+     <did>
+      <unitid>STA-6113</unitid>
+      <unittitle>Porter's lodge, Glen Eyrie, by James Collier</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6112.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6114">
+     <did>
+      <unitid>STA-6114</unitid>
+      <unittitle>Porter's lodge, at entrance. Five miles from Colorado Springs, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6113.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6115">
+     <did>
+      <unitid>STA-6115</unitid>
+      <unittitle>Residence of Gen'l Wm. J. Palmer, Glen Eyrie, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6114.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6116">
+     <did>
+      <unitid>STA-6116</unitid>
+      <unittitle>Residence of Gen'l Wm. J. Palmer, Glen Eyrie. Five miles from Colorado Springs, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6115.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6117">
+     <did>
+      <unitid>STA-6117</unitid>
+      <unittitle>Residence of Gen. Palmer, Glen Eyrie, by Savage, C. R. (Charles Roscoe), 1832-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6116.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6118">
+     <did>
+      <unitid>STA-6118</unitid>
+      <unittitle>Residence of Gen. Wm. J. Palmer, Glen Eyrie, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6117.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6119">
+     <did>
+      <unitid>STA-6119</unitid>
+      <unittitle>Residence of General Palmer, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6118.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6123">
+     <did>
+      <unitid>STA-6123</unitid>
+      <unittitle>The gate keeper's lodge, Glen Eyrie, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6122.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6125">
+     <did>
+      <unitid>STA-6125</unitid>
+      <unittitle>Bird's-eye view of Georgetown, Colorado, by Duhem Brothers</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6124.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6127">
+     <did>
+      <unitid>STA-6127</unitid>
+      <unittitle>Georgetown, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6126.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6128">
+     <did>
+      <unitid>STA-6128</unitid>
+      <unittitle>Georgetown, by W. H. Jackson &amp; Co. 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6127.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6129">
+     <did>
+      <unitid>STA-6129</unitid>
+      <unittitle>Georgetown (Colorado Ter.), looking north, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6128.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6130">
+     <did>
+      <unitid>STA-6130</unitid>
+      <unittitle>Georgetown (looking east), by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6129.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6131">
+     <did>
+      <unitid>STA-6131</unitid>
+      <unittitle>Georgetown (looking north), by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6130.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6132">
+     <did>
+      <unitid>STA-6132</unitid>
+      <unittitle>Georgetown from Empire Pass, by Martin, Alexander, d. 1929</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6131.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6133">
+     <did>
+      <unitid>STA-6133</unitid>
+      <unittitle>Georgetown from Griffith Mountain, by Martin &amp; Peers</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6132.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6134">
+     <did>
+      <unitid>STA-6134</unitid>
+      <unittitle>Georgetown from Griffith Mt, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6133.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6135">
+     <did>
+      <unitid>STA-6135</unitid>
+      <unittitle>Georgetown from Leavenworth, Colorado, by Littleton View Co.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6134.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6136">
+     <did>
+      <unitid>STA-6136</unitid>
+      <unittitle>Georgetown, Col, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6135.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6137">
+     <did>
+      <unitid>STA-6137</unitid>
+      <unittitle>Georgetown, Col., U.S.A</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6136.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6138">
+     <did>
+      <unitid>STA-6138</unitid>
+      <unittitle>Georgetown, Colorado, by Reed &amp; McKenney</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6137.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6139">
+     <did>
+      <unitid>STA-6139</unitid>
+      <unittitle>Georgetown, Colorado, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6138.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6140">
+     <did>
+      <unitid>STA-6140</unitid>
+      <unittitle>Georgetown, looking east, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6139.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6141">
+     <did>
+      <unitid>STA-6141</unitid>
+      <unittitle>Georgetown, looking north, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6140.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6142">
+     <did>
+      <unitid>STA-6142</unitid>
+      <unittitle>Street scene, Georgetown, Colorado, by Duhem Brothers</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6141.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -43091,6 +43795,54 @@
       <unittitle>Mrs. H.B. Stowe &amp; family, St. Johns River, Fla</unittitle>
       <unitdate normal="1873">1873</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6028.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6072">
+     <did>
+      <unitid>STA-6072</unitid>
+      <unittitle>Young man wearing jacket made of ornate material sitting in the Chi Psi fraternity room at Amherst College, by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6071.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6085">
+     <did>
+      <unitid>STA-6085</unitid>
+      <unittitle>Man standing next to a horse wtih a dog at his feet, by W. A. Elwell</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6084.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6124">
+     <did>
+      <unitid>STA-6124</unitid>
+      <unittitle>"Transportation team," Georgetown, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6123.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6143">
+     <did>
+      <unitid>STA-6143</unitid>
+      <unittitle>The merry school boys, Georgetown, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6142.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6151">
+     <did>
+      <unitid>STA-6151</unitid>
+      <unittitle>Our trip to the mines, Ouray, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6150.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6152">
+     <did>
+      <unitid>STA-6152</unitid>
+      <unittitle>Our trip to the mines, Ouray, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6151.jpg"/>
      </did>
     </c>
    </c>
@@ -48400,6 +49152,54 @@
       <unittitle>Devil's Bean Pot, Purgatory, Mount Vernon, N.H, by Bugbee, F. E. (Freeman E.), 1846-1899</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6044.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6063">
+     <did>
+      <unitid>STA-6063</unitid>
+      <unittitle>View of a large tree in front of a barn, possibly "the big elm", by Lovell, J. L. (John Lyman), 1825-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6062.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6068">
+     <did>
+      <unitid>STA-6068</unitid>
+      <unittitle>View of two people on a tree-lined path, by Lovell, J. L. (John Lyman), 1825-1903 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6067.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6073">
+     <did>
+      <unitid>STA-6073</unitid>
+      <unittitle>Annisquam lighthouse and group, by Procter Brothers</unittitle>
+      <unitdate normal="1858">1858</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6072.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6083">
+     <did>
+      <unitid>STA-6083</unitid>
+      <unittitle>Rafe's chasm (NYPL b12535909-G90F235 094ZF)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6082.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6087">
+     <did>
+      <unitid>STA-6087</unitid>
+      <unittitle>Murray organ, by Cook &amp; Friend</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6086.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6126">
+     <did>
+      <unitid>STA-6126</unitid>
+      <unittitle>Donkey train, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6125.jpg"/>
      </did>
     </c>
    </c>

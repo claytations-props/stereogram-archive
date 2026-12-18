@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6109.json",
+ "name": "Glen Eyrie. The Punch Bowl, by Thomas Hine",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6108.jpg",
+ "identifier": "STA-6109",
+ "creator": {
+  "@type": "Person",
+  "name": "Thomas Hine"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Glen_Eyrie._The_Punch_Bowl,_by_Thomas_Hine.jpg"
+}

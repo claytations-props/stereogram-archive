@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6082.json",
+ "name": "Gloucester from new town hall, south (NYPL b11707512-G90F236 001F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6081.jpg",
+ "identifier": "STA-6082",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gloucester, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gloucester_from_new_town_hall,_south_(NYPL_b11707512-G90F236_001F).tiff"
+}

@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6152.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Our trip to the mines, Ouray, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909 3"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Kilburn, B. W. (Benjamin West)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1827-1909"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Ouray, Colorado"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6152.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6152/canvas/1",
+   "type": "Canvas",
+   "width": 1480,
+   "height": 864,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6152/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6152/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6151.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1480,
+        "height": 864,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Our_trip_to_the_mines%2C_Ouray%2C_Col.%2C_U.S.A%2C_by_Kilburn%2C_B._W._%28Benjamin_West%29%2C_1827-1909_3.jpg/1920px-Our_trip_to_the_mines%2C_Ouray%2C_Col.%2C_U.S.A%2C_by_Kilburn%2C_B._W._%28Benjamin_West%29%2C_1827-1909_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6152/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

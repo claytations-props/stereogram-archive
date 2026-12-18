@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6114.json",
+ "name": "Porter's lodge, at entrance. Five miles from Colorado Springs, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6113.jpg",
+ "identifier": "STA-6114",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Porter%27s_lodge,_at_entrance._Five_miles_from_Colorado_Springs,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

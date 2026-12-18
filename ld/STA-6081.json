@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6081.json",
+ "name": "Gloucester from East Gloucester, by John S. E. Rogers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6080.jpg",
+ "identifier": "STA-6081",
+ "creator": {
+  "@type": "Person",
+  "name": "John S. E. Rogers"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gloucester, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gloucester_from_East_Gloucester,_by_John_S._E._Rogers.jpg"
+}

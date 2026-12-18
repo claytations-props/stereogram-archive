@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6063.json",
+ "name": "View of a large tree in front of a barn, possibly \"the big elm\", by Lovell, J. L. (John Lyman), 1825-1903",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6062.jpg",
+ "identifier": "STA-6063",
+ "creator": {
+  "@type": "Person",
+  "name": "Lovell, J. L. (John Lyman)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Amherst, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_large_tree_in_front_of_a_barn,_possibly_%22the_big_elm%22,_by_Lovell,_J._L._(John_Lyman),_1825-1903.jpg"
+}

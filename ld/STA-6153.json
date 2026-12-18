@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6153.json",
+ "name": "Ouray, Colorado, looking north, by Kuykendall & Whitney",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6152.jpg",
+ "identifier": "STA-6153",
+ "creator": {
+  "@type": "Person",
+  "name": "Kuykendall & Whitney"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ouray, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ouray,_Colorado,_looking_north,_by_Kuykendall_%26_Whitney.jpg"
+}

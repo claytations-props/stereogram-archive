@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6126.json",
+ "name": "Donkey train, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6125.jpg",
+ "identifier": "STA-6126",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Georgetown, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Donkey_train,_by_Weitfle,_Charles,_1836-1921.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6124.json",
+ "name": "\"Transportation team,\" Georgetown, by James Collier",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6123.jpg",
+ "identifier": "STA-6124",
+ "creator": {
+  "@type": "Person",
+  "name": "James Collier"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Georgetown, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%22Transportation_team,%22_Georgetown,_by_James_Collier.jpg"
+}

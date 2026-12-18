@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6101.json",
+ "name": "Gen. Palmer's home, Glen Eyrie, by Martin, Alexander, d. 1929",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6100.jpg",
+ "identifier": "STA-6101",
+ "creator": {
+  "@type": "Person",
+  "name": "Martin, Alexander"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gen._Palmer%27s_home,_Glen_Eyrie,_by_Martin,_Alexander,_d._1929.jpg"
+}

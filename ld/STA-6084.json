@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6084.json",
+ "name": "Harbor cove, from Steamboat Wharf, looking north, by Procter Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6083.jpg",
+ "identifier": "STA-6084",
+ "creator": {
+  "@type": "Person",
+  "name": "Procter Brothers"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gloucester, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Harbor_cove,_from_Steamboat_Wharf,_looking_north,_by_Procter_Brothers.jpg"
+}

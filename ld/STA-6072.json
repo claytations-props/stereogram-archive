@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6072.json",
+ "name": "Young man wearing jacket made of ornate material sitting in the Chi Psi fraternity room at Amherst College, by Lovell, J. L. (John Lyman), 1825-1903",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6071.jpg",
+ "identifier": "STA-6072",
+ "creator": {
+  "@type": "Person",
+  "name": "Lovell, J. L. (John Lyman)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Amherst, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Young_man_wearing_jacket_made_of_ornate_material_sitting_in_the_Chi_Psi_fraternity_room_at_Amherst_College,_by_Lovell,_J._L._(John_Lyman),_1825-1903.jpg"
+}

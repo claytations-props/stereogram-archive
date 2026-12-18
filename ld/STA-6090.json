@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6090.json",
+ "name": "Pavilion beach, Gloucester, by E. G. Rollins",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6089.jpg",
+ "identifier": "STA-6090",
+ "creator": {
+  "@type": "Person",
+  "name": "E. G. Rollins"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gloucester, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pavilion_beach,_Gloucester,_by_E._G._Rollins.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6086.json",
+ "name": "Methodist church and wheeler's point, Riverdale, by Procter Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6085.jpg",
+ "identifier": "STA-6086",
+ "creator": {
+  "@type": "Person",
+  "name": "Procter Brothers"
+ },
+ "dateCreated": "1858",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gloucester, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Methodist_church_and_wheeler%27s_point,_Riverdale,_by_Procter_Brothers.jpg"
+}

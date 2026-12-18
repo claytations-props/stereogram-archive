@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6097.json",
+ "name": "Eagle Rock, Glen Eyrie, Colorado, by Duhem Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6096.jpg",
+ "identifier": "STA-6097",
+ "creator": {
+  "@type": "Person",
+  "name": "Duhem Brothers"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Eagle_Rock,_Glen_Eyrie,_Colorado,_by_Duhem_Brothers.jpg"
+}

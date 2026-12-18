@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6089.json",
+ "name": "Pavilion beach, Gloucester, Mass, by Moulton, John S., b. 1820 or 1",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6088.jpg",
+ "identifier": "STA-6089",
+ "creator": {
+  "@type": "Person",
+  "name": "Moulton, John S."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gloucester, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pavilion_beach,_Gloucester,_Mass,_by_Moulton,_John_S.,_b._1820_or_1.jpg"
+}

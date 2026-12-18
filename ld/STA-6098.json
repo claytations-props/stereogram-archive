@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6098.json",
+ "name": "Echo Rock, Glen Eyrie, by W. H. Jackson & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6097.jpg",
+ "identifier": "STA-6098",
+ "creator": {
+  "@type": "Person",
+  "name": "W. H. Jackson & Co."
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Echo_Rock,_Glen_Eyrie,_by_W._H._Jackson_%26_Co..jpg"
+}

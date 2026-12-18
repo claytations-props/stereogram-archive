@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6115.json",
+ "name": "Residence of Gen'l Wm. J. Palmer, Glen Eyrie, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6114.jpg",
+ "identifier": "STA-6115",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_Gen%27l_Wm._J._Palmer,_Glen_Eyrie,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

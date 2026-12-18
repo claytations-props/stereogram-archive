@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6133.json",
+ "name": "Georgetown from Griffith Mountain, by Martin & Peers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6132.jpg",
+ "identifier": "STA-6133",
+ "creator": {
+  "@type": "Person",
+  "name": "Martin & Peers"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Georgetown, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Georgetown_from_Griffith_Mountain,_by_Martin_%26_Peers.jpg"
+}

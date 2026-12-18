@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6108.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Glen Eyrie. Five miles from Colorado Springs. Echo Rock, 200 feet high, by Gurnsey, B. H. (Byron H.), 1833-1880"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Gurnsey, B. H. (Byron H.)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1833-1880"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Glen Eyrie, Colorado"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6108.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6108/canvas/1",
+   "type": "Canvas",
+   "width": 1612,
+   "height": 858,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6108/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6108/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6107.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1612,
+        "height": 858,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Glen_Eyrie._Five_miles_from_Colorado_Springs._Echo_Rock%2C_200_feet_high%2C_by_Gurnsey%2C_B._H._%28Byron_H.%29%2C_1833-1880.jpg/1920px-Glen_Eyrie._Five_miles_from_Colorado_Springs._Echo_Rock%2C_200_feet_high%2C_by_Gurnsey%2C_B._H._%28Byron_H.%29%2C_1833-1880.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6108/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

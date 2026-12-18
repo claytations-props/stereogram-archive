@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6064.json",
+ "name": "View of new chapel, by Lovell, J. L. (John Lyman), 1825-1903",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6063.jpg",
+ "identifier": "STA-6064",
+ "creator": {
+  "@type": "Person",
+  "name": "Lovell, J. L. (John Lyman)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Amherst, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_new_chapel,_by_Lovell,_J._L._(John_Lyman),_1825-1903.jpg"
+}

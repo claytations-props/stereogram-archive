@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6108.json",
+ "name": "Glen Eyrie. Five miles from Colorado Springs. Echo Rock, 200 feet high, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6107.jpg",
+ "identifier": "STA-6108",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Glen_Eyrie._Five_miles_from_Colorado_Springs._Echo_Rock,_200_feet_high,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

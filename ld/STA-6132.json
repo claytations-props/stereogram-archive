@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6132.json",
+ "name": "Georgetown from Empire Pass, by Martin, Alexander, d. 1929",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6131.jpg",
+ "identifier": "STA-6132",
+ "creator": {
+  "@type": "Person",
+  "name": "Martin, Alexander"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Georgetown, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Georgetown_from_Empire_Pass,_by_Martin,_Alexander,_d._1929.jpg"
+}

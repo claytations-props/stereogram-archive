@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6078.json",
+ "name": "General view of Gloucester, by C. A. Beckford",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6077.jpg",
+ "identifier": "STA-6078",
+ "creator": {
+  "@type": "Person",
+  "name": "C. A. Beckford"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gloucester, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_of_Gloucester,_by_C._A._Beckford.jpg"
+}

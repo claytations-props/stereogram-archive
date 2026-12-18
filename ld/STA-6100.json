@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6100.json",
+ "name": "El Major Domo, Glen Eyrie, by Duhem Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6099.jpg",
+ "identifier": "STA-6100",
+ "creator": {
+  "@type": "Person",
+  "name": "Duhem Brothers"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Glen Eyrie, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:El_Major_Domo,_Glen_Eyrie,_by_Duhem_Brothers.jpg"
+}

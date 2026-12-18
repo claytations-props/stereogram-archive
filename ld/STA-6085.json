@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6085.json",
+ "name": "Man standing next to a horse wtih a dog at his feet, by W. A. Elwell",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6084.jpg",
+ "identifier": "STA-6085",
+ "creator": {
+  "@type": "Person",
+  "name": "W. A. Elwell"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gloucester, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Man_standing_next_to_a_horse_wtih_a_dog_at_his_feet,_by_W._A._Elwell.jpg"
+}
