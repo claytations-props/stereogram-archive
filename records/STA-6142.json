@@ -1,0 +1,69 @@
+{
+ "title": "Street scene, Georgetown, Colorado, by Duhem Brothers",
+ "place": "Georgetown, Colorado",
+ "year": "1865",
+ "sy": 1865,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Street_scene%2C_Georgetown%2C_Colorado%2C_by_Duhem_Brothers.jpg/1920px-Street_scene%2C_Georgetown%2C_Colorado%2C_by_Duhem_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Street_scene%2C_Georgetown%2C_Colorado%2C_by_Duhem_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Street_scene,_Georgetown,_Colorado,_by_Duhem_Brothers.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1400,
+ "id": "STA-6142",
+ "rect": "rect/6141.jpg",
+ "coll": "Source unrecorded",
+ "vert": 0.09,
+ "rot": 0.01,
+ "range": 0.46,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.1938,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Street_scene%2C_Georgetown%2C_Colorado%2C_by_Duhem_Brothers.jpg/1920px-Street_scene%2C_Georgetown%2C_Colorado%2C_by_Duhem_Brothers.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.1938,
+  "L": [
+   0.404167,
+   0.0,
+   0.088281,
+   0.0,
+   0.661914,
+   0.048371
+  ],
+  "R": [
+   0.403818,
+   -0.001478,
+   0.525018,
+   -0.001534,
+   0.663171,
+   0.085373
+  ],
+  "g": [
+   1.0,
+   0.9559
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.01° of rotation. Depth measured gentle (0.46% of frame width); hung in the VR Parlor at full size.",
+ "repository": null,
+ "collection_name": null,
+ "publisher": null,
+ "creator": "Duhem Brothers",
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1865",
+ "date_start": 1865,
+ "date_end": 1865,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10089790,
+ "source_revision_id": null,
+ "source_sha1": "b3f6d7260f9fba82a280bdf103647c70ce5b1b8c"
+}
