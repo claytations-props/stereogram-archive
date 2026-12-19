@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6235.json",
+ "name": "Ogden Canyon. (Up the canyon.), by Milan P. Warner",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6234.jpg",
+ "identifier": "STA-6235",
+ "creator": {
+  "@type": "Person",
+  "name": "Milan P. Warner"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden Canyon, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ogden_Canyon._(Up_the_canyon.),_by_Milan_P._Warner.jpg"
+}

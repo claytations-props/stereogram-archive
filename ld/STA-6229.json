@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6229.json",
+ "name": "Bridge over the Weber River, Ogden in the distance",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6228.jpg",
+ "identifier": "STA-6229",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bridge_over_the_Weber_River,_Ogden_in_the_distance,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

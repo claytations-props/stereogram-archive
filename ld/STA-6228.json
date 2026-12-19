@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6228.json",
+ "name": "The three falls, Cheyenne Canyon, 150 feet high, from the bed of the canyon, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6227.jpg",
+ "identifier": "STA-6228",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cheyenne Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_three_falls,_Cheyenne_Canyon,_150_feet_high,_from_the_bed_of_the_canyon,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

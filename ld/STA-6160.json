@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6160.json",
+ "name": "Fire company, by Lewis, Thomas, d. 1901",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6159.jpg",
+ "identifier": "STA-6160",
+ "creator": {
+  "@type": "Person",
+  "name": "Lewis, Thomas"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Worcester County, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fire_company,_by_Lewis,_Thomas,_d._1901.jpg"
+}

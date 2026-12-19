@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6163.json",
+ "name": "Industrial building with buggy in the foreground in Clinton, by E. L. Allen",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6162.jpg",
+ "identifier": "STA-6163",
+ "creator": {
+  "@type": "Person",
+  "name": "E. L. Allen"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clinton, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Industrial_building_with_buggy_in_the_foreground_in_Clinton,_by_E._L._Allen.jpg"
+}

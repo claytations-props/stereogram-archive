@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6187.json",
+ "name": "View of parlor in Upton, baby carriage visible through a door, by Z. B. Grandy",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6186.jpg",
+ "identifier": "STA-6187",
+ "creator": {
+  "@type": "Person",
+  "name": "Z. B. Grandy"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Upton, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_parlor_in_Upton,_baby_carriage_visible_through_a_door,_by_Z._B._Grandy.jpg"
+}

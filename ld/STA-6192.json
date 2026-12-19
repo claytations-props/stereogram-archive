@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6192.json",
+ "name": "Fabyan House Dining Room, White Mts, by Littleton View Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6191.jpg",
+ "identifier": "STA-6192",
+ "creator": {
+  "@type": "Person",
+  "name": "Littleton View Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Fabyan, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fabyan_House_Dining_Room,_White_Mts,_by_Littleton_View_Co..jpg"
+}

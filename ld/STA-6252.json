@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6252.json",
+ "name": "View in Francestown, by Ellinwood & McClary",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6251.jpg",
+ "identifier": "STA-6252",
+ "creator": {
+  "@type": "Person",
+  "name": "Ellinwood & McClary"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Francestown, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_in_Francestown,_by_Ellinwood_%26_McClary.jpg"
+}

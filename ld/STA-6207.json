@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6207.json",
+ "name": "Entrance to Cheyenne Canon, by Wheeler, D. N. (Dansford Noble), 1841-1909",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6206.jpg",
+ "identifier": "STA-6207",
+ "creator": {
+  "@type": "Person",
+  "name": "Wheeler, D. N. (Dansford Noble)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cheyenne Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Entrance_to_Cheyenne_Canon,_by_Wheeler,_D._N._(Dansford_Noble),_1841-1909.jpg"
+}

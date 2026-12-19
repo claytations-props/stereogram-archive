@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6172.json",
+ "name": "Portrait of a cat in a chair, by F. V. Sargent",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6171.jpg",
+ "identifier": "STA-6172",
+ "creator": {
+  "@type": "Person",
+  "name": "F. V. Sargent"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Worcester County, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Portrait_of_a_cat_in_a_chair,_by_F._V._Sargent.jpg"
+}

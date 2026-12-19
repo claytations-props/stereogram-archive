@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6241.json",
+ "name": "Taken on May 22nd 1876, during a snowstorm, by H. Brince",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6240.jpg",
+ "identifier": "STA-6241",
+ "creator": {
+  "@type": "Person",
+  "name": "H. Brince"
+ },
+ "dateCreated": "1876",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Taken_on_May_22nd_1876,_during_a_snowstorm,_by_H._Brince.jpg"
+}

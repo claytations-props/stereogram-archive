@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6227.json",
+ "name": "The seven falls, Cheyenne Canon, Colorado, by W. H. Jackson & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6226.jpg",
+ "identifier": "STA-6227",
+ "creator": {
+  "@type": "Person",
+  "name": "W. H. Jackson & Co."
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cheyenne Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_seven_falls,_Cheyenne_Canon,_Colorado,_by_W._H._Jackson_%26_Co..jpg"
+}

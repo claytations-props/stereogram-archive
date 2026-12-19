@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6168.json",
+ "name": "Main street, looking south, by J. L. Sweet",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6167.jpg",
+ "identifier": "STA-6168",
+ "creator": {
+  "@type": "Person",
+  "name": "J. L. Sweet"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Worcester County, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Main_street,_looking_south,_by_J._L._Sweet.jpg"
+}

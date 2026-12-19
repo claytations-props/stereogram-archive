@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6169.json",
+ "name": "Men standing among debris of a ruined building in Southbridge, by Townsend, C. H., 1859-1944",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6168.jpg",
+ "identifier": "STA-6169",
+ "creator": {
+  "@type": "Person",
+  "name": "Townsend, C. H."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Southbridge, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Men_standing_among_debris_of_a_ruined_building_in_Southbridge,_by_Townsend,_C._H.,_1859-1944.jpg"
+}

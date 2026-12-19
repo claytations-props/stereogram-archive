@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>6143</quantity>
+    <quantity>6243</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -11468,6 +11468,182 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6121.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6158">
+     <did>
+      <unitid>STA-6158</unitid>
+      <unittitle>Doane's mills and falls, "departed power", by French, J. A., 1834-1898</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6157.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6188">
+     <did>
+      <unitid>STA-6188</unitid>
+      <unittitle>Westbrook Manufacturing Company, showing buildings on a river and part of a bridge</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6187.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6205">
+     <did>
+      <unitid>STA-6205</unitid>
+      <unittitle>Cheyenne Canyon falls, by Nims, F. A. (Franklin A.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6204.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6206">
+     <did>
+      <unitid>STA-6206</unitid>
+      <unittitle>Cheyenne falls, 330 feet high. Six miles from Colorado Springs, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6205.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6209">
+     <did>
+      <unitid>STA-6209</unitid>
+      <unittitle>Falls in Cheyenne Canyon - one of the seven</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6208.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6210">
+     <did>
+      <unitid>STA-6210</unitid>
+      <unittitle>Falls no. 2, Cheyenne Cañon, by H. Hemenway</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6209.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6211">
+     <did>
+      <unitid>STA-6211</unitid>
+      <unittitle>Falls no. 3, North Cheyenne Cañon</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6210.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6214">
+     <did>
+      <unitid>STA-6214</unitid>
+      <unittitle>North Cheyenne Canyon. Mystic Fall, by Nims, F. A. (Franklin A.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6213.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6215">
+     <did>
+      <unitid>STA-6215</unitid>
+      <unittitle>North Cheyenne Canyon. Phantom Falls, by Nims, F. A. (Franklin A.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6214.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6217">
+     <did>
+      <unitid>STA-6217</unitid>
+      <unittitle>Seven Falls, Cheyenne Canon, Col, by Kilburn Brothers</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6216.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6218">
+     <did>
+      <unitid>STA-6218</unitid>
+      <unittitle>Seven Falls, Cheyenne Canon, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6217.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6219">
+     <did>
+      <unitid>STA-6219</unitid>
+      <unittitle>Seven Falls, Cheyenne Canon, by Wheeler, D. N. (Dansford Noble), 1841-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6218.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6220">
+     <did>
+      <unitid>STA-6220</unitid>
+      <unittitle>Seven Falls, Cheyenne Canyon</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6219.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6222">
+     <did>
+      <unitid>STA-6222</unitid>
+      <unittitle>Silvernight fall, by Nims, F. A. (Franklin A.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6221.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6224">
+     <did>
+      <unitid>STA-6224</unitid>
+      <unittitle>The Seven Falls, Cheyenne Canyon, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6223.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6225">
+     <did>
+      <unitid>STA-6225</unitid>
+      <unittitle>The Seven Falls, in Cheyenne Canyon, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6224.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6226">
+     <did>
+      <unitid>STA-6226</unitid>
+      <unittitle>The five falls, Cheyenne Canon, Colorado</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6225.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6227">
+     <did>
+      <unitid>STA-6227</unitid>
+      <unittitle>The seven falls, Cheyenne Canon, Colorado, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6226.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6228">
+     <did>
+      <unitid>STA-6228</unitid>
+      <unittitle>The three falls, Cheyenne Canyon, 150 feet high, from the bed of the canyon, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6227.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6229">
+     <did>
+      <unitid>STA-6229</unitid>
+      <unittitle>Bridge over the Weber River, Ogden in the distance</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6228.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6230">
+     <did>
+      <unitid>STA-6230</unitid>
+      <unittitle>Cascade &amp; falls, Ogden Canon, Utah, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6229.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6250">
+     <did>
+      <unitid>STA-6250</unitid>
+      <unittitle>The Meadow Bridge, Peterboro, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6249.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -16487,6 +16663,230 @@
       <unittitle>Ouray, Colorado, looking north, by Kuykendall &amp; Whitney</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6152.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6167">
+     <did>
+      <unitid>STA-6167</unitid>
+      <unittitle>Looking up the glen, by French, J. A., 1834-1898</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6166.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6175">
+     <did>
+      <unitid>STA-6175</unitid>
+      <unittitle>Summit house, Wachusett mountain, by J. C. Moulton</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6174.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6176">
+     <did>
+      <unitid>STA-6176</unitid>
+      <unittitle>Summit house, Wachusett mountain, by J. C. Moulton 5</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6175.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6177">
+     <did>
+      <unitid>STA-6177</unitid>
+      <unittitle>Summit house on Mt. Wachusett</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6176.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6178">
+     <did>
+      <unitid>STA-6178</unitid>
+      <unittitle>Summit house on Mt. Wachusett showing large addition and guests on porch</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6177.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6190">
+     <did>
+      <unitid>STA-6190</unitid>
+      <unittitle>Fabyan House, from (Mount Deception), White Mountains</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6189.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6195">
+     <did>
+      <unitid>STA-6195</unitid>
+      <unittitle>Fabyan House, White Mountains, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6194.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6197">
+     <did>
+      <unitid>STA-6197</unitid>
+      <unittitle>Fabyan House, White Mountains</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6196.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6198">
+     <did>
+      <unitid>STA-6198</unitid>
+      <unittitle>Fabyan House, White Mts</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6197.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6200">
+     <did>
+      <unitid>STA-6200</unitid>
+      <unittitle>View from the Fabyan House, White Mountains</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6199.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6201">
+     <did>
+      <unitid>STA-6201</unitid>
+      <unittitle>Cheyenne Canon. Six miles from Colorado Springs, Virginia Peak and Sphynx, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6200.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6202">
+     <did>
+      <unitid>STA-6202</unitid>
+      <unittitle>Cheyenne Canyon, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6201.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6203">
+     <did>
+      <unitid>STA-6203</unitid>
+      <unittitle>Cheyenne Canyon, by Chamberlain, W. G. (William Gunnison) 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6202.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6204">
+     <did>
+      <unitid>STA-6204</unitid>
+      <unittitle>Cheyenne Canyon Mountain. Five miles south of Colorado Springs, by Nims, F. A. (Franklin A.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6203.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6207">
+     <did>
+      <unitid>STA-6207</unitid>
+      <unittitle>Entrance to Cheyenne Canon, by Wheeler, D. N. (Dansford Noble), 1841-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6206.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6208">
+     <did>
+      <unitid>STA-6208</unitid>
+      <unittitle>Entrance to Cheyenne Canyon, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6207.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6212">
+     <did>
+      <unitid>STA-6212</unitid>
+      <unittitle>In Cheyenne Canyon, Colorado</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6211.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6213">
+     <did>
+      <unitid>STA-6213</unitid>
+      <unittitle>Looking toward the entrance to the canon between the "Pillars of Hercules.", by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6212.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6216">
+     <did>
+      <unitid>STA-6216</unitid>
+      <unittitle>Pyramid Rock, Echo Canon, Colorado, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6215.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6221">
+     <did>
+      <unitid>STA-6221</unitid>
+      <unittitle>Silver mining, Colorado. The Grayhound Lode (Galena), Cheyenne Mountain, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6220.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6223">
+     <did>
+      <unitid>STA-6223</unitid>
+      <unittitle>St. Peter's Dome (cliff), by L. K. Oldroyd</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6222.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6231">
+     <did>
+      <unitid>STA-6231</unitid>
+      <unittitle>Ogden Canon (Canyon), Utah, by Bierstadt, Charles, 1819-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6230.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6232">
+     <did>
+      <unitid>STA-6232</unitid>
+      <unittitle>Ogden Canon (Canyon), Utah, by Bierstadt, Charles, 1819-1903 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6231.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6233">
+     <did>
+      <unitid>STA-6233</unitid>
+      <unittitle>Ogden Canyon. (Old dam.), by Milan P. Warner</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6232.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6234">
+     <did>
+      <unitid>STA-6234</unitid>
+      <unittitle>Ogden Canyon. (Over hanging rock.), by Milan P. Warner</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6233.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6235">
+     <did>
+      <unitid>STA-6235</unitid>
+      <unittitle>Ogden Canyon. (Up the canyon.), by Milan P. Warner</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6234.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6237">
+     <did>
+      <unitid>STA-6237</unitid>
+      <unittitle>Ogden and Wahsatch (Wasatch) Range, 742 miles from Sacramento, (Cal.), by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6236.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6238">
+     <did>
+      <unitid>STA-6238</unitid>
+      <unittitle>Ogden and Wasatch Mountains, Utah, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6237.jpg"/>
      </did>
     </c>
    </c>
@@ -38950,6 +39350,326 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6141.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6155">
+     <did>
+      <unitid>STA-6155</unitid>
+      <unittitle>4th family residence, state industrial school, by E. O. Waite</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6154.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6156">
+     <did>
+      <unitid>STA-6156</unitid>
+      <unittitle>A hotel(?) in Athol with stables, by W. H. Emery</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6155.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6159">
+     <did>
+      <unitid>STA-6159</unitid>
+      <unittitle>East side of common looking down, by French, J. A., 1834-1898</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6158.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6161">
+     <did>
+      <unitid>STA-6161</unitid>
+      <unittitle>General view of Athol with fountain in the foreground, by W. H. Emery</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6160.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6162">
+     <did>
+      <unitid>STA-6162</unitid>
+      <unittitle>General view of Princeton showing roads, a church, and homes, by D. C. Osborn</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6161.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6163">
+     <did>
+      <unitid>STA-6163</unitid>
+      <unittitle>Industrial building with buggy in the foreground in Clinton, by E. L. Allen</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6162.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6164">
+     <did>
+      <unitid>STA-6164</unitid>
+      <unittitle>Interior of a residence showing chairs, table, pictures, and overhead light</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6163.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6166">
+     <did>
+      <unitid>STA-6166</unitid>
+      <unittitle>Large mill building in Clinton, by E. L. Allen</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6165.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6168">
+     <did>
+      <unitid>STA-6168</unitid>
+      <unittitle>Main street, looking south, by J. L. Sweet</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6167.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6169">
+     <did>
+      <unitid>STA-6169</unitid>
+      <unittitle>Men standing among debris of a ruined building in Southbridge, by Townsend, C. H., 1859-1944</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6168.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6170">
+     <did>
+      <unitid>STA-6170</unitid>
+      <unittitle>Parlor in Upton, looking toward shuttered bay window, chairs, table, and statuette visible, by Z. B. Grandy</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6169.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6171">
+     <did>
+      <unitid>STA-6171</unitid>
+      <unittitle>Westborough town pump and hardware store (NYPL b11707502-G90F224 005F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6170.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6173">
+     <did>
+      <unitid>STA-6173</unitid>
+      <unittitle>Residence of William. G. Ripley, Esq., and the birthplace of ex-Gov. Bullock, by French, J. A., 1834-1898</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6172.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6174">
+     <did>
+      <unitid>STA-6174</unitid>
+      <unittitle>Street view in Clinton showing book store, ice cream shop buggies, and construction in the foreground, by E. L. Allen</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6173.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6181">
+     <did>
+      <unitid>STA-6181</unitid>
+      <unittitle>Town center in West Upton showing church, by S. T. Davenport &amp; Son</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6180.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6182">
+     <did>
+      <unitid>STA-6182</unitid>
+      <unittitle>View of Clinton showing fence, trees, the steeple of a church and a bell tower, by J. L. Sweet</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6181.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6184">
+     <did>
+      <unitid>STA-6184</unitid>
+      <unittitle>View of a farm in Clinton with plants in foreground, a home, and barns, by E. L. Allen</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6183.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6185">
+     <did>
+      <unitid>STA-6185</unitid>
+      <unittitle>View of a house in or near West Gardner, by Cowee</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6184.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6187">
+     <did>
+      <unitid>STA-6187</unitid>
+      <unittitle>View of parlor in Upton, baby carriage visible through a door, by Z. B. Grandy</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6186.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6189">
+     <did>
+      <unitid>STA-6189</unitid>
+      <unittitle>Bridge near Fabyan House, front view, P. &amp; O.R.R, by J.W. &amp; J.S. Moulton</unittitle>
+      <unitdate normal="1873/1881">1873–1881</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6188.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6191">
+     <did>
+      <unitid>STA-6191</unitid>
+      <unittitle>Fabyan House Dining Hall, White Mts</unittitle>
+      <unitdate normal="1877/1889">1877–1889</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6190.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6192">
+     <did>
+      <unitid>STA-6192</unitid>
+      <unittitle>Fabyan House Dining Room, White Mts, by Littleton View Co.</unittitle>
+      <unitdate normal="1880/1889">1880–1889</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6191.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6193">
+     <did>
+      <unitid>STA-6193</unitid>
+      <unittitle>Fabyan House Parlor, White Mts, by Littleton View Co.</unittitle>
+      <unitdate normal="1880/1889">1880–1889</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6192.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6194">
+     <did>
+      <unitid>STA-6194</unitid>
+      <unittitle>Fabyan House and Railroad Train, White Mts</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6193.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6196">
+     <did>
+      <unitid>STA-6196</unitid>
+      <unittitle>Fabyan House, White Mountains, N.H</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6195.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6199">
+     <did>
+      <unitid>STA-6199</unitid>
+      <unittitle>P. &amp; O.R.R. Bridge, at Fabyan's</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6198.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6236">
+     <did>
+      <unitid>STA-6236</unitid>
+      <unittitle>Ogden City Utah, C.P.R.R. (Central Pacific Railroad), Cal, by Reilly, John James, 1839-1894</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6235.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6239">
+     <did>
+      <unitid>STA-6239</unitid>
+      <unittitle>Ogden, by C. W. Carter</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6238.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6240">
+     <did>
+      <unitid>STA-6240</unitid>
+      <unittitle>Ogden City. (Public Square.), by Milan P. Warner</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6239.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6241">
+     <did>
+      <unitid>STA-6241</unitid>
+      <unittitle>Taken on May 22nd 1876, during a snowstorm, by H. Brince</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6240.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6242">
+     <did>
+      <unitid>STA-6242</unitid>
+      <unittitle>Utah Hotel. Ogden, Utah, by H. Brince</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6241.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6243">
+     <did>
+      <unitid>STA-6243</unitid>
+      <unittitle>View of a house, by Milan P. Warner</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6242.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6244">
+     <did>
+      <unitid>STA-6244</unitid>
+      <unittitle>View of a log barn, by Milan P. Warner</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6243.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6245">
+     <did>
+      <unitid>STA-6245</unitid>
+      <unittitle>New Boston Village, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6244.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6246">
+     <did>
+      <unitid>STA-6246</unitid>
+      <unittitle>New Boston Village, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6245.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6247">
+     <did>
+      <unitid>STA-6247</unitid>
+      <unittitle>New Boston Village, N.H, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6246.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6248">
+     <did>
+      <unitid>STA-6248</unitid>
+      <unittitle>New Boston Village, N.H, from Robert N. Dennis collection of stereoscopic views 5</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6247.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6249">
+     <did>
+      <unitid>STA-6249</unitid>
+      <unittitle>Phoenix Mill, Peterborough, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6248.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6252">
+     <did>
+      <unitid>STA-6252</unitid>
+      <unittitle>View in Francestown, by Ellinwood &amp; McClary</unittitle>
+      <unitdate normal="1871/1875">1871–1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6251.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6253">
+     <did>
+      <unitid>STA-6253</unitid>
+      <unittitle>View of Francestown, N.H, by Ellinwood &amp; McClary</unittitle>
+      <unitdate normal="1871/1875">1871–1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6252.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -40073,6 +40793,14 @@
       <unittitle>Camp at White Bear Den, D.T</unittitle>
       <unitdate normal="1866/1920">1866–1920</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/5472.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6157">
+     <did>
+      <unitid>STA-6157</unitid>
+      <unittitle>Civil war mounument in Clinton, decorated with garlands, 2 girls sitting on fence in foreground, by George C. Goodale</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6156.jpg"/>
      </did>
     </c>
    </c>
@@ -43843,6 +44571,46 @@
       <unittitle>Our trip to the mines, Ouray, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909 3</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6151.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6154">
+     <did>
+      <unitid>STA-6154</unitid>
+      <unittitle>13 graduates on steps of Westboro highschool, Westbrook</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6153.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6160">
+     <did>
+      <unitid>STA-6160</unitid>
+      <unittitle>Fire company, by Lewis, Thomas, d. 1901</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6159.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6165">
+     <did>
+      <unitid>STA-6165</unitid>
+      <unittitle>Large family (?) group of over 70 people in front of a barn in Clinton, by E. L. Allen</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6164.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6180">
+     <did>
+      <unitid>STA-6180</unitid>
+      <unittitle>The hermit and visitors, by O. M. Peebles</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6179.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6251">
+     <did>
+      <unitid>STA-6251</unitid>
+      <unittitle>View at Mont Vernon, N.H, by J. F. Keniston</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6250.jpg"/>
      </did>
     </c>
    </c>
@@ -49200,6 +49968,38 @@
       <unittitle>Donkey train, by Weitfle, Charles, 1836-1921</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6125.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6172">
+     <did>
+      <unitid>STA-6172</unitid>
+      <unittitle>Portrait of a cat in a chair, by F. V. Sargent</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6171.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6179">
+     <did>
+      <unitid>STA-6179</unitid>
+      <unittitle>The hermatige at nightfall, by O. M. Peebles</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6178.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6183">
+     <did>
+      <unitid>STA-6183</unitid>
+      <unittitle>View of a cow next to stone fence, by F. V. Sargent</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6182.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6186">
+     <did>
+      <unitid>STA-6186</unitid>
+      <unittitle>View of a photograph surrounded by a memorial wreath, by C. F. Brock</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6185.jpg"/>
      </did>
     </c>
    </c>

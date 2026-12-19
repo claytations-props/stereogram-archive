@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6238.json",
+ "name": "Ogden and Wasatch Mountains, Utah, U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6237.jpg",
+ "identifier": "STA-6238",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ogden_and_Wasatch_Mountains,_Utah,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

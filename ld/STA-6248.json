@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6248.json",
+ "name": "New Boston Village, N.H, from Robert N. Dennis collection of stereoscopic views 5",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6247.jpg",
+ "identifier": "STA-6248",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Boston, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:New_Boston_Village,_N.H,_from_Robert_N._Dennis_collection_of_stereoscopic_views_5.jpg"
+}

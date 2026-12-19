@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6167.json",
+ "name": "Looking up the glen, by French, J. A., 1834-1898",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6166.jpg",
+ "identifier": "STA-6167",
+ "creator": {
+  "@type": "Person",
+  "name": "French, J. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Worcester County, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Looking_up_the_glen,_by_French,_J._A.,_1834-1898.jpg"
+}

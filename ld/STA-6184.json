@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6184.json",
+ "name": "View of a farm in Clinton with plants in foreground, a home, and barns, by E. L. Allen",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6183.jpg",
+ "identifier": "STA-6184",
+ "creator": {
+  "@type": "Person",
+  "name": "E. L. Allen"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clinton, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_farm_in_Clinton_with_plants_in_foreground,_a_home,_and_barns,_by_E._L._Allen.jpg"
+}

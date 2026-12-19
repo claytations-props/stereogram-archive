@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6210.json",
+ "name": "Falls no. 2, Cheyenne Cañon, by H. Hemenway",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6209.jpg",
+ "identifier": "STA-6210",
+ "creator": {
+  "@type": "Person",
+  "name": "H. Hemenway"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cheyenne Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Falls_no._2,_Cheyenne_Ca%C3%B1on,_by_H._Hemenway.jpg"
+}

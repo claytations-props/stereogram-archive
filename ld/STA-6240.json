@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6240.json",
+ "name": "Ogden City. (Public Square.), by Milan P. Warner",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6239.jpg",
+ "identifier": "STA-6240",
+ "creator": {
+  "@type": "Person",
+  "name": "Milan P. Warner"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ogden_City._(Public_Square.),_by_Milan_P._Warner.jpg"
+}

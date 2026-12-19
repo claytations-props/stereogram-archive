@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6232.json",
+ "name": "Ogden Canon (Canyon), Utah, by Bierstadt, Charles, 1819-1903 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6231.jpg",
+ "identifier": "STA-6232",
+ "creator": {
+  "@type": "Person",
+  "name": "Bierstadt, Charles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden Canyon, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ogden_Canon_(Canyon),_Utah,_by_Bierstadt,_Charles,_1819-1903_2.jpg"
+}

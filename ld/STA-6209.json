@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6209.json",
+ "name": "Falls in Cheyenne Canyon - one of the seven",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6208.jpg",
+ "identifier": "STA-6209",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cheyenne Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Falls_in_Cheyenne_Canyon_-_one_of_the_seven,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

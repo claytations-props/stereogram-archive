@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6201.json",
+ "name": "Cheyenne Canon. Six miles from Colorado Springs, Virginia Peak and Sphynx, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6200.jpg",
+ "identifier": "STA-6201",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cheyenne Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cheyenne_Canon._Six_miles_from_Colorado_Springs,_Virginia_Peak_and_Sphynx,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6244.json",
+ "name": "View of a log barn, by Milan P. Warner",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6243.jpg",
+ "identifier": "STA-6244",
+ "creator": {
+  "@type": "Person",
+  "name": "Milan P. Warner"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_log_barn,_by_Milan_P._Warner.jpg"
+}

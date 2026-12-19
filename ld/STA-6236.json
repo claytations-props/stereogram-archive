@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6236.json",
+ "name": "Ogden City Utah, C.P.R.R. (Central Pacific Railroad), Cal, by Reilly, John James, 1839-1894",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6235.jpg",
+ "identifier": "STA-6236",
+ "creator": {
+  "@type": "Person",
+  "name": "Reilly, John James"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ogden_City_Utah,_C.P.R.R._(Central_Pacific_Railroad),_Cal,_by_Reilly,_John_James,_1839-1894.jpg"
+}

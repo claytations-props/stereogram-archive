@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6173.json",
+ "name": "Residence of William. G. Ripley, Esq., and the birthplace of ex-Gov. Bullock, by French, J. A., 1834-1898",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6172.jpg",
+ "identifier": "STA-6173",
+ "creator": {
+  "@type": "Person",
+  "name": "French, J. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Worcester County, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_William._G._Ripley,_Esq.,_and_the_birthplace_of_ex-Gov._Bullock,_by_French,_J._A.,_1834-1898.jpg"
+}

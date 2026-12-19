@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6164.json",
+ "name": "Interior of a residence showing chairs, table, pictures, and overhead light",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6163.jpg",
+ "identifier": "STA-6164",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Worcester County, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_a_residence_showing_chairs,_table,_pictures,_and_overhead_light,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

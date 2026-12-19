@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6233.json",
+ "name": "Ogden Canyon. (Old dam.), by Milan P. Warner",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6232.jpg",
+ "identifier": "STA-6233",
+ "creator": {
+  "@type": "Person",
+  "name": "Milan P. Warner"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ogden Canyon, Utah"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ogden_Canyon._(Old_dam.),_by_Milan_P._Warner.jpg"
+}

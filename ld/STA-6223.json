@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6223.json",
+ "name": "St. Peter's Dome (cliff), by L. K. Oldroyd",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6222.jpg",
+ "identifier": "STA-6223",
+ "creator": {
+  "@type": "Person",
+  "name": "L. K. Oldroyd"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cheyenne Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:St._Peter%27s_Dome_(cliff),_by_L._K._Oldroyd.jpg"
+}
