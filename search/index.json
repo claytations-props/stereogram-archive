@@ -1,6 +1,6 @@
 {
  "version": 1,
- "count": 6218,
+ "count": 6228,
  "blockSize": 250,
  "chunks": [
   {
@@ -150,8 +150,8 @@
   {
    "file": "chunk-0025.json",
    "from": "STA-6011",
-   "to": "STA-6228",
-   "items": 218
+   "to": "STA-6238",
+   "items": 228
   }
  ]
 }
