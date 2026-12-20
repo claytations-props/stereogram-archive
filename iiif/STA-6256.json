@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6256.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Siren Gorge, below Box Canyon, Ouray, Colo., U.S.A, by Singley, B. L. (Benjamin Lloyd)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Singley, B. L. (Benjamin Lloyd)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1870"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Ouray, Colorado"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6256.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6256/canvas/1",
+   "type": "Canvas",
+   "width": 1038,
+   "height": 883,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6256/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6256/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6255.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1038,
+        "height": 883,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Siren_Gorge%2C_below_Box_Canyon%2C_Ouray%2C_Colo.%2C_U.S.A%2C_by_Singley%2C_B._L._%28Benjamin_Lloyd%29.jpg/1920px-Siren_Gorge%2C_below_Box_Canyon%2C_Ouray%2C_Colo.%2C_U.S.A%2C_by_Singley%2C_B._L._%28Benjamin_Lloyd%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6256/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

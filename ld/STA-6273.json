@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6273.json",
+ "name": "Train on P. & O.R.R., White Mt. Notch, N.H (NYPL b11708022-G91F017 036F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6272.jpg",
+ "identifier": "STA-6273",
+ "dateCreated": "1876",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Crawford Notch, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Train_on_P._%26_O.R.R.,_White_Mt._Notch,_N.H_(NYPL_b11708022-G91F017_036F).tiff"
+}

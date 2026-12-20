@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6334.json",
+ "name": "Rainbow Fall, Canon of the Fountain, by Perry & Bohm",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6333.jpg",
+ "identifier": "STA-6334",
+ "creator": {
+  "@type": "Person",
+  "name": "Perry & Bohm"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manitou, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rainbow_Fall,_Canon_of_the_Fountain,_by_Perry_%26_Bohm.jpg"
+}

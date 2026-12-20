@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6258.json",
+ "name": "The daily trip between Ouray and Red Mountain, Colorado, by R. Y. Young",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6257.jpg",
+ "identifier": "STA-6258",
+ "creator": {
+  "@type": "Person",
+  "name": "R. Y. Young"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ouray, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_daily_trip_between_Ouray_and_Red_Mountain,_Colorado,_by_R._Y._Young.jpg"
+}

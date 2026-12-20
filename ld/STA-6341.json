@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6341.json",
+ "name": "The Bath of Venus, on the Ute Pass, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6340.jpg",
+ "identifier": "STA-6341",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ute Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Bath_of_Venus,_on_the_Ute_Pass,_by_Weitfle,_Charles,_1836-1921.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6345.json",
+ "name": "The Ute Pass, one mile from Manitou House, Manitou, Col. Cameron's Cone in the distance, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6344.jpg",
+ "identifier": "STA-6345",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ute Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Ute_Pass,_one_mile_from_Manitou_House,_Manitou,_Col._Cameron%27s_Cone_in_the_distance,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

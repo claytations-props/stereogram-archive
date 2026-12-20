@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6289.json",
+ "name": "The Gem of Crawford Notch, White Mts (NYPL b11708022-G91F017 282ZF)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6288.jpg",
+ "identifier": "STA-6289",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Crawford Notch, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Gem_of_Crawford_Notch,_White_Mts_(NYPL_b11708022-G91F017_282ZF).tiff"
+}

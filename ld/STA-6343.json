@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6343.json",
+ "name": "The Ute Pass wagon road, connecting Colorado Springs with South Park, with a grade of 260 feet per mile, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6342.jpg",
+ "identifier": "STA-6343",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ute Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Ute_Pass_wagon_road,_connecting_Colorado_Springs_with_South_Park,_with_a_grade_of_260_feet_per_mile,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

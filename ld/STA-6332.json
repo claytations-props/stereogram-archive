@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6332.json",
+ "name": "Rainbow Fall, 60 ft, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6331.jpg",
+ "identifier": "STA-6332",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manitou, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rainbow_Fall,_60_ft,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

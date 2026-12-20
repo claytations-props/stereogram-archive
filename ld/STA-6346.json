@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6346.json",
+ "name": "The Ute Pass, showing wagon road and falls of the Fountain. One mile from Manitou, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6345.jpg",
+ "identifier": "STA-6346",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ute Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Ute_Pass,_showing_wagon_road_and_falls_of_the_Fountain._One_mile_from_Manitou,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

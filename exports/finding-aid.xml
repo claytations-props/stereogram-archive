@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>6243</quantity>
+    <quantity>6343</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -11644,6 +11644,438 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6249.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6261">
+     <did>
+      <unitid>STA-6261</unitid>
+      <unittitle>The Meadow Bridge, Peterboro, N.H., near view</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6260.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6271">
+     <did>
+      <unitid>STA-6271</unitid>
+      <unittitle>Silver Cascade, Crawford Notch (NYPL b11708022-G91F017 100F)</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6270.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6278">
+     <did>
+      <unitid>STA-6278</unitid>
+      <unittitle>Above the Falls</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6277.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6281">
+     <did>
+      <unitid>STA-6281</unitid>
+      <unittitle>Champnee's Fall, (the Pitcher Fall,) Albany, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6280.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6282">
+     <did>
+      <unitid>STA-6282</unitid>
+      <unittitle>Champnee Upper Fall, Albany, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6281.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6283">
+     <did>
+      <unitid>STA-6283</unitid>
+      <unittitle>Chocorua Lake and Mountain, Tamworth, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865/1875">1865–1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6282.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6286">
+     <did>
+      <unitid>STA-6286</unitid>
+      <unittitle>Jackson Fall, Trickey's Falls, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6285.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6287">
+     <did>
+      <unitid>STA-6287</unitid>
+      <unittitle>Jackson Falls, Jackson, N.H</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6286.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6290">
+     <did>
+      <unitid>STA-6290</unitid>
+      <unittitle>Jackson Falls, Middle, Jackson, N.H</unittitle>
+      <unitdate normal="1865/1875">1865–1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6289.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6291">
+     <did>
+      <unitid>STA-6291</unitid>
+      <unittitle>Jackson Falls, Upper, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6290.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6292">
+     <did>
+      <unitid>STA-6292</unitid>
+      <unittitle>Jackson Falls, Wildwood Cascades, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6291.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6293">
+     <did>
+      <unitid>STA-6293</unitid>
+      <unittitle>Jackson Upper Falls</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6292.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6294">
+     <did>
+      <unitid>STA-6294</unitid>
+      <unittitle>Lake view, Jackson, N.H</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6293.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6295">
+     <did>
+      <unitid>STA-6295</unitid>
+      <unittitle>Ossipee Falls, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6294.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6296">
+     <did>
+      <unitid>STA-6296</unitid>
+      <unittitle>Ossipee Falls, Ossipee, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6295.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6297">
+     <did>
+      <unitid>STA-6297</unitid>
+      <unittitle>Ossipee Falls, Upper, Ossipee, N.H</unittitle>
+      <unitdate normal="1865/1875">1865–1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6296.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6298">
+     <did>
+      <unitid>STA-6298</unitid>
+      <unittitle>Swift River Falls, Albany, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6297.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6300">
+     <did>
+      <unitid>STA-6300</unitid>
+      <unittitle>View on Jackson Fall, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6299.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6301">
+     <did>
+      <unitid>STA-6301</unitid>
+      <unittitle>Cascade above Pulpit Rock, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6300.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6302">
+     <did>
+      <unitid>STA-6302</unitid>
+      <unittitle>Cascade and Dam-Fall Creek, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6301.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6306">
+     <did>
+      <unitid>STA-6306</unitid>
+      <unittitle>First falls above Lucifer Falls, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6305.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6307">
+     <did>
+      <unitid>STA-6307</unitid>
+      <unittitle>Foot bridge over the flume, Enfield Ravine, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6306.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6308">
+     <did>
+      <unitid>STA-6308</unitid>
+      <unittitle>General view of the Glen Cascade, Buttermilk Ravine, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6307.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6309">
+     <did>
+      <unitid>STA-6309</unitid>
+      <unittitle>Gorge cascade, Enfield Ravine, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6308.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6310">
+     <did>
+      <unitid>STA-6310</unitid>
+      <unittitle>Ithaca Fall, 160 feet high and 150 feet broad, Fall Creek, by E. &amp; H.T. Anthony (Firm) 3</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6309.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6311">
+     <did>
+      <unitid>STA-6311</unitid>
+      <unittitle>Ithaca Fall, 160 feet high and 150 feet broad, from the north bank, Fall Creek, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6310.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6312">
+     <did>
+      <unitid>STA-6312</unitid>
+      <unittitle>Looking down the glen, Buttermilk Ravine, Ithaca, N.Y, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6311.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6313">
+     <did>
+      <unitid>STA-6313</unitid>
+      <unittitle>Looking down the glen, Buttermilk Ravine, Ithaca, N.Y, by E. &amp; H.T. Anthony (Firm) 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6312.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6314">
+     <did>
+      <unitid>STA-6314</unitid>
+      <unittitle>Looking west from the Giant's Stairs, the Tripple Cascade in the distance, Cascadilla Creek, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6313.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6315">
+     <did>
+      <unitid>STA-6315</unitid>
+      <unittitle>Lucifer Fall, 230 feet high, Enfield Ravine, Ithaca, N.Y, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6314.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6316">
+     <did>
+      <unitid>STA-6316</unitid>
+      <unittitle>Monument Rock and cascade, Buttermilk Ravine, Ithaca, N.Y, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6315.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6317">
+     <did>
+      <unitid>STA-6317</unitid>
+      <unittitle>Scenery of Ithaca and vicinity, New York, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6316.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6318">
+     <did>
+      <unitid>STA-6318</unitid>
+      <unittitle>Second Cascade, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6317.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6319">
+     <did>
+      <unitid>STA-6319</unitid>
+      <unittitle>Taughannock Ravine, from the west bank above the fall, near Ithaca, N.Y, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6318.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6320">
+     <did>
+      <unitid>STA-6320</unitid>
+      <unittitle>The Giant's Stairs, Cascadilla Creek, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6319.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6321">
+     <did>
+      <unitid>STA-6321</unitid>
+      <unittitle>The Lower Taughannock Ravine, from the top of Main Fall, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6320.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6322">
+     <did>
+      <unitid>STA-6322</unitid>
+      <unittitle>The Shower Bath, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6321.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6323">
+     <did>
+      <unitid>STA-6323</unitid>
+      <unittitle>The celebrated Pulpit Rock, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6322.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6324">
+     <did>
+      <unitid>STA-6324</unitid>
+      <unittitle>The gateway of rocks, entrance to Enfield Ravine, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6323.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6325">
+     <did>
+      <unitid>STA-6325</unitid>
+      <unittitle>Trip Hammer Fall, Fall Creek, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6324.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6326">
+     <did>
+      <unitid>STA-6326</unitid>
+      <unittitle>View from the Hog's Back, Upper Taughannock Ravine, top of main fall in the foreground, Cayuga Lake in the distance, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6325.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6327">
+     <did>
+      <unitid>STA-6327</unitid>
+      <unittitle>Willow Avenue, Cascadilla Creek, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6326.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6331">
+     <did>
+      <unitid>STA-6331</unitid>
+      <unittitle>Lower falls of the Fountain, one mile from Manitou, Col, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6330.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6332">
+     <did>
+      <unitid>STA-6332</unitid>
+      <unittitle>Rainbow Fall, 60 ft, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6331.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6333">
+     <did>
+      <unitid>STA-6333</unitid>
+      <unittitle>Rainbow Fall, by Gurnsey, B. H. (Byron H.), 1833-1880 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6332.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6334">
+     <did>
+      <unitid>STA-6334</unitid>
+      <unittitle>Rainbow Fall, Canon of the Fountain, by Perry &amp; Bohm</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6333.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6335">
+     <did>
+      <unitid>STA-6335</unitid>
+      <unittitle>Rainbow Falls, Ute Pass, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6334.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6336">
+     <did>
+      <unitid>STA-6336</unitid>
+      <unittitle>Rainbow Falls, Ute Pass</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6335.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6337">
+     <did>
+      <unitid>STA-6337</unitid>
+      <unittitle>Rainbow Falls, distant view, Ute Pass, by H. W. Stormer</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6336.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6338">
+     <did>
+      <unitid>STA-6338</unitid>
+      <unittitle>Rainbow Falls and triple cascade</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6337.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6339">
+     <did>
+      <unitid>STA-6339</unitid>
+      <unittitle>Rainbow Falls in winter, Manitou, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6338.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6341">
+     <did>
+      <unitid>STA-6341</unitid>
+      <unittitle>The Bath of Venus, on the Ute Pass, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6340.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6346">
+     <did>
+      <unitid>STA-6346</unitid>
+      <unittitle>The Ute Pass, showing wagon road and falls of the Fountain. One mile from Manitou, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6345.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6348">
+     <did>
+      <unitid>STA-6348</unitid>
+      <unittitle>Ute Pass, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6347.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -16887,6 +17319,246 @@
       <unittitle>Ogden and Wasatch Mountains, Utah, U.S.A</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6237.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6255">
+     <did>
+      <unitid>STA-6255</unitid>
+      <unittitle>Rounding the curves on Marshall Pass, Colo., U.S.A. On line D. &amp; R.G.R.R</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6254.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6256">
+     <did>
+      <unitid>STA-6256</unitid>
+      <unittitle>Siren Gorge, below Box Canyon, Ouray, Colo., U.S.A, by Singley, B. L. (Benjamin Lloyd)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6255.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6259">
+     <did>
+      <unitid>STA-6259</unitid>
+      <unittitle>The miners ship, Ouray, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6258.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6266">
+     <did>
+      <unitid>STA-6266</unitid>
+      <unittitle>Frankenstein Trestle, P. &amp; O.R.R., White Mts. Notch (NYPL b11708022-G91F017 265ZF)</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6265.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6267">
+     <did>
+      <unitid>STA-6267</unitid>
+      <unittitle>Frankenstein Trestle, P. &amp; O.R.R., White Mts. Notch (NYPL b11708022-G91F017 266ZF)</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6266.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6268">
+     <did>
+      <unitid>STA-6268</unitid>
+      <unittitle>Frankenstein Trestle, P. &amp; O.R.R., White Mts. Notch (NYPL b11708022-G91F017 270ZF)</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6267.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6269">
+     <did>
+      <unitid>STA-6269</unitid>
+      <unittitle>Frankenstein Trestle, P. &amp; O.R.R., White Mts. Notch (NYPL b11708022-G91F017 272ZF)</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6268.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6270">
+     <did>
+      <unitid>STA-6270</unitid>
+      <unittitle>Frankenstein Trestle, P. &amp; O.R.R., White Mts. Notch (NYPL b11708022-G91F017 274ZF)</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6269.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6272">
+     <did>
+      <unitid>STA-6272</unitid>
+      <unittitle>The Railroad, it's like life (NYPL b11708022-G91F017 172F)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6271.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6273">
+     <did>
+      <unitid>STA-6273</unitid>
+      <unittitle>Train on P. &amp; O.R.R., White Mt. Notch, N.H (NYPL b11708022-G91F017 036F)</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6272.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6274">
+     <did>
+      <unitid>STA-6274</unitid>
+      <unittitle>Willey Brook Bridge, P. &amp; O.R.R., Crawford Notch, N.H (NYPL b11708022-G91F017 150F)</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6273.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6275">
+     <did>
+      <unitid>STA-6275</unitid>
+      <unittitle>Willey Brook Bridge, P. &amp; O.R.R., Crawford Notch, N.H (NYPL b11708022-G91F017 151F)</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6274.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6276">
+     <did>
+      <unitid>STA-6276</unitid>
+      <unittitle>Willey Brook Bridge, P. &amp; O.R.R., White Mountain Notch (NYPL b11708022-G91F017 234F)</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6275.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6277">
+     <did>
+      <unitid>STA-6277</unitid>
+      <unittitle>Willeybrook Bridge and Train, P. &amp; O.R.R., Crawford Notch, White Mts (NYPL b11708022-G91F017 148F)</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6276.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6284">
+     <did>
+      <unitid>STA-6284</unitid>
+      <unittitle>Frankenstein Trestle work. (C) P. &amp; O.R.R (NYPL b11708022-G91F017 317ZF)</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6283.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6285">
+     <did>
+      <unitid>STA-6285</unitid>
+      <unittitle>Frankenstein Trestle work. (D) P. &amp; O.R.R (NYPL b11708022-G91F017 319ZF)</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6284.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6288">
+     <did>
+      <unitid>STA-6288</unitid>
+      <unittitle>Mt. Willard and Train, P. &amp; O.R.R., Crawford Notch, N.H (NYPL b11708022-G91F017 289ZF)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6287.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6289">
+     <did>
+      <unitid>STA-6289</unitid>
+      <unittitle>The Gem of Crawford Notch, White Mts (NYPL b11708022-G91F017 282ZF)</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6288.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6329">
+     <did>
+      <unitid>STA-6329</unitid>
+      <unittitle>Gate to the mountains - Ute Pass, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6328.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6340">
+     <did>
+      <unitid>STA-6340</unitid>
+      <unittitle>Summit of Ute Pass, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6339.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6342">
+     <did>
+      <unitid>STA-6342</unitid>
+      <unittitle>The Ute Pass, near the falls of the Fountain, looking down. Cameron's Cone in the distance, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6341.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6343">
+     <did>
+      <unitid>STA-6343</unitid>
+      <unittitle>The Ute Pass wagon road, connecting Colorado Springs with South Park, with a grade of 260 feet per mile, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6342.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6344">
+     <did>
+      <unitid>STA-6344</unitid>
+      <unittitle>The Ute Pass, one mile from Manitou Colorado, looking down, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6343.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6345">
+     <did>
+      <unitid>STA-6345</unitid>
+      <unittitle>The Ute Pass, one mile from Manitou House, Manitou, Col. Cameron's Cone in the distance, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6344.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6347">
+     <did>
+      <unitid>STA-6347</unitid>
+      <unittitle>Tim Bunker's pulpit</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6346.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6349">
+     <did>
+      <unitid>STA-6349</unitid>
+      <unittitle>Ute Pass, by Chamberlain, W. G. (William Gunnison) 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6348.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6350">
+     <did>
+      <unitid>STA-6350</unitid>
+      <unittitle>Ute Pass, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6349.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6351">
+     <did>
+      <unitid>STA-6351</unitid>
+      <unittitle>Ute Pass, looking down from Kellogg Heights, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6350.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6352">
+     <did>
+      <unitid>STA-6352</unitid>
+      <unittitle>Ute Pass above Eden Canon, by Thomas Hine</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6351.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6353">
+     <did>
+      <unitid>STA-6353</unitid>
+      <unittitle>Ute Pass above the falls, looking down, by Thurlow, J., 1831-1878</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6352.jpg"/>
      </did>
     </c>
    </c>
@@ -39670,6 +40342,94 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6252.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6260">
+     <did>
+      <unitid>STA-6260</unitid>
+      <unittitle>Interior of Methodist Church, Antrim, N.H, by S. A. Putnam</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6259.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6262">
+     <did>
+      <unitid>STA-6262</unitid>
+      <unittitle>View of Wilton from Bales Hill</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6261.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6263">
+     <did>
+      <unitid>STA-6263</unitid>
+      <unittitle>View of a Church, Peterborough, N.H, by C.H. Wheeler &amp; Co.</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6262.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6264">
+     <did>
+      <unitid>STA-6264</unitid>
+      <unittitle>View of a village</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6263.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6265">
+     <did>
+      <unitid>STA-6265</unitid>
+      <unittitle>View of stores in Hillsborough, by Charles F. McClary</unittitle>
+      <unitdate normal="1872/1877">1872–1877</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6264.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6279">
+     <did>
+      <unitid>STA-6279</unitid>
+      <unittitle>Arden Cottage, Jackson, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6278.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6280">
+     <did>
+      <unitid>STA-6280</unitid>
+      <unittitle>Arden Cottage, Jackson, N.H, by Pease, N. W. (Nathan W.), 1836-1918 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6279.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6299">
+     <did>
+      <unitid>STA-6299</unitid>
+      <unittitle>Thorn Mountain House, Jackson, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6298.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6303">
+     <did>
+      <unitid>STA-6303</unitid>
+      <unittitle>Cascadilla Place, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6302.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6304">
+     <did>
+      <unitid>STA-6304</unitid>
+      <unittitle>Clinton House, Ithaca, by E. &amp; H.T. Anthony (Firm) 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6303.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6305">
+     <did>
+      <unitid>STA-6305</unitid>
+      <unittitle>Cornell Library, Ithaca, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6304.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -44611,6 +45371,38 @@
       <unittitle>View at Mont Vernon, N.H, by J. F. Keniston</unittitle>
       <unitdate normal="1870/1880">c. 1875</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6250.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6254">
+     <did>
+      <unitid>STA-6254</unitid>
+      <unittitle>Our trip to the mines, Ouray, Col., U.S.A, by Kilburn Brothers</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6253.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6258">
+     <did>
+      <unitid>STA-6258</unitid>
+      <unittitle>The daily trip between Ouray and Red Mountain, Colorado, by R. Y. Young</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6257.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6328">
+     <did>
+      <unitid>STA-6328</unitid>
+      <unittitle>Donkey train, Ute Pass, near Manitou, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6327.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6330">
+     <did>
+      <unitid>STA-6330</unitid>
+      <unittitle>Indian supply train, on the Ute Pass</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6329.jpg"/>
      </did>
     </c>
    </c>
@@ -50000,6 +50792,14 @@
       <unittitle>View of a photograph surrounded by a memorial wreath, by C. F. Brock</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6185.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6257">
+     <did>
+      <unitid>STA-6257</unitid>
+      <unittitle>The Great Gold Belt, Ouray, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6256.jpg"/>
      </did>
     </c>
    </c>

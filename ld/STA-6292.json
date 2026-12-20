@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6292.json",
+ "name": "Jackson Falls, Wildwood Cascades, by Pease, N. W. (Nathan W.), 1836-1918",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6291.jpg",
+ "identifier": "STA-6292",
+ "creator": {
+  "@type": "Person",
+  "name": "Pease, N. W. (Nathan W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Jackson, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Jackson_Falls,_Wildwood_Cascades,_by_Pease,_N._W._(Nathan_W.),_1836-1918.jpg"
+}

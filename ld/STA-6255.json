@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6255.json",
+ "name": "Rounding the curves on Marshall Pass, Colo., U.S.A. On line D. & R.G.R.R",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6254.jpg",
+ "identifier": "STA-6255",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Marshall Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rounding_the_curves_on_Marshall_Pass,_Colo.,_U.S.A._On_line_D._%26_R.G.R.R,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

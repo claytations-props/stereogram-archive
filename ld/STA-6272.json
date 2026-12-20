@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6272.json",
+ "name": "The Railroad, it's like life (NYPL b11708022-G91F017 172F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6271.jpg",
+ "identifier": "STA-6272",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Crawford Notch, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Railroad,_it%27s_like_life_(NYPL_b11708022-G91F017_172F).tiff"
+}

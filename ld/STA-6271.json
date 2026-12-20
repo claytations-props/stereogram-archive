@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6271.json",
+ "name": "Silver Cascade, Crawford Notch (NYPL b11708022-G91F017 100F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6270.jpg",
+ "identifier": "STA-6271",
+ "dateCreated": "1872",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Crawford Notch, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Silver_Cascade,_Crawford_Notch_(NYPL_b11708022-G91F017_100F).tiff"
+}

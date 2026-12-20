@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6269.json",
+ "name": "Frankenstein Trestle, P. & O.R.R., White Mts. Notch (NYPL b11708022-G91F017 272ZF)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6268.jpg",
+ "identifier": "STA-6269",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Crawford Notch, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Frankenstein_Trestle,_P._%26_O.R.R.,_White_Mts._Notch_(NYPL_b11708022-G91F017_272ZF).tiff"
+}

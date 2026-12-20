@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6310.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Ithaca Fall, 160 feet high and 150 feet broad, Fall Creek, by E. & H.T. Anthony (Firm) 3"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "E. & H.T. Anthony (Firm)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1865"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Ithaca, New York"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6310.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6310/canvas/1",
+   "type": "Canvas",
+   "width": 1462,
+   "height": 739,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6310/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6310/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6309.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1462,
+        "height": 739,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Ithaca_Fall%2C_160_feet_high_and_150_feet_broad%2C_Fall_Creek%2C_by_E._%26_H.T._Anthony_%28Firm%29_3.jpg/1920px-Ithaca_Fall%2C_160_feet_high_and_150_feet_broad%2C_Fall_Creek%2C_by_E._%26_H.T._Anthony_%28Firm%29_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6310/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6301.json",
+ "name": "Cascade above Pulpit Rock, by E. & H.T. Anthony (Firm)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6300.jpg",
+ "identifier": "STA-6301",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cascade_above_Pulpit_Rock,_by_E._%26_H.T._Anthony_(Firm).jpg"
+}

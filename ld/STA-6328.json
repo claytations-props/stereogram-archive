@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6328.json",
+ "name": "Donkey train, Ute Pass, near Manitou, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6327.jpg",
+ "identifier": "STA-6328",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ute Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Donkey_train,_Ute_Pass,_near_Manitou,_by_Weitfle,_Charles,_1836-1921.jpg"
+}

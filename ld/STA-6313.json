@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6313.json",
+ "name": "Looking down the glen, Buttermilk Ravine, Ithaca, N.Y, by E. & H.T. Anthony (Firm) 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6312.jpg",
+ "identifier": "STA-6313",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Looking_down_the_glen,_Buttermilk_Ravine,_Ithaca,_N.Y,_by_E._%26_H.T._Anthony_(Firm)_2.jpg"
+}

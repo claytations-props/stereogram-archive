@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6352.json",
+ "name": "Ute Pass above Eden Canon, by Thomas Hine",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6351.jpg",
+ "identifier": "STA-6352",
+ "creator": {
+  "@type": "Person",
+  "name": "Thomas Hine"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ute Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ute_Pass_above_Eden_Canon,_by_Thomas_Hine.jpg"
+}

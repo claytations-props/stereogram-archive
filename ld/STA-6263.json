@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6263.json",
+ "name": "View of a Church, Peterborough, N.H, by C.H. Wheeler & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6262.jpg",
+ "identifier": "STA-6263",
+ "creator": {
+  "@type": "Person",
+  "name": "C.H. Wheeler & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Peterborough, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_Church,_Peterborough,_N.H,_by_C.H._Wheeler_%26_Co..jpg"
+}

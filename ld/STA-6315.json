@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6315.json",
+ "name": "Lucifer Fall, 230 feet high, Enfield Ravine, Ithaca, N.Y, by E. & H.T. Anthony (Firm)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6314.jpg",
+ "identifier": "STA-6315",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ithaca, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lucifer_Fall,_230_feet_high,_Enfield_Ravine,_Ithaca,_N.Y,_by_E._%26_H.T._Anthony_(Firm).jpg"
+}

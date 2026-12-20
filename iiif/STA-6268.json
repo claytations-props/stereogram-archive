@@ -1,0 +1,92 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6268.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Frankenstein Trestle, P. & O.R.R., White Mts. Notch (NYPL b11708022-G91F017 270ZF)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1876"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Crawford Notch, New Hampshire"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6268.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6268/canvas/1",
+   "type": "Canvas",
+   "width": 1458,
+   "height": 1010,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6268/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6268/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6267.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1458,
+        "height": 1010,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Frankenstein_Trestle%2C_P._%26_O.R.R.%2C_White_Mts._Notch_%28NYPL_b11708022-G91F017_270ZF%29.tiff/lossy-page1-1920px-Frankenstein_Trestle%2C_P._%26_O.R.R.%2C_White_Mts._Notch_%28NYPL_b11708022-G91F017_270ZF%29.tiff.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6268/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

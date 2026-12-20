@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6284.json",
+ "name": "Frankenstein Trestle work. (C) P. & O.R.R (NYPL b11708022-G91F017 317ZF)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6283.jpg",
+ "identifier": "STA-6284",
+ "dateCreated": "1873",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Crawford Notch, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Frankenstein_Trestle_work._(C)_P._%26_O.R.R_(NYPL_b11708022-G91F017_317ZF).tiff"
+}

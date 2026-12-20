@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6260.json",
+ "name": "Interior of Methodist Church, Antrim, N.H, by S. A. Putnam",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6259.jpg",
+ "identifier": "STA-6260",
+ "creator": {
+  "@type": "Person",
+  "name": "S. A. Putnam"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Antrim, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_Methodist_Church,_Antrim,_N.H,_by_S._A._Putnam.jpg"
+}

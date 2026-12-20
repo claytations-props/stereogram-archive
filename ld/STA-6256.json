@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6256.json",
+ "name": "Siren Gorge, below Box Canyon, Ouray, Colo., U.S.A, by Singley, B. L. (Benjamin Lloyd)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6255.jpg",
+ "identifier": "STA-6256",
+ "creator": {
+  "@type": "Person",
+  "name": "Singley, B. L. (Benjamin Lloyd)"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ouray, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Siren_Gorge,_below_Box_Canyon,_Ouray,_Colo.,_U.S.A,_by_Singley,_B._L._(Benjamin_Lloyd).jpg"
+}
