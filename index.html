@@ -458,6 +458,13 @@ function buildHero(){
  const h=document.getElementById('hero');
  h.innerHTML=`<div class="heroimg"><img src="${thumb(d,1280)}" data-full="${d.img}" ${FB} alt="${d.title} stereograph pair" onload="this.style.opacity=1"></div><div class="herotx"><div class="kicker">Item of the Day · ${d.id}</div><h2>${d.title}</h2><div class="hmeta">${d.place} · ${d.year} · ${d.coll} · ${d.depth} depth</div><p>${d.blurb}</p><div class="hbtns"><button class="btn gold" id="heroOpen">Open the record</button><a class="btn" href="vr.html#${d.id}">View in the VR Parlor</a></div></div>`;
  h.style.display='grid';
+ /* Round 29: the hero's two actions named no card — a screen reader
+    heard "Open the record" and "View in the VR Parlor" with the Item
+    of the Day's title only in the heading above them, the same fault
+    the grid cards and Featured items shed in round 28. Both name the
+    card now, set with setAttribute so quoted titles stay safe. */
+ document.getElementById('heroOpen').setAttribute('aria-label','Open the record for '+d.title);
+ h.querySelector('.hbtns a').setAttribute('aria-label','View '+d.title+' in the VR Parlor');
  document.getElementById('heroOpen').onclick=()=>openViewer(i,true);
 }
 /* Featured collection: twelve of the best views in the archive,
