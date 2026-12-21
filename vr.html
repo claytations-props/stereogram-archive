@@ -582,6 +582,13 @@ function drawCaption(d){
   syncSetSwitcher();
   syncSaveUI(); // Round 10: the save button and pill follow the card on display
   document.getElementById('backLink').href='index.html#'+d.id;
+  /* Round 29: the hash already names the card (#STA-####), but the tab
+     and history title stayed the generic Parlor title, so two open
+     cards were two identical tabs — the fault the gallery viewer shed
+     in round 28. The document title follows the card on display,
+     stepping and set switches included, since drawCaption runs for
+     every card change. */
+  document.title=d.id+' \u00b7 '+d.t+' \u2014 The VR Parlor';
   try{history.replaceState(null,'','#'+d.id)}catch(e){}
   updateLanding();
 }
