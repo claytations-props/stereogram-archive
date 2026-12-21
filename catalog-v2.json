@@ -473159,5 +473159,74 @@
   "source_page_id": 10070232,
   "source_revision_id": null,
   "source_sha1": "7d09f697b90defdf9339c90dda3a7cdf9777b71b"
+ },
+ {
+  "title": "View of the road wending its way through the canyon, by Thurlow, J., 1831-1878",
+  "place": "Ute Pass, Colorado",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/View_of_the_road_wending_its_way_through_the_canyon%2C_by_Thurlow%2C_J.%2C_1831-1878.jpg/1920px-View_of_the_road_wending_its_way_through_the_canyon%2C_by_Thurlow%2C_J.%2C_1831-1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/2/2f/View_of_the_road_wending_its_way_through_the_canyon%2C_by_Thurlow%2C_J.%2C_1831-1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:View_of_the_road_wending_its_way_through_the_canyon,_by_Thurlow,_J.,_1831-1878.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1591,
+  "id": "STA-6437",
+  "rect": "rect/6436.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.08,
+  "rot": 0.01,
+  "range": 3.33,
+  "f": 1.0,
+  "depth": "Deep",
+  "va": 0.7455,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/View_of_the_road_wending_its_way_through_the_canyon%2C_by_Thurlow%2C_J.%2C_1831-1878.jpg/1920px-View_of_the_road_wending_its_way_through_the_canyon%2C_by_Thurlow%2C_J.%2C_1831-1878.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7455,
+   "L": [
+    0.367708,
+    0.0,
+    0.121094,
+    0.0,
+    0.848566,
+    0.064964
+   ],
+   "R": [
+    0.359183,
+    0.003007,
+    0.527473,
+    -0.021998,
+    0.848297,
+    0.07343
+   ],
+   "g": [
+    1.0,
+    0.8988
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.01° of rotation. Depth measured deep (3.33% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Thurlow, J.",
+  "creator_dates": "1831-1878",
+  "facets": [
+   "mountains"
+  ],
+  "publisher_series": null,
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+  "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+  "license_url": null,
+  "source_page_id": 10181524,
+  "source_revision_id": null,
+  "source_sha1": "c509f116e1dc6c321ffcfc0ec926c7ff582bfb4b"
  }
 ]
