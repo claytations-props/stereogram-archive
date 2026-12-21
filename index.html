@@ -686,6 +686,12 @@ function cardEl(d,i){
  const fb=c.querySelector(".fav");
  fb.setAttribute("aria-pressed",favs.has(d.id)?"true":"false");
  fb.setAttribute("aria-label",(favs.has(d.id)?"Remove ":"Save ")+d.title+(favs.has(d.id)?" from":" to")+" the reading list");
+ /* Round 29: the heart's tooltip said "Save to reading list" even on
+    a saved card, where pressing it removes the card — the aria-label
+    above has named the true action all along, but a mouse visitor
+    hovering a filled heart was told the opposite of what the click
+    does. The tooltip follows the saved state now. */
+ fb.title=favs.has(d.id)?"Remove from reading list":"Save to reading list";
  /* Round 14: saving from the grid rebuilds it, which destroyed the
     heart button focus was on — keyboard focus fell to the top of the
     page and the next Tab restarted at the first card. A keyboard
