@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6443.json",
+ "name": "Christ Church, by Cremer, James, 1821-1893",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6442.jpg",
+ "identifier": "STA-6443",
+ "creator": {
+  "@type": "Person",
+  "name": "Cremer, James"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Christ_Church,_by_Cremer,_James,_1821-1893.jpg"
+}

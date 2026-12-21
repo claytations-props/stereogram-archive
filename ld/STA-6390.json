@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6390.json",
+ "name": "Dead Giant, Tuolumne Grove, 30 ft. 8 in. diam., Big Oak Flat route to Yosemite Valley",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6389.jpg",
+ "identifier": "STA-6390",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Tuolumne Grove, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Dead_Giant,_Tuolumne_Grove,_30_ft._8_in._diam.,_Big_Oak_Flat_route_to_Yosemite_Valley,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

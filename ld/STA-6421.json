@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6421.json",
+ "name": "Offices at Round Lake, by T. J. Arnold",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6420.jpg",
+ "identifier": "STA-6421",
+ "creator": {
+  "@type": "Person",
+  "name": "T. J. Arnold"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Offices_at_Round_Lake,_by_T._J._Arnold.jpg"
+}

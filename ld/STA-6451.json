@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6451.json",
+ "name": "Friends Meeting House, Philadelphia, by R. Newell & Sons",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6450.jpg",
+ "identifier": "STA-6451",
+ "creator": {
+  "@type": "Person",
+  "name": "R. Newell & Sons"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Friends_Meeting_House,_Philadelphia,_by_R._Newell_%26_Sons.jpg"
+}

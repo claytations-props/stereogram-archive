@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6438.json",
+ "name": "Broad Street Independent Church. Broad & Sansom Streets, by Bartlett & French",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6437.jpg",
+ "identifier": "STA-6438",
+ "creator": {
+  "@type": "Person",
+  "name": "Bartlett & French"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Broad_Street_Independent_Church._Broad_%26_Sansom_Streets,_by_Bartlett_%26_French.jpg"
+}

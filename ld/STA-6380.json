@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6380.json",
+ "name": "The ampitheater, 2nd view, 2nd glen, by Gates Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6379.jpg",
+ "identifier": "STA-6380",
+ "creator": {
+  "@type": "Person",
+  "name": "Gates Brothers"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Freers Glen, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_ampitheater,_2nd_view,_2nd_glen,_by_Gates_Brothers.jpg"
+}

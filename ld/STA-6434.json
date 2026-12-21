@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6434.json",
+ "name": "View from Cupola of Hotel, by Lloyd (fl. 187-)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6433.jpg",
+ "identifier": "STA-6434",
+ "creator": {
+  "@type": "Person",
+  "name": "Lloyd (fl. 187-)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_from_Cupola_of_Hotel,_by_Lloyd_(fl._187-).jpg"
+}

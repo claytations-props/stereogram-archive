@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6372.json",
+ "name": "Rainbow Falls, 1st view, 3d glen, by Gates Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6371.jpg",
+ "identifier": "STA-6372",
+ "creator": {
+  "@type": "Person",
+  "name": "Gates Brothers"
+ },
+ "dateCreated": "1864",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Freers Glen, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rainbow_Falls,_1st_view,_3d_glen,_by_Gates_Brothers.jpg"
+}

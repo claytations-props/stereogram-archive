@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6453.json",
+ "name": "M.E. Church and Masonic Temple",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6452.jpg",
+ "identifier": "STA-6453",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:M.E._Church_and_Masonic_Temple,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

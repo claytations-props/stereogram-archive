@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6375.json",
+ "name": "Shadow Gorge, 4th glen",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6374.jpg",
+ "identifier": "STA-6375",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Freers Glen, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Shadow_Gorge,_4th_glen,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6371.json",
+ "name": "Mystic Gorge, by John B. Heywood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6370.jpg",
+ "identifier": "STA-6371",
+ "creator": {
+  "@type": "Person",
+  "name": "John B. Heywood"
+ },
+ "dateCreated": "1864",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Freers Glen, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mystic_Gorge,_by_John_B._Heywood.jpg"
+}

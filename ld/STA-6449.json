@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6449.json",
+ "name": "First Baptist Church, Broad and Arch Streets",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6448.jpg",
+ "identifier": "STA-6449",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:First_Baptist_Church,_Broad_and_Arch_Streets,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

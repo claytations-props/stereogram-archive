@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6412.json",
+ "name": "Wawona, the Giant Red Wood, Mariposa Grove, California, by A.C. Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6411.jpg",
+ "identifier": "STA-6412",
+ "creator": {
+  "@type": "Person",
+  "name": "A.C. Co."
+ },
+ "dateCreated": "1925",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mariposa Grove, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Wawona,_the_Giant_Red_Wood,_Mariposa_Grove,_California,_by_A.C._Co..jpg"
+}

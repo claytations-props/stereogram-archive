@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6383.json",
+ "name": "View of snow and ice, Freers Glen, New York , by Gates, G. F. (George F.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6382.jpg",
+ "identifier": "STA-6383",
+ "creator": {
+  "@type": "Person",
+  "name": "Gates, G. F. (George F.)"
+ },
+ "dateCreated": "1864",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Freers Glen, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_snow_and_ice,_Freers_Glen,_New_York_,_by_Gates,_G._F._(George_F.).png"
+}

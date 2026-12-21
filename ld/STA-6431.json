@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6431.json",
+ "name": "Steamboat 'Ordelia' at the Lake, by T. J. Arnold",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6430.jpg",
+ "identifier": "STA-6431",
+ "creator": {
+  "@type": "Person",
+  "name": "T. J. Arnold"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Steamboat_%27Ordelia%27_at_the_Lake,_by_T._J._Arnold.jpg"
+}

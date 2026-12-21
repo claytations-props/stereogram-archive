@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6440.json",
+ "name": "Cathedral, Logan Square",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6439.jpg",
+ "identifier": "STA-6440",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cathedral,_Logan_Square,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

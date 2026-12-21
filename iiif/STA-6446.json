@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6446.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Church of the Messiah, Thirteenth & Locust Streets, by Purviance, W. T. (William T.)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Purviance, W. T. (William T.)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1861–1890"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Philadelphia, Pennsylvania"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6446.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6446/canvas/1",
+   "type": "Canvas",
+   "width": 1448,
+   "height": 672,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6446/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6446/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6445.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1448,
+        "height": 672,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Church_of_the_Messiah%2C_Thirteenth_%26_Locust_Streets%2C_by_Purviance%2C_W._T._%28William_T.%29.jpg/1920px-Church_of_the_Messiah%2C_Thirteenth_%26_Locust_Streets%2C_by_Purviance%2C_W._T._%28William_T.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6446/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

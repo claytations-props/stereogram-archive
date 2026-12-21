@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6391.json",
+ "name": "Father of the Forest, 460 feet long, 37 feet in diameter, 112 feet in circumference",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6390.jpg",
+ "identifier": "STA-6391",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Father_of_the_Forest,_460_feet_long,_37_feet_in_diameter,_112_feet_in_circumference,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

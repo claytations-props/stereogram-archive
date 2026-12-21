@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6444.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Christ Church (Protestant Episcopal), Philadelphia, by McAllister & Brother"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "McAllister & Brother"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1861–1890"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Philadelphia, Pennsylvania"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6444.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6444/canvas/1",
+   "type": "Canvas",
+   "width": 1430,
+   "height": 813,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6444/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6444/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6443.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1430,
+        "height": 813,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Christ_Church_%28Protestant_Episcopal%29%2C_Philadelphia%2C_by_McAllister_%26_Brother.jpg/1920px-Christ_Church_%28Protestant_Episcopal%29%2C_Philadelphia%2C_by_McAllister_%26_Brother.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6444/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

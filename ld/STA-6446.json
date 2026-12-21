@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6446.json",
+ "name": "Church of the Messiah, Thirteenth & Locust Streets, by Purviance, W. T. (William T.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6445.jpg",
+ "identifier": "STA-6446",
+ "creator": {
+  "@type": "Person",
+  "name": "Purviance, W. T. (William T.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Church_of_the_Messiah,_Thirteenth_%26_Locust_Streets,_by_Purviance,_W._T._(William_T.).jpg"
+}

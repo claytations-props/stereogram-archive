@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6398.json",
+ "name": "Largest tree in Mariposa Grove, Point Trail, Yosemite Valley, Cal, by Ingersoll, T. W. (Truman Ward), 1862-1922",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6397.jpg",
+ "identifier": "STA-6398",
+ "creator": {
+  "@type": "Person",
+  "name": "Ingersoll, T. W. (Truman Ward)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mariposa Grove, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Largest_tree_in_Mariposa_Grove,_Point_Trail,_Yosemite_Valley,_Cal,_by_Ingersoll,_T._W._(Truman_Ward),_1862-1922.jpg"
+}

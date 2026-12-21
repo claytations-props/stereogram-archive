@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6419.json",
+ "name": "Group at the Fountain, by Irving, James E., 1818-1901",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6418.jpg",
+ "identifier": "STA-6419",
+ "creator": {
+  "@type": "Person",
+  "name": "Irving, James E."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_at_the_Fountain,_by_Irving,_James_E.,_1818-1901.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6418.json",
+ "name": "Grounds at Round Lake, by T. J. Arnold",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6417.jpg",
+ "identifier": "STA-6418",
+ "creator": {
+  "@type": "Person",
+  "name": "T. J. Arnold"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Grounds_at_Round_Lake,_by_T._J._Arnold.jpg"
+}

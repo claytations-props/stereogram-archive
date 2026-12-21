@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6442.json",
+ "name": "Christ Church, Philadelphia. Founded A.D. 1695, rebuilt A.D. 1727, by Cremer, James, 1821-1893",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6441.jpg",
+ "identifier": "STA-6442",
+ "creator": {
+  "@type": "Person",
+  "name": "Cremer, James"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Christ_Church,_Philadelphia._Founded_A.D._1695,_rebuilt_A.D._1727,_by_Cremer,_James,_1821-1893.jpg"
+}

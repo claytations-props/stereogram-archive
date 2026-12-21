@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6400.json",
+ "name": "Mammoth Trees. The Sentinels, each over 300 ft. high",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6399.jpg",
+ "identifier": "STA-6400",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mammoth_Trees._The_Sentinels,_each_over_300_ft._high,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

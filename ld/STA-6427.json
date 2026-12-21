@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6427.json",
+ "name": "Palestine Park. View from Bethlehem, looking north, by Lloyd (fl. 187-)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6426.jpg",
+ "identifier": "STA-6427",
+ "creator": {
+  "@type": "Person",
+  "name": "Lloyd (fl. 187-)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Palestine_Park._View_from_Bethlehem,_looking_north,_by_Lloyd_(fl._187-).jpg"
+}

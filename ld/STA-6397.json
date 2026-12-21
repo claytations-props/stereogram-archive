@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6397.json",
+ "name": "Hercules prostrate, 325 feet long, 97 feet in circumference",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6396.jpg",
+ "identifier": "STA-6397",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hercules_prostrate,_325_feet_long,_97_feet_in_circumference,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

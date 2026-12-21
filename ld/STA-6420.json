@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6420.json",
+ "name": "Lake View, by T. J. Arnold 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6419.jpg",
+ "identifier": "STA-6420",
+ "creator": {
+  "@type": "Person",
+  "name": "T. J. Arnold"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lake_View,_by_T._J._Arnold_2.jpg"
+}

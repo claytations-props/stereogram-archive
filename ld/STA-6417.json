@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6417.json",
+ "name": "Grounds at Round Lake, by Lloyd (fl. 187-)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6416.jpg",
+ "identifier": "STA-6417",
+ "creator": {
+  "@type": "Person",
+  "name": "Lloyd (fl. 187-)"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Grounds_at_Round_Lake,_by_Lloyd_(fl._187-).jpg"
+}

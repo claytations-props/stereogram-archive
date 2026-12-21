@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6452.json",
+ "name": "Jewish Synagogue, Presbyterian Church, High School",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6451.jpg",
+ "identifier": "STA-6452",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Jewish_Synagogue,_Presbyterian_Church,_High_School,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

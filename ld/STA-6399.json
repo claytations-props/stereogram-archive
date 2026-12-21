@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6399.json",
+ "name": "Mammoth Tree Grove",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6398.jpg",
+ "identifier": "STA-6399",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mammoth_Tree_Grove,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

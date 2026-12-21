@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6415.json",
+ "name": "Fountain Park, by Lloyd (fl. 187-)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6414.jpg",
+ "identifier": "STA-6415",
+ "creator": {
+  "@type": "Person",
+  "name": "Lloyd (fl. 187-)"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Round Lake, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fountain_Park,_by_Lloyd_(fl._187-).jpg"
+}
