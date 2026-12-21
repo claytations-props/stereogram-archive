@@ -155,7 +155,13 @@ const landingEl=document.getElementById('landing');
 function updateLanding(){
   if(!DATA.length||cur<0||!DATA[cur])return;
   const d=DATA[cur];
-  document.getElementById('landImg').src=d.img;
+  const landImg=document.getElementById('landImg');
+  landImg.src=d.img;
+  /* Round 29: the landing picture's alt stayed generic ("The current
+     stereograph pair") whatever card it showed — round 28 left it
+     unbundled from the Save label. It names the card now, the way the
+     gallery hero image already does. */
+  landImg.alt=d.t+' stereograph pair';
   document.getElementById('landTitle').textContent=d.t;
   document.getElementById('landMeta').textContent=d.id+' · '+d.p+' · '+d.y;
   document.getElementById('landSet').textContent=(uiState==='browse'?'Opens browsing: ':'Opens at: ')+(curSet?curSet.label:'')+' · Card '+(curPos+1)+' of '+(curSet?curSet.indices.length:0);
