@@ -339,7 +339,7 @@ canvas#ana.show{display:block}
     <span class="viewtog"><button class="btn on" id="vShelves" aria-pressed="true">Shelves</button><button class="btn" id="vRegister" aria-pressed="false">Register</button><button class="btn" id="vTimeline" aria-pressed="false">Timeline</button></span>
     <button class="btn" id="surprise">Surprise me</button>
     <a class="btn gold" href="vr.html">Enter the VR Parlor</a>
-    <button class="btn" id="howBtn">How to view</button>
+    <button class="btn" id="howBtn" aria-controls="how">How to view</button>
   </div>
   <div class="chips" id="chips"></div>
 </div>
@@ -352,10 +352,10 @@ canvas#ana.show{display:block}
 </div>
 
 <section class="aid" id="aidSec">
-  <button class="btn" id="aidToggle" style="grid-column:1/-1">Finding Aid · tap to open</button>
-  <div class="aidcol"><h2>Finding Aid · Collections</h2><div id="collList"></div></div>
-  <div class="aidcol"><h2>Finding Aid · Series</h2><div id="seriesList"></div></div>
-  <p class="aidnote">Holdings are arranged by provenance (the collection each view came from) and by series (its subject). Choose a line in the finding aid to pull just those items.</p>
+  <button class="btn" id="aidToggle" style="grid-column:1/-1" aria-controls="aidColl aidSeries aidNote">Finding Aid · tap to open</button>
+  <div class="aidcol" id="aidColl"><h2>Finding Aid · Collections</h2><div id="collList"></div></div>
+  <div class="aidcol" id="aidSeries"><h2>Finding Aid · Series</h2><div id="seriesList"></div></div>
+  <p class="aidnote" id="aidNote">Holdings are arranged by provenance (the collection each view came from) and by series (its subject). Choose a line in the finding aid to pull just those items.</p>
 </section>
 
 <!-- Round 17: the Recent Accessions shelf is gone. Since round 16
@@ -871,6 +871,12 @@ else if(ae===n&&n.disabled){if(!p.disabled)p.focus();else{const f=sh.querySelect
 function wireShelfBtns(shId,pId,nId){document.getElementById(pId).onclick=()=>{document.getElementById(shId).scrollBy({left:-170,behavior:"smooth"});};document.getElementById(nId).onclick=()=>{document.getElementById(shId).scrollBy({left:170,behavior:"smooth"});};document.getElementById(shId).addEventListener("scroll",()=>syncShelfBtns(shId,pId,nId));}
 wireShelfBtns("featShelf","featPrev","featNext");
 addEventListener("resize",()=>{syncShelfBtns("featShelf","featPrev","featNext");});
+/* Round 29: both toggles carried aria-expanded (rounds 22 and
+   earlier) but neither named the region it opens, so assistive tech
+   heard the state change with no pointer to what changed. Each
+   toggle now carries aria-controls naming its box; the Finding Aid
+   toggle names the two columns and the note it shows and hides on
+   phones. Round 28 deferred this; it ships here. */
 /* Round 22: the button never said whether the box was open — it read
    "How to view" either way, while the Finding Aid toggle next to it
    says "tap to open" / "tap to close". It now says "tap to close" while
