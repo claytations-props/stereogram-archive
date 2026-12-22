@@ -382815,5 +382815,241 @@
   "date_start": null,
   "date_end": null,
   "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Mechanics' building, Boston",
+  "place": "Boston, Massachusetts",
+  "year": "1867",
+  "sy": 1867,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mechanics%27_building%2C_Boston%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mechanics%27_building%2C_Boston%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Mechanics%27_building%2C_Boston%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mechanics%27_building,_Boston,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1428,
+  "id": "STA-6490",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/6489.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.09,
+  "rot": 0.03,
+  "range": 4.01,
+  "f": 0.8,
+  "depth": "Deep",
+  "va": 0.988,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Mechanics%27_building%2C_Boston%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Mechanics%27_building%2C_Boston%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.988,
+   "L": [
+    0.386458,
+    0.0,
+    0.105469,
+    0.0,
+    0.749501,
+    0.177146
+   ],
+   "R": [
+    0.385474,
+    -0.00832,
+    0.541264,
+    0.015229,
+    0.753212,
+    0.168209
+   ],
+   "g": [
+    0.9951,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.03° of rotation. Depth measured deep (4.01% of frame width); hung in the VR Parlor at 80% size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1867",
+  "date_start": 1867,
+  "date_end": 1867,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "New Masonic Temple, Boston, Mass, by H. G. Smith",
+  "place": "Boston, Massachusetts",
+  "year": "1867",
+  "sy": 1867,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_H._G._Smith.jpg/1920px-New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_H._G._Smith.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/80/New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_H._G._Smith.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Masonic_Temple,_Boston,_Mass,_by_H._G._Smith.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1383,
+  "id": "STA-6491",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/6490.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.11,
+  "rot": 0.02,
+  "range": 8.7,
+  "f": 0.45,
+  "depth": "Deep",
+  "va": 0.7975,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_H._G._Smith.jpg/1920px-New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_H._G._Smith.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7975,
+   "L": [
+    0.360938,
+    0.0,
+    0.12474,
+    0.0,
+    0.895876,
+    0.053093
+   ],
+   "R": [
+    0.362239,
+    -0.001513,
+    0.521241,
+    0.001195,
+    0.897971,
+    0.054234
+   ],
+   "g": [
+    1.0,
+    0.9923
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.02° of rotation. Depth measured deep (8.7% of frame width); hung in the VR Parlor at 45% size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "H. G. Smith",
+  "date_edtf": "1867",
+  "date_start": 1867,
+  "date_end": 1867,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "New Masonic Temple, Boston, Mass, by Soule, John P., 1827-1904",
+  "place": "Boston, Massachusetts",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_Soule%2C_John_P.%2C_1827-1904.jpg/1920px-New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_Soule%2C_John_P.%2C_1827-1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e6/New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_Soule%2C_John_P.%2C_1827-1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Masonic_Temple,_Boston,_Mass,_by_Soule,_John_P.,_1827-1904.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1418,
+  "id": "STA-6492",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/6491.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.16,
+  "rot": 0.0,
+  "range": 4.75,
+  "f": 0.59,
+  "depth": "Deep",
+  "va": 1.1522,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_Soule%2C_John_P.%2C_1827-1904.jpg/1920px-New_Masonic_Temple%2C_Boston%2C_Mass%2C_by_Soule%2C_John_P.%2C_1827-1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.1522,
+   "L": [
+    0.374479,
+    0.0,
+    0.11276,
+    0.0,
+    0.627136,
+    0.322111
+   ],
+   "R": [
+    0.366833,
+    0.002656,
+    0.505984,
+    -0.004451,
+    0.613207,
+    0.332737
+   ],
+   "g": [
+    0.9772,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.0° of rotation. Depth measured deep (4.75% of frame width); hung in the VR Parlor at 59% size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Soule, John P.",
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "New Masonic Temple, by American Stereoscopic Company (New York)",
+  "place": "Boston, Massachusetts",
+  "year": "1867",
+  "sy": 1867,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/New_Masonic_Temple%2C_by_American_Stereoscopic_Company_%28New_York%29.jpg/1920px-New_Masonic_Temple%2C_by_American_Stereoscopic_Company_%28New_York%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/d/de/New_Masonic_Temple%2C_by_American_Stereoscopic_Company_%28New_York%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:New_Masonic_Temple,_by_American_Stereoscopic_Company_(New_York).jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1446,
+  "id": "STA-6493",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/6492.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.09,
+  "rot": 0.01,
+  "range": 3.03,
+  "f": 1.0,
+  "depth": "Deep",
+  "va": 0.9552,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/New_Masonic_Temple%2C_by_American_Stereoscopic_Company_%28New_York%29.jpg/1920px-New_Masonic_Temple%2C_by_American_Stereoscopic_Company_%28New_York%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9552,
+   "L": [
+    0.355729,
+    0.0,
+    0.116406,
+    0.0,
+    0.705128,
+    0.227318
+   ],
+   "R": [
+    0.352574,
+    -0.012723,
+    0.519746,
+    -0.003716,
+    0.70391,
+    0.234759
+   ],
+   "g": [
+    0.978,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.01° of rotation. Depth measured deep (3.03% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "American Stereoscopic Company (New York)",
+  "date_edtf": "1867",
+  "date_start": 1867,
+  "date_end": 1867,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
  }
 ]
