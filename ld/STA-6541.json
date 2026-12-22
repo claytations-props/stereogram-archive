@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6541.json",
+ "name": "Alcatraz and Dry Dock from North Point",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6540.jpg",
+ "identifier": "STA-6541",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Francisco, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Alcatraz_and_Dry_Dock_from_North_Point,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

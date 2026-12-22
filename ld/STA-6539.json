@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6539.json",
+ "name": "View toward Mt. Hope Cemetery, from Tower, by Woodward, C. W. (Charles Warren)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6538.jpg",
+ "identifier": "STA-6539",
+ "creator": {
+  "@type": "Person",
+  "name": "Woodward, C. W. (Charles Warren)"
+ },
+ "dateCreated": "1879",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rochester, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_toward_Mt._Hope_Cemetery,_from_Tower,_by_Woodward,_C._W._(Charles_Warren).jpg"
+}

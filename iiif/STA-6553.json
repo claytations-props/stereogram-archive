@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6553.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Gas Works and Long Bridge from Rincon Point, San Francisco, by Lawrence & Houseworth"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Lawrence & Houseworth"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1863–1868"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "San Francisco, California"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6553.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6553/canvas/1",
+   "type": "Canvas",
+   "width": 1360,
+   "height": 678,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6553/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6553/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6552.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1360,
+        "height": 678,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Gas_Works_and_Long_Bridge_from_Rincon_Point%2C_San_Francisco%2C_by_Lawrence_%26_Houseworth.jpg/1920px-Gas_Works_and_Long_Bridge_from_Rincon_Point%2C_San_Francisco%2C_by_Lawrence_%26_Houseworth.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6553/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

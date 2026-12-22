@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6529.json",
+ "name": "Powers' Building, view from Tower - State St, by Union View Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6528.jpg",
+ "identifier": "STA-6529",
+ "creator": {
+  "@type": "Person",
+  "name": "Union View Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rochester, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Powers%27_Building,_view_from_Tower_-_State_St,_by_Union_View_Co..jpg"
+}

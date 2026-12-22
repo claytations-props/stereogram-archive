@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6473.json",
+ "name": "Palm Drive, San Bernardio, Cal., U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6472.jpg",
+ "identifier": "STA-6473",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Bernardino, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Palm_Drive,_San_Bernardio,_Cal.,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

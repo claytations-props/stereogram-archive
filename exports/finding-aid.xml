@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>6443</quantity>
+    <quantity>6543</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -12356,6 +12356,150 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6430.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6458">
+     <did>
+      <unitid>STA-6458</unitid>
+      <unittitle>Irrigating Ditch, Riverside, Cal., U.S.A</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6457.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6461">
+     <did>
+      <unitid>STA-6461</unitid>
+      <unittitle>Lovers Cascade, Wildwood Canyon, California</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6460.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6520">
+     <did>
+      <unitid>STA-6520</unitid>
+      <unittitle>Genesee High Falls, by Woodward, C. W. (Charles Warren) 2</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6519.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6521">
+     <did>
+      <unitid>STA-6521</unitid>
+      <unittitle>Genesee Lower Falls and Bed of River, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6520.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6524">
+     <did>
+      <unitid>STA-6524</unitid>
+      <unittitle>Mt. Hope. - Valley R.R. Bridge, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6523.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6538">
+     <did>
+      <unitid>STA-6538</unitid>
+      <unittitle>View of the sail boat, from the balcony</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6537.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6541">
+     <did>
+      <unitid>STA-6541</unitid>
+      <unittitle>Alcatraz and Dry Dock from North Point</unittitle>
+      <unitdate normal="1861/1873">1861–1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6540.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6542">
+     <did>
+      <unitid>STA-6542</unitid>
+      <unittitle>Alcatraz and the Aquila, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6541.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6543">
+     <did>
+      <unitid>STA-6543</unitid>
+      <unittitle>Angel Island, from Black Point, by Muybridge, Eadweard, 1830-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6542.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6544">
+     <did>
+      <unitid>STA-6544</unitid>
+      <unittitle>Artful Dodger, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6543.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6545">
+     <did>
+      <unitid>STA-6545</unitid>
+      <unittitle>At the Yatch Race?</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6544.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6546">
+     <did>
+      <unitid>STA-6546</unitid>
+      <unittitle>Bay view, from Market Street Wharf, S.F</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6545.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6547">
+     <did>
+      <unitid>STA-6547</unitid>
+      <unittitle>Birdseye view across the Bay of San Francisco, Cal, by Reilly, John James, 1839-1894</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6546.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6548">
+     <did>
+      <unitid>STA-6548</unitid>
+      <unittitle>Black Point, by Muybridge, Eadweard, 1830-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6547.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6549">
+     <did>
+      <unitid>STA-6549</unitid>
+      <unittitle>Black Point, by Muybridge, Eadweard, 1830-1904 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6548.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6550">
+     <did>
+      <unitid>STA-6550</unitid>
+      <unittitle>British Steam Frigate Zealous, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6549.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6551">
+     <did>
+      <unitid>STA-6551</unitid>
+      <unittitle>Chinese steamer in the Bay of San Francisco, Cal, by Reilly, John James, 1839-1894</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6550.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6552">
+     <did>
+      <unitid>STA-6552</unitid>
+      <unittitle>Docking the China, Hunter's Point Dry Dock</unittitle>
+      <unitdate normal="1861/1873">1861–1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6551.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -18071,6 +18215,78 @@
       <unittitle>View of the road wending its way through the canyon, by Thurlow, J., 1831-1878</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6436.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6456">
+     <did>
+      <unitid>STA-6456</unitid>
+      <unittitle>Entrance to Imperial Valley, Scene of "Winning of Barbara Worth", California</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6455.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6457">
+     <did>
+      <unitid>STA-6457</unitid>
+      <unittitle>Great Arch Rock at San Juan Capistrano, Cal</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6456.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6470">
+     <did>
+      <unitid>STA-6470</unitid>
+      <unittitle>Orange Grove, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6469.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6471">
+     <did>
+      <unitid>STA-6471</unitid>
+      <unittitle>Orange Grove, by Watkins, Carleton E., 1829-1916 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6470.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6472">
+     <did>
+      <unitid>STA-6472</unitid>
+      <unittitle>Orange groves, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6471.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6475">
+     <did>
+      <unitid>STA-6475</unitid>
+      <unittitle>Redlands, and the San Bernardino Valley, from Smiley Heights, California</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6474.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6476">
+     <did>
+      <unitid>STA-6476</unitid>
+      <unittitle>Redlands and its wealth of Orange Groves, California</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6475.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6478">
+     <did>
+      <unitid>STA-6478</unitid>
+      <unittitle>San Bernardio Valley, Cal., U.S.A</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6477.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6523">
+     <did>
+      <unitid>STA-6523</unitid>
+      <unittitle>Mt. Hope, looking East from Observatory, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6522.jpg"/>
      </did>
     </c>
    </c>
@@ -41150,6 +41366,430 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6452.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6455">
+     <did>
+      <unitid>STA-6455</unitid>
+      <unittitle>Clositer Ruins, Mission of San Juan Capistrano, Capistrano, California</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6454.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6462">
+     <did>
+      <unitid>STA-6462</unitid>
+      <unittitle>Magnolia Avenue, Riverside, California</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6461.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6463">
+     <did>
+      <unitid>STA-6463</unitid>
+      <unittitle>Magnolla Avenue,- tropical beauties of Riverside, California</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6462.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6464">
+     <did>
+      <unitid>STA-6464</unitid>
+      <unittitle>Mission San Juan, (Altar)</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6463.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6465">
+     <did>
+      <unitid>STA-6465</unitid>
+      <unittitle>Mission San Juan</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6464.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6466">
+     <did>
+      <unitid>STA-6466</unitid>
+      <unittitle>Mission San Juan Capistrano, Estab. Nov, 1st, 1776</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6465.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6467">
+     <did>
+      <unitid>STA-6467</unitid>
+      <unittitle>Misson San Juan Capistrano</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6466.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6473">
+     <did>
+      <unitid>STA-6473</unitid>
+      <unittitle>Palm Drive, San Bernardio, Cal., U.S.A</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6472.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6477">
+     <did>
+      <unitid>STA-6477</unitid>
+      <unittitle>Ruins, Mission San Juan Capistrano, California, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6476.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6479">
+     <did>
+      <unitid>STA-6479</unitid>
+      <unittitle>San Juan Capistrano Corridor</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6478.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6481">
+     <did>
+      <unitid>STA-6481</unitid>
+      <unittitle>View in San Bernardino</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6480.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6482">
+     <did>
+      <unitid>STA-6482</unitid>
+      <unittitle>View of a house</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6481.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6484">
+     <did>
+      <unitid>STA-6484</unitid>
+      <unittitle>Egyptian hall, Masonic Temple, Boston</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6483.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6485">
+     <did>
+      <unitid>STA-6485</unitid>
+      <unittitle>Masonic Temple, Boston, Mass, by Soule, John P., 1827-1904 10</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6484.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6486">
+     <did>
+      <unitid>STA-6486</unitid>
+      <unittitle>Masonic Temple, Boston, Mass, by Soule, John P., 1827-1904 12</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6485.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6487">
+     <did>
+      <unitid>STA-6487</unitid>
+      <unittitle>Masonic Temple, Boston, from Robert N. Dennis collection of stereoscopic views 5</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6486.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6488">
+     <did>
+      <unitid>STA-6488</unitid>
+      <unittitle>Masonic Temple in Boston</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6487.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6489">
+     <did>
+      <unitid>STA-6489</unitid>
+      <unittitle>Masonic building, Boston, Mass, by Moulton, John S., b. 1820 or 1</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6488.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6490">
+     <did>
+      <unitid>STA-6490</unitid>
+      <unittitle>Mechanics' building, Boston</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6489.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6491">
+     <did>
+      <unitid>STA-6491</unitid>
+      <unittitle>New Masonic Temple, Boston, Mass, by H. G. Smith</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6490.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6492">
+     <did>
+      <unitid>STA-6492</unitid>
+      <unittitle>New Masonic Temple, Boston, Mass, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6491.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6493">
+     <did>
+      <unitid>STA-6493</unitid>
+      <unittitle>New Masonic Temple, by American Stereoscopic Company (New York)</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6492.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6494">
+     <did>
+      <unitid>STA-6494</unitid>
+      <unittitle>Parker fraternity hall</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6493.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6495">
+     <did>
+      <unitid>STA-6495</unitid>
+      <unittitle>Ancient house, St.Augustine, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6494.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6496">
+     <did>
+      <unitid>STA-6496</unitid>
+      <unittitle>Corridor of an old spanish house, on hospital street, now occupied by Judge Robinson</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6495.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6502">
+     <did>
+      <unitid>STA-6502</unitid>
+      <unittitle>Old Spanish house</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6501.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6504">
+     <did>
+      <unitid>STA-6504</unitid>
+      <unittitle>Oldest house in the United States, built by the Spanish in 1904 St.Augustine, Fla, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6503.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6505">
+     <did>
+      <unitid>STA-6505</unitid>
+      <unittitle>Panorama from Fla. House, St.Augustine</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6504.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6509">
+     <did>
+      <unitid>STA-6509</unitid>
+      <unittitle>Spanish Governor's Residence, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6508.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6511">
+     <did>
+      <unitid>STA-6511</unitid>
+      <unittitle>St.Augustine, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6510.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6512">
+     <did>
+      <unitid>STA-6512</unitid>
+      <unittitle>The U.S. Barracks, St.Augustine, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6511.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6514">
+     <did>
+      <unitid>STA-6514</unitid>
+      <unittitle>Villa Zorayda, home by Wm. F. Smith, St.Augustine, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6513.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6515">
+     <did>
+      <unitid>STA-6515</unitid>
+      <unittitle>Athenæum Library, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6514.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6516">
+     <did>
+      <unitid>STA-6516</unitid>
+      <unittitle>Central Church, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6515.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6517">
+     <did>
+      <unitid>STA-6517</unitid>
+      <unittitle>Christ Church, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6516.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6518">
+     <did>
+      <unitid>STA-6518</unitid>
+      <unittitle>City Hospital, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6517.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6522">
+     <did>
+      <unitid>STA-6522</unitid>
+      <unittitle>Monroe Co. Poor House, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6521.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6525">
+     <did>
+      <unitid>STA-6525</unitid>
+      <unittitle>National Hotel, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6524.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6526">
+     <did>
+      <unitid>STA-6526</unitid>
+      <unittitle>New York State Arsenal, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6525.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6527">
+     <did>
+      <unitid>STA-6527</unitid>
+      <unittitle>Northeast from Tower, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6526.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6528">
+     <did>
+      <unitid>STA-6528</unitid>
+      <unittitle>Powers' Building, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6527.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6529">
+     <did>
+      <unitid>STA-6529</unitid>
+      <unittitle>Powers' Building, view from Tower - State St, by Union View Co.</unittitle>
+      <unitdate normal="1880/1890">c. 1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6528.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6530">
+     <did>
+      <unitid>STA-6530</unitid>
+      <unittitle>Powers' Building. Interior Grand Staircase, by Woodward, C. W. (Charles Warren) 2</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6529.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6531">
+     <did>
+      <unitid>STA-6531</unitid>
+      <unittitle>Powers' Building. View from Tower - River &amp; Lake, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6530.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6532">
+     <did>
+      <unitid>STA-6532</unitid>
+      <unittitle>Residence of C.W. Woodward, Sophie Street, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6531.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6533">
+     <did>
+      <unitid>STA-6533</unitid>
+      <unittitle>Rochester Savings Bank, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6532.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6534">
+     <did>
+      <unitid>STA-6534</unitid>
+      <unittitle>St. Luke's Church, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6533.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6535">
+     <did>
+      <unitid>STA-6535</unitid>
+      <unittitle>Unitarian Church, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6534.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6536">
+     <did>
+      <unitid>STA-6536</unitid>
+      <unittitle>View from Oak Avenue, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6535.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6537">
+     <did>
+      <unitid>STA-6537</unitid>
+      <unittitle>View from Tower - East Main Street, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6536.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6539">
+     <did>
+      <unitid>STA-6539</unitid>
+      <unittitle>View toward Mt. Hope Cemetery, from Tower, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6538.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6540">
+     <did>
+      <unitid>STA-6540</unitid>
+      <unittitle>Vincent Place Bridge, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6539.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6553">
+     <did>
+      <unitid>STA-6553</unitid>
+      <unittitle>Gas Works and Long Bridge from Rincon Point, San Francisco, by Lawrence &amp; Houseworth</unittitle>
+      <unitdate normal="1863/1868">1863–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6552.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -46139,6 +46779,86 @@
       <unittitle>The Main Delegation and Tent, by Irving, James E., 1818-1901</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6431.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6454">
+     <did>
+      <unitid>STA-6454</unitid>
+      <unittitle>A Pioneer's Sunday in Southern California</unittitle>
+      <unitdate normal="1880/1890">c. 1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6453.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6459">
+     <did>
+      <unitid>STA-6459</unitid>
+      <unittitle>Irrigating an orange grove, Riverside, California</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6458.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6460">
+     <did>
+      <unitid>STA-6460</unitid>
+      <unittitle>Irrigating an orange grove, Riverside, California, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6459.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6468">
+     <did>
+      <unitid>STA-6468</unitid>
+      <unittitle>Mt. Rubidoux, Riverside, Cal., Easter morning at 6 o'clock, 2000 people holding union services</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6467.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6469">
+     <did>
+      <unitid>STA-6469</unitid>
+      <unittitle>Orange Grove, Riverside, Cal, U.S.A</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6468.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6474">
+     <did>
+      <unitid>STA-6474</unitid>
+      <unittitle>Picking oranges, Riverside, California, U.S.A</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6473.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6480">
+     <did>
+      <unitid>STA-6480</unitid>
+      <unittitle>Scenery of house, horse, man standing, women and child standing</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6479.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6483">
+     <did>
+      <unitid>STA-6483</unitid>
+      <unittitle>Where every month is Summer - Camping life in southern California, U.S.A</unittitle>
+      <unitdate normal="1870/1925">1870–1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6482.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6513">
+     <did>
+      <unitid>STA-6513</unitid>
+      <unittitle>United States Barracks, at St.Augustine, Florida, formerly the Old Spanish Convent</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6512.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6519">
+     <did>
+      <unitid>STA-6519</unitid>
+      <unittitle>Dining Room. 1st Division, by Woodward, C. W. (Charles Warren)</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6518.jpg"/>
      </did>
     </c>
    </c>
@@ -51600,6 +52320,86 @@
       <unittitle>Palestine Park. Waters of Marom and sea of Galillee, by Lloyd (fl. 187-)</unittitle>
       <unitdate normal="1870/1880">c. 1875</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6428.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6497">
+     <did>
+      <unitid>STA-6497</unitid>
+      <unittitle>Date palm, St.Augustine, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6496.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6498">
+     <did>
+      <unitid>STA-6498</unitid>
+      <unittitle>Date palm tree, St.Augustine, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6497.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6499">
+     <did>
+      <unitid>STA-6499</unitid>
+      <unittitle>Date tree in Dr. Peck's garden. St.Augustine, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6498.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6500">
+     <did>
+      <unitid>STA-6500</unitid>
+      <unittitle>Date tree in Dr. Peck's garden. St.Augustine, Fla, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6499.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6501">
+     <did>
+      <unitid>STA-6501</unitid>
+      <unittitle>Moss tree</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6500.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6503">
+     <did>
+      <unitid>STA-6503</unitid>
+      <unittitle>Old spanish grave yard</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6502.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6506">
+     <did>
+      <unitid>STA-6506</unitid>
+      <unittitle>Pyramids of Major Dade</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6505.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6507">
+     <did>
+      <unitid>STA-6507</unitid>
+      <unittitle>Sago palm, St.Augustine, Fla</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6506.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6508">
+     <did>
+      <unitid>STA-6508</unitid>
+      <unittitle>Sago palm, St.Augustine</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6507.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6510">
+     <did>
+      <unitid>STA-6510</unitid>
+      <unittitle>Spanish graveyard, showing some of the oldest tombs in the country, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6509.jpg"/>
      </did>
     </c>
    </c>

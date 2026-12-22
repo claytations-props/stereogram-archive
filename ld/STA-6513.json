@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6513.json",
+ "name": "United States Barracks, at St.Augustine, Florida, formerly the Old Spanish Convent",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6512.jpg",
+ "identifier": "STA-6513",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Augustine, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:United_States_Barracks,_at_St.Augustine,_Florida,_formerly_the_Old_Spanish_Convent,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

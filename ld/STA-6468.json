@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6468.json",
+ "name": "Mt. Rubidoux, Riverside, Cal., Easter morning at 6 o'clock, 2000 people holding union services",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6467.jpg",
+ "identifier": "STA-6468",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Riverside, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mt._Rubidoux,_Riverside,_Cal.,_Easter_morning_at_6_o%27clock,_2000_people_holding_union_services,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6538.json",
+ "name": "View of the sail boat, from the balcony",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6537.jpg",
+ "identifier": "STA-6538",
+ "dateCreated": "1879",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rochester, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_the_sail_boat,_from_the_balcony,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6454.json",
+ "name": "A Pioneer's Sunday in Southern California",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6453.jpg",
+ "identifier": "STA-6454",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Southern California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_Pioneer%27s_Sunday_in_Southern_California,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

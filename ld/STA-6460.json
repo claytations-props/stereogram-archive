@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6460.json",
+ "name": "Irrigating an orange grove, Riverside, California, from Robert N. Dennis collection of stereoscopic views 3",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6459.jpg",
+ "identifier": "STA-6460",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Riverside, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Irrigating_an_orange_grove,_Riverside,_California,_from_Robert_N._Dennis_collection_of_stereoscopic_views_3.jpg"
+}

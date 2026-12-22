@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6485.json",
+ "name": "Masonic Temple, Boston, Mass, by Soule, John P., 1827-1904 10",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6484.jpg",
+ "identifier": "STA-6485",
+ "creator": {
+  "@type": "Person",
+  "name": "Soule, John P."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Boston, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Masonic_Temple,_Boston,_Mass,_by_Soule,_John_P.,_1827-1904_10.jpg"
+}

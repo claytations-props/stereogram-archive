@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6493.json",
+ "name": "New Masonic Temple, by American Stereoscopic Company (New York)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6492.jpg",
+ "identifier": "STA-6493",
+ "creator": {
+  "@type": "Person",
+  "name": "American Stereoscopic Company (New York)"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Boston, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:New_Masonic_Temple,_by_American_Stereoscopic_Company_(New_York).jpg"
+}

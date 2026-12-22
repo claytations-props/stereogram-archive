@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6523.json",
+ "name": "Mt. Hope, looking East from Observatory, by Woodward, C. W. (Charles Warren)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6522.jpg",
+ "identifier": "STA-6523",
+ "creator": {
+  "@type": "Person",
+  "name": "Woodward, C. W. (Charles Warren)"
+ },
+ "dateCreated": "1879",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rochester, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mt._Hope,_looking_East_from_Observatory,_by_Woodward,_C._W._(Charles_Warren).jpg"
+}

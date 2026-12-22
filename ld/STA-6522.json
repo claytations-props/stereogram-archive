@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6522.json",
+ "name": "Monroe Co. Poor House, by Woodward, C. W. (Charles Warren)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6521.jpg",
+ "identifier": "STA-6522",
+ "creator": {
+  "@type": "Person",
+  "name": "Woodward, C. W. (Charles Warren)"
+ },
+ "dateCreated": "1879",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rochester, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Monroe_Co._Poor_House,_by_Woodward,_C._W._(Charles_Warren).jpg"
+}

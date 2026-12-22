@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6456.json",
+ "name": "Entrance to Imperial Valley, Scene of \"Winning of Barbara Worth\", California",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6455.jpg",
+ "identifier": "STA-6456",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Imperial Valley, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Entrance_to_Imperial_Valley,_Scene_of_%22Winning_of_Barbara_Worth%22,_California,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

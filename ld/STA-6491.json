@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6491.json",
+ "name": "New Masonic Temple, Boston, Mass, by H. G. Smith",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6490.jpg",
+ "identifier": "STA-6491",
+ "creator": {
+  "@type": "Person",
+  "name": "H. G. Smith"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Boston, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:New_Masonic_Temple,_Boston,_Mass,_by_H._G._Smith.jpg"
+}

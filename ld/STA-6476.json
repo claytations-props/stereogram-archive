@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6476.json",
+ "name": "Redlands and its wealth of Orange Groves, California",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6475.jpg",
+ "identifier": "STA-6476",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Redlands, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Redlands_and_its_wealth_of_Orange_Groves,_California,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

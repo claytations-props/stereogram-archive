@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6483.json",
+ "name": "Where every month is Summer - Camping life in southern California, U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6482.jpg",
+ "identifier": "STA-6483",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Southern California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Where_every_month_is_Summer_-_Camping_life_in_southern_California,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

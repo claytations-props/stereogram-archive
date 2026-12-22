@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6504.json",
+ "name": "Oldest house in the United States, built by the Spanish in 1904 St.Augustine, Fla, from Robert N. Dennis collection of stereoscopic views 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6503.jpg",
+ "identifier": "STA-6504",
+ "creator": {
+  "@type": "Person",
+  "name": "the Spanish in 1904 St.Augustine, Fla, from Robert N. Dennis collection of stereoscopic views 2"
+ },
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Augustine, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Oldest_house_in_the_United_States,_built_by_the_Spanish_in_1904_St.Augustine,_Fla,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg"
+}

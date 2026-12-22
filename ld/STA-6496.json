@@ -1,0 +1,20 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6496.json",
+ "name": "Corridor of an old spanish house, on hospital street, now occupied by Judge Robinson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6495.jpg",
+ "identifier": "STA-6496",
+ "creator": {
+  "@type": "Person",
+  "name": "Judge Robinson"
+ },
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Augustine, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Corridor_of_an_old_spanish_house,_on_hospital_street,_now_occupied_by_Judge_Robinson,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

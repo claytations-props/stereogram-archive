@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6480.json",
+ "name": "Scenery of house, horse, man standing, women and child standing",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6479.jpg",
+ "identifier": "STA-6480",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Southern California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Scenery_of_house,_horse,_man_standing,_women_and_child_standing,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

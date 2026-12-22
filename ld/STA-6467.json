@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6467.json",
+ "name": "Misson San Juan Capistrano",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6466.jpg",
+ "identifier": "STA-6467",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Juan Capistrano, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Misson_San_Juan_Capistrano,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

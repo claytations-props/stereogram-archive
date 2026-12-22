@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6475.json",
+ "name": "Redlands, and the San Bernardino Valley, from Smiley Heights, California",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6474.jpg",
+ "identifier": "STA-6475",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Redlands, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Redlands,_and_the_San_Bernardino_Valley,_from_Smiley_Heights,_California,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

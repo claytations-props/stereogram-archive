@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6457.json",
+ "name": "Great Arch Rock at San Juan Capistrano, Cal",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6456.jpg",
+ "identifier": "STA-6457",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Juan Capistrano, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Great_Arch_Rock_at_San_Juan_Capistrano,_Cal,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

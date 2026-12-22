@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6553.json",
+ "name": "Gas Works and Long Bridge from Rincon Point, San Francisco, by Lawrence & Houseworth",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6552.jpg",
+ "identifier": "STA-6553",
+ "creator": {
+  "@type": "Person",
+  "name": "Lawrence & Houseworth"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Francisco, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gas_Works_and_Long_Bridge_from_Rincon_Point,_San_Francisco,_by_Lawrence_%26_Houseworth.jpg"
+}
