@@ -951,6 +951,10 @@ function showCurrent(keepMode){
  const tk=++viewToken;vrec=null;
  try{history.replaceState(null,"","#"+b.id)}catch(e){}
  $("#vParlor").href=parlorUrl(b);
+ /* Round 30: the viewer's Parlor link read only "VR Parlor" for
+    assistive tech, naming no card — the fault the hero actions shed
+    in round 29, one screen later. It names the card on display. */
+ $("#vParlor").setAttribute("aria-label","View "+b.title+" in the VR Parlor");
  $("#vTitle").textContent=b.title;
  /* Round 28: the hash already names the card (#STA-####), but the tab
     and history title stayed the generic site title, so two open cards
