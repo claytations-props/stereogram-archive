@@ -588,6 +588,10 @@ function drawCaption(d){
   syncSetSwitcher();
   syncSaveUI(); // Round 10: the save button and pill follow the card on display
   document.getElementById('backLink').href='index.html#'+d.id;
+  /* Round 30: the back link lands on this card's gallery record, but
+     named no card for assistive tech — "Back to the flat gallery"
+     for every card. It names the card it returns to. */
+  document.getElementById('backLink').setAttribute('aria-label','Back to the flat gallery record for '+d.t);
   /* Round 29: the hash already names the card (#STA-####), but the tab
      and history title stayed the generic Parlor title, so two open
      cards were two identical tabs — the fault the gallery viewer shed
