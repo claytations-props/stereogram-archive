@@ -1,0 +1,774 @@
+{
+ "assignments": {
+  "STA-6554": {
+   "tags": [
+    "church",
+    "trees",
+    "cemetery"
+   ],
+   "conf": "high"
+  },
+  "STA-6555": {
+   "tags": [
+    "church",
+    "cemetery",
+    "gravestone",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6556": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6557": {
+   "tags": [
+    "church",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-6558": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6559": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6560": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6561": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6562": {
+   "tags": [
+    "church",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-6563": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6564": {
+   "tags": [
+    "crowd",
+    "room interior",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-6565": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6566": {
+   "tags": [
+    "funeral",
+    "church interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6567": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6568": {
+   "tags": [
+    "warehouse",
+    "harbor",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-6569": {
+   "tags": [
+    "ship",
+    "shipyard",
+    "construction"
+   ],
+   "conf": "high"
+  },
+  "STA-6570": {
+   "tags": [
+    "warehouse",
+    "harbor"
+   ],
+   "conf": "high"
+  },
+  "STA-6571": {
+   "tags": [
+    "ship",
+    "waves",
+    "ocean"
+   ],
+   "conf": "high"
+  },
+  "STA-6572": {
+   "tags": [
+    "sailboat",
+    "bay",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-6573": {
+   "tags": [
+    "steamboat",
+    "shipyard",
+    "pier"
+   ],
+   "conf": "high"
+  },
+  "STA-6574": {
+   "tags": [
+    "rock formation",
+    "beach",
+    "ocean"
+   ],
+   "conf": "high"
+  },
+  "STA-6575": {
+   "tags": [
+    "depot",
+    "horse-drawn carriage",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-6576": {
+   "tags": [
+    "railroad tracks",
+    "bridge",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-6577": {
+   "tags": [
+    "rock formation",
+    "waves",
+    "ocean"
+   ],
+   "conf": "high"
+  },
+  "STA-6578": {
+   "tags": [
+    "shipwreck",
+    "beach",
+    "portrait group",
+    "sailing ship"
+   ],
+   "conf": "high"
+  },
+  "STA-6579": {
+   "tags": [
+    "lake",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6580": {
+   "tags": [
+    "main street",
+    "trees",
+    "snow"
+   ],
+   "conf": "high"
+  },
+  "STA-6581": {
+   "tags": [
+    "ice",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-6582": {
+   "tags": [
+    "warehouse",
+    "storefront"
+   ],
+   "conf": "high"
+  },
+  "STA-6583": {
+   "tags": [
+    "river",
+    "house",
+    "bridge"
+   ],
+   "conf": "high"
+  },
+  "STA-6584": {
+   "tags": [
+    "house",
+    "trees",
+    "horse-drawn carriage"
+   ],
+   "conf": "high"
+  },
+  "STA-6585": {
+   "tags": [
+    "ice",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6586": {
+   "tags": [
+    "portrait group",
+    "family",
+    "children",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6587": {
+   "tags": [
+    "children",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6588": {
+   "tags": [
+    "children",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6589": {
+   "tags": [
+    "house",
+    "trees",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-6590": {
+   "tags": [
+    "house",
+    "meadow",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-6591": {
+   "tags": [
+    "schoolhouse",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6592": {
+   "tags": [
+    "railroad tracks",
+    "bridge",
+    "children"
+   ],
+   "conf": "high"
+  },
+  "STA-6593": {
+   "tags": [
+    "river",
+    "dam",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6594": {
+   "tags": [
+    "valley",
+    "rock formation",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-6595": {
+   "tags": [
+    "lake",
+    "bridge",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6596": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6597": {
+   "tags": [
+    "valley",
+    "forest",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-6598": {
+   "tags": [
+    "dam",
+    "waterfall",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-6599": {
+   "tags": [
+    "house",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6600": {
+   "tags": [
+    "waterfall",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-6601": {
+   "tags": [
+    "waterfall",
+    "creek",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6602": {
+   "tags": [
+    "creek",
+    "forest",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6603": {
+   "tags": [
+    "cliff",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6604": {
+   "tags": [
+    "waterfall",
+    "cliff",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-6605": {
+   "tags": [
+    "railroad tracks",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6606": {
+   "tags": [
+    "mountain",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6607": {
+   "tags": [
+    "railroad tracks",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-6608": {
+   "tags": [
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6609": {
+   "tags": [
+    "rock formation",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-6610": {
+   "tags": [
+    "hotel",
+    "trees",
+    "garden",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-6611": {
+   "tags": [
+    "waterfall",
+    "creek",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-6612": {
+   "tags": [
+    "waterfall",
+    "bridge",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-6613": {
+   "tags": [
+    "creek",
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6614": {
+   "tags": [
+    "waterfall",
+    "cliff",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6615": {
+   "tags": [
+    "waterfall",
+    "creek",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-6616": {
+   "tags": [
+    "gazebo",
+    "waterfall",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6617": {
+   "tags": [
+    "waterfall",
+    "creek",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-6618": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6619": {
+   "tags": [
+    "waterfall",
+    "cliff",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-6620": {
+   "tags": [
+    "lake",
+    "garden",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6621": {
+   "tags": [
+    "gazebo",
+    "lake",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6622": {
+   "tags": [
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6623": {
+   "tags": [
+    "pavilion",
+    "portrait group",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-6624": {
+   "tags": [
+    "river",
+    "valley",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6625": {
+   "tags": [
+    "river",
+    "mountain",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-6626": {
+   "tags": [
+    "river",
+    "mountain",
+    "gorge"
+   ],
+   "conf": "high"
+  },
+  "STA-6627": {
+   "tags": [
+    "waterfall",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-6628": {
+   "tags": [
+    "river",
+    "mountain",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6629": {
+   "tags": [
+    "river",
+    "mountain",
+    "gorge"
+   ],
+   "conf": "high"
+  },
+  "STA-6630": {
+   "tags": [
+    "mountain",
+    "railroad tracks",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-6631": {
+   "tags": [
+    "hotel",
+    "railroad tracks",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-6632": {
+   "tags": [
+    "railroad tracks",
+    "river"
+   ],
+   "conf": "high"
+  },
+  "STA-6633": {
+   "tags": [
+    "hotel",
+    "river",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  },
+  "STA-6634": {
+   "tags": [
+    "river",
+    "waves",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-6635": {
+   "tags": [
+    "house",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-6636": {
+   "tags": [
+    "church",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6637": {
+   "tags": [
+    "house",
+    "main street",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6638": {
+   "tags": [
+    "church",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6639": {
+   "tags": [
+    "university",
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-6640": {
+   "tags": [
+    "church interior",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-6641": {
+   "tags": [
+    "church",
+    "trees",
+    "pine tree"
+   ],
+   "conf": "high"
+  },
+  "STA-6642": {
+   "tags": [
+    "camping",
+    "tents",
+    "beach",
+    "portrait group",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-6643": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6644": {
+   "tags": [
+    "main street",
+    "trees",
+    "church"
+   ],
+   "conf": "high"
+  },
+  "STA-6645": {
+   "tags": [
+    "main street",
+    "storefront",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  },
+  "STA-6646": {
+   "tags": [
+    "church",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6647": {
+   "tags": [
+    "room interior",
+    "library"
+   ],
+   "conf": "high"
+  },
+  "STA-6648": {
+   "tags": [
+    "house",
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-6649": {
+   "tags": [
+    "trees",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-6650": {
+   "tags": [
+    "church interior",
+    "flowers"
+   ],
+   "conf": "high"
+  },
+  "STA-6651": {
+   "tags": [
+    "storefront",
+    "main street"
+   ],
+   "conf": "high"
+  },
+  "STA-6652": {
+   "tags": [
+    "factory",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-6653": {
+   "tags": [
+    "train station",
+    "portrait group",
+    "railroad tracks"
+   ],
+   "conf": "high"
+  }
+ },
+ "held": {}
+}
