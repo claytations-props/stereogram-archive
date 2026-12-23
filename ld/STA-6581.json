@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6581.json",
+ "name": "Frost work, by John Bachelder",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6580.jpg",
+ "identifier": "STA-6581",
+ "creator": {
+  "@type": "Person",
+  "name": "John Bachelder"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Merrimack County, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Frost_work,_by_John_Bachelder.jpg"
+}

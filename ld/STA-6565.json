@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6565.json",
+ "name": "Trinity Church, (Protestant Episcopal). Catharine Street, between Second and Third Streets, Philadelphia, by McAllister & Brother",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6564.jpg",
+ "identifier": "STA-6565",
+ "creator": {
+  "@type": "Person",
+  "name": "McAllister & Brother"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Trinity_Church,_(Protestant_Episcopal)._Catharine_Street,_between_Second_and_Third_Streets,_Philadelphia,_by_McAllister_%26_Brother.jpg"
+}

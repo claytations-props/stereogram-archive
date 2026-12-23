@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6568.json",
+ "name": "Oriental U.S. Bonded Warehouse and Shipping, San Francisco, by John P. Soule",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6567.jpg",
+ "identifier": "STA-6568",
+ "creator": {
+  "@type": "Person",
+  "name": "John P. Soule"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Francisco, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Oriental_U.S._Bonded_Warehouse_and_Shipping,_San_Francisco,_by_John_P._Soule.jpg"
+}

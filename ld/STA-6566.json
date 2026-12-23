@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6566.json",
+ "name": "Trinity Church - view of the body of Rev. Peter Maria Ca(?)on (1821-1871) in a coffin in front of the altar",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6565.jpg",
+ "identifier": "STA-6566",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Trinity_Church_-_view_of_the_body_of_Rev._Peter_Maria_Ca(%3F)on_(1821-1871)_in_a_coffin_in_front_of_the_altar,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

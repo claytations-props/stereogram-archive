@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6597.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "View of Merrimack (Concord), N.H, by Lamprey, M. S. (Maurice S.)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Lamprey, M. S. (Maurice S.)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "c. 1875"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Concord, New Hampshire"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6597.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6597/canvas/1",
+   "type": "Canvas",
+   "width": 1486,
+   "height": 713,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6597/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6597/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6596.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1486,
+        "height": 713,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/View_of_Merrimack_%28Concord%29%2C_N.H%2C_by_Lamprey%2C_M._S._%28Maurice_S.%29.jpg/1920px-View_of_Merrimack_%28Concord%29%2C_N.H%2C_by_Lamprey%2C_M._S._%28Maurice_S.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6597/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

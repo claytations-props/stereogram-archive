@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6584.json",
+ "name": "Horse Carriage waiting in front of a home, Suncook, N.H, by J. Wilkins",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6583.jpg",
+ "identifier": "STA-6584",
+ "creator": {
+  "@type": "Person",
+  "name": "J. Wilkins"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Suncook, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Horse_Carriage_waiting_in_front_of_a_home,_Suncook,_N.H,_by_J._Wilkins.jpg"
+}

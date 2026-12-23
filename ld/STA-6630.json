@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6630.json",
+ "name": "Water Gap PA. Mt. Minsi, by Graves, Jesse A. (Jesse Albert)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6629.jpg",
+ "identifier": "STA-6630",
+ "creator": {
+  "@type": "Person",
+  "name": "Graves, Jesse A. (Jesse Albert)"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Delaware Water Gap, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Water_Gap_PA._Mt._Minsi,_by_Graves,_Jesse_A._(Jesse_Albert).jpg"
+}

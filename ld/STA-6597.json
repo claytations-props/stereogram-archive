@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6597.json",
+ "name": "View of Merrimack (Concord), N.H, by Lamprey, M. S. (Maurice S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6596.jpg",
+ "identifier": "STA-6597",
+ "creator": {
+  "@type": "Person",
+  "name": "Lamprey, M. S. (Maurice S.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Concord, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Merrimack_(Concord),_N.H,_by_Lamprey,_M._S._(Maurice_S.).jpg"
+}

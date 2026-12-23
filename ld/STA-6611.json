@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6611.json",
+ "name": "Marshall's Creek, Marshall's Falls, by Graves, Jesse A. (Jesse Albert)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6610.jpg",
+ "identifier": "STA-6611",
+ "creator": {
+  "@type": "Person",
+  "name": "Graves, Jesse A. (Jesse Albert)"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Delaware Water Gap, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Marshall%27s_Creek,_Marshall%27s_Falls,_by_Graves,_Jesse_A._(Jesse_Albert).jpg"
+}

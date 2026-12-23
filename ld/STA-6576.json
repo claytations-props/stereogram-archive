@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6576.json",
+ "name": "View at Long Bridge, San Francisco",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6575.jpg",
+ "identifier": "STA-6576",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Francisco, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_at_Long_Bridge,_San_Francisco,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

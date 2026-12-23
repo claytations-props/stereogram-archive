@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6645.json",
+ "name": "Main street, Randolph, Mass, by O. E. Bradford",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6644.jpg",
+ "identifier": "STA-6645",
+ "creator": {
+  "@type": "Person",
+  "name": "O. E. Bradford"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Randolph, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Main_street,_Randolph,_Mass,_by_O._E._Bradford.jpg"
+}

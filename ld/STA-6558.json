@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6558.json",
+ "name": "Seventh Presbyterian Church. Broad Street, north of Chestnut Street, Philadelphia, by McAllister & Brother",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6557.jpg",
+ "identifier": "STA-6558",
+ "creator": {
+  "@type": "Person",
+  "name": "McAllister & Brother"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Seventh_Presbyterian_Church._Broad_Street,_north_of_Chestnut_Street,_Philadelphia,_by_McAllister_%26_Brother.jpg"
+}

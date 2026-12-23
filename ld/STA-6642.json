@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6642.json",
+ "name": "Group and their tents on rocky beach, at or near East Weymouth, by G. W. Tirrell",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6641.jpg",
+ "identifier": "STA-6642",
+ "creator": {
+  "@type": "Person",
+  "name": "G. W. Tirrell"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "East Weymouth, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_and_their_tents_on_rocky_beach,_at_or_near_East_Weymouth,_by_G._W._Tirrell.jpg"
+}

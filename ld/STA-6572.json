@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6572.json",
+ "name": "Saucelito, from Black Point, San Francisco, by Watkins, Carleton E., 1829-1916",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6571.jpg",
+ "identifier": "STA-6572",
+ "creator": {
+  "@type": "Person",
+  "name": "Watkins, Carleton E."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Francisco, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Saucelito,_from_Black_Point,_San_Francisco,_by_Watkins,_Carleton_E.,_1829-1916.jpg"
+}

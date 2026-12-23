@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6587.json",
+ "name": "Little boy sitting in a chair, by Lamprey, M. S. (Maurice S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6586.jpg",
+ "identifier": "STA-6587",
+ "creator": {
+  "@type": "Person",
+  "name": "Lamprey, M. S. (Maurice S.)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Merrimack County, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Little_boy_sitting_in_a_chair,_by_Lamprey,_M._S._(Maurice_S.).jpg"
+}

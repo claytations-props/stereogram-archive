@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6596.json",
+ "name": "View of Fisherville, N.H, by Lamprey, M. S. (Maurice S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6595.jpg",
+ "identifier": "STA-6596",
+ "creator": {
+  "@type": "Person",
+  "name": "Lamprey, M. S. (Maurice S.)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Fisherville, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Fisherville,_N.H,_by_Lamprey,_M._S._(Maurice_S.).jpg"
+}

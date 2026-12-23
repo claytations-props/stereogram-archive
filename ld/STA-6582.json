@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6582.json",
+ "name": "Geo. Hutchinson & Co. Flour & Grain (Store), by Lamprey, M. S. (Maurice S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6581.jpg",
+ "identifier": "STA-6582",
+ "creator": {
+  "@type": "Person",
+  "name": "Lamprey, M. S. (Maurice S.)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Merrimack County, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Geo._Hutchinson_%26_Co._Flour_%26_Grain_(Store),_by_Lamprey,_M._S._(Maurice_S.).jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6588.json",
+ "name": "Little boy with a block of wood, carving tools and a doll, by Lamprey, M. S. (Maurice S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6587.jpg",
+ "identifier": "STA-6588",
+ "creator": {
+  "@type": "Person",
+  "name": "Lamprey, M. S. (Maurice S.)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Merrimack County, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Little_boy_with_a_block_of_wood,_carving_tools_and_a_doll,_by_Lamprey,_M._S._(Maurice_S.).jpg"
+}

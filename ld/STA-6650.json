@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6650.json",
+ "name": "Pastor in pulpit of church, Weymouth or vicinity, showing decorations, trompe l'oeil painting, by E. Chamberlain",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6649.jpg",
+ "identifier": "STA-6650",
+ "creator": {
+  "@type": "Person",
+  "name": "E. Chamberlain"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Weymouth, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pastor_in_pulpit_of_church,_Weymouth_or_vicinity,_showing_decorations,_trompe_l%27oeil_painting,_by_E._Chamberlain.jpg"
+}

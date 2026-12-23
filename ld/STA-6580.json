@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6580.json",
+ "name": "Fisherville, from J.P. Sander's Street, by Lamprey, M. S. (Maurice S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6579.jpg",
+ "identifier": "STA-6580",
+ "creator": {
+  "@type": "Person",
+  "name": "Lamprey, M. S. (Maurice S.)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Fisherville, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fisherville,_from_J.P._Sander%27s_Street,_by_Lamprey,_M._S._(Maurice_S.).png"
+}

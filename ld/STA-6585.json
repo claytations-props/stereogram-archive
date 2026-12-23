@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6585.json",
+ "name": "Ice work, photographed April 8, 1869, Wilmot, N.H, by John Bachelder",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6584.jpg",
+ "identifier": "STA-6585",
+ "creator": {
+  "@type": "Person",
+  "name": "John Bachelder"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wilmot, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ice_work,_photographed_April_8,_1869,_Wilmot,_N.H,_by_John_Bachelder.jpg"
+}

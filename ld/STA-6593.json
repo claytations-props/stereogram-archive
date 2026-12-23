@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6593.json",
+ "name": "Up Suncook River, from Dam, by Henry W. Osgood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6592.jpg",
+ "identifier": "STA-6593",
+ "creator": {
+  "@type": "Person",
+  "name": "Henry W. Osgood"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Suncook River, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Up_Suncook_River,_from_Dam,_by_Henry_W._Osgood.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6646.json",
+ "name": "Medway Village, Mass, by W. B. Gardner",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6645.jpg",
+ "identifier": "STA-6646",
+ "creator": {
+  "@type": "Person",
+  "name": "W. B. Gardner"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Medway, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Medway_Village,_Mass,_by_W._B._Gardner.jpg"
+}

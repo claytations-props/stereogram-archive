@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6640.json",
+ "name": "First Parish church, Stoughton, Mass., Christmas, 1876, by Burrell",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6639.jpg",
+ "identifier": "STA-6640",
+ "creator": {
+  "@type": "Person",
+  "name": "Burrell"
+ },
+ "dateCreated": "1876",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Stoughton, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:First_Parish_church,_Stoughton,_Mass.,_Christmas,_1876,_by_Burrell.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6635.json",
+ "name": "Adams' birth place, by Jenney, J. A. (James A.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6634.jpg",
+ "identifier": "STA-6635",
+ "creator": {
+  "@type": "Person",
+  "name": "Jenney, J. A. (James A.)"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Norfolk County, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Adams%27_birth_place,_by_Jenney,_J._A._(James_A.).jpg"
+}

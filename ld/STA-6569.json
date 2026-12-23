@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6569.json",
+ "name": "P.M.S. Montana, San Francisco, Cal",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6568.jpg",
+ "identifier": "STA-6569",
+ "dateCreated": "1858",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Francisco, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:P.M.S._Montana,_San_Francisco,_Cal,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
