@@ -1,0 +1,69 @@
+{
+ "title": "The Cathedral interior",
+ "place": "Philadelphia, Pennsylvania",
+ "year": "1861–1890",
+ "sy": 1861,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/The_Cathedral_interior%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Cathedral_interior%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/4/47/The_Cathedral_interior%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:The_Cathedral_interior,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1423,
+ "id": "STA-6563",
+ "rect": "rect/6562.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.1,
+ "rot": 0.12,
+ "range": 0.67,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 0.832,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/The_Cathedral_interior%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Cathedral_interior%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 0.832,
+  "L": [
+   0.386979,
+   0.0,
+   0.084115,
+   0.0,
+   0.89479,
+   0.046593
+  ],
+  "R": [
+   0.381494,
+   0.000572,
+   0.523125,
+   0.001741,
+   0.891604,
+   0.039539
+  ],
+  "g": [
+   0.9534,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.12° of rotation. Depth measured gentle (0.67% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1861/1890",
+ "date_start": 1861,
+ "date_end": 1890,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7486688,
+ "source_revision_id": null,
+ "source_sha1": "860cff607ba61314ef9679dabfa8d3ac85cf26e4"
+}
