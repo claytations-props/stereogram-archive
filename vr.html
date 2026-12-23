@@ -1520,6 +1520,15 @@ function syncFlatWallButtons(){
   document.getElementById('prev10Btn').disabled=browsing?wallPage<=0:total<=10;
   document.getElementById('nextBtn').disabled=browsing?wallPage>=pages-1:total<=1;
   document.getElementById('next10Btn').disabled=browsing?wallPage>=pages-1:total<=10;
+  /* Round 30: paging the wall to its first or last page by repeated
+     Enter disabled the button under keyboard focus, and focus fell
+     to the body — the spent-button fault the gallery shelf arrows
+     shed in round 27, in the flat Parlor row. A spent button hands
+     focus to its counterpart, or to Browse when both directions are
+     spent (a one-page wall, a one-card reading set). */
+  const spentPairs=[['prevBtn','nextBtn'],['prev10Btn','next10Btn'],['nextBtn','prevBtn'],['next10Btn','prev10Btn']];
+  for(const [a,b] of spentPairs){const ae=document.getElementById(a),be=document.getElementById(b);
+    if(ae&&ae.disabled&&document.activeElement===ae){if(be&&!be.disabled)be.focus();else{const bb=document.getElementById('browseBtn');if(bb)bb.focus();}break;}}
   /* Round 28: Random was the last flat button that could be a live
      no-op — while reading a one-card set (a one-match search, a
      one-card Reading List) it could only land on the card already
