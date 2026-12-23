@@ -984,6 +984,13 @@ function showCurrent(keepMode){
  const oneItem=currentList.length<=1;
  ["prevB","nextB"].forEach(id=>{document.getElementById(id).disabled=oneItem;});
  ["vPrev10","vNext10"].forEach(id=>{document.getElementById(id).disabled=currentList.length<=10;});
+ /* Round 30: the step arrows named no destination, so a screen
+    reader stepping a result list heard only "Previous item" /
+    "Next item" and learned the card after landing on it. Each arrow
+    names the card it steps to (wrapping, as the step itself does);
+    a one-item list keeps the generic name on its disabled arrows. */
+ if(currentList.length>1){const L=currentList.length;document.getElementById("prevB").setAttribute("aria-label","Previous item: "+currentList[(vi-1+L)%L].title);document.getElementById("nextB").setAttribute("aria-label","Next item: "+currentList[(vi+1)%L].title);}
+ else{document.getElementById("prevB").setAttribute("aria-label","Previous item");document.getElementById("nextB").setAttribute("aria-label","Next item");}
  setMode(keepMode?mode:"pair");
  getRecord(b.id).then(rec=>{
   if(tk!==viewToken||!rec)return;
