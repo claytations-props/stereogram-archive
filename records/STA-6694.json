@@ -1,0 +1,69 @@
+{
+ "title": "Silver Spring River",
+ "place": "Silver Springs, Florida",
+ "year": "1875",
+ "sy": 1875,
+ "era": "mid",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Silver_Spring_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Silver_Spring_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Silver_Spring_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Silver_Spring_River,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1413,
+ "id": "STA-6694",
+ "rect": "rect/6693.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.12,
+ "rot": 0.0,
+ "range": 6.58,
+ "f": 0.61,
+ "depth": "Deep",
+ "va": 0.783,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Silver_Spring_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Silver_Spring_River%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 0.783,
+  "L": [
+   0.358854,
+   0.0,
+   0.13099,
+   0.0,
+   0.887992,
+   0.054995
+  ],
+  "R": [
+   0.358429,
+   0.000993,
+   0.522628,
+   -0.001016,
+   0.88898,
+   0.052064
+  ],
+  "g": [
+   0.9763,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.0° of rotation. Depth measured deep (6.58% of frame width); hung in the VR Parlor at 61% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1875",
+ "date_start": 1875,
+ "date_end": 1875,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7259043,
+ "source_revision_id": null,
+ "source_sha1": "5adc8b103f911c8440a458dea53e08339b7986a3"
+}
