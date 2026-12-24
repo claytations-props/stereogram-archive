@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6681.json",
+ "name": "Livermore Falls, from under the Bridge, Plymouth, N.H, by Bierstadt Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6680.jpg",
+ "identifier": "STA-6681",
+ "creator": {
+  "@type": "Person",
+  "name": "Bierstadt Brothers"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Plymouth, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Livermore_Falls,_from_under_the_Bridge,_Plymouth,_N.H,_by_Bierstadt_Brothers.jpg"
+}

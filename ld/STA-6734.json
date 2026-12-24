@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6734.json",
+ "name": "A garden, Hope, Indiana, by J. T. Schaub",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6733.jpg",
+ "identifier": "STA-6734",
+ "creator": {
+  "@type": "Person",
+  "name": "J. T. Schaub"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_garden,_Hope,_Indiana,_by_J._T._Schaub.jpg"
+}

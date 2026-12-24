@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6661.json",
+ "name": "Moss Glen Falls, by John B. Heywood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6660.jpg",
+ "identifier": "STA-6661",
+ "creator": {
+  "@type": "Person",
+  "name": "John B. Heywood"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mount Mansfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Moss_Glen_Falls,_by_John_B._Heywood.jpg"
+}

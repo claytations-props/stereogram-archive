@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6657.json",
+ "name": "Falls near Mt. Mansfield, by Kilburn Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6656.jpg",
+ "identifier": "STA-6657",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn Brothers"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mount Mansfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Falls_near_Mt._Mansfield,_by_Kilburn_Brothers.jpg"
+}

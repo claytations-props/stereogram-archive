@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6725.json",
+ "name": "Roosevelt's 'Rough Riders', leaving Tampa for Santiago, by Singley, B. L. (Benjamin Lloyd)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6724.jpg",
+ "identifier": "STA-6725",
+ "creator": {
+  "@type": "Person",
+  "name": "Singley, B. L. (Benjamin Lloyd)"
+ },
+ "dateCreated": "1898",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Tampa, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Roosevelt%27s_%27Rough_Riders%27,_leaving_Tampa_for_Santiago,_by_Singley,_B._L._(Benjamin_Lloyd).jpg"
+}

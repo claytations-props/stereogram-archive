@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6715.json",
+ "name": "City of Tampa, Florida, by Field, J. C., b. 1845",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6714.jpg",
+ "identifier": "STA-6715",
+ "creator": {
+  "@type": "Person",
+  "name": "Field, J. C."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Tampa, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:City_of_Tampa,_Florida,_by_Field,_J._C.,_b._1845.jpg"
+}

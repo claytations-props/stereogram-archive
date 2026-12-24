@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6667.json",
+ "name": "Smugglers Cave, Mount Mansfield, by E. R. Ober",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6666.jpg",
+ "identifier": "STA-6667",
+ "creator": {
+  "@type": "Person",
+  "name": "E. R. Ober"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mount Mansfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Smugglers_Cave,_Mount_Mansfield,_by_E._R._Ober.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6730.json",
+ "name": "The City Hotel, by Field, J. C., b. 1845",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6729.jpg",
+ "identifier": "STA-6730",
+ "creator": {
+  "@type": "Person",
+  "name": "Field, J. C."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_City_Hotel,_by_Field,_J._C.,_b._1845.jpg"
+}

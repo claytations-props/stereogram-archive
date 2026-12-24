@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6739.json",
+ "name": "H.S. Romingen residence; with compliments of Henry S. Romingen and wife, by J. T. Schaub",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6738.jpg",
+ "identifier": "STA-6739",
+ "creator": {
+  "@type": "Person",
+  "name": "J. T. Schaub"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:H.S._Romingen_residence;_with_compliments_of_Henry_S._Romingen_and_wife,_by_J._T._Schaub.jpg"
+}

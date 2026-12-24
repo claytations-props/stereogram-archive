@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6682.json",
+ "name": "Old Court House, where Daniel Webster made his first argument, by F. J. Moulton & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6681.jpg",
+ "identifier": "STA-6682",
+ "creator": {
+  "@type": "Person",
+  "name": "F. J. Moulton & Co."
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Plymouth, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Old_Court_House,_where_Daniel_Webster_made_his_first_argument,_by_F._J._Moulton_%26_Co..jpg"
+}

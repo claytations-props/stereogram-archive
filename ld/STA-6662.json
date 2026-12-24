@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6662.json",
+ "name": "Mount Mansfield, from the residence of Timothy Burdick, Esq., Underhill, by T. G. Richardson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6661.jpg",
+ "identifier": "STA-6662",
+ "creator": {
+  "@type": "Person",
+  "name": "T. G. Richardson"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Underhill, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mount_Mansfield,_from_the_residence_of_Timothy_Burdick,_Esq.,_Underhill,_by_T._G._Richardson.jpg"
+}

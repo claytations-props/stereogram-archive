@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6665.json",
+ "name": "Rock & Nose, Mt. Mansfield, by Jr. J.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6664.jpg",
+ "identifier": "STA-6665",
+ "creator": {
+  "@type": "Person",
+  "name": "Jr. J."
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mount Mansfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rock_%26_Nose,_Mt._Mansfield,_by_Jr._J..jpg"
+}

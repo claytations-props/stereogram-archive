@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6674.json",
+ "name": "View of the Nose from the path leading to the Chin, by John B. Heywood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6673.jpg",
+ "identifier": "STA-6674",
+ "creator": {
+  "@type": "Person",
+  "name": "John B. Heywood"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mount Mansfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_the_Nose_from_the_path_leading_to_the_Chin,_by_John_B._Heywood.jpg"
+}

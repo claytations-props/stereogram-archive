@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6673.json",
+ "name": "View of cliff with Chelsea party, by John B. Heywood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6672.jpg",
+ "identifier": "STA-6673",
+ "creator": {
+  "@type": "Person",
+  "name": "John B. Heywood"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mount Mansfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_cliff_with_Chelsea_party,_by_John_B._Heywood.jpg"
+}

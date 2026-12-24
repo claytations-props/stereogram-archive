@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6670.json",
+ "name": "Summit House and Chin, from foot of Nose, by N. L. Merrill",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6669.jpg",
+ "identifier": "STA-6670",
+ "creator": {
+  "@type": "Person",
+  "name": "N. L. Merrill"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mount Mansfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Summit_House_and_Chin,_from_foot_of_Nose,_by_N._L._Merrill.jpg"
+}

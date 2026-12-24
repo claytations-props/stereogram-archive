@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6672.json",
+ "name": "View from Summit House, looking north, by John B. Heywood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6671.jpg",
+ "identifier": "STA-6672",
+ "creator": {
+  "@type": "Person",
+  "name": "John B. Heywood"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mount Mansfield, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_from_Summit_House,_looking_north,_by_John_B._Heywood.jpg"
+}

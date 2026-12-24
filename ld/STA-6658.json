@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6658.json",
+ "name": "Log school house, teacher and scholars, Underhill, Vt., near Mansfield Mt, by T. G. Richardson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6657.jpg",
+ "identifier": "STA-6658",
+ "creator": {
+  "@type": "Person",
+  "name": "T. G. Richardson"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Underhill, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Log_school_house,_teacher_and_scholars,_Underhill,_Vt.,_near_Mansfield_Mt,_by_T._G._Richardson.jpg"
+}

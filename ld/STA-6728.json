@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6728.json",
+ "name": "Street, Tallahassee, Fla. (view of Spanish-moss-covered trees)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6727.jpg",
+ "identifier": "STA-6728",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Tallahassee, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Street,_Tallahassee,_Fla._(view_of_Spanish-moss-covered_trees),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

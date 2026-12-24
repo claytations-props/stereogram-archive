@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6712.json",
+ "name": "Woman in buggy in front of Lewis W. Flanders residence",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6711.jpg",
+ "identifier": "STA-6712",
+ "dateCreated": "1859",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Norfolk County, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Woman_in_buggy_in_front_of_Lewis_W._Flanders_residence,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

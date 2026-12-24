@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6678.json",
+ "name": "Livermore Falls, Plymouth, N.H, by Kilburn Brothers 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6677.jpg",
+ "identifier": "STA-6678",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn Brothers"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Plymouth, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Livermore_Falls,_Plymouth,_N.H,_by_Kilburn_Brothers_2.jpg"
+}

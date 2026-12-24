@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6709.json",
+ "name": "View of a salesman(?) from the Excelsior straw Works in Medfield, holding a stack of hats and standing next to his wagon, by O. M. Perrigo",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6708.jpg",
+ "identifier": "STA-6709",
+ "creator": {
+  "@type": "Person",
+  "name": "O. M. Perrigo"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Medfield, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_salesman(%3F)_from_the_Excelsior_straw_Works_in_Medfield,_holding_a_stack_of_hats_and_standing_next_to_his_wagon,_by_O._M._Perrigo.jpg"
+}

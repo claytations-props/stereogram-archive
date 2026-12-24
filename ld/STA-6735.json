@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6735.json",
+ "name": "Brick buildings line the street, Hope, Indiana",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6734.jpg",
+ "identifier": "STA-6735",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Brick_buildings_line_the_street,_Hope,_Indiana,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

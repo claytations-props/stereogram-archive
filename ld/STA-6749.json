@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6749.json",
+ "name": "Moravian church under construction, by J. T. Schaub",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6748.jpg",
+ "identifier": "STA-6749",
+ "creator": {
+  "@type": "Person",
+  "name": "J. T. Schaub"
+ },
+ "dateCreated": "1875",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Moravian_church_under_construction,_by_J._T._Schaub.jpg"
+}

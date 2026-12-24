@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6748.json",
+ "name": "Men in front of L.J. Rominger's dry goods store, by J. T. Schaub",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6747.jpg",
+ "identifier": "STA-6748",
+ "creator": {
+  "@type": "Person",
+  "name": "J. T. Schaub"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Men_in_front_of_L.J._Rominger%27s_dry_goods_store,_by_J._T._Schaub.jpg"
+}

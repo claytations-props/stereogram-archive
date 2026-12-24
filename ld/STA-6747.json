@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6747.json",
+ "name": "Young ladies pleasure ground at seminary (NYPL b11707466-G90F189 013F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6746.jpg",
+ "identifier": "STA-6747",
+ "dateCreated": "1880",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Young_ladies_pleasure_ground_at_seminary_(NYPL_b11707466-G90F189_013F).tiff"
+}

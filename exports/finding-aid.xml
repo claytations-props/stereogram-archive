@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>6643</quantity>
+    <quantity>6743</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -12796,6 +12796,198 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6633.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6657">
+     <did>
+      <unitid>STA-6657</unitid>
+      <unittitle>Falls near Mt. Mansfield, by Kilburn Brothers</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6656.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6660">
+     <did>
+      <unitid>STA-6660</unitid>
+      <unittitle>Mansfield R. R. Bridge and rapids above, by Webster, J. N. (Joseph N.), 1838-1920</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6659.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6661">
+     <did>
+      <unitid>STA-6661</unitid>
+      <unittitle>Moss Glen Falls, by John B. Heywood</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6660.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6675">
+     <did>
+      <unitid>STA-6675</unitid>
+      <unittitle>Livermore Falls, Plymouth, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6674.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6676">
+     <did>
+      <unitid>STA-6676</unitid>
+      <unittitle>Livermore Falls, Plymouth, N.H, by Bierstadt Brothers 2</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6675.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6677">
+     <did>
+      <unitid>STA-6677</unitid>
+      <unittitle>Livermore Falls, Plymouth, N.H, by Kilburn Brothers</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6676.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6678">
+     <did>
+      <unitid>STA-6678</unitid>
+      <unittitle>Livermore Falls, Plymouth, N.H, by Kilburn Brothers 2</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6677.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6679">
+     <did>
+      <unitid>STA-6679</unitid>
+      <unittitle>Livermore Falls, Plymouth, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6678.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6680">
+     <did>
+      <unitid>STA-6680</unitid>
+      <unittitle>Livermore Falls, below the Bridge, Plymouth, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6679.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6681">
+     <did>
+      <unitid>STA-6681</unitid>
+      <unittitle>Livermore Falls, from under the Bridge, Plymouth, N.H, by Bierstadt Brothers</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6680.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6687">
+     <did>
+      <unitid>STA-6687</unitid>
+      <unittitle>Pemigewasset River, Plymouth, N.H, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6686.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6689">
+     <did>
+      <unitid>STA-6689</unitid>
+      <unittitle>General view of Silver Springs, Fla</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6688.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6690">
+     <did>
+      <unitid>STA-6690</unitid>
+      <unittitle>General view of Silver Springs, Fla, from Robert N. Dennis collection of stereoscopic views 4</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6689.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6692">
+     <did>
+      <unitid>STA-6692</unitid>
+      <unittitle>Junction, Silver Springs Run &amp; Oklawaha</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6691.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6693">
+     <did>
+      <unitid>STA-6693</unitid>
+      <unittitle>On Silver Springs Run, Fla</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6692.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6694">
+     <did>
+      <unitid>STA-6694</unitid>
+      <unittitle>Silver Spring River</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6693.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6695">
+     <did>
+      <unitid>STA-6695</unitid>
+      <unittitle>Silver Springs on the Oklawaha River, from Robert N. Dennis collection of stereoscopic views 4</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6694.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6696">
+     <did>
+      <unitid>STA-6696</unitid>
+      <unittitle>Silver Springs, Fla</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6695.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6698">
+     <did>
+      <unitid>STA-6698</unitid>
+      <unittitle>Silver Springs, general view</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6697.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6702">
+     <did>
+      <unitid>STA-6702</unitid>
+      <unittitle>Silver Springs Run</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6701.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6717">
+     <did>
+      <unitid>STA-6717</unitid>
+      <unittitle>Ferry boats across river, Tampa, Florida</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6716.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6723">
+     <did>
+      <unitid>STA-6723</unitid>
+      <unittitle>Landing of Steamers, Tampa City, Fla</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6722.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6729">
+     <did>
+      <unitid>STA-6729</unitid>
+      <unittitle>Tampa Bay, Florida, by Field, J. C., b. 1845</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6728.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6731">
+     <did>
+      <unitid>STA-6731</unitid>
+      <unittitle>View from Cedar Key, Fla</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6730.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -18679,6 +18871,118 @@
       <unittitle>Water Gap PA. Mt. Minsi, by Graves, Jesse A. (Jesse Albert)</unittitle>
       <unitdate normal="1869">1869</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6629.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6654">
+     <did>
+      <unitid>STA-6654</unitid>
+      <unittitle>Bingham's Rock, by John B. Heywood</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6653.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6655">
+     <did>
+      <unitid>STA-6655</unitid>
+      <unittitle>Cave in the lower Lip, by John B. Heywood</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6654.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6656">
+     <did>
+      <unitid>STA-6656</unitid>
+      <unittitle>Drift Rock</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6655.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6663">
+     <did>
+      <unitid>STA-6663</unitid>
+      <unittitle>Nearing the summit, Mt. Mansfield</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6662.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6664">
+     <did>
+      <unitid>STA-6664</unitid>
+      <unittitle>Nose, from Summint House, Mt. Mansfield</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6663.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6665">
+     <did>
+      <unitid>STA-6665</unitid>
+      <unittitle>Rock &amp; Nose, Mt. Mansfield, by Jr. J.</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6664.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6666">
+     <did>
+      <unitid>STA-6666</unitid>
+      <unittitle>Rock of Terror, Mt. Mansfield, Vt</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6665.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6667">
+     <did>
+      <unitid>STA-6667</unitid>
+      <unittitle>Smugglers Cave, Mount Mansfield, by E. R. Ober</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6666.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6668">
+     <did>
+      <unitid>STA-6668</unitid>
+      <unittitle>Smugglers Pass, Mount Mansfield, by E. R. Ober</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6667.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6669">
+     <did>
+      <unitid>STA-6669</unitid>
+      <unittitle>Summit House and Chin, from Nose, Mt. Mansfield, by Jr. J.</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6668.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6670">
+     <did>
+      <unitid>STA-6670</unitid>
+      <unittitle>Summit House and Chin, from foot of Nose, by N. L. Merrill</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6669.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6672">
+     <did>
+      <unitid>STA-6672</unitid>
+      <unittitle>View from Summit House, looking north, by John B. Heywood</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6671.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6673">
+     <did>
+      <unitid>STA-6673</unitid>
+      <unittitle>View of cliff with Chelsea party, by John B. Heywood</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6672.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6674">
+     <did>
+      <unitid>STA-6674</unitid>
+      <unittitle>View of the Nose from the path leading to the Chin, by John B. Heywood</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6673.jpg"/>
      </did>
     </c>
    </c>
@@ -42534,6 +42838,350 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6652.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6659">
+     <did>
+      <unitid>STA-6659</unitid>
+      <unittitle>Mansfield House and Mt</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6658.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6662">
+     <did>
+      <unitid>STA-6662</unitid>
+      <unittitle>Mount Mansfield, from the residence of Timothy Burdick, Esq., Underhill, by T. G. Richardson</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6661.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6682">
+     <did>
+      <unitid>STA-6682</unitid>
+      <unittitle>Old Court House, where Daniel Webster made his first argument, by F. J. Moulton &amp; Co.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6681.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6683">
+     <did>
+      <unitid>STA-6683</unitid>
+      <unittitle>Pemigewasset House, Plymouth, N.H, by Kilburn Brothers 2</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6682.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6684">
+     <did>
+      <unitid>STA-6684</unitid>
+      <unittitle>Pemigewasset House, Plymouth, N.H, by Kilburn Brothers 4</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6683.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6685">
+     <did>
+      <unitid>STA-6685</unitid>
+      <unittitle>Pemigewasset House, Plymouth, N.H, by Kilburn Brothers</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6684.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6686">
+     <did>
+      <unitid>STA-6686</unitid>
+      <unittitle>Pemigewasset House, Plymouth, N.H, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6685.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6688">
+     <did>
+      <unitid>STA-6688</unitid>
+      <unittitle>Plymouth, N.H., from South Mountain, by Pease, N. W. (Nathan W.), 1836-1918</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6687.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6699">
+     <did>
+      <unitid>STA-6699</unitid>
+      <unittitle>Silver Springs Run, Fla. Agnew's Turpentine Establishment. The Still</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6698.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6700">
+     <did>
+      <unitid>STA-6700</unitid>
+      <unittitle>Silver Springs Run, Fla. Agnew's Turpentine Manufactory. The Cooper Shop</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6699.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6701">
+     <did>
+      <unitid>STA-6701</unitid>
+      <unittitle>Silver Springs Run, Fla. Agnew's Turpentine Manufactory. The Store House</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6700.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6703">
+     <did>
+      <unitid>STA-6703</unitid>
+      <unittitle>Store in Sharon, by H. Ransom</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6702.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6705">
+     <did>
+      <unitid>STA-6705</unitid>
+      <unittitle>The Adams mansion, Quincy, Mass</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6704.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6706">
+     <did>
+      <unitid>STA-6706</unitid>
+      <unittitle>Unitarian church, by Jenney, J. A. (James A.)</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6705.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6707">
+     <did>
+      <unitid>STA-6707</unitid>
+      <unittitle>Universalist Church in Franklin</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6706.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6708">
+     <did>
+      <unitid>STA-6708</unitid>
+      <unittitle>View of Rising Sun Polish Factory and black lead works, Canton, Mass, by Edwin N. Peabody</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6707.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6710">
+     <did>
+      <unitid>STA-6710</unitid>
+      <unittitle>View of residential houses from above</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6709.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6714">
+     <did>
+      <unitid>STA-6714</unitid>
+      <unittitle>China tree in bloom in Tampa, Florida</unittitle>
+      <unitdate normal="1885">1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6713.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6715">
+     <did>
+      <unitid>STA-6715</unitid>
+      <unittitle>City of Tampa, Florida, by Field, J. C., b. 1845</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6714.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6716">
+     <did>
+      <unitid>STA-6716</unitid>
+      <unittitle>Eagle Pencil Co., Cedar Keys, Fla</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6715.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6719">
+     <did>
+      <unitid>STA-6719</unitid>
+      <unittitle>From our gallery, looking east, by Jonathan A. Walker</unittitle>
+      <unitdate normal="1880/1890">c. 1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6718.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6724">
+     <did>
+      <unitid>STA-6724</unitid>
+      <unittitle>Main Street, Tampa, Florida</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6723.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6727">
+     <did>
+      <unitid>STA-6727</unitid>
+      <unittitle>Slave quarters, Tallahassee, Florida</unittitle>
+      <unitdate normal="1876">1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6726.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6728">
+     <did>
+      <unitid>STA-6728</unitid>
+      <unittitle>Street, Tallahassee, Fla. (view of Spanish-moss-covered trees)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6727.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6730">
+     <did>
+      <unitid>STA-6730</unitid>
+      <unittitle>The City Hotel, by Field, J. C., b. 1845</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6729.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6732">
+     <did>
+      <unitid>STA-6732</unitid>
+      <unittitle>View of a donkey pulling a covered car near a market building in Tallahassee, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6731.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6734">
+     <did>
+      <unitid>STA-6734</unitid>
+      <unittitle>A garden, Hope, Indiana, by J. T. Schaub</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6733.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6735">
+     <did>
+      <unitid>STA-6735</unitid>
+      <unittitle>Brick buildings line the street, Hope, Indiana</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6734.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6736">
+     <did>
+      <unitid>STA-6736</unitid>
+      <unittitle>Brick yard where the new Moravian church is to be built, by J. T. Schaub</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6735.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6737">
+     <did>
+      <unitid>STA-6737</unitid>
+      <unittitle>Dr. Shapp's residence, Hope, Ind</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6736.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6738">
+     <did>
+      <unitid>STA-6738</unitid>
+      <unittitle>General view of Hope, Indiana, farm with plowed fields in the foreground, by J. T. Schaub</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6737.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6739">
+     <did>
+      <unitid>STA-6739</unitid>
+      <unittitle>H.S. Romingen residence; with compliments of Henry S. Romingen and wife, by J. T. Schaub</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6738.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6740">
+     <did>
+      <unitid>STA-6740</unitid>
+      <unittitle>Hope, Ind., J.G. Romingen residence, South Main Street</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6739.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6741">
+     <did>
+      <unitid>STA-6741</unitid>
+      <unittitle>Hope, Ind. Moravian Church</unittitle>
+      <unitdate normal="1879">1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6740.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6742">
+     <did>
+      <unitid>STA-6742</unitid>
+      <unittitle>Hope, Indiana, Moravian church and parsonage, Sth Main Street, from Y.L. Seminary</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6741.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6743">
+     <did>
+      <unitid>STA-6743</unitid>
+      <unittitle>Hope, Indiana</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6742.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6744">
+     <did>
+      <unitid>STA-6744</unitid>
+      <unittitle>House and business in Hope, Indiana, by J. T. Schaub</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6743.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6745">
+     <did>
+      <unitid>STA-6745</unitid>
+      <unittitle>House near commercial buildings, Hope, Indiana</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6744.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6746">
+     <did>
+      <unitid>STA-6746</unitid>
+      <unittitle>Young Ladies's Seminary, Hope, Indiana (NYPL b11707466-G90F189 012F)</unittitle>
+      <unitdate normal="1880">1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6745.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6749">
+     <did>
+      <unitid>STA-6749</unitid>
+      <unittitle>Moravian church under construction, by J. T. Schaub</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6748.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6750">
+     <did>
+      <unitid>STA-6750</unitid>
+      <unittitle>Moravian parsonage, Hope, Ind</unittitle>
+      <unitdate normal="1874/1884">c. 1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6749.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6752">
+     <did>
+      <unitid>STA-6752</unitid>
+      <unittitle>Pomeroy's buildings and opera hall, Hope, Ind</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6751.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6753">
+     <did>
+      <unitid>STA-6753</unitid>
+      <unittitle>Rominger Bros. clothing store and other commercial buildings, Hope, Indiana</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6752.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -43665,6 +44313,30 @@
       <unittitle>Civil war mounument in Clinton, decorated with garlands, 2 girls sitting on fence in foreground, by George C. Goodale</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6156.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6718">
+     <did>
+      <unitid>STA-6718</unitid>
+      <unittitle>Fort Brook(e), by Field, J. C., b. 1845</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6717.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6725">
+     <did>
+      <unitid>STA-6725</unitid>
+      <unittitle>Roosevelt's 'Rough Riders', leaving Tampa for Santiago, by Singley, B. L. (Benjamin Lloyd)</unittitle>
+      <unitdate normal="1898">1898</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6724.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6726">
+     <did>
+      <unitid>STA-6726</unitid>
+      <unittitle>Ruins of Fort McRae</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6725.jpg"/>
      </did>
     </c>
    </c>
@@ -47643,6 +48315,110 @@
       <unittitle>Group and their tents on rocky beach, at or near East Weymouth, by G. W. Tirrell</unittitle>
       <unitdate normal="1859">1859</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6641.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6658">
+     <did>
+      <unitid>STA-6658</unitid>
+      <unittitle>Log school house, teacher and scholars, Underhill, Vt., near Mansfield Mt, by T. G. Richardson</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6657.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6671">
+     <did>
+      <unitid>STA-6671</unitid>
+      <unittitle>Tip Top, Mt. Mansfield</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6670.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6691">
+     <did>
+      <unitid>STA-6691</unitid>
+      <unittitle>Group of sightseers in Silver Springs, Fla</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6690.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6697">
+     <did>
+      <unitid>STA-6697</unitid>
+      <unittitle>Silver Springs, Fla. Spearing fish</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6696.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6704">
+     <did>
+      <unitid>STA-6704</unitid>
+      <unittitle>Students gathered in front of Dedham high school</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6703.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6709">
+     <did>
+      <unitid>STA-6709</unitid>
+      <unittitle>View of a salesman(?) from the Excelsior straw Works in Medfield, holding a stack of hats and standing next to his wagon, by O. M. Perrigo</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6708.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6712">
+     <did>
+      <unitid>STA-6712</unitid>
+      <unittitle>Woman in buggy in front of Lewis W. Flanders residence</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6711.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6720">
+     <did>
+      <unitid>STA-6720</unitid>
+      <unittitle>Horse Trading, Monticello, Fla</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6719.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6721">
+     <did>
+      <unitid>STA-6721</unitid>
+      <unittitle>Horse trading</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6720.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6733">
+     <did>
+      <unitid>STA-6733</unitid>
+      <unittitle>View of men sitting on ox cart, Monticello, Florida</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6732.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6747">
+     <did>
+      <unitid>STA-6747</unitid>
+      <unittitle>Young ladies pleasure ground at seminary (NYPL b11707466-G90F189 013F)</unittitle>
+      <unitdate normal="1880">1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6746.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6748">
+     <did>
+      <unitid>STA-6748</unitid>
+      <unittitle>Men in front of L.J. Rominger's dry goods store, by J. T. Schaub</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6747.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6751">
+     <did>
+      <unitid>STA-6751</unitid>
+      <unittitle>People gathered at a park, wagons and buggies near picket fence, by J. T. Schaub</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6750.jpg"/>
      </did>
     </c>
    </c>
@@ -53200,6 +53976,30 @@
       <unittitle>Ice work, photographed April 8, 1869, Wilmot, N.H, by John Bachelder</unittitle>
       <unitdate normal="1869">1869</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6584.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6711">
+     <did>
+      <unitid>STA-6711</unitid>
+      <unittitle>Wm. Hawes in front of jewelry store with intricate clock, by Edwin N. Peabody</unittitle>
+      <unitdate normal="1859">1859</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6710.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6713">
+     <did>
+      <unitid>STA-6713</unitid>
+      <unittitle>(Herd of goats on a farm) near Tallahassee, Fla</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6712.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6722">
+     <did>
+      <unitid>STA-6722</unitid>
+      <unittitle>Indian mound, Cedar Key, Fla</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6721.jpg"/>
      </did>
     </c>
    </c>

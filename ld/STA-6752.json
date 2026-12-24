@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6752.json",
+ "name": "Pomeroy's buildings and opera hall, Hope, Ind",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6751.jpg",
+ "identifier": "STA-6752",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pomeroy%27s_buildings_and_opera_hall,_Hope,_Ind,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
