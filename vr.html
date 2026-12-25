@@ -165,6 +165,13 @@ function updateLanding(){
   document.getElementById('landTitle').textContent=d.t;
   document.getElementById('landMeta').textContent=d.id+' · '+d.p+' · '+d.y;
   document.getElementById('landSet').textContent=(uiState==='browse'?'Opens browsing: ':'Opens at: ')+(curSet?curSet.label:'')+' · Card '+(curPos+1)+' of '+(curSet?curSet.indices.length:0);
+  /* Round 31: the Enter VR button named neither the card nor the
+     shelves it opens on (round 30 left it unbundled) — the landing
+     text beside it says, but a screen reader landing on the button
+     heard only "Enter VR". It names its destination the way the
+     landSet line does: the card while reading, the set while
+     browsing. Visible text is unchanged. */
+  document.getElementById('enterVrBtn').setAttribute('aria-label',uiState==='browse'?('Enter VR browsing '+(curSet?curSet.label:'the shelves')):('Enter VR on '+d.t));
 }
 function showLanding(){landingActive=true;landingEl.hidden=false;vrBtn.style.display='none';updateStatus();updateLanding();}
 function hideLanding(){landingActive=false;landingEl.hidden=true;}
