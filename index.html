@@ -991,6 +991,14 @@ function showCurrent(keepMode){
     a one-item list keeps the generic name on its disabled arrows. */
  if(currentList.length>1){const L=currentList.length;document.getElementById("prevB").setAttribute("aria-label","Previous item: "+currentList[(vi-1+L)%L].title);document.getElementById("nextB").setAttribute("aria-label","Next item: "+currentList[(vi+1)%L].title);}
  else{document.getElementById("prevB").setAttribute("aria-label","Previous item");document.getElementById("nextB").setAttribute("aria-label","Next item");}
+ /* Round 31: the ten-item jumps were the last viewer controls naming
+    no destination — the step arrows learned theirs in round 30, so a
+    screen reader jumping ten still learned the card only after
+    landing on it. Each jump names the card it lands on (wrapping, as
+    applyStep does); a list of ten or fewer keeps the generic name on
+    its disabled jumps. */
+ if(currentList.length>10){const L=currentList.length;document.getElementById("vPrev10").setAttribute("aria-label","Jump back ten items to: "+currentList[(vi-10+L)%L].title);document.getElementById("vNext10").setAttribute("aria-label","Jump forward ten items to: "+currentList[(vi+10)%L].title);}
+ else{document.getElementById("vPrev10").setAttribute("aria-label","Jump back ten items");document.getElementById("vNext10").setAttribute("aria-label","Jump forward ten items");}
  setMode(keepMode?mode:"pair");
  getRecord(b.id).then(rec=>{
   if(tk!==viewToken||!rec)return;
