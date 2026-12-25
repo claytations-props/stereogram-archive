@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6807.json",
+ "name": "Winding path leads to church set among trees, by J. T. Schaub",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6806.jpg",
+ "identifier": "STA-6807",
+ "creator": {
+  "@type": "Person",
+  "name": "J. T. Schaub"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Winding_path_leads_to_church_set_among_trees,_by_J._T._Schaub.jpg"
+}

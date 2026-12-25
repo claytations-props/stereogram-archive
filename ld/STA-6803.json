@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6803.json",
+ "name": "View of the Monadnock House, by I. F. Alger",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6802.jpg",
+ "identifier": "STA-6803",
+ "creator": {
+  "@type": "Person",
+  "name": "I. F. Alger"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Winchendon, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_the_Monadnock_House,_by_I._F._Alger.jpg"
+}

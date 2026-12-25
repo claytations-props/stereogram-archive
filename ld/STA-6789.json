@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6789.json",
+ "name": "From Central Street, by Jr. A.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6788.jpg",
+ "identifier": "STA-6789",
+ "creator": {
+  "@type": "Person",
+  "name": "Jr. A."
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Winchendon, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:From_Central_Street,_by_Jr._A..jpg"
+}

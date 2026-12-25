@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6782.json",
+ "name": "Balancing Rock, near Manitou, Col. (Estimated weight 300 tons. Four miles from Colorado Springs.), by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6781.jpg",
+ "identifier": "STA-6782",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manitou, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Balancing_Rock,_near_Manitou,_Col._(Estimated_weight_300_tons._Four_miles_from_Colorado_Springs.),_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

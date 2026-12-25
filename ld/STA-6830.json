@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6830.json",
+ "name": "Chew's house, Germantown. (Around this house the battle of Germantown was fought in the Revolution.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6829.jpg",
+ "identifier": "STA-6830",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Chew%27s_house,_Germantown._(Around_this_house_the_battle_of_Germantown_was_fought_in_the_Revolution.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

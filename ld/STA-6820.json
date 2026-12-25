@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6820.json",
+ "name": "View of a carriage in front of a house, by W. L. Sutton",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6819.jpg",
+ "identifier": "STA-6820",
+ "creator": {
+  "@type": "Person",
+  "name": "W. L. Sutton"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hornellsville, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_carriage_in_front_of_a_house,_by_W._L._Sutton.jpg"
+}

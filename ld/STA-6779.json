@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6779.json",
+ "name": "Wolfeboro Village, by E. T. Brigham",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6778.jpg",
+ "identifier": "STA-6779",
+ "creator": {
+  "@type": "Person",
+  "name": "E. T. Brigham"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wolfeboro, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Wolfeboro_Village,_by_E._T._Brigham.jpg"
+}

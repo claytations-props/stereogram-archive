@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6832.json",
+ "name": "Country house reflected in the water, by McMullin, S. (Samuel)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6831.jpg",
+ "identifier": "STA-6832",
+ "creator": {
+  "@type": "Person",
+  "name": "McMullin, S. (Samuel)"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Country_house_reflected_in_the_water,_by_McMullin,_S._(Samuel).jpg"
+}

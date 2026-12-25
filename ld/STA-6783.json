@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6783.json",
+ "name": "Buena Vista Drive, by Thurlow, J., 1831-1878",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6782.jpg",
+ "identifier": "STA-6783",
+ "creator": {
+  "@type": "Person",
+  "name": "Thurlow, J."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "El Paso County, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Buena_Vista_Drive,_by_Thurlow,_J.,_1831-1878.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6768.json",
+ "name": "Council Chamber, Wentworth Mansion, New Castle, N.H, by Davis Bros. 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6767.jpg",
+ "identifier": "STA-6768",
+ "creator": {
+  "@type": "Person",
+  "name": "Davis Bros."
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Castle, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Council_Chamber,_Wentworth_Mansion,_New_Castle,_N.H,_by_Davis_Bros._2.jpg"
+}

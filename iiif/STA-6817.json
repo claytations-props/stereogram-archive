@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6817.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Seventh annual parade, Hornellsville Fire Department. Canisteo St., during march, by W. L. Sutton"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "W. L. Sutton"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1869"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Hornellsville, New York"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6817.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6817/canvas/1",
+   "type": "Canvas",
+   "width": 1514,
+   "height": 673,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6817/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6817/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6816.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1514,
+        "height": 673,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Seventh_annual_parade%2C_Hornellsville_Fire_Department._Canisteo_St.%2C_during_march%2C_by_W._L._Sutton.jpg/1920px-Seventh_annual_parade%2C_Hornellsville_Fire_Department._Canisteo_St.%2C_during_march%2C_by_W._L._Sutton.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6817/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

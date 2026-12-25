@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6824.json",
+ "name": "View of the Erie Railroad yard, by W. L. Sutton",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6823.jpg",
+ "identifier": "STA-6824",
+ "creator": {
+  "@type": "Person",
+  "name": "W. L. Sutton"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hornellsville, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_the_Erie_Railroad_yard,_by_W._L._Sutton.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6776.json",
+ "name": "Residence of P.B. Manning, Wolfeboro, N.H, by E. T. Brigham",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6775.jpg",
+ "identifier": "STA-6776",
+ "creator": {
+  "@type": "Person",
+  "name": "E. T. Brigham"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wolfeboro, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_P.B._Manning,_Wolfeboro,_N.H,_by_E._T._Brigham.jpg"
+}

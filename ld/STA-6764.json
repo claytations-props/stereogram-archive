@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6764.json",
+ "name": "Scenes at Las Vegas hot springs, New Mexico, by Continent Stereoscopic Company 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6763.jpg",
+ "identifier": "STA-6764",
+ "creator": {
+  "@type": "Person",
+  "name": "Continent Stereoscopic Company"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Las Vegas, New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Scenes_at_Las_Vegas_hot_springs,_New_Mexico,_by_Continent_Stereoscopic_Company_2.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6761.json",
+ "name": "Raton from the west",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6760.jpg",
+ "identifier": "STA-6761",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Raton, New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Raton_from_the_west,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

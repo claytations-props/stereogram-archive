@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6793.json",
+ "name": "Students of the Town House Singing School on stage, by I. F. Alger",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6792.jpg",
+ "identifier": "STA-6793",
+ "creator": {
+  "@type": "Person",
+  "name": "I. F. Alger"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Winchendon, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Students_of_the_Town_House_Singing_School_on_stage,_by_I._F._Alger.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6765.json",
+ "name": "View of an award medal, surrounded by a wreath, by Wittick, Ben, 1845-1903",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6764.jpg",
+ "identifier": "STA-6765",
+ "creator": {
+  "@type": "Person",
+  "name": "Wittick, Ben"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_an_award_medal,_surrounded_by_a_wreath,_by_Wittick,_Ben,_1845-1903.jpg"
+}

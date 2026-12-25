@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6839.json",
+ "name": "Germantown, Philadelphia, by Newell, R., d. 1897 3",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6838.jpg",
+ "identifier": "STA-6839",
+ "creator": {
+  "@type": "Person",
+  "name": "Newell, R."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Germantown,_Philadelphia,_by_Newell,_R.,_d._1897_3.jpg"
+}

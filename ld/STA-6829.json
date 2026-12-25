@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6829.json",
+ "name": "A mill-dam, Frankford Creek, (Pa.) Scornful of a check, it leaps the mill-dam and wantons in the pelby gulf below",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6828.jpg",
+ "identifier": "STA-6829",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Frankford Creek, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_mill-dam,_Frankford_Creek,_(Pa.)_Scornful_of_a_check,_it_leaps_the_mill-dam_and_wantons_in_the_pelby_gulf_below,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

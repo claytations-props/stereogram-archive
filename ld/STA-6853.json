@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6853.json",
+ "name": "View on Pennipack (Pennypack) Creek, Philadelphia, by R. Newell & Sons",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6852.jpg",
+ "identifier": "STA-6853",
+ "creator": {
+  "@type": "Person",
+  "name": "R. Newell & Sons"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_on_Pennipack_(Pennypack)_Creek,_Philadelphia,_by_R._Newell_%26_Sons.jpg"
+}

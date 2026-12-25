@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6780.json",
+ "name": "Wolfeboro looking west from Pavilion, by E. T. Brigham",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6779.jpg",
+ "identifier": "STA-6780",
+ "creator": {
+  "@type": "Person",
+  "name": "E. T. Brigham"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Wolfeboro, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Wolfeboro_looking_west_from_Pavilion,_by_E._T._Brigham.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6819.json",
+ "name": "Seventh annual parade, Hornellsville Fire Department. Corner of Main and Center Sts, by W. L. Sutton 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6818.jpg",
+ "identifier": "STA-6819",
+ "creator": {
+  "@type": "Person",
+  "name": "W. L. Sutton"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hornellsville, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Seventh_annual_parade,_Hornellsville_Fire_Department._Corner_of_Main_and_Center_Sts,_by_W._L._Sutton_2.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6808.json",
+ "name": "Workers and buggies in front of buggy shop, by J. T. Schaub",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6807.jpg",
+ "identifier": "STA-6808",
+ "creator": {
+  "@type": "Person",
+  "name": "J. T. Schaub"
+ },
+ "dateCreated": "1880",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hope, Indiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Workers_and_buggies_in_front_of_buggy_shop,_by_J._T._Schaub.jpg"
+}

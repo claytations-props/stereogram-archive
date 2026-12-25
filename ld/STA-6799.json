@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6799.json",
+ "name": "Winchendon, Mass (NYPL b11707551-G90F288 016F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6798.jpg",
+ "identifier": "STA-6799",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Winchendon, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Winchendon,_Mass_(NYPL_b11707551-G90F288_016F).tiff"
+}

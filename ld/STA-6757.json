@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6757.json",
+ "name": "Las Vegas, by F. E. Evans",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6756.jpg",
+ "identifier": "STA-6757",
+ "creator": {
+  "@type": "Person",
+  "name": "F. E. Evans"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Las Vegas, New Mexico"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Las_Vegas,_by_F._E._Evans.jpg"
+}
