@@ -607,6 +607,12 @@ function drawCaption(d){
      every card change. */
   document.title=d.id+' \u00b7 '+d.t+' \u2014 The VR Parlor';
   try{history.replaceState(null,'','#'+d.id)}catch(e){}
+  /* Round 31: the flat nav destinations (previous/next card, the
+     ten-card jumps) are read off curPos, and this is the funnel
+     every card change passes through — syncing here keeps them
+     naming the cards beside the one on display, including after a
+     set switch that lands on the same card. */
+  syncFlatWallButtons();
   updateLanding();
 }
 
@@ -1564,8 +1570,22 @@ function syncFlatWallButtons(){
      never disagree with the state. */
   document.getElementById('prevBtn').textContent=browsing?'‹ Prev page':'‹ Prev card';
   document.getElementById('nextBtn').textContent=browsing?'Next page ›':'Next card ›';
-  document.getElementById('prev10Btn').setAttribute('aria-label',browsing?'First wall page':'Jump back 10 cards');
-  document.getElementById('next10Btn').setAttribute('aria-label',browsing?'Last wall page':'Jump forward 10 cards');
+  /* Round 31: the flat row named the action in force (round 23) but
+     no destination — a screen reader stepping cards heard "Prev
+     card" / "Next card" and learned the card after landing on it,
+     the fault the gallery step arrows shed in round 30, and paging
+     the wall heard no page number at all. Each button names where
+     it lands: the card while reading (wrapping, as navShow does),
+     the wall page while browsing. Spent buttons keep the generic
+     name. drawCaption calls this sync on every card change, so the
+     destinations can never lag the card on display. */
+  const titleAt=p=>{if(!total)return '';const d=DATA[curSet.indices[((p%total)+total)%total]];return d?d.t:'';};
+  const prevT=browsing?'':titleAt(curPos-1),nextT=browsing?'':titleAt(curPos+1);
+  const prev10T=browsing?'':titleAt(curPos-10),next10T=browsing?'':titleAt(curPos+10);
+  document.getElementById('prevBtn').setAttribute('aria-label',browsing?(wallPage>0?'Previous wall page: page '+wallPage+' of '+pages:'Previous wall page'):(total>1&&prevT?'Previous card: '+prevT:'Previous card'));
+  document.getElementById('nextBtn').setAttribute('aria-label',browsing?(wallPage<pages-1?'Next wall page: page '+(wallPage+2)+' of '+pages:'Next wall page'):(total>1&&nextT?'Next card: '+nextT:'Next card'));
+  document.getElementById('prev10Btn').setAttribute('aria-label',browsing?('First wall page: page 1 of '+pages):(total>10&&prev10T?'Jump back 10 cards to: '+prev10T:'Jump back 10 cards'));
+  document.getElementById('next10Btn').setAttribute('aria-label',browsing?('Last wall page: page '+pages+' of '+pages):(total>10&&next10T?'Jump forward 10 cards to: '+next10T:'Jump forward 10 cards'));
   const kh=document.getElementById('kbdHint');
   if(kh)kh.textContent=browsing?'Arrow keys turn pages · Shift + Arrow jumps · Home / End first / last · / focuses Find':'Arrow keys step · Shift + Arrow jumps · Home / End first / last · / focuses Find';
 }
