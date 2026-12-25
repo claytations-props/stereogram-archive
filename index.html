@@ -417,7 +417,7 @@ All photographs are public domain or CC0, via Wikimedia Commons, from collection
     <button class="mode" data-m="wiggle" aria-pressed="false">Wiggle</button>
     <button class="mode" data-m="anaglyph" aria-pressed="false">Anaglyph</button>
     <a class="mode" id="vParlor" href="vr.html">VR Parlor</a>
-    <a class="mode" href="https://blog.vrparlor.com/" target="_blank" rel="noopener">Research Notes</a>
+    <a class="mode" href="https://blog.vrparlor.com/" target="_blank" rel="noopener" aria-label="Research Notes (opens in a new tab)">Research Notes</a>
   </div>
   <p class="modehint" id="vModeHint" role="status"></p>
   <p class="kbdhint">Arrow keys step &middot; Shift + Arrow jumps 10 &middot; Home / End first / last &middot; F full screen &middot; Esc close</p>
@@ -591,7 +591,11 @@ function buildAid(){
     VR" link, so a screen reader's link list was a column of the same
     words with no shelf named. Each link names its collection or
     series now; the visible text is unchanged. */
- const vrA=(key,label)=>` · <a href="vr.html?set=${encodeURIComponent(key)}" target="_blank" rel="noopener" aria-label="Browse ${label.replace(/&/g,"&amp;").replace(/"/g,"&quot;")} in VR" onclick="event.stopPropagation()">Browse in VR</a>`;
+ /* Round 31: these links have opened a new tab since round 15
+    without saying so — a screen reader visitor got a fresh tab with
+    no warning and no word that the gallery stayed behind. The label
+    names the new tab now, as the viewer's source links do. */
+ const vrA=(key,label)=>` · <a href="vr.html?set=${encodeURIComponent(key)}" target="_blank" rel="noopener" aria-label="Browse ${label.replace(/&/g,"&amp;").replace(/"/g,"&quot;")} in VR (opens in a new tab)" onclick="event.stopPropagation()">Browse in VR</a>`;
  const mk=(label,n,span,fn,on,vrKey)=>{const r=document.createElement("div");r.className="arow"+(on?" on":"");r.tabIndex=0;r.setAttribute("role","button");r.setAttribute("aria-pressed",on?"true":"false");r.innerHTML=`<span>${label}</span><span class="n">${n} ${n===1?"item":"items"} · ${span}${vrKey?vrA(vrKey,label):""}</span>`;r.onclick=fn;r.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();fn()}};cl.appendChild(r);return r};
  const span=a=>{const lo=Math.min(...a.map(d=>d.sy)),hi=Math.max(...a.map(d=>d.sy));return lo===hi?""+lo:lo+"–"+hi};
  mk("All holdings",DATA.length,span(DATA),()=>{state.coll="all";cl.querySelectorAll(".arow").forEach((r,i)=>r.classList.toggle("on",i===0));setCat("all")},true,"all");
