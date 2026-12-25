@@ -398631,9 +398631,9 @@
  {
   "title": "Mesilla, by Brown, William Henry, 1928- 2",
   "place": "Mesilla, New Mexico",
-  "year": "1928",
-  "sy": 1928,
-  "era": "late",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
   "cats": [
    "cities"
   ],
@@ -398682,9 +398682,9 @@
   "collection_name": null,
   "publisher": null,
   "creator": "Brown, William Henry",
-  "date_edtf": "1928",
-  "date_start": 1928,
-  "date_end": 1928,
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
   "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
  }
 ]
