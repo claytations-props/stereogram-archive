@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6886.json",
+ "name": "Placer Mining, Brown's Flat, Tuolumne County",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6885.jpg",
+ "identifier": "STA-6886",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Brown's Flat, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Placer_Mining,_Brown%27s_Flat,_Tuolumne_County,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

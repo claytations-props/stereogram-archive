@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6938.json",
+ "name": "Main Street, Meridith, N.H, by Colby, C. H., 1850-1895",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6937.jpg",
+ "identifier": "STA-6938",
+ "creator": {
+  "@type": "Person",
+  "name": "Colby, C. H."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Meredith, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Main_Street,_Meridith,_N.H,_by_Colby,_C._H.,_1850-1895.jpg"
+}

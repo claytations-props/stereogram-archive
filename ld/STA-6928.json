@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6928.json",
+ "name": "Men in street looking at scene of fire and ice on trees, by Storrs, J. W. (John W.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6927.jpg",
+ "identifier": "STA-6928",
+ "creator": {
+  "@type": "Person",
+  "name": "Storrs, J. W. (John W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Birmingham, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Men_in_street_looking_at_scene_of_fire_and_ice_on_trees,_by_Storrs,_J._W._(John_W.).jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6920.json",
+ "name": "Derby Hill, n.e, by Storrs, J. W. (John W.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6919.jpg",
+ "identifier": "STA-6920",
+ "creator": {
+  "@type": "Person",
+  "name": "Storrs, J. W. (John W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Derby, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Derby_Hill,_n.e,_by_Storrs,_J._W._(John_W.).jpg"
+}

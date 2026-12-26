@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6950.json",
+ "name": "View of a home with mountain at the background, Tilton, N.H",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6949.jpg",
+ "identifier": "STA-6950",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Tilton, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_home_with_mountain_at_the_background,_Tilton,_N.H,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

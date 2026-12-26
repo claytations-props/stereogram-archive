@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6930.json",
+ "name": "View of Shelton, above the bridge, from Sugar St., Birmingham, Conn",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6929.jpg",
+ "identifier": "STA-6930",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Shelton, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Shelton,_above_the_bridge,_from_Sugar_St.,_Birmingham,_Conn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6890.json",
+ "name": "Placer Mining - Columbia, Tuolumne Co., Mining out a ranch",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6889.jpg",
+ "identifier": "STA-6890",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Columbia, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Placer_Mining_-_Columbia,_Tuolumne_Co.,_Mining_out_a_ranch,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

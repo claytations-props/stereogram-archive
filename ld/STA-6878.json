@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6878.json",
+ "name": "Hydraulic Mining, Cal, by Walker & Fargesteen",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6877.jpg",
+ "identifier": "STA-6878",
+ "creator": {
+  "@type": "Person",
+  "name": "Walker & Fargesteen"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hydraulic_Mining,_Cal,_by_Walker_%26_Fargesteen.jpg"
+}

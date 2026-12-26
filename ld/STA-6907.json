@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6907.json",
+ "name": "Panoramic view of Savannah, by Ryan, D. J., 1837-",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6906.jpg",
+ "identifier": "STA-6907",
+ "creator": {
+  "@type": "Person",
+  "name": "Ryan, D. J."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Savannah,_by_Ryan,_D._J.,_1837-.jpg"
+}

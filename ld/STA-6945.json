@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6945.json",
+ "name": "Trout Farm, Meridith, N.H, from Robert N. Dennis collection of stereoscopic views 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6944.jpg",
+ "identifier": "STA-6945",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Meredith, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Trout_Farm,_Meridith,_N.H,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg"
+}

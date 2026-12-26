@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6865.json",
+ "name": "Interior of Fort Sumter, 1863-65. (\"Madly disfigured but still in the ring.\"), by Cook, Geo. L. (George L.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6864.jpg",
+ "identifier": "STA-6865",
+ "creator": {
+  "@type": "Person",
+  "name": "Cook, Geo. L. (George L.)"
+ },
+ "dateCreated": "1863",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Charleston, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Interior_of_Fort_Sumter,_1863-65._(%22Madly_disfigured_but_still_in_the_ring.%22),_by_Cook,_Geo._L._(George_L.).jpg"
+}

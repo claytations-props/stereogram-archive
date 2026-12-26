@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6896.json",
+ "name": "Placer Mining in Columbia Gulch, general views of the Columbia Claim, Tuolumne County",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6895.jpg",
+ "identifier": "STA-6896",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Columbia, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Placer_Mining_in_Columbia_Gulch,_general_views_of_the_Columbia_Claim,_Tuolumne_County,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

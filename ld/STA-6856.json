@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6856.json",
+ "name": "Fort Moultrie, by Cook, Geo. L. (George L.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6855.jpg",
+ "identifier": "STA-6856",
+ "creator": {
+  "@type": "Person",
+  "name": "Cook, Geo. L. (George L.)"
+ },
+ "dateCreated": "1861",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Charleston, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fort_Moultrie,_by_Cook,_Geo._L._(George_L.).jpg"
+}

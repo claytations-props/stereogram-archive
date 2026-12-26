@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6929.json",
+ "name": "Men looking at smoking ruins after a fire, by Storrs, J. W. (John W.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6928.jpg",
+ "identifier": "STA-6929",
+ "creator": {
+  "@type": "Person",
+  "name": "Storrs, J. W. (John W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Birmingham, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Men_looking_at_smoking_ruins_after_a_fire,_by_Storrs,_J._W._(John_W.).jpg"
+}

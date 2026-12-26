@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6902.json",
+ "name": "Bird's eye view of Savannah, Ga, by Havens, O. Pierre, 1838-1912",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6901.jpg",
+ "identifier": "STA-6902",
+ "creator": {
+  "@type": "Person",
+  "name": "Havens, O. Pierre"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_Savannah,_Ga,_by_Havens,_O._Pierre,_1838-1912.jpg"
+}

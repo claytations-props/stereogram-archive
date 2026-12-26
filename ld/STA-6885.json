@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6885.json",
+ "name": "Placer Mining - Columbia, Tuolumne Co., from the top of the dump-box, from Robert N. Dennis collection of stereoscopic views 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6884.jpg",
+ "identifier": "STA-6885",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Columbia, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Placer_Mining_-_Columbia,_Tuolumne_Co.,_from_the_top_of_the_dump-box,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.png"
+}

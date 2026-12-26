@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6925.json",
+ "name": "Ice that formed on trees from water used to fight a fire, by Storrs, J. W. (John W.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6924.jpg",
+ "identifier": "STA-6925",
+ "creator": {
+  "@type": "Person",
+  "name": "Storrs, J. W. (John W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Birmingham, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ice_that_formed_on_trees_from_water_used_to_fight_a_fire,_by_Storrs,_J._W._(John_W.).jpg"
+}

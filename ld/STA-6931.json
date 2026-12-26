@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6931.json",
+ "name": "View of fire, by Storrs, J. W. (John W.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6930.jpg",
+ "identifier": "STA-6931",
+ "creator": {
+  "@type": "Person",
+  "name": "Storrs, J. W. (John W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Birmingham, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_fire,_by_Storrs,_J._W._(John_W.).jpg"
+}

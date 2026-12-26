@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6926.json",
+ "name": "Indian Well near Birmingham, by Storrs, J. W. (John W.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6925.jpg",
+ "identifier": "STA-6926",
+ "creator": {
+  "@type": "Person",
+  "name": "Storrs, J. W. (John W.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Birmingham, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Indian_Well_near_Birmingham,_by_Storrs,_J._W._(John_W.).jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6904.json",
+ "name": "Bird's eye view of Savannah, taken from the top of the Presbyterian Church, by Ryan, D. J., 1837-",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6903.jpg",
+ "identifier": "STA-6904",
+ "creator": {
+  "@type": "Person",
+  "name": "Ryan, D. J."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_Savannah,_taken_from_the_top_of_the_Presbyterian_Church,_by_Ryan,_D._J.,_1837-.jpg"
+}

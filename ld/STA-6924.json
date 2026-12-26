@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6924.json",
+ "name": "House on Anson Street, Birmingham, Conn",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6923.jpg",
+ "identifier": "STA-6924",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Birmingham, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:House_on_Anson_Street,_Birmingham,_Conn,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

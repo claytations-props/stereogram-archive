@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6872.json",
+ "name": "Flume and Catchwater below Big Canon Dam, North Bloomfield Gravel Mining Co., Nevada Co, by Watkins, Carleton E., 1829-1916",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6871.jpg",
+ "identifier": "STA-6872",
+ "creator": {
+  "@type": "Person",
+  "name": "Watkins, Carleton E."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "North Bloomfield, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Flume_and_Catchwater_below_Big_Canon_Dam,_North_Bloomfield_Gravel_Mining_Co.,_Nevada_Co,_by_Watkins,_Carleton_E.,_1829-1916.jpg"
+}

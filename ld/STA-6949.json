@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6949.json",
+ "name": "View of a home in Tilton, N.H, by F. J. Moulton",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6948.jpg",
+ "identifier": "STA-6949",
+ "creator": {
+  "@type": "Person",
+  "name": "F. J. Moulton"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Tilton, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_home_in_Tilton,_N.H,_by_F._J._Moulton.jpg"
+}

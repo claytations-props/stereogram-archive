@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6855.json",
+ "name": "Fort Johnson, James Island. Fort Sumpter (Sumter) in the distance, by Soule, John P., 1827-1904",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6854.jpg",
+ "identifier": "STA-6855",
+ "creator": {
+  "@type": "Person",
+  "name": "Soule, John P."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Charleston, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fort_Johnson,_James_Island._Fort_Sumpter_(Sumter)_in_the_distance,_by_Soule,_John_P.,_1827-1904.jpg"
+}

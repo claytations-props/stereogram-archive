@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6884.json",
+ "name": "Pipes that supply the water for hydraulic mining, by Lawrence & Houseworth",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6883.jpg",
+ "identifier": "STA-6884",
+ "creator": {
+  "@type": "Person",
+  "name": "Lawrence & Houseworth"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Pipes_that_supply_the_water_for_hydraulic_mining,_by_Lawrence_%26_Houseworth.jpg"
+}

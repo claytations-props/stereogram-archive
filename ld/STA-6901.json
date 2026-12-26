@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6901.json",
+ "name": "Bird's eye view of Bull Street, by Wilson, J. N. (Jerome Nelson), 1827-1897",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6900.jpg",
+ "identifier": "STA-6901",
+ "creator": {
+  "@type": "Person",
+  "name": "Wilson, J. N. (Jerome Nelson)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_of_Bull_Street,_by_Wilson,_J._N._(Jerome_Nelson),_1827-1897.jpg"
+}

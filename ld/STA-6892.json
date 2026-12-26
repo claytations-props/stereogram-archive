@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6892.json",
+ "name": "Placer Mining - In the Boulder Range, Columbia, Tuolomne Co",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6891.jpg",
+ "identifier": "STA-6892",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Columbia, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Placer_Mining_-_In_the_Boulder_Range,_Columbia,_Tuolomne_Co,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

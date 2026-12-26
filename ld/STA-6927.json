@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6927.json",
+ "name": "Main Street - Derby Center No. 42",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6926.jpg",
+ "identifier": "STA-6927",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Derby, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Main_Street_-_Derby_Center_No._42,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

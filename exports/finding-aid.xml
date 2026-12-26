@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>6843</quantity>
+    <quantity>6943</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -13114,6 +13114,54 @@
       <unittitle>View on Pennipack (Pennypack) Creek, Philadelphia, by R. Newell &amp; Sons</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6852.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6909">
+     <did>
+      <unitid>STA-6909</unitid>
+      <unittitle>View of river and ships, by Ryan, D. J., 1837-</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6908.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6920">
+     <did>
+      <unitid>STA-6920</unitid>
+      <unittitle>Derby Hill, n.e, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6919.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6926">
+     <did>
+      <unitid>STA-6926</unitid>
+      <unittitle>Indian Well near Birmingham, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6925.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6937">
+     <did>
+      <unitid>STA-6937</unitid>
+      <unittitle>Lake Village, New Hampshire</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6936.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6944">
+     <did>
+      <unitid>STA-6944</unitid>
+      <unittitle>Trout Farm, Meridith, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6943.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6945">
+     <did>
+      <unitid>STA-6945</unitid>
+      <unittitle>Trout Farm, Meridith, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6944.jpg"/>
      </did>
     </c>
    </c>
@@ -43902,6 +43950,334 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6851.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6898">
+     <did>
+      <unitid>STA-6898</unitid>
+      <unittitle>229 Pan. Meeting St. North, by Havens, O. Pierre, 1838-1912</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6897.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6899">
+     <did>
+      <unitid>STA-6899</unitid>
+      <unittitle>Bird's eye of Savannah, Ga, by Ryan, D. J., 1837-</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6898.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6900">
+     <did>
+      <unitid>STA-6900</unitid>
+      <unittitle>Bird's eye view of Bull Street, by Havens, O. Pierre, 1838-1912</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6899.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6901">
+     <did>
+      <unitid>STA-6901</unitid>
+      <unittitle>Bird's eye view of Bull Street, by Wilson, J. N. (Jerome Nelson), 1827-1897</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6900.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6902">
+     <did>
+      <unitid>STA-6902</unitid>
+      <unittitle>Bird's eye view of Savannah, Ga, by Havens, O. Pierre, 1838-1912</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6901.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6903">
+     <did>
+      <unitid>STA-6903</unitid>
+      <unittitle>Bird's eye view of Savannah, Georgia, by J. A. Palmer</unittitle>
+      <unitdate normal="1860/1870">1860–1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6902.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6904">
+     <did>
+      <unitid>STA-6904</unitid>
+      <unittitle>Bird's eye view of Savannah, taken from the top of the Presbyterian Church, by Ryan, D. J., 1837-</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6903.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6905">
+     <did>
+      <unitid>STA-6905</unitid>
+      <unittitle>Panoramic view (of Savannah), from Independent Presbyterian Church, looking north</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6904.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6906">
+     <did>
+      <unitid>STA-6906</unitid>
+      <unittitle>Panoramic view of Savannah, Ga, by Havens, O. Pierre, 1838-1912</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6905.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6907">
+     <did>
+      <unitid>STA-6907</unitid>
+      <unittitle>Panoramic view of Savannah, by Ryan, D. J., 1837-</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6906.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6908">
+     <did>
+      <unitid>STA-6908</unitid>
+      <unittitle>Panoramic view of city, looking north, by Wilson, J. N. (Jerome Nelson), 1827-1897</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6907.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6910">
+     <did>
+      <unitid>STA-6910</unitid>
+      <unittitle>Ansonia (town), Connecticut</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6909.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6911">
+     <did>
+      <unitid>STA-6911</unitid>
+      <unittitle>Ansonia from Birm.? (Mrs. Sanford's fence in foreground.)</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6910.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6912">
+     <did>
+      <unitid>STA-6912</unitid>
+      <unittitle>Back of Main St., Birmingham, Conn</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6911.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6913">
+     <did>
+      <unitid>STA-6913</unitid>
+      <unittitle>Birmingham, Conn., Water St</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6912.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6914">
+     <did>
+      <unitid>STA-6914</unitid>
+      <unittitle>Birmingham, Conn., Water St, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6913.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6915">
+     <did>
+      <unitid>STA-6915</unitid>
+      <unittitle>Birmingham from Derby Hill, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6914.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6916">
+     <did>
+      <unitid>STA-6916</unitid>
+      <unittitle>Church, by William E. Miller</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6915.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6917">
+     <did>
+      <unitid>STA-6917</unitid>
+      <unittitle>Cong. Church, Ansonia, Conn</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6916.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6918">
+     <did>
+      <unitid>STA-6918</unitid>
+      <unittitle>Congregational Church, Birmingham, Conn, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6917.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6919">
+     <did>
+      <unitid>STA-6919</unitid>
+      <unittitle>Depot, n.e, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6918.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6921">
+     <did>
+      <unitid>STA-6921</unitid>
+      <unittitle>Episcopal Church, Birmingham, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6920.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6922">
+     <did>
+      <unitid>STA-6922</unitid>
+      <unittitle>From Shelton east, Conn</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6921.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6923">
+     <did>
+      <unitid>STA-6923</unitid>
+      <unittitle>High school, Birmingham, Conn, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6922.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6924">
+     <did>
+      <unitid>STA-6924</unitid>
+      <unittitle>House on Anson Street, Birmingham, Conn</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6923.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6927">
+     <did>
+      <unitid>STA-6927</unitid>
+      <unittitle>Main Street - Derby Center No. 42</unittitle>
+      <unitdate normal="1880/1890">c. 1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6926.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6928">
+     <did>
+      <unitid>STA-6928</unitid>
+      <unittitle>Men in street looking at scene of fire and ice on trees, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6927.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6930">
+     <did>
+      <unitid>STA-6930</unitid>
+      <unittitle>View of Shelton, above the bridge, from Sugar St., Birmingham, Conn</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6929.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6932">
+     <did>
+      <unitid>STA-6932</unitid>
+      <unittitle>General view of Tilton, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6931.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6933">
+     <did>
+      <unitid>STA-6933</unitid>
+      <unittitle>Gilmanton Academy, Gilmanton, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6932.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6934">
+     <did>
+      <unitid>STA-6934</unitid>
+      <unittitle>Gilmanton Academy, Gilmanton, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6933.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6935">
+     <did>
+      <unitid>STA-6935</unitid>
+      <unittitle>Institution Buildings - Fall</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6934.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6936">
+     <did>
+      <unitid>STA-6936</unitid>
+      <unittitle>Laconia, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6935.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6938">
+     <did>
+      <unitid>STA-6938</unitid>
+      <unittitle>Main Street, Meridith, N.H, by Colby, C. H., 1850-1895</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6937.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6939">
+     <did>
+      <unitid>STA-6939</unitid>
+      <unittitle>Prospect House, Meridith, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6938.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6946">
+     <did>
+      <unitid>STA-6946</unitid>
+      <unittitle>Vew of homes in Laconia, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6945.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6949">
+     <did>
+      <unitid>STA-6949</unitid>
+      <unittitle>View of a home in Tilton, N.H, by F. J. Moulton</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6948.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6950">
+     <did>
+      <unitid>STA-6950</unitid>
+      <unittitle>View of a home with mountain at the background, Tilton, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6949.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6951">
+     <did>
+      <unitid>STA-6951</unitid>
+      <unittitle>B.C. &amp; M.R.R., Littleton, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6950.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6952">
+     <did>
+      <unitid>STA-6952</unitid>
+      <unittitle>Littleton, N.H. (General view.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6951.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6953">
+     <did>
+      <unitid>STA-6953</unitid>
+      <unittitle>Littleton, N.H. (View of a Bungalow.), by C. F. Richardson</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6952.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -45057,6 +45433,150 @@
       <unittitle>Ruins of Fort McRae</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6725.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6854">
+     <did>
+      <unitid>STA-6854</unitid>
+      <unittitle>East face of Fort Sumter, Charleston, S.C</unittitle>
+      <unitdate normal="1861">1861</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6853.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6855">
+     <did>
+      <unitid>STA-6855</unitid>
+      <unittitle>Fort Johnson, James Island. Fort Sumpter (Sumter) in the distance, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6854.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6856">
+     <did>
+      <unitid>STA-6856</unitid>
+      <unittitle>Fort Moultrie, by Cook, Geo. L. (George L.)</unittitle>
+      <unitdate normal="1861">1861</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6855.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6857">
+     <did>
+      <unitid>STA-6857</unitid>
+      <unittitle>Fort Sumpter (Sumter), sea face, looking north</unittitle>
+      <unitdate normal="1861">1861</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6856.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6858">
+     <did>
+      <unitid>STA-6858</unitid>
+      <unittitle>Fort Sumpter (Sumter). The interior</unittitle>
+      <unitdate normal="1861">1861</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6857.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6859">
+     <did>
+      <unitid>STA-6859</unitid>
+      <unittitle>Fort Sumpter (Sumter) from the Bar. Charleston, S.C, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6858.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6860">
+     <did>
+      <unitid>STA-6860</unitid>
+      <unittitle>Interior Fort Moultrie (?), 1869</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6859.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6861">
+     <did>
+      <unitid>STA-6861</unitid>
+      <unittitle>Interior of Fort Moultrie, Moultrieville in dist(ance), Charleston, S.C, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6860.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6862">
+     <did>
+      <unitid>STA-6862</unitid>
+      <unittitle>Interior of Fort Moultrie. Battery "B" and group of palmette trees in distance, Charleston, S.C, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6861.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6863">
+     <did>
+      <unitid>STA-6863</unitid>
+      <unittitle>Interior of Fort Sumpter (Sumter), showing gabions and bomb-proofs, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6862.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6864">
+     <did>
+      <unitid>STA-6864</unitid>
+      <unittitle>Interior of Fort Sumpter (Sumter). James Island in the distance, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6863.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6865">
+     <did>
+      <unitid>STA-6865</unitid>
+      <unittitle>Interior of Fort Sumter, 1863-65. ("Madly disfigured but still in the ring."), by Cook, Geo. L. (George L.)</unittitle>
+      <unitdate normal="1863">1863</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6864.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6866">
+     <did>
+      <unitid>STA-6866</unitid>
+      <unittitle>Interior view of Fort Sumter, taken April 1861, Charleston, S.C, by Anderson, Robert, 1805-1871</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6865.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6867">
+     <did>
+      <unitid>STA-6867</unitid>
+      <unittitle>Ruins of Fort Sumter, Charleston, S.C, by Ryan, D. J., 1837-</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6866.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6868">
+     <did>
+      <unitid>STA-6868</unitid>
+      <unittitle>Sea face of Fort Sumpter (Sumter), looking toward Morris Island, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6867.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6869">
+     <did>
+      <unitid>STA-6869</unitid>
+      <unittitle>Sea face of Fort Sumpter (Sumter), showing broken guns, shot, shell, etc., Charleston, S.C, by Soule, John P., 1827-1904</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6868.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6870">
+     <did>
+      <unitid>STA-6870</unitid>
+      <unittitle>The 30 lb. (...) parrot guns that shelled Charleston from Morris Island</unittitle>
+      <unitdate normal="1861">1861</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6869.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6871">
+     <did>
+      <unitid>STA-6871</unitid>
+      <unittitle>View of Fort Sumter, Charleston, S.C., from the east, by S. T. Souder</unittitle>
+      <unitdate normal="1861">1861</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6870.jpg"/>
      </did>
     </c>
    </c>
@@ -49187,6 +49707,46 @@
       <unittitle>Rural gardening, Philadelphia, Pa</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6847.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6874">
+     <did>
+      <unitid>STA-6874</unitid>
+      <unittitle>Group portrait of men posed on cars of mine railroad, by Hazeltine, M. M. (Martin M.), 1827-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6873.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6875">
+     <did>
+      <unitid>STA-6875</unitid>
+      <unittitle>Group portrait of men posed on cars of mine railroad, by Hazeltine, M. M. (Martin M.), 1827-1903 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6874.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6929">
+     <did>
+      <unitid>STA-6929</unitid>
+      <unittitle>Men looking at smoking ruins after a fire, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6928.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6947">
+     <did>
+      <unitid>STA-6947</unitid>
+      <unittitle>View of a family in Laconia, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6946.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6948">
+     <did>
+      <unitid>STA-6948</unitid>
+      <unittitle>View of a family in Laconia, N.H, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6947.jpg"/>
      </did>
     </c>
    </c>
@@ -54800,6 +55360,246 @@
       <unittitle>In the country, by R. Newell &amp; Sons</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6842.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6872">
+     <did>
+      <unitid>STA-6872</unitid>
+      <unittitle>Flume and Catchwater below Big Canon Dam, North Bloomfield Gravel Mining Co., Nevada Co, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6871.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6873">
+     <did>
+      <unitid>STA-6873</unitid>
+      <unittitle>Gold Bearing Pyramid, California</unittitle>
+      <unitdate normal="1865/1880">1865–1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6872.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6876">
+     <did>
+      <unitid>STA-6876</unitid>
+      <unittitle>Hydraulic Gold Mining, California, by Pond, C. L. (Charles L.)</unittitle>
+      <unitdate normal="1871/1878">1871–1878</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6875.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6877">
+     <did>
+      <unitid>STA-6877</unitid>
+      <unittitle>Hydraulic Mining, Cal, by Hazeltine, M. M. (Martin M.), 1827-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6876.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6878">
+     <did>
+      <unitid>STA-6878</unitid>
+      <unittitle>Hydraulic Mining, Cal, by Walker &amp; Fargesteen</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6877.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6879">
+     <did>
+      <unitid>STA-6879</unitid>
+      <unittitle>Hydraulic Mining, Gold Run C.P.R.R. Cal, by Reilly, John James, 1839-1894</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6878.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6880">
+     <did>
+      <unitid>STA-6880</unitid>
+      <unittitle>Hydraulic Mining, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6879.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6881">
+     <did>
+      <unitid>STA-6881</unitid>
+      <unittitle>Hydraulic mining, at Gold Run, Placer County, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6880.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6882">
+     <did>
+      <unitid>STA-6882</unitid>
+      <unittitle>Hydraulic mining in California</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6881.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6883">
+     <did>
+      <unitid>STA-6883</unitid>
+      <unittitle>Miner's Cabin, American River. (no. 617)</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6882.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6884">
+     <did>
+      <unitid>STA-6884</unitid>
+      <unittitle>Pipes that supply the water for hydraulic mining, by Lawrence &amp; Houseworth</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6883.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6885">
+     <did>
+      <unitid>STA-6885</unitid>
+      <unittitle>Placer Mining - Columbia, Tuolumne Co., from the top of the dump-box, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1868/1874">1868–1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6884.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6886">
+     <did>
+      <unitid>STA-6886</unitid>
+      <unittitle>Placer Mining, Brown's Flat, Tuolumne County</unittitle>
+      <unitdate normal="1863/1868">1863–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6885.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6887">
+     <did>
+      <unitid>STA-6887</unitid>
+      <unittitle>Placer Mining, Cal, by Hazeltine, M. M. (Martin M.), 1827-1903</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6886.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6888">
+     <did>
+      <unitid>STA-6888</unitid>
+      <unittitle>Placer Mining, Columbia, Tuolumne Co. The Columbia Claim</unittitle>
+      <unitdate normal="1863/1868">1863–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6887.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6889">
+     <did>
+      <unitid>STA-6889</unitid>
+      <unittitle>Placer Mining, panning out</unittitle>
+      <unitdate normal="1865/1876">1865–1876</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6888.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6890">
+     <did>
+      <unitid>STA-6890</unitid>
+      <unittitle>Placer Mining - Columbia, Tuolumne Co., Mining out a ranch</unittitle>
+      <unitdate normal="1868/1874">1868–1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6889.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6891">
+     <did>
+      <unitid>STA-6891</unitid>
+      <unittitle>Placer Mining - Columbia, Tuolumne Co., interior of the dump-box</unittitle>
+      <unitdate normal="1863/1868">1863–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6890.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6892">
+     <did>
+      <unitid>STA-6892</unitid>
+      <unittitle>Placer Mining - In the Boulder Range, Columbia, Tuolomne Co</unittitle>
+      <unitdate normal="1868/1874">1868–1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6891.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6893">
+     <did>
+      <unitid>STA-6893</unitid>
+      <unittitle>Placer Mining at Volcano, Amador County, The dump and sluice</unittitle>
+      <unitdate normal="1863/1868">1863–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6892.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6894">
+     <did>
+      <unitid>STA-6894</unitid>
+      <unittitle>Placer Mining at Volcano, Amador County</unittitle>
+      <unitdate normal="1863/1868">1863–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6893.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6895">
+     <did>
+      <unitid>STA-6895</unitid>
+      <unittitle>Placer Mining at Volcano, Amador County, working in the dump-box</unittitle>
+      <unitdate normal="1863/1868">1863–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6894.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6896">
+     <did>
+      <unitid>STA-6896</unitid>
+      <unittitle>Placer Mining in Columbia Gulch, general views of the Columbia Claim, Tuolumne County</unittitle>
+      <unitdate normal="1863/1868">1863–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6895.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6897">
+     <did>
+      <unitid>STA-6897</unitid>
+      <unittitle>Primitive mining, the old rocker. C.E. Watkins posing as miner, by Watkins, Carleton E., 1829-1916</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6896.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6925">
+     <did>
+      <unitid>STA-6925</unitid>
+      <unittitle>Ice that formed on trees from water used to fight a fire, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6924.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6931">
+     <did>
+      <unitid>STA-6931</unitid>
+      <unittitle>View of fire, by Storrs, J. W. (John W.)</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6930.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6940">
+     <did>
+      <unitid>STA-6940</unitid>
+      <unittitle>Railroad collision, Long Pond, New Hampton, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6939.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6941">
+     <did>
+      <unitid>STA-6941</unitid>
+      <unittitle>Railroad collision, Long Pond, New Hampton, N.H, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6940.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6942">
+     <did>
+      <unitid>STA-6942</unitid>
+      <unittitle>Railroad collision, Long Pond, New Hampton, N.H, from Robert N. Dennis collection of stereoscopic views 4</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6941.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6943">
+     <did>
+      <unitid>STA-6943</unitid>
+      <unittitle>Railroad collision, Long Pond, New Hampton, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6942.jpg"/>
      </did>
     </c>
    </c>

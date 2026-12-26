@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6866.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Interior view of Fort Sumter, taken April 1861, Charleston, S.C, by Anderson, Robert, 1805-1871"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Anderson, Robert"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1805-1871"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Charleston, South Carolina"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6866.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6866/canvas/1",
+   "type": "Canvas",
+   "width": 1416,
+   "height": 519,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6866/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6866/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6865.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1416,
+        "height": 519,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Interior_view_of_Fort_Sumter%2C_taken_April_1861%2C_Charleston%2C_S.C%2C_by_Anderson%2C_Robert%2C_1805-1871.jpg/1920px-Interior_view_of_Fort_Sumter%2C_taken_April_1861%2C_Charleston%2C_S.C%2C_by_Anderson%2C_Robert%2C_1805-1871.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6866/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

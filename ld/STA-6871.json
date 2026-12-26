@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6871.json",
+ "name": "View of Fort Sumter, Charleston, S.C., from the east, by S. T. Souder",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6870.jpg",
+ "identifier": "STA-6871",
+ "creator": {
+  "@type": "Person",
+  "name": "S. T. Souder"
+ },
+ "dateCreated": "1861",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Charleston, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Fort_Sumter,_Charleston,_S.C.,_from_the_east,_by_S._T._Souder.jpg"
+}

@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6901.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Bird's eye view of Bull Street, by Wilson, J. N. (Jerome Nelson), 1827-1897"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Wilson, J. N. (Jerome Nelson)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1827-1897"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Savannah, Georgia"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6901.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6901/canvas/1",
+   "type": "Canvas",
+   "width": 1642,
+   "height": 620,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6901/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6901/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6900.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1642,
+        "height": 620,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Bird%27s_eye_view_of_Bull_Street%2C_by_Wilson%2C_J._N._%28Jerome_Nelson%29%2C_1827-1897.jpg/1920px-Bird%27s_eye_view_of_Bull_Street%2C_by_Wilson%2C_J._N._%28Jerome_Nelson%29%2C_1827-1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6901/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
