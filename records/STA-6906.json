@@ -1,0 +1,69 @@
+{
+ "title": "Panoramic view of Savannah, Ga, by Havens, O. Pierre, 1838-1912",
+ "place": "Savannah, Georgia",
+ "year": "Undated",
+ "sy": 1900,
+ "era": "undated",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Panoramic_view_of_Savannah%2C_Ga%2C_by_Havens%2C_O._Pierre%2C_1838-1912.jpg/1920px-Panoramic_view_of_Savannah%2C_Ga%2C_by_Havens%2C_O._Pierre%2C_1838-1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/4/41/Panoramic_view_of_Savannah%2C_Ga%2C_by_Havens%2C_O._Pierre%2C_1838-1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Savannah,_Ga,_by_Havens,_O._Pierre,_1838-1912.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1589,
+ "id": "STA-6906",
+ "rect": "rect/6905.jpg",
+ "coll": "Source unrecorded",
+ "vert": 0.08,
+ "rot": 0.0,
+ "range": 0.29,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.0025,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Panoramic_view_of_Savannah%2C_Ga%2C_by_Havens%2C_O._Pierre%2C_1838-1912.jpg/1920px-Panoramic_view_of_Savannah%2C_Ga%2C_by_Havens%2C_O._Pierre%2C_1838-1912.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.0025,
+  "L": [
+   0.425,
+   0.0,
+   0.067969,
+   0.0,
+   0.730045,
+   0.213901
+  ],
+  "R": [
+   0.424672,
+   -0.000138,
+   0.505742,
+   -0.003122,
+   0.729015,
+   0.223175
+  ],
+  "g": [
+   1.0,
+   0.9359
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.0° of rotation. Depth measured gentle (0.29% of frame width); hung in the VR Parlor at full size.",
+ "repository": null,
+ "collection_name": null,
+ "publisher": null,
+ "creator": "Havens, O. Pierre",
+ "creator_dates": "1838-1912",
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": null,
+ "date_start": null,
+ "date_end": null,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7269795,
+ "source_revision_id": null,
+ "source_sha1": "3d54438064534e197f675420227b345399fa23dd"
+}
