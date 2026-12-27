@@ -779,6 +779,13 @@ function render(){
     a dead tap. It is disabled while there is nothing to pick from, and
     re-enabled as soon as results exist. */
  $("#surprise").disabled=!currentList.length;
+ /* Round 32: "Surprise me" named no pool — a visitor who had just
+    searched or filtered could not tell whether the random card came
+    from those results or the whole catalog (it is the current list,
+    like the viewer stepping). The label names the pool and its size;
+    render() runs on every list change, so it cannot lag. Visible
+    text is unchanged. */
+ $("#surprise").setAttribute("aria-label",currentList.length?"Surprise me: open a random item from "+ctx+" ("+currentList.length+(currentList.length===1?" item":" items")+")":"Surprise me: no items to pick from");
  /* Round 13: the Shuffle again button shows only while Shuffle is the
     active sort; it is the re-shuffle control, since picking Shuffle
     again in the dropdown fires no change event. */
