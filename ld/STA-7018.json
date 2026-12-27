@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7018.json",
+ "name": "Long Bridge and Newport, from West Derby, Vt, by Clifford, D. A., d. 1889",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7017.jpg",
+ "identifier": "STA-7018",
+ "creator": {
+  "@type": "Person",
+  "name": "Clifford, D. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Long_Bridge_and_Newport,_from_West_Derby,_Vt,_by_Clifford,_D._A.,_d._1889.jpg"
+}

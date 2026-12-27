@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6988.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Devil's Lake and vicinity. Boulder on top of Cliff, at foot of Doorway, by Bennett, H. H. (Henry Hamilton), 1843-1908"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Bennett, H. H. (Henry Hamilton)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1843-1908"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Devil's Lake, Wisconsin"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6988.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6988/canvas/1",
+   "type": "Canvas",
+   "width": 1532,
+   "height": 896,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6988/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6988/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6987.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1532,
+        "height": 896,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Devil%27s_Lake_and_vicinity._Boulder_on_top_of_Cliff%2C_at_foot_of_Doorway%2C_by_Bennett%2C_H._H._%28Henry_Hamilton%29%2C_1843-1908.jpg/1920px-Devil%27s_Lake_and_vicinity._Boulder_on_top_of_Cliff%2C_at_foot_of_Doorway%2C_by_Bennett%2C_H._H._%28Henry_Hamilton%29%2C_1843-1908.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6988/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

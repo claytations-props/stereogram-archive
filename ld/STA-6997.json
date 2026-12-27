@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6997.json",
+ "name": "The Wonders of Devil's Lake. Wonder Notch, showing top of Cleopatra's Needle and Turk's Head, by McPherson & Sons",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6996.jpg",
+ "identifier": "STA-6997",
+ "creator": {
+  "@type": "Person",
+  "name": "McPherson & Sons"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Devil's Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Wonders_of_Devil%27s_Lake._Wonder_Notch,_showing_top_of_Cleopatra%27s_Needle_and_Turk%27s_Head,_by_McPherson_%26_Sons.jpg"
+}

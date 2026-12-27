@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>6943</quantity>
+    <quantity>7043</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -13164,6 +13164,270 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6944.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6989">
+     <did>
+      <unitid>STA-6989</unitid>
+      <unittitle>Devil's Lake and vicinity. Down the Lake from Sandy Beach, by Bennett, H. H. (Henry Hamilton), 1843-1908</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6988.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6999">
+     <did>
+      <unitid>STA-6999</unitid>
+      <unittitle>'Lady of the Lake,' Lake Winnipeseogee</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6998.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7001">
+     <did>
+      <unitid>STA-7001</unitid>
+      <unittitle>Boat Scene, Lake Winnipeseogee</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7000.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7002">
+     <did>
+      <unitid>STA-7002</unitid>
+      <unittitle>Boating on Lake Winnipeseogee, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7001.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7006">
+     <did>
+      <unitid>STA-7006</unitid>
+      <unittitle>Harriet's Bridge and Cascades, by L. O. Churchill</unittitle>
+      <unitdate normal="1878/1883">1878–1883</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7005.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7007">
+     <did>
+      <unitid>STA-7007</unitid>
+      <unittitle>Lake Winnipesiogee, by A. W. Shackford</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7006.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7008">
+     <did>
+      <unitid>STA-7008</unitid>
+      <unittitle>Ossipee Mountain, Lake Winnipeseogee, N.H</unittitle>
+      <unitdate normal="1877/1885">1877–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7007.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7010">
+     <did>
+      <unitid>STA-7010</unitid>
+      <unittitle>Smile of the Great Spirit, Winnipeseogee, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7009.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7011">
+     <did>
+      <unitid>STA-7011</unitid>
+      <unittitle>Steamer 'Lady of the Lake,' Lake Winnipeseogee</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7010.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7014">
+     <did>
+      <unitid>STA-7014</unitid>
+      <unittitle>View from the Farrigut House</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7013.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7016">
+     <did>
+      <unitid>STA-7016</unitid>
+      <unittitle>Clyde River, Newport, &amp; Prospect Hill. From West Derby, Vt, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7015.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7017">
+     <did>
+      <unitid>STA-7017</unitid>
+      <unittitle>Lake Memphremagog and Newport from Pine Hill, by L. E. Thayer</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7016.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7018">
+     <did>
+      <unitid>STA-7018</unitid>
+      <unittitle>Long Bridge and Newport, from West Derby, Vt, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7017.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7022">
+     <did>
+      <unitid>STA-7022</unitid>
+      <unittitle>Newport, Vermont, from Farrant's Point, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7021.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7023">
+     <did>
+      <unitid>STA-7023</unitid>
+      <unittitle>Newport, Vt. and lake from Prospect Hill, by L. E. Thayer</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7022.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7024">
+     <did>
+      <unitid>STA-7024</unitid>
+      <unittitle>Newport and Lake Memphremagog from Pine Hill, by Webster, J. N. (Joseph N.), 1838-1920</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7023.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7025">
+     <did>
+      <unitid>STA-7025</unitid>
+      <unittitle>Newport from Prospect Hill, by Webster, J. N. (Joseph N.), 1838-1920</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7024.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7026">
+     <did>
+      <unitid>STA-7026</unitid>
+      <unittitle>Newport from West Derby side, by Webster, J. N. (Joseph N.), 1838-1920 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7025.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7027">
+     <did>
+      <unitid>STA-7027</unitid>
+      <unittitle>Prospect Hill, Newport, Vt, by L. E. Thayer</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7026.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7028">
+     <did>
+      <unitid>STA-7028</unitid>
+      <unittitle>"Hermitage," looking south in Sir Hugh Allan's Grounds, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7027.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7029">
+     <did>
+      <unitid>STA-7029</unitid>
+      <unittitle>Arnold's Falls, Clyde River, West Derby, Vt, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7028.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7030">
+     <did>
+      <unitid>STA-7030</unitid>
+      <unittitle>Blue Point, from Mountain House, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7029.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7031">
+     <did>
+      <unitid>STA-7031</unitid>
+      <unittitle>Blue Point, from Mountain House, by Clifford, D. A., d. 1889 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7030.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7032">
+     <did>
+      <unitid>STA-7032</unitid>
+      <unittitle>Cliff rocks, Lake Memphremagog, by L. O. Churchill</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7031.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7033">
+     <did>
+      <unitid>STA-7033</unitid>
+      <unittitle>Farrant's Point, from Prospect Hill, Newport, Vt, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7032.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7034">
+     <did>
+      <unitid>STA-7034</unitid>
+      <unittitle>In the Grounds. At Sir Hugh Allan's summer residence, Lake Memphremagog, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7033.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7036">
+     <did>
+      <unitid>STA-7036</unitid>
+      <unittitle>Lake Memphremagog, from Prospect Hill, by Webster, J. N. (Joseph N.), 1838-1920</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7035.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7037">
+     <did>
+      <unitid>STA-7037</unitid>
+      <unittitle>Lake Memphremagog and Owl's Head, from Prospect Hill, by Webster, J. N. (Joseph N.), 1838-1920</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7036.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7039">
+     <did>
+      <unitid>STA-7039</unitid>
+      <unittitle>Round Island, from ledge near Mountain House, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7038.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7040">
+     <did>
+      <unitid>STA-7040</unitid>
+      <unittitle>Sir Hugh Allan's yacht and boat house, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7039.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7041">
+     <did>
+      <unitid>STA-7041</unitid>
+      <unittitle>Steam mill and Indian Point, from Prospect Hill, Newport, Vt, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7040.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7042">
+     <did>
+      <unitid>STA-7042</unitid>
+      <unittitle>View of Owl's Head, from forest near Laird's Ledge. Lake and Long Island in foreground, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7041.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7043">
+     <did>
+      <unitid>STA-7043</unitid>
+      <unittitle>Bridge and river, Sheldon Junction, Vt, by S. Elkins</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7042.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -19215,6 +19479,142 @@
       <unittitle>Valley of the Fontaine, below the falls, by Chamberlain, W. G. (William Gunnison)</unittitle>
       <unitdate normal="1865">1865</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6787.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6969">
+     <did>
+      <unitid>STA-6969</unitid>
+      <unittitle>White Mountains, from Littleton, N.H</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6968.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6982">
+     <did>
+      <unitid>STA-6982</unitid>
+      <unittitle>A Visit to Devil's Lake, Friends from the Miniwaukan, by Bennett, H. H. (Henry Hamilton), 1843-1908</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6981.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6983">
+     <did>
+      <unitid>STA-6983</unitid>
+      <unittitle>Cleopatra's Needle in Wonder Notch</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6982.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6984">
+     <did>
+      <unitid>STA-6984</unitid>
+      <unittitle>Devil's Door-way, by Hoard &amp; Tenney</unittitle>
+      <unitdate normal="1871/1879">1871–1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6983.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6985">
+     <did>
+      <unitid>STA-6985</unitid>
+      <unittitle>Devil's Doorway, by P. Joseph Schadde</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6984.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6986">
+     <did>
+      <unitid>STA-6986</unitid>
+      <unittitle>Devil's Doorway, from above, Devil's Lake, Wis, by Ingersoll, T. W. (Truman Ward), 1862-1922</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6985.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6987">
+     <did>
+      <unitid>STA-6987</unitid>
+      <unittitle>Devil's Lake, Wisconsin, by Hoard &amp; Tenney</unittitle>
+      <unitdate normal="1871/1879">1871–1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6986.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6988">
+     <did>
+      <unitid>STA-6988</unitid>
+      <unittitle>Devil's Lake and vicinity. Boulder on top of Cliff, at foot of Doorway, by Bennett, H. H. (Henry Hamilton), 1843-1908</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6987.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6990">
+     <did>
+      <unitid>STA-6990</unitid>
+      <unittitle>Devil's Lake and vicinity. Effects of photographing among the Rocks, by Bennett, H. H. (Henry Hamilton), 1843-1908</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6989.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6991">
+     <did>
+      <unitid>STA-6991</unitid>
+      <unittitle>Doorway and Lake beyond, by Bennett, H. H. (Henry Hamilton), 1843-1908</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6990.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6992">
+     <did>
+      <unitid>STA-6992</unitid>
+      <unittitle>From High Cliffs, by P. Joseph Schadde</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6991.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6993">
+     <did>
+      <unitid>STA-6993</unitid>
+      <unittitle>From High cliff, by P. Joseph Schadde</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6992.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6994">
+     <did>
+      <unitid>STA-6994</unitid>
+      <unittitle>Lookout Rock, East Bluff, by M. Mould</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6993.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6995">
+     <did>
+      <unitid>STA-6995</unitid>
+      <unittitle>Outside of the Doorway, by Bennett, H. H. (Henry Hamilton), 1843-1908</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6994.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6996">
+     <did>
+      <unitid>STA-6996</unitid>
+      <unittitle>Prospect Point, by Bennett, H. H. (Henry Hamilton), 1843-1908</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6995.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6997">
+     <did>
+      <unitid>STA-6997</unitid>
+      <unittitle>The Wonders of Devil's Lake. Wonder Notch, showing top of Cleopatra's Needle and Turk's Head, by McPherson &amp; Sons</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6996.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6998">
+     <did>
+      <unitid>STA-6998</unitid>
+      <unittitle>Views at Devil's Lake, Wisconsin. (Cleopatra's Needle in Wonder Notch.), by Zimmerman, Charles A., 1844-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6997.jpg"/>
      </did>
     </c>
    </c>
@@ -44278,6 +44678,342 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6952.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-6954">
+     <did>
+      <unitid>STA-6954</unitid>
+      <unittitle>Littleton Village, from Parker Mtn</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6953.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6955">
+     <did>
+      <unitid>STA-6955</unitid>
+      <unittitle>Littleton Village, from Tilton Hills</unittitle>
+      <unitdate normal="1876/1889">1876–1889</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6954.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6956">
+     <did>
+      <unitid>STA-6956</unitid>
+      <unittitle>Littleton Village, from Tilton Hills, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1876/1889">1876–1889</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6955.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6957">
+     <did>
+      <unitid>STA-6957</unitid>
+      <unittitle>Main Street, Littleton, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6956.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6958">
+     <did>
+      <unitid>STA-6958</unitid>
+      <unittitle>Oak Hill House, Littleton, N.H, by G. H. Aldrich &amp; Co.</unittitle>
+      <unitdate normal="1876/1889">1876–1889</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6957.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6959">
+     <did>
+      <unitid>STA-6959</unitid>
+      <unittitle>Oak Hill House, Littleton, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6958.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6960">
+     <did>
+      <unitid>STA-6960</unitid>
+      <unittitle>Oak Hill House, Littleton, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6959.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6961">
+     <did>
+      <unitid>STA-6961</unitid>
+      <unittitle>Oak Hill House, Littleton, N.H, from Robert N. Dennis collection of stereoscopic views 7</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6960.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6962">
+     <did>
+      <unitid>STA-6962</unitid>
+      <unittitle>Oak Hill Retreat, Littleton, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6961.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6963">
+     <did>
+      <unitid>STA-6963</unitid>
+      <unittitle>Saranac Cucumber Conservatory, Littleton, N.H</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6962.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6964">
+     <did>
+      <unitid>STA-6964</unitid>
+      <unittitle>Saranac Glove Shop, Littleton, N.H</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6963.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6965">
+     <did>
+      <unitid>STA-6965</unitid>
+      <unittitle>School House, Littleton, N.H</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6964.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6966">
+     <did>
+      <unitid>STA-6966</unitid>
+      <unittitle>Thayer's Hotel, Littleton, N.H</unittitle>
+      <unitdate normal="1867/1877">c. 1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6965.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6967">
+     <did>
+      <unitid>STA-6967</unitid>
+      <unittitle>View from Oak Hill, Littleton, N.H</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6966.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6968">
+     <did>
+      <unitid>STA-6968</unitid>
+      <unittitle>View in Littleton, N.H</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6967.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6970">
+     <did>
+      <unitid>STA-6970</unitid>
+      <unittitle>Court House, Manchester, Vt, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6969.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6971">
+     <did>
+      <unitid>STA-6971</unitid>
+      <unittitle>Elm House, Manchester, Vt, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6970.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6972">
+     <did>
+      <unitid>STA-6972</unitid>
+      <unittitle>Equinox House, Manchester, Vt, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6971.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6973">
+     <did>
+      <unitid>STA-6973</unitid>
+      <unittitle>Main St., Manchester, Vt, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6972.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6974">
+     <did>
+      <unitid>STA-6974</unitid>
+      <unittitle>Main St., Manchester, Vt, by Allen, H. S. (Henry S.) 3</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6973.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6975">
+     <did>
+      <unitid>STA-6975</unitid>
+      <unittitle>Main St., Manchester, Vt, by Allen, H. S. (Henry S.) 4</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6974.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6976">
+     <did>
+      <unitid>STA-6976</unitid>
+      <unittitle>Main Street, Manchester, Vt, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6975.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6977">
+     <did>
+      <unitid>STA-6977</unitid>
+      <unittitle>Music Hall, Manchester, Vt, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6976.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6978">
+     <did>
+      <unitid>STA-6978</unitid>
+      <unittitle>Residence of J. M. Russell, Manchester, Vt, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6977.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6979">
+     <did>
+      <unitid>STA-6979</unitid>
+      <unittitle>Seminary Avenue, Manchester, Vt, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6978.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6980">
+     <did>
+      <unitid>STA-6980</unitid>
+      <unittitle>Taconic Hotel, Manchester, Vt. Winter scene, by Allen, H. S. (Henry S.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6979.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-6981">
+     <did>
+      <unitid>STA-6981</unitid>
+      <unittitle>Valley Cemetery, near entrance, by C. K. Burns</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6980.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7000">
+     <did>
+      <unitid>STA-7000</unitid>
+      <unittitle>Bay view House, Alton Bay. N.H, by A. W. Shackford</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6999.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7004">
+     <did>
+      <unitid>STA-7004</unitid>
+      <unittitle>Group of tourists in front of the Hotel</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7003.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7012">
+     <did>
+      <unitid>STA-7012</unitid>
+      <unittitle>The Woodbury Sanborn Memorial Stone, at The Weirs, N.H</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7011.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7013">
+     <did>
+      <unitid>STA-7013</unitid>
+      <unittitle>The Woodbury Sanborn Memorial Stone, at The Weirs, N.H, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7012.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7015">
+     <did>
+      <unitid>STA-7015</unitid>
+      <unittitle>Church, Newport, Vt, by C. F. Shepherd</unittitle>
+      <unitdate normal="1886">1886</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7014.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7019">
+     <did>
+      <unitid>STA-7019</unitid>
+      <unittitle>Memphremagog House, Newport, Vermont, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7018.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7020">
+     <did>
+      <unitid>STA-7020</unitid>
+      <unittitle>Memphremagog House, Newport, Vt, by Clifford, D. A., d. 1889 3</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7019.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7021">
+     <did>
+      <unitid>STA-7021</unitid>
+      <unittitle>Memphremagog House, by C. F. Shepherd</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7020.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7038">
+     <did>
+      <unitid>STA-7038</unitid>
+      <unittitle>Mountain House, Owl's Head Landing, by Clifford, D. A., d. 1889 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7037.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7044">
+     <did>
+      <unitid>STA-7044</unitid>
+      <unittitle>Central House, Sheldon, Vt</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7043.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7045">
+     <did>
+      <unitid>STA-7045</unitid>
+      <unittitle>Congress Hall, Sheldon Springs, Vt, by Smith, R. H. (Rollin H.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7044.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7046">
+     <did>
+      <unitid>STA-7046</unitid>
+      <unittitle>Congress Hall, Sheldon Springs, Vt, by Smith, R. H. (Rollin H.) 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7045.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7050">
+     <did>
+      <unitid>STA-7050</unitid>
+      <unittitle>Missisquoi Spring and hotel, Sheldon, by T. G. Richardson</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7049.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7051">
+     <did>
+      <unitid>STA-7051</unitid>
+      <unittitle>Missisquoi Springs, Sheldon, Vt</unittitle>
+      <unitdate normal="1871">1871</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7050.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7053">
+     <did>
+      <unitid>STA-7053</unitid>
+      <unittitle>Sheldon Junction - showing booms and steam engines for hoisting, by S. Elkins</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7052.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -49747,6 +50483,70 @@
       <unittitle>View of a family in Laconia, N.H, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
       <unitdate normal="1869">1869</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/6947.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7003">
+     <did>
+      <unitid>STA-7003</unitid>
+      <unittitle>Family gathering, by E. T. Brigham</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7002.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7005">
+     <did>
+      <unitid>STA-7005</unitid>
+      <unittitle>Gymnastic Class, by C. E. Lewis</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7004.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7009">
+     <did>
+      <unitid>STA-7009</unitid>
+      <unittitle>People in the Park, by E. T. Brigham</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7008.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7035">
+     <did>
+      <unitid>STA-7035</unitid>
+      <unittitle>Laird's Ledge, east of Long Island, by Clifford, D. A., d. 1889</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7034.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7047">
+     <did>
+      <unitid>STA-7047</unitid>
+      <unittitle>Croquet grounds, Sheldon Springs, Vt, by Smith, R. H. (Rollin H.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7046.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7048">
+     <did>
+      <unitid>STA-7048</unitid>
+      <unittitle>Group at Congress Hall, Sheldon Springs, Vt, by Smith, R. H. (Rollin H.)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7047.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7049">
+     <did>
+      <unitid>STA-7049</unitid>
+      <unittitle>Group at Congress Hall, Sheldon Springs, Vt, by Smith, R. H. (Rollin H.) 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7048.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7052">
+     <did>
+      <unitid>STA-7052</unitid>
+      <unittitle>On piazza of the Missisquoi Spring Hotel, Sheldon. Group of New Yorkers, by T. G. Richardson</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7051.jpg"/>
      </did>
     </c>
    </c>

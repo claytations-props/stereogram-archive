@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6988.json",
+ "name": "Devil's Lake and vicinity. Boulder on top of Cliff, at foot of Doorway, by Bennett, H. H. (Henry Hamilton), 1843-1908",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6987.jpg",
+ "identifier": "STA-6988",
+ "creator": {
+  "@type": "Person",
+  "name": "Bennett, H. H. (Henry Hamilton)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Devil's Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Devil%27s_Lake_and_vicinity._Boulder_on_top_of_Cliff,_at_foot_of_Doorway,_by_Bennett,_H._H._(Henry_Hamilton),_1843-1908.jpg"
+}

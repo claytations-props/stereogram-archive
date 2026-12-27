@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7042.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "View of Owl's Head, from forest near Laird's Ledge. Lake and Long Island in foreground, by Clifford, D. A., d. 1889"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Clifford, D. A."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "d. 1889"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Lake Memphremagog, Vermont and Québec"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7042.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7042/canvas/1",
+   "type": "Canvas",
+   "width": 1406,
+   "height": 880,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7042/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7042/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7041.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1406,
+        "height": 880,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/View_of_Owl%27s_Head%2C_from_forest_near_Laird%27s_Ledge._Lake_and_Long_Island_in_foreground%2C_by_Clifford%2C_D._A.%2C_d._1889.jpg/1920px-View_of_Owl%27s_Head%2C_from_forest_near_Laird%27s_Ledge._Lake_and_Long_Island_in_foreground%2C_by_Clifford%2C_D._A.%2C_d._1889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7042/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

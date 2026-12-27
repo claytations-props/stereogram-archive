@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7037.json",
+ "name": "Lake Memphremagog and Owl's Head, from Prospect Hill, by Webster, J. N. (Joseph N.), 1838-1920",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7036.jpg",
+ "identifier": "STA-7037",
+ "creator": {
+  "@type": "Person",
+  "name": "Webster, J. N. (Joseph N.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Memphremagog, Vermont and Québec"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lake_Memphremagog_and_Owl%27s_Head,_from_Prospect_Hill,_by_Webster,_J._N._(Joseph_N.),_1838-1920.png"
+}

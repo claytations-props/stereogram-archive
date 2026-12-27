@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7028.json",
+ "name": "\"Hermitage,\" looking south in Sir Hugh Allan's Grounds, by Clifford, D. A., d. 1889",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7027.jpg",
+ "identifier": "STA-7028",
+ "creator": {
+  "@type": "Person",
+  "name": "Clifford, D. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Memphremagog, Vermont and Québec"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%22Hermitage,%22_looking_south_in_Sir_Hugh_Allan%27s_Grounds,_by_Clifford,_D._A.,_d._1889.jpg"
+}

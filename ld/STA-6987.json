@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6987.json",
+ "name": "Devil's Lake, Wisconsin, by Hoard & Tenney",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6986.jpg",
+ "identifier": "STA-6987",
+ "creator": {
+  "@type": "Person",
+  "name": "Hoard & Tenney"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Devil's Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Devil%27s_Lake,_Wisconsin,_by_Hoard_%26_Tenney.jpg"
+}

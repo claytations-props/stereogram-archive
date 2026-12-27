@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7017.json",
+ "name": "Lake Memphremagog and Newport from Pine Hill, by L. E. Thayer",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7016.jpg",
+ "identifier": "STA-7017",
+ "creator": {
+  "@type": "Person",
+  "name": "L. E. Thayer"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Lake_Memphremagog_and_Newport_from_Pine_Hill,_by_L._E._Thayer.jpg"
+}

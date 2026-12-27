@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7035.json",
+ "name": "Laird's Ledge, east of Long Island, by Clifford, D. A., d. 1889",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7034.jpg",
+ "identifier": "STA-7035",
+ "creator": {
+  "@type": "Person",
+  "name": "Clifford, D. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Memphremagog, Vermont and Québec"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Laird%27s_Ledge,_east_of_Long_Island,_by_Clifford,_D._A.,_d._1889.jpg"
+}

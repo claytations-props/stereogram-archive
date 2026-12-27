@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7039.json",
+ "name": "Round Island, from ledge near Mountain House, by Clifford, D. A., d. 1889",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7038.jpg",
+ "identifier": "STA-7039",
+ "creator": {
+  "@type": "Person",
+  "name": "Clifford, D. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Memphremagog, Vermont and Québec"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Round_Island,_from_ledge_near_Mountain_House,_by_Clifford,_D._A.,_d._1889.png"
+}

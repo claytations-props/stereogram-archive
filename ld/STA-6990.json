@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6990.json",
+ "name": "Devil's Lake and vicinity. Effects of photographing among the Rocks, by Bennett, H. H. (Henry Hamilton), 1843-1908",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6989.jpg",
+ "identifier": "STA-6990",
+ "creator": {
+  "@type": "Person",
+  "name": "Bennett, H. H. (Henry Hamilton)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Devil's Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Devil%27s_Lake_and_vicinity._Effects_of_photographing_among_the_Rocks,_by_Bennett,_H._H._(Henry_Hamilton),_1843-1908.jpg"
+}

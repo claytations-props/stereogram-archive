@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7049.json",
+ "name": "Group at Congress Hall, Sheldon Springs, Vt, by Smith, R. H. (Rollin H.) 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7048.jpg",
+ "identifier": "STA-7049",
+ "creator": {
+  "@type": "Person",
+  "name": "Smith, R. H. (Rollin H.)"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sheldon Springs, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_at_Congress_Hall,_Sheldon_Springs,_Vt,_by_Smith,_R._H._(Rollin_H.)_2.jpg"
+}

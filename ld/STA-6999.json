@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6999.json",
+ "name": "'Lady of the Lake,' Lake Winnipeseogee",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6998.jpg",
+ "identifier": "STA-6999",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Winnipesaukee, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%27Lady_of_the_Lake,%27_Lake_Winnipeseogee,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7029.json",
+ "name": "Arnold's Falls, Clyde River, West Derby, Vt, by Clifford, D. A., d. 1889",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7028.jpg",
+ "identifier": "STA-7029",
+ "creator": {
+  "@type": "Person",
+  "name": "Clifford, D. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "West Derby, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Arnold%27s_Falls,_Clyde_River,_West_Derby,_Vt,_by_Clifford,_D._A.,_d._1889.jpg"
+}

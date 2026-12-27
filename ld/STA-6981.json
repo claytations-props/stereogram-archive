@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6981.json",
+ "name": "Valley Cemetery, near entrance, by C. K. Burns",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6980.jpg",
+ "identifier": "STA-6981",
+ "creator": {
+  "@type": "Person",
+  "name": "C. K. Burns"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manchester, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Valley_Cemetery,_near_entrance,_by_C._K._Burns.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6958.json",
+ "name": "Oak Hill House, Littleton, N.H, by G. H. Aldrich & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6957.jpg",
+ "identifier": "STA-6958",
+ "creator": {
+  "@type": "Person",
+  "name": "G. H. Aldrich & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Littleton, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Oak_Hill_House,_Littleton,_N.H,_by_G._H._Aldrich_%26_Co..jpg"
+}

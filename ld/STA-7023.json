@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7023.json",
+ "name": "Newport, Vt. and lake from Prospect Hill, by L. E. Thayer",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7022.jpg",
+ "identifier": "STA-7023",
+ "creator": {
+  "@type": "Person",
+  "name": "L. E. Thayer"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Newport,_Vt._and_lake_from_Prospect_Hill,_by_L._E._Thayer.png"
+}

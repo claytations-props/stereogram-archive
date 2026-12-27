@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7025.json",
+ "name": "Newport from Prospect Hill, by Webster, J. N. (Joseph N.), 1838-1920",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7024.jpg",
+ "identifier": "STA-7025",
+ "creator": {
+  "@type": "Person",
+  "name": "Webster, J. N. (Joseph N.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Newport_from_Prospect_Hill,_by_Webster,_J._N._(Joseph_N.),_1838-1920.jpg"
+}

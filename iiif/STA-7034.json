@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7034.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "In the Grounds. At Sir Hugh Allan's summer residence, Lake Memphremagog, by Clifford, D. A., d. 1889"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Clifford, D. A."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "d. 1889"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Lake Memphremagog, Vermont and Québec"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7034.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7034/canvas/1",
+   "type": "Canvas",
+   "width": 1470,
+   "height": 571,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7034/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7034/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7033.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1470,
+        "height": 571,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/In_the_Grounds._At_Sir_Hugh_Allan%27s_summer_residence%2C_Lake_Memphremagog%2C_by_Clifford%2C_D._A.%2C_d._1889.jpg/1920px-In_the_Grounds._At_Sir_Hugh_Allan%27s_summer_residence%2C_Lake_Memphremagog%2C_by_Clifford%2C_D._A.%2C_d._1889.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7034/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

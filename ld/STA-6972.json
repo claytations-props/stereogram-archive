@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6972.json",
+ "name": "Equinox House, Manchester, Vt, by Allen, H. S. (Henry S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6971.jpg",
+ "identifier": "STA-6972",
+ "creator": {
+  "@type": "Person",
+  "name": "Allen, H. S. (Henry S.)"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manchester, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Equinox_House,_Manchester,_Vt,_by_Allen,_H._S._(Henry_S.).jpg"
+}

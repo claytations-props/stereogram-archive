@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6998.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Views at Devil's Lake, Wisconsin. (Cleopatra's Needle in Wonder Notch.), by Zimmerman, Charles A., 1844-1909"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Zimmerman, Charles A."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1844-1909"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Devil's Lake, Wisconsin"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6998.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6998/canvas/1",
+   "type": "Canvas",
+   "width": 1542,
+   "height": 874,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6998/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6998/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6997.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1542,
+        "height": 874,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Views_at_Devil%27s_Lake%2C_Wisconsin._%28Cleopatra%27s_Needle_in_Wonder_Notch.%29%2C_by_Zimmerman%2C_Charles_A.%2C_1844-1909.jpg/1920px-Views_at_Devil%27s_Lake%2C_Wisconsin._%28Cleopatra%27s_Needle_in_Wonder_Notch.%29%2C_by_Zimmerman%2C_Charles_A.%2C_1844-1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6998/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

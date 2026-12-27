@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7021.json",
+ "name": "Memphremagog House, by C. F. Shepherd",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7020.jpg",
+ "identifier": "STA-7021",
+ "creator": {
+  "@type": "Person",
+  "name": "C. F. Shepherd"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Memphremagog_House,_by_C._F._Shepherd.jpg"
+}

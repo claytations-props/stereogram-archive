@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6985.json",
+ "name": "Devil's Doorway, by P. Joseph Schadde",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6984.jpg",
+ "identifier": "STA-6985",
+ "creator": {
+  "@type": "Person",
+  "name": "P. Joseph Schadde"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Devil's Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Devil%27s_Doorway,_by_P._Joseph_Schadde.jpg"
+}

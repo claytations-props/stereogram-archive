@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7015.json",
+ "name": "Church, Newport, Vt, by C. F. Shepherd",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7014.jpg",
+ "identifier": "STA-7015",
+ "creator": {
+  "@type": "Person",
+  "name": "C. F. Shepherd"
+ },
+ "dateCreated": "1886",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Church,_Newport,_Vt,_by_C._F._Shepherd.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7047.json",
+ "name": "Croquet grounds, Sheldon Springs, Vt, by Smith, R. H. (Rollin H.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7046.jpg",
+ "identifier": "STA-7047",
+ "creator": {
+  "@type": "Person",
+  "name": "Smith, R. H. (Rollin H.)"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sheldon Springs, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Croquet_grounds,_Sheldon_Springs,_Vt,_by_Smith,_R._H._(Rollin_H.).jpg"
+}

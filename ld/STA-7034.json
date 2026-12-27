@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7034.json",
+ "name": "In the Grounds. At Sir Hugh Allan's summer residence, Lake Memphremagog, by Clifford, D. A., d. 1889",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7033.jpg",
+ "identifier": "STA-7034",
+ "creator": {
+  "@type": "Person",
+  "name": "Clifford, D. A."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Memphremagog, Vermont and Québec"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:In_the_Grounds._At_Sir_Hugh_Allan%27s_summer_residence,_Lake_Memphremagog,_by_Clifford,_D._A.,_d._1889.jpg"
+}

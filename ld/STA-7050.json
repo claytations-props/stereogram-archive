@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7050.json",
+ "name": "Missisquoi Spring and hotel, Sheldon, by T. G. Richardson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7049.jpg",
+ "identifier": "STA-7050",
+ "creator": {
+  "@type": "Person",
+  "name": "T. G. Richardson"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sheldon, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Missisquoi_Spring_and_hotel,_Sheldon,_by_T._G._Richardson.jpg"
+}

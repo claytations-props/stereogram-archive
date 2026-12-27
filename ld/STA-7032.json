@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7032.json",
+ "name": "Cliff rocks, Lake Memphremagog, by L. O. Churchill",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7031.jpg",
+ "identifier": "STA-7032",
+ "creator": {
+  "@type": "Person",
+  "name": "L. O. Churchill"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Memphremagog, Vermont and Québec"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cliff_rocks,_Lake_Memphremagog,_by_L._O._Churchill.jpg"
+}

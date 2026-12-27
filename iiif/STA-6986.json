@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-6986.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Devil's Doorway, from above, Devil's Lake, Wis, by Ingersoll, T. W. (Truman Ward), 1862-1922"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Ingersoll, T. W. (Truman Ward)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1862-1922"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Devil's Lake, Wisconsin"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-6986.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-6986/canvas/1",
+   "type": "Canvas",
+   "width": 1332,
+   "height": 871,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-6986/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-6986/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/6985.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1332,
+        "height": 871,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Devil%27s_Doorway%2C_from_above%2C_Devil%27s_Lake%2C_Wis%2C_by_Ingersoll%2C_T._W._%28Truman_Ward%29%2C_1862-1922.jpg/1920px-Devil%27s_Doorway%2C_from_above%2C_Devil%27s_Lake%2C_Wis%2C_by_Ingersoll%2C_T._W._%28Truman_Ward%29%2C_1862-1922.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-6986/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

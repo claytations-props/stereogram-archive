@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-6976.json",
+ "name": "Main Street, Manchester, Vt, by Allen, H. S. (Henry S.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/6975.jpg",
+ "identifier": "STA-6976",
+ "creator": {
+  "@type": "Person",
+  "name": "Allen, H. S. (Henry S.)"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Manchester, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Main_Street,_Manchester,_Vt,_by_Allen,_H._S._(Henry_S.).jpg"
+}
