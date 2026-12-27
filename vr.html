@@ -1586,6 +1586,15 @@ function syncFlatWallButtons(){
   document.getElementById('nextBtn').setAttribute('aria-label',browsing?(wallPage<pages-1?'Next wall page: page '+(wallPage+2)+' of '+pages:'Next wall page'):(total>1&&nextT?'Next card: '+nextT:'Next card'));
   document.getElementById('prev10Btn').setAttribute('aria-label',browsing?('First wall page: page 1 of '+pages):(total>10&&prev10T?'Jump back 10 cards to: '+prev10T:'Jump back 10 cards'));
   document.getElementById('next10Btn').setAttribute('aria-label',browsing?('Last wall page: page '+pages+' of '+pages):(total>10&&next10T?'Jump forward 10 cards to: '+next10T:'Jump forward 10 cards'));
+  /* Round 32: Browse and Random were the last flat buttons naming
+     no destination — "Browse the shelves" / "Back to the card" named
+     neither the set nor the card, and "Random" named no pool. They
+     name them now, synced here with the nav destinations so they
+     follow every card and set change. Visible text is unchanged.
+     No comfort invariant touched. */
+  const bb=document.getElementById('browseBtn');
+  if(bb)bb.setAttribute('aria-label',browsing?('Back to the card: '+((cur>=0&&DATA[cur])?DATA[cur].t:'')):('Browse the shelves of '+(curSet?curSet.label:'the archive')));
+  if(randBtn)randBtn.setAttribute('aria-label','Open a random card from '+(curSet?curSet.label:'the archive')+' ('+total+(total===1?' card':' cards')+')');
   const kh=document.getElementById('kbdHint');
   if(kh)kh.textContent=browsing?'Arrow keys turn pages · Shift + Arrow jumps · Home / End first / last · / focuses Find':'Arrow keys step · Shift + Arrow jumps · Home / End first / last · / focuses Find';
 }
