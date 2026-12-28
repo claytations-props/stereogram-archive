@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7132.json",
+ "name": "Creek Cement Works, from Sleightsburgh, by D. J. Auchmoody",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7131.jpg",
+ "identifier": "STA-7132",
+ "creator": {
+  "@type": "Person",
+  "name": "D. J. Auchmoody"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sleightsburgh, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Creek_Cement_Works,_from_Sleightsburgh,_by_D._J._Auchmoody.jpg"
+}

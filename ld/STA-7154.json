@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7154.json",
+ "name": "Magnesia Springs, Sharon Springs, N.Y. View and reflection of a house",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7153.jpg",
+ "identifier": "STA-7154",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sharon Springs, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Magnesia_Springs,_Sharon_Springs,_N.Y._View_and_reflection_of_a_house,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

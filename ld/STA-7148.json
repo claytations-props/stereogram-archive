@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7148.json",
+ "name": "Building with beautiful windows and columns. Sharon Springs, N.Y, by Hinckley & Meske, (ca. 1860)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7147.jpg",
+ "identifier": "STA-7148",
+ "creator": {
+  "@type": "Person",
+  "name": "Hinckley & Meske, (ca. 1860)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sharon Springs, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Building_with_beautiful_windows_and_columns._Sharon_Springs,_N.Y,_by_Hinckley_%26_Meske,_(ca._1860).jpg"
+}

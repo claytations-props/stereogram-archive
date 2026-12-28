@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7122.json",
+ "name": "Straw shop, by Lewis, T. (Thomas R.), d. 1901",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7121.jpg",
+ "identifier": "STA-7122",
+ "creator": {
+  "@type": "Person",
+  "name": "Lewis, T. (Thomas R.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Holliston, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Straw_shop,_by_Lewis,_T._(Thomas_R.),_d._1901.jpg"
+}

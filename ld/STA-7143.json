@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7143.json",
+ "name": "View of Rondout, from Sleightsburg, by D. J. Auchmoody",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7142.jpg",
+ "identifier": "STA-7143",
+ "creator": {
+  "@type": "Person",
+  "name": "D. J. Auchmoody"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rondout, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Rondout,_from_Sleightsburg,_by_D._J._Auchmoody.jpg"
+}

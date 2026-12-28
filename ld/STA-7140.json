@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7140.json",
+ "name": "Rosendale Bridge, looking up the Creek, N.Y, by D. J. Auchmoody",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7139.jpg",
+ "identifier": "STA-7140",
+ "creator": {
+  "@type": "Person",
+  "name": "D. J. Auchmoody"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rosendale, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rosendale_Bridge,_looking_up_the_Creek,_N.Y,_by_D._J._Auchmoody.jpg"
+}

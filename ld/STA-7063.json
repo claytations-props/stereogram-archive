@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7063.json",
+ "name": "Bird's-eye panoramic view, No. 4, by S. T. Blessing",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7062.jpg",
+ "identifier": "STA-7063",
+ "creator": {
+  "@type": "Person",
+  "name": "S. T. Blessing"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_panoramic_view,_No._4,_by_S._T._Blessing.jpg"
+}

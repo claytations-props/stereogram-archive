@@ -1,0 +1,14 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7079.json",
+ "name": "Cactus Garden, Craign Place, Lake Worth, Fla (NYPL b11707413-G90F137 015F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7078.jpg",
+ "identifier": "STA-7079",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Worth, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cactus_Garden,_Craign_Place,_Lake_Worth,_Fla_(NYPL_b11707413-G90F137_015F).tiff"
+}

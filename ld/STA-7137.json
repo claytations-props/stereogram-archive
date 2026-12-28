@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7137.json",
+ "name": "Rondout Creek, Falls from south side at High Falls, N.Y, by D. J. Auchmoody",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7136.jpg",
+ "identifier": "STA-7137",
+ "creator": {
+  "@type": "Person",
+  "name": "D. J. Auchmoody"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "High Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Rondout_Creek,_Falls_from_south_side_at_High_Falls,_N.Y,_by_D._J._Auchmoody.jpg"
+}

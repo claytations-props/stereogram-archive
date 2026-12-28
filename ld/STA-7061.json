@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7061.json",
+ "name": "A typical negro cabin, Louisiana, by Herbert C. White",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7060.jpg",
+ "identifier": "STA-7061",
+ "creator": {
+  "@type": "Person",
+  "name": "Herbert C. White"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_typical_negro_cabin,_Louisiana,_by_Herbert_C._White.jpg"
+}

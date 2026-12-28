@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7145.json",
+ "name": "W.V.R.R. Bridge, Rosendale, looking down the Creek, by D. J. Auchmoody",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7144.jpg",
+ "identifier": "STA-7145",
+ "creator": {
+  "@type": "Person",
+  "name": "D. J. Auchmoody"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rosendale, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:W.V.R.R._Bridge,_Rosendale,_looking_down_the_Creek,_by_D._J._Auchmoody.jpg"
+}

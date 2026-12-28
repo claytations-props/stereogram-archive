@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7128.json",
+ "name": "Winthrop House, by Lewis, T. (Thomas R.), d. 1901",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7127.jpg",
+ "identifier": "STA-7128",
+ "creator": {
+  "@type": "Person",
+  "name": "Lewis, T. (Thomas R.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Holliston, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Winthrop_House,_by_Lewis,_T._(Thomas_R.),_d._1901.jpg"
+}

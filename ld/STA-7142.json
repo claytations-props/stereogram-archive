@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7142.json",
+ "name": "View of Canal at Lawrenceville, from towpath, by D. J. Auchmoody",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7141.jpg",
+ "identifier": "STA-7142",
+ "creator": {
+  "@type": "Person",
+  "name": "D. J. Auchmoody"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lawrenceville, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Canal_at_Lawrenceville,_from_towpath,_by_D._J._Auchmoody.jpg"
+}

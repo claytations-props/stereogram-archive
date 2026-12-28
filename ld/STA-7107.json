@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7107.json",
+ "name": "The Plaza, St. Augustine, showing the Monuments and Slave Market",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7106.jpg",
+ "identifier": "STA-7107",
+ "dateCreated": "1868",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "St. Augustine, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Plaza,_St._Augustine,_showing_the_Monuments_and_Slave_Market,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

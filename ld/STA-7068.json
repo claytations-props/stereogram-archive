@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7068.json",
+ "name": "Canal Street, the main thoroughfare of New Orleans, La, by Herbert C. White",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7067.jpg",
+ "identifier": "STA-7068",
+ "creator": {
+  "@type": "Person",
+  "name": "Herbert C. White"
+ },
+ "dateCreated": "1901",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Canal_Street,_the_main_thoroughfare_of_New_Orleans,_La,_by_Herbert_C._White.jpg"
+}

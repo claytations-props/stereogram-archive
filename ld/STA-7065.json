@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7065.json",
+ "name": "Canal Street, New Orleans, La, by Procter Brothers",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7064.jpg",
+ "identifier": "STA-7065",
+ "creator": {
+  "@type": "Person",
+  "name": "Procter Brothers"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Canal_Street,_New_Orleans,_La,_by_Procter_Brothers.jpg"
+}

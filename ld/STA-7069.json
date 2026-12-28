@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7069.json",
+ "name": "General bird's-eye view showing buildings, houses, and the river",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7068.jpg",
+ "identifier": "STA-7069",
+ "dateCreated": "1868",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_bird%27s-eye_view_showing_buildings,_houses,_and_the_river,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

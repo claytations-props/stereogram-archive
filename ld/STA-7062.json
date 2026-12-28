@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7062.json",
+ "name": "Bird's-eye from St. Patrick's church, by Theodore Lilienthal",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7061.jpg",
+ "identifier": "STA-7062",
+ "creator": {
+  "@type": "Person",
+  "name": "Theodore Lilienthal"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s-eye_from_St._Patrick%27s_church,_by_Theodore_Lilienthal.jpg"
+}

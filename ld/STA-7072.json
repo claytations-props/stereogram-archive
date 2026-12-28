@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7072.json",
+ "name": "Old exchange alley, by George F. Mugnier",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7071.jpg",
+ "identifier": "STA-7072",
+ "creator": {
+  "@type": "Person",
+  "name": "George F. Mugnier"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Old_exchange_alley,_by_George_F._Mugnier.jpg"
+}

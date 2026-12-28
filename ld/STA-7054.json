@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7054.json",
+ "name": "Sheldon Junction - view showing men doing hydraulic excavation, by S. Elkins",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7053.jpg",
+ "identifier": "STA-7054",
+ "creator": {
+  "@type": "Person",
+  "name": "S. Elkins"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sheldon Junction, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Sheldon_Junction_-_view_showing_men_doing_hydraulic_excavation,_by_S._Elkins.jpg"
+}

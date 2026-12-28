@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7077.json",
+ "name": "View Mandeville drive, by George F. Mugnier",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7076.jpg",
+ "identifier": "STA-7077",
+ "creator": {
+  "@type": "Person",
+  "name": "George F. Mugnier"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_Mandeville_drive,_by_George_F._Mugnier.jpg"
+}

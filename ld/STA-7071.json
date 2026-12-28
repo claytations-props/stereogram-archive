@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7071.json",
+ "name": "Graven Street, New Orleans, La",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7070.jpg",
+ "identifier": "STA-7071",
+ "dateCreated": "1868",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Graven_Street,_New_Orleans,_La,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

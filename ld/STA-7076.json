@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7076.json",
+ "name": "Street cars on St. Charles St",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7075.jpg",
+ "identifier": "STA-7076",
+ "dateCreated": "1868",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Street_cars_on_St._Charles_St,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

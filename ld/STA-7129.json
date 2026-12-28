@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7129.json",
+ "name": "Aqueduct, at High Falls, N.Y, by D. J. Auchmoody",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7128.jpg",
+ "identifier": "STA-7129",
+ "creator": {
+  "@type": "Person",
+  "name": "D. J. Auchmoody"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "High Falls, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Aqueduct,_at_High_Falls,_N.Y,_by_D._J._Auchmoody.jpg"
+}

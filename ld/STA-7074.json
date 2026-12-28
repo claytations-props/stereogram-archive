@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7074.json",
+ "name": "St. Charles hotel, by S. T. Blessing",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7073.jpg",
+ "identifier": "STA-7074",
+ "creator": {
+  "@type": "Person",
+  "name": "S. T. Blessing"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Orleans, Louisiana"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:St._Charles_hotel,_by_S._T._Blessing.jpg"
+}

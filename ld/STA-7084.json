@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7084.json",
+ "name": "Great Banyan or Indiarubber tree, Lake Worth",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7083.jpg",
+ "identifier": "STA-7084",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake Worth, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Great_Banyan_or_Indiarubber_tree,_Lake_Worth,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
