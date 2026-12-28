@@ -1,0 +1,69 @@
+{
+ "title": "Plaza from the East",
+ "place": "St. Augustine, Florida",
+ "year": "1868",
+ "sy": 1868,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Plaza_from_the_East%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Plaza_from_the_East%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Plaza_from_the_East%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Plaza_from_the_East,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1685,
+ "id": "STA-7104",
+ "rect": "rect/7103.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.16,
+ "rot": 0.03,
+ "range": 0.47,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.582,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Plaza_from_the_East%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png/1920px-Plaza_from_the_East%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.582,
+  "L": [
+   0.402083,
+   0.0,
+   0.086719,
+   0.0,
+   0.41286,
+   0.379442
+  ],
+  "R": [
+   0.404666,
+   -0.001919,
+   0.527475,
+   0.000293,
+   0.416562,
+   0.37855
+  ],
+  "g": [
+   0.9423,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.16% vertical error and 0.03° of rotation. Depth measured gentle (0.47% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1868",
+ "date_start": 1868,
+ "date_end": 1868,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7267109,
+ "source_revision_id": null,
+ "source_sha1": "5f73fd88c1edf7a5b87b8d2e0a45c01e1b74581c"
+}
