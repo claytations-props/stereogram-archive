@@ -1605,6 +1605,7 @@ function syncFlatWallButtons(){
   const bb=document.getElementById('browseBtn');
   if(bb)bb.setAttribute('aria-label',browsing?('Back to the card: '+((cur>=0&&DATA[cur])?DATA[cur].t:'')):('Browse the shelves of '+(curSet?curSet.label:'the archive')));
   if(randBtn)randBtn.setAttribute('aria-label','Open a random card from '+(curSet?curSet.label:'the archive')+' ('+total+(total===1?' card':' cards')+')');
+  syncRecBtn();
   const kh=document.getElementById('kbdHint');
   if(kh)kh.textContent=browsing?'Arrow keys turn pages · Shift + Arrow jumps · Home / End first / last · / focuses Find':'Arrow keys step · Shift + Arrow jumps · Home / End first / last · / focuses Find';
 }
@@ -1626,10 +1627,25 @@ function setState(s){
      only renderWall refreshed it. The crumb follows the state now. */
   document.getElementById('setCrumb').textContent=crumbText();
 }
+/* Round 33: the flat catalogue-card toggle named no card (round 32
+   deferral) — a screen reader heard "Catalogue card: off" beside a
+   card it had to infer, while Save beside it has named its card
+   since round 28. The label names the card on display and the
+   state now. toggleRecord syncs it on the toggle, and
+   syncFlatWallButtons syncs it on every card change, so it can
+   never lag the card. Visible text is unchanged; RECORD still
+   starts hidden and the toggle itself is untouched. */
+function syncRecBtn(){
+  const rb=document.getElementById('recBtn');if(!rb)return;
+  const d=(cur>=0&&DATA[cur])?DATA[cur]:null;
+  rb.textContent='Catalogue card: '+(recordOn?'on':'off');
+  rb.setAttribute('aria-pressed',recordOn?'true':'false');
+  rb.setAttribute('aria-label',d?('Catalogue card for '+d.t+': '+(recordOn?'on':'off')):('Catalogue card: '+(recordOn?'on':'off')));
+}
 function toggleRecord(){
   recordOn=!recordOn;
   recordBtn3d.userData.hit.userData.redraw('RECORD',!recordOn);
-  const rb=document.getElementById('recBtn');rb.textContent='Catalogue card: '+(recordOn?'on':'off');rb.setAttribute('aria-pressed',recordOn?'true':'false');
+  syncRecBtn();
   applyVis();
 }
 function selectSet(key){
