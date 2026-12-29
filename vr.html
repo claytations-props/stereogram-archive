@@ -1375,7 +1375,14 @@ const flatSoundBtn=document.getElementById('flatSoundBtn');
    text only; a screen reader got no pressed state, unlike Save beside
    them. Both sound buttons and the record button carry aria-pressed
    now, synced wherever their text is. */
-function syncSoundBtn(){const on=projSoundOn();const t='Sound: '+(on?'On':'Off');if(soundBtn){soundBtn.textContent=t;soundBtn.setAttribute('aria-pressed',on?'true':'false');}if(flatSoundBtn){flatSoundBtn.textContent=t;flatSoundBtn.setAttribute('aria-pressed',on?'true':'false');}}
+/* Round 33: both sound buttons read only "Sound: On/Off" without
+   naming which sound (round 32 deferral) — on the landing the
+   credit line below says, but the flat button sits in a row of
+   card controls with nothing naming the projector. Each button
+   names the slide projector sound in its label now, synced here
+   with its text and pressed state. Visible text is unchanged, and
+   the sound toggle itself is untouched. */
+function syncSoundBtn(){const on=projSoundOn();const t='Sound: '+(on?'On':'Off');const l='Slide projector sound: '+(on?'on':'off');if(soundBtn){soundBtn.textContent=t;soundBtn.setAttribute('aria-pressed',on?'true':'false');soundBtn.setAttribute('aria-label',l);}if(flatSoundBtn){flatSoundBtn.textContent=t;flatSoundBtn.setAttribute('aria-pressed',on?'true':'false');flatSoundBtn.setAttribute('aria-label',l);}}
 function toggleSound(){try{localStorage.setItem('stereoSound',projSoundOn()?'0':'1');}catch(e){}syncSoundBtn();ensureProjAudio();}
 if(soundBtn)soundBtn.onclick=toggleSound;
 if(flatSoundBtn)flatSoundBtn.onclick=toggleSound;
