@@ -799,6 +799,11 @@ function render(){
     active sort; it is the re-shuffle control, since picking Shuffle
     again in the dropdown fires no change event. */
  $("#reshuffle").hidden=state.sort!=="shuffle";
+ /* Round 33: "Shuffle again" named no pool either — the same fault
+    "Surprise me" shed in round 32, one button over. It reshuffles
+    the current list, so its label names that list and its size,
+    synced here beside its hidden state. Visible text is unchanged. */
+ $("#reshuffle").setAttribute("aria-label","Shuffle again: reshuffle "+ctx+" ("+currentList.length+(currentList.length===1?" item":" items")+")");
  const em=$("#empty");em.style.display=currentList.length?"none":"block";
  /* Round 5: the empty message tells the visitor to clear, so the clear
     control sits with the message instead of only up in the toolbar.
