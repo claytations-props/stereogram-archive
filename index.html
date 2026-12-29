@@ -774,6 +774,15 @@ function render(){
  $("#sort").value=state.view==="timeline"?"timeline":state.sort;
  $("#count").textContent="Showing "+currentList.length+" of "+DATA.length+" items"+(ctx!=="All items"?" · "+ctx:"")+sortTxt;
  $("#clearFilters").hidden=!isFiltered();
+ /* Round 33: both Clear buttons read only "Clear search & filters",
+    naming none of what they would clear — a visitor who had stacked
+    a collection, an era, and a search heard the same words as one
+    with a search alone. Each names the context in force now, synced
+    here in render beside the toolbar button's hidden state, so the
+    label follows every filter change. Visible text is unchanged. */
+ const clearLabel="Clear search & filters (currently: "+ctx+")";
+ $("#clearFilters").setAttribute("aria-label",clearLabel);
+ $("#emptyClear").setAttribute("aria-label",clearLabel);
  syncAidPressed();
  /* Round 6: "Surprise me" on an empty result list silently did nothing,
     a dead tap. It is disabled while there is nothing to pick from, and
