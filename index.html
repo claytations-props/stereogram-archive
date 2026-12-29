@@ -998,7 +998,7 @@ function showCurrent(keepMode){
  vImg.src=b.img;vImg.alt=b.title+" stereograph pair";
  ["eyeL","eyeR","wigEl"].forEach(id=>{document.getElementById(id).style.backgroundImage="none"});
  $("#vRecord").innerHTML='<p style="font-size:13.5px;color:#6d5c39">Loading the full record\u2026</p>';
- syncFavBtn();
+ syncFavBtn();syncFsLabels();
  /* Round 12: in a one-item result list the step arrows are no-ops that
     look live, so they read disabled there instead of silently doing
     nothing. The keyboard arrows still wrap, with the position line
@@ -1184,6 +1184,17 @@ $("#vClose").onclick=closeViewer;
    a tap on the picture, the F key, or the floating exit button bring
    them back. Esc leaves full screen first, then closes on a second
    press. */
+/* Round 33: the Full screen button and its floating exit named no
+   card — the last viewer controls naming neither the card nor a
+   destination after rounds 28-31. Both name the card on display
+   now; showCurrent calls this on every card change and setFs on
+   every toggle, so the label can never lag either. Visible text
+   is unchanged. */
+function syncFsLabels(){
+ const d=cur();const on=$("#viewer").classList.contains("fs");
+ $("#vFs").setAttribute("aria-label",d?(on?"Exit full screen: ":"Full screen: ")+d.title:(on?"Exit full screen":"Full screen"));
+ $("#vFsExit").setAttribute("aria-label",d?"Exit full screen: "+d.title:"Exit full screen");
+}
 function setFs(on){
  const v=$("#viewer");
  /* Round 25: entering full screen hides the header — including the
@@ -1197,7 +1208,7 @@ function setFs(on){
  const ae=document.activeElement;
  const stranded=!ae||ae===document.body||(on?!!ae.closest(".vhead,.vbot"):ae.id==="vFsExit");
  v.classList.toggle("fs",on);
- const b=$("#vFs");b.textContent=on?"⛶ Exit full screen":"⛶ Full screen";b.setAttribute("aria-pressed",on?"true":"false");
+ const b=$("#vFs");b.textContent=on?"⛶ Exit full screen":"⛶ Full screen";b.setAttribute("aria-pressed",on?"true":"false");syncFsLabels();
  if(stranded&&v.classList.contains("open"))(on?$("#vFsExit"):b).focus();
 }
 function toggleFs(){setFs(!$("#viewer").classList.contains("fs"))}
