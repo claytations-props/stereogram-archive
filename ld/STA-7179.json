@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7179.json",
+ "name": "From the Plaza looking South on First Street",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7178.jpg",
+ "identifier": "STA-7179",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Jose, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:From_the_Plaza_looking_South_on_First_Street,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

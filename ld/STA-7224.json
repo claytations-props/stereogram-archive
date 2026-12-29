@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7224.json",
+ "name": "Washing 1,000 pounds of churned butter, Cohocton, N.Y, by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7223.jpg",
+ "identifier": "STA-7224",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cohocton, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Washing_1,000_pounds_of_churned_butter,_Cohocton,_N.Y,_by_Keystone_View_Company.jpg"
+}

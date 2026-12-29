@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7240.json",
+ "name": "Union Street, Middletown, Conn, by Bundy, J.K. (Joseph K.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7239.jpg",
+ "identifier": "STA-7240",
+ "creator": {
+  "@type": "Person",
+  "name": "Bundy, J.K. (Joseph K.)"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Middletown, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Union_Street,_Middletown,_Conn,_by_Bundy,_J.K._(Joseph_K.).jpg"
+}

@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7237.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Small sailing ships moored for loading and railroad bridge over the Connecticut River in the background, by McIntosh & Camp"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "McIntosh & Camp"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1873"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Middlesex County, Connecticut"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7237.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7237/canvas/1",
+   "type": "Canvas",
+   "width": 1710,
+   "height": 564,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7237/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7237/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7236.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1710,
+        "height": 564,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Small_sailing_ships_moored_for_loading_and_railroad_bridge_over_the_Connecticut_River_in_the_background%2C_by_McIntosh_%26_Camp.jpg/1920px-Small_sailing_ships_moored_for_loading_and_railroad_bridge_over_the_Connecticut_River_in_the_background%2C_by_McIntosh_%26_Camp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7237/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7239.json",
+ "name": "The steamboat \"City of Hartford\" after a collision with a bridge, by George W. Hennigar",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7238.jpg",
+ "identifier": "STA-7239",
+ "creator": {
+  "@type": "Person",
+  "name": "George W. Hennigar"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Middlesex County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_steamboat_%22City_of_Hartford%22_after_a_collision_with_a_bridge,_by_George_W._Hennigar.png"
+}

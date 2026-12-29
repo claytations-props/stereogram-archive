@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7243.json",
+ "name": "Class Room",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7242.jpg",
+ "identifier": "STA-7243",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cheshire County, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Class_Room,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

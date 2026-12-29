@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7250.json",
+ "name": "Minstrel Show? East Jaffrey, N.H, by D. S. Rice",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7249.jpg",
+ "identifier": "STA-7250",
+ "creator": {
+  "@type": "Person",
+  "name": "D. S. Rice"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "East Jaffrey, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Minstrel_Show%3F_East_Jaffrey,_N.H,_by_D._S._Rice.jpg"
+}

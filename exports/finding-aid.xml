@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>7144</quantity>
+    <quantity>7245</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -13580,6 +13580,110 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7144.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-7169">
+     <did>
+      <unitid>STA-7169</unitid>
+      <unittitle>(View of Bridge, Trees, Rocks). San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7168.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7171">
+     <did>
+      <unitid>STA-7171</unitid>
+      <unittitle>(View of a Creek). San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7170.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7173">
+     <did>
+      <unitid>STA-7173</unitid>
+      <unittitle>(View of bridge, river, rocks.)San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7172.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7191">
+     <did>
+      <unitid>STA-7191</unitid>
+      <unittitle>Falkner light house, by Worden, N. R. (Nicholas R.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7190.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7202">
+     <did>
+      <unitid>STA-7202</unitid>
+      <unittitle>The flood of August 18th, 1875, by G. N. Granniss</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7201.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7208">
+     <did>
+      <unitid>STA-7208</unitid>
+      <unittitle>Barrington Fall, upper view, by Gates, G. F. (George F.)</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7207.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7209">
+     <did>
+      <unitid>STA-7209</unitid>
+      <unittitle>Boating on the Susquehanna, by Smith &amp; Sayles</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7208.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7213">
+     <did>
+      <unitid>STA-7213</unitid>
+      <unittitle>Dam and Second Fall, Fall Creek, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7212.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7221">
+     <did>
+      <unitid>STA-7221</unitid>
+      <unittitle>View in Marathon, N.Y</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7220.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7223">
+     <did>
+      <unitid>STA-7223</unitid>
+      <unittitle>View on the Chemung, E.R.R</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7222.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7237">
+     <did>
+      <unitid>STA-7237</unitid>
+      <unittitle>Small sailing ships moored for loading and railroad bridge over the Connecticut River in the background, by McIntosh &amp; Camp</unittitle>
+      <unitdate normal="1873">1873</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7236.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7239">
+     <did>
+      <unitid>STA-7239</unitid>
+      <unittitle>The steamboat "City of Hartford" after a collision with a bridge, by George W. Hennigar</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7238.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7246">
+     <did>
+      <unitid>STA-7246</unitid>
+      <unittitle>Grist Mill; Box Factory and Dam</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7245.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -19775,6 +19879,38 @@
       <unittitle>Road at Steep Rocks, by D. J. Auchmoody</unittitle>
       <unitdate normal="1869">1869</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7135.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7157">
+     <did>
+      <unitid>STA-7157</unitid>
+      <unittitle>Mohawk Valley from Pavillion Piazza, Sharon Springs, New York, by Meske, Gilman &amp; Rawson, ca. 1860s - 1870s</unittitle>
+      <unitdate normal="1860/1869">1860s</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7156.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7165">
+     <did>
+      <unitid>STA-7165</unitid>
+      <unittitle>View of the Valley and Henry J. Bang's Congress Hall</unittitle>
+      <unitdate normal="1864">1864</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7164.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7175">
+     <did>
+      <unitid>STA-7175</unitid>
+      <unittitle>(View of hills with trees and road.) San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7174.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7211">
+     <did>
+      <unitid>STA-7211</unitid>
+      <unittitle>Cayuta Glen</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7210.jpg"/>
      </did>
     </c>
    </c>
@@ -45726,6 +45862,406 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7153.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-7160">
+     <did>
+      <unitid>STA-7160</unitid>
+      <unittitle>Sharon Springs, New York, by Hinckley &amp; Meske, (ca. 1860)</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7159.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7161">
+     <did>
+      <unitid>STA-7161</unitid>
+      <unittitle>Sharon Springs. (Henry J. Bang's Congress Hall)</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7160.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7162">
+     <did>
+      <unitid>STA-7162</unitid>
+      <unittitle>Sidewalk in Sharon Springs, New York , by Hinckley &amp; Meske, (ca. 1860)</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7161.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7164">
+     <did>
+      <unitid>STA-7164</unitid>
+      <unittitle>View of a church. Sharon Springs, N.Y, by Hinckley &amp; Meske, (ca. 1860)</unittitle>
+      <unitdate normal="1855/1865">c. 1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7163.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7166">
+     <did>
+      <unitid>STA-7166</unitid>
+      <unittitle>(General street view), San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7165.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7170">
+     <did>
+      <unitid>STA-7170</unitid>
+      <unittitle>(View of Trees and Church.) San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7169.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7172">
+     <did>
+      <unitid>STA-7172</unitid>
+      <unittitle>(View of a church.), San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7171.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7174">
+     <did>
+      <unitid>STA-7174</unitid>
+      <unittitle>(View of courthouse.) San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7173.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7176">
+     <did>
+      <unitid>STA-7176</unitid>
+      <unittitle>(View of railroad depot) San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7175.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7177">
+     <did>
+      <unitid>STA-7177</unitid>
+      <unittitle>(Views of houses, trees), San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7176.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7178">
+     <did>
+      <unitid>STA-7178</unitid>
+      <unittitle>Bank of San Jose, Cal</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7177.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7179">
+     <did>
+      <unitid>STA-7179</unitid>
+      <unittitle>From the Plaza looking South on First Street</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7178.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7180">
+     <did>
+      <unitid>STA-7180</unitid>
+      <unittitle>Looking North towards the Plaza on First, San Jose, Cal</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7179.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7181">
+     <did>
+      <unitid>STA-7181</unitid>
+      <unittitle>McLaughlin and Ryland's Bank, San Jose, Cal</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7180.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7183">
+     <did>
+      <unitid>STA-7183</unitid>
+      <unittitle>San Jose, Court House</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7182.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7184">
+     <did>
+      <unitid>STA-7184</unitid>
+      <unittitle>San Jose, from Convent Notre Dame, looking south</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7183.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7185">
+     <did>
+      <unitid>STA-7185</unitid>
+      <unittitle>The Alameda at San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7184.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7187">
+     <did>
+      <unitid>STA-7187</unitid>
+      <unittitle>A winter view in Meriden</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7186.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7189">
+     <did>
+      <unitid>STA-7189</unitid>
+      <unittitle>Church, Waterbury, Conn, by G. N. Granniss</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7188.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7190">
+     <did>
+      <unitid>STA-7190</unitid>
+      <unittitle>Church and school house at West Rock, Westville, Conn</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7189.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7192">
+     <did>
+      <unitid>STA-7192</unitid>
+      <unittitle>Freight depot, by Charles G. Hull</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7191.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7193">
+     <did>
+      <unitid>STA-7193</unitid>
+      <unittitle>From Pleasant St., looking north-west, by J. F. Green</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7192.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7194">
+     <did>
+      <unitid>STA-7194</unitid>
+      <unittitle>Ice storm, Winter of 1890. Colony Street North from Columbia</unittitle>
+      <unitdate normal="1890">1890</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7193.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7195">
+     <did>
+      <unitid>STA-7195</unitid>
+      <unittitle>Meriden, Conn</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7194.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7196">
+     <did>
+      <unitid>STA-7196</unitid>
+      <unittitle>Old mill, North Haven, by Charles G. Hull</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7195.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7197">
+     <did>
+      <unitid>STA-7197</unitid>
+      <unittitle>One of the streets in Meriden, by J. F. Green</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7196.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7201">
+     <did>
+      <unitid>STA-7201</unitid>
+      <unittitle>State Reform School, by J. F. Green</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7200.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7203">
+     <did>
+      <unitid>STA-7203</unitid>
+      <unittitle>View from tower of Britannia shop, looking east, by J. F. Green</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7202.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7205">
+     <did>
+      <unitid>STA-7205</unitid>
+      <unittitle>View on Quinnipiac Street, by Charles G. Hull</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7204.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7206">
+     <did>
+      <unitid>STA-7206</unitid>
+      <unittitle>West Main St., Meriden, Conn. From Town Hall</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7205.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7212">
+     <did>
+      <unitid>STA-7212</unitid>
+      <unittitle>Cortland Academy, Homer, N.Y, by Deloss Barnum</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7211.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7216">
+     <did>
+      <unitid>STA-7216</unitid>
+      <unittitle>Gas House, Waverly, N.Y, by Mead &amp; Beard</unittitle>
+      <unitdate normal="1865/1875">c. 1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7215.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7217">
+     <did>
+      <unitid>STA-7217</unitid>
+      <unittitle>Horror Village, N.Y</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7216.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7225">
+     <did>
+      <unitid>STA-7225</unitid>
+      <unittitle>A home in Deep River</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7224.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7226">
+     <did>
+      <unitid>STA-7226</unitid>
+      <unittitle>Air Line bridge, by McIntosh, A. (Ansel)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7225.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7233">
+     <did>
+      <unitid>STA-7233</unitid>
+      <unittitle>L.C. Spencer's farm buildings, Saybrook, Conn</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7232.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7234">
+     <did>
+      <unitid>STA-7234</unitid>
+      <unittitle>L.C. Spencer's residence, Saybrook, Conn</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7233.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7235">
+     <did>
+      <unitid>STA-7235</unitid>
+      <unittitle>McDonough House, Middletown, Conn</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7234.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7236">
+     <did>
+      <unitid>STA-7236</unitid>
+      <unittitle>Medicine and drygoods store in Clinton</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7235.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7238">
+     <did>
+      <unitid>STA-7238</unitid>
+      <unittitle>Street view with a church in Middletown, by McIntosh, A. (Ansel)</unittitle>
+      <unitdate normal="1874/1884">c. 1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7237.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7240">
+     <did>
+      <unitid>STA-7240</unitid>
+      <unittitle>Union Street, Middletown, Conn, by Bundy, J.K. (Joseph K.)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7239.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7241">
+     <did>
+      <unitid>STA-7241</unitid>
+      <unittitle>View of a large stone house, Middletown, Conn, by McIntosh, A. (Ansel)</unittitle>
+      <unitdate normal="1874/1884">c. 1879</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7240.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7242">
+     <did>
+      <unitid>STA-7242</unitid>
+      <unittitle>View of an industrial or mill building in Center Brook, by H. Kirk</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7241.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7244">
+     <did>
+      <unitid>STA-7244</unitid>
+      <unittitle>E. P. Wetherell's Residence</unittitle>
+      <unitdate normal="1866/1868">1866–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7243.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7245">
+     <did>
+      <unitid>STA-7245</unitid>
+      <unittitle>Fisk Homestead, Chesterfield, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7244.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7249">
+     <did>
+      <unitid>STA-7249</unitid>
+      <unittitle>Howard's Livery Stable</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7248.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7251">
+     <did>
+      <unitid>STA-7251</unitid>
+      <unittitle>Over the Bridge, looking West</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7250.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7252">
+     <did>
+      <unitid>STA-7252</unitid>
+      <unittitle>Paper Mill, Alstead, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7251.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7254">
+     <did>
+      <unitid>STA-7254</unitid>
+      <unittitle>Town Hall and Academy</unittitle>
+      <unitdate normal="1866/1868">1866–1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7253.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7255">
+     <did>
+      <unitid>STA-7255</unitid>
+      <unittitle>Universalist Church, Alstead, N.H</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7254.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -47033,6 +47569,14 @@
       <unittitle>Soldiers' Monument, by Lewis, T. (Thomas R.), d. 1901</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7120.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7253">
+     <did>
+      <unitid>STA-7253</unitid>
+      <unittitle>Soldier's Monument</unittitle>
+      <unitdate normal="1872">1872</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7252.jpg"/>
      </did>
     </c>
    </c>
@@ -51291,6 +51835,142 @@
       <unittitle>A typical negro cabin, Louisiana, by Herbert C. White</unittitle>
       <unitdate normal="1868">1868</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7060.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7155">
+     <did>
+      <unitid>STA-7155</unitid>
+      <unittitle>Magnesia Springs, Sharon, N.Y. Group. Dr. Fonda's house in the distance</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7154.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7156">
+     <did>
+      <unitid>STA-7156</unitid>
+      <unittitle>Miss Lizzie Smith of Canajoharie and her horse Cricket (23 years old), by Meske, Gilman &amp; Rawson, ca. 1860s - 1870s</unittitle>
+      <unitdate normal="1860/1869">1860s</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7155.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7158">
+     <did>
+      <unitid>STA-7158</unitid>
+      <unittitle>Sharon Springs, N.Y. (View of women on horse-drawn carts.)</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7157.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7159">
+     <did>
+      <unitid>STA-7159</unitid>
+      <unittitle>Sharon Springs, N.Y. (View of women on horse-drawn carts. Magnesia Temple in background.)</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7158.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7163">
+     <did>
+      <unitid>STA-7163</unitid>
+      <unittitle>Thomas Oxford, Adeline L. Oxford, Henry &amp; James Oxford. Taken Aug. 1875 at Sharon</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7162.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7167">
+     <did>
+      <unitid>STA-7167</unitid>
+      <unittitle>(People assembled for a parade), San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7166.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7168">
+     <did>
+      <unitid>STA-7168</unitid>
+      <unittitle>(Portrait of two unidentified women with their hair down.) San Jose, California</unittitle>
+      <unitdate normal="1868/1885">1868–1885</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7167.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7182">
+     <did>
+      <unitid>STA-7182</unitid>
+      <unittitle>San Jose, California. (View of train and people.) (NYPL b11707281-G89F349 009F)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7181.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7186">
+     <did>
+      <unitid>STA-7186</unitid>
+      <unittitle>A child sitting in a wheelbarrow with her doll, ax sharpener, rake, basket and watering can nearby, by Charles G. Hull</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7185.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7210">
+     <did>
+      <unitid>STA-7210</unitid>
+      <unittitle>Camping scene in Tompkins County, by W. L. Hall</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7209.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7215">
+     <did>
+      <unitid>STA-7215</unitid>
+      <unittitle>Flower Garden, by Deloss Barnum</unittitle>
+      <unitdate normal="1860/1870">c. 1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7214.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7218">
+     <did>
+      <unitid>STA-7218</unitid>
+      <unittitle>Ostego Hop Yard</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7217.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7220">
+     <did>
+      <unitid>STA-7220</unitid>
+      <unittitle>Scene in Trumansburg, by W. L. Hall</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7219.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7224">
+     <did>
+      <unitid>STA-7224</unitid>
+      <unittitle>Washing 1,000 pounds of churned butter, Cohocton, N.Y, by Keystone View Company</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7223.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7247">
+     <did>
+      <unitid>STA-7247</unitid>
+      <unittitle>Group of people relaxing outdoors, East Jaffrey, N.H, by D. S. Rice</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7246.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7248">
+     <did>
+      <unitid>STA-7248</unitid>
+      <unittitle>Group of people relaxing outdoors, East Jaffrey, N.H, by D. S. Rice 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7247.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7250">
+     <did>
+      <unitid>STA-7250</unitid>
+      <unittitle>Minstrel Show? East Jaffrey, N.H, by D. S. Rice</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7249.jpg"/>
      </did>
     </c>
    </c>
@@ -57208,6 +57888,134 @@
       <unittitle>Cement Qurry near Rondout, by D. J. Auchmoody</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7130.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7188">
+     <did>
+      <unitid>STA-7188</unitid>
+      <unittitle>An exhibit of Simpson, Hall, Miller &amp; Co. merchandise at a fair, by Charles G. Hull</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7187.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7198">
+     <did>
+      <unitid>STA-7198</unitid>
+      <unittitle>Parlor, Falkner's Island, by Charles G. Hull</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7197.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7199">
+     <did>
+      <unitid>STA-7199</unitid>
+      <unittitle>Parlor, by Charles G. Hull</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7198.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7200">
+     <did>
+      <unitid>STA-7200</unitid>
+      <unittitle>Parmelee house, by French, D. (David)</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7199.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7204">
+     <did>
+      <unitid>STA-7204</unitid>
+      <unittitle>View of an altar and the organ, by Page, W. F. (Wilbur F.)</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7203.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7207">
+     <did>
+      <unitid>STA-7207</unitid>
+      <unittitle>Automatic machine for filling and capping bottles of milk, Cohocton, New York, by Keystone View Company</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7206.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7214">
+     <did>
+      <unitid>STA-7214</unitid>
+      <unittitle>Display of quilts</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7213.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7219">
+     <did>
+      <unitid>STA-7219</unitid>
+      <unittitle>Red Rock Derricks, all flowing Well, by W. L. Sutton</unittitle>
+      <unitdate normal="1870/1879">1870s</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7218.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7222">
+     <did>
+      <unitid>STA-7222</unitid>
+      <unittitle>View of a parlor in Marathon, N.Y</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7221.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7227">
+     <did>
+      <unitid>STA-7227</unitid>
+      <unittitle>Brainerd Quarry, Portland, Conn</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7226.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7228">
+     <did>
+      <unitid>STA-7228</unitid>
+      <unittitle>Brownstone quarries, Portland, Conn. (The Brainerd &amp; Co. Quarry.)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7227.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7229">
+     <did>
+      <unitid>STA-7229</unitid>
+      <unittitle>Brownstone quarries, Portland, Conn. (The Middlesex Quarry.)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7228.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7230">
+     <did>
+      <unitid>STA-7230</unitid>
+      <unittitle>Brownstone quarries, Portland, Conn. (The Middlesex Quarry.), from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7229.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7231">
+     <did>
+      <unitid>STA-7231</unitid>
+      <unittitle>Brownstone quarries, Portland, Conn. (The Shaler &amp; Call Quarry.)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7230.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7232">
+     <did>
+      <unitid>STA-7232</unitid>
+      <unittitle>Brownstone quarries. Old tree in the Brainerd &amp; Co. Quarry, Portland, Conn</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7231.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7243">
+     <did>
+      <unitid>STA-7243</unitid>
+      <unittitle>Class Room</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7242.jpg"/>
      </did>
     </c>
    </c>

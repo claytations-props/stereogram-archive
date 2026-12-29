@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7207.json",
+ "name": "Automatic machine for filling and capping bottles of milk, Cohocton, New York, by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7206.jpg",
+ "identifier": "STA-7207",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Cohocton, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Automatic_machine_for_filling_and_capping_bottles_of_milk,_Cohocton,_New_York,_by_Keystone_View_Company.jpg"
+}

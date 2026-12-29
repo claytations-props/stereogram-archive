@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7182.json",
+ "name": "San Jose, California. (View of train and people.) (NYPL b11707281-G89F349 009F)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7181.jpg",
+ "identifier": "STA-7182",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Jose, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:San_Jose,_California._(View_of_train_and_people.)_(NYPL_b11707281-G89F349_009F).tiff"
+}

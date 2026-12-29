@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7156.json",
+ "name": "Miss Lizzie Smith of Canajoharie and her horse Cricket (23 years old), by Meske, Gilman & Rawson, ca. 1860s - 1870s",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7155.jpg",
+ "identifier": "STA-7156",
+ "creator": {
+  "@type": "Person",
+  "name": "Meske, Gilman & Rawson, ca. 1860s - 1870s"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sharon Springs, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Miss_Lizzie_Smith_of_Canajoharie_and_her_horse_Cricket_(23_years_old),_by_Meske,_Gilman_%26_Rawson,_ca._1860s_-_1870s.jpg"
+}

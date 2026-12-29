@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7208.json",
+ "name": "Barrington Fall, upper view, by Gates, G. F. (George F.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7207.jpg",
+ "identifier": "STA-7208",
+ "creator": {
+  "@type": "Person",
+  "name": "Gates, G. F. (George F.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Southern Tier, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Barrington_Fall,_upper_view,_by_Gates,_G._F._(George_F.).jpg"
+}

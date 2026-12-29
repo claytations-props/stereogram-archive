@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7163.json",
+ "name": "Thomas Oxford, Adeline L. Oxford, Henry & James Oxford. Taken Aug. 1875 at Sharon",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7162.jpg",
+ "identifier": "STA-7163",
+ "dateCreated": "1875",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sharon Springs, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Thomas_Oxford,_Adeline_L._Oxford,_Henry_%26_James_Oxford._Taken_Aug._1875_at_Sharon,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

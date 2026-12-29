@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7188.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "An exhibit of Simpson, Hall, Miller & Co. merchandise at a fair, by Charles G. Hull"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Charles G. Hull"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1870"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "New Haven County, Connecticut"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7188.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7188/canvas/1",
+   "type": "Canvas",
+   "width": 1706,
+   "height": 814,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7188/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7188/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7187.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1706,
+        "height": 814,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/An_exhibit_of_Simpson%2C_Hall%2C_Miller_%26_Co._merchandise_at_a_fair%2C_by_Charles_G._Hull.jpg/1920px-An_exhibit_of_Simpson%2C_Hall%2C_Miller_%26_Co._merchandise_at_a_fair%2C_by_Charles_G._Hull.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7188/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

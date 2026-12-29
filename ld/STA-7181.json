@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7181.json",
+ "name": "McLaughlin and Ryland's Bank, San Jose, Cal",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7180.jpg",
+ "identifier": "STA-7181",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Jose, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:McLaughlin_and_Ryland%27s_Bank,_San_Jose,_Cal,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

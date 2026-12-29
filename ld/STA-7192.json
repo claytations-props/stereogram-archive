@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7192.json",
+ "name": "Freight depot, by Charles G. Hull",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7191.jpg",
+ "identifier": "STA-7192",
+ "creator": {
+  "@type": "Person",
+  "name": "Charles G. Hull"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Freight_depot,_by_Charles_G._Hull.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7216.json",
+ "name": "Gas House, Waverly, N.Y, by Mead & Beard",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7215.jpg",
+ "identifier": "STA-7216",
+ "creator": {
+  "@type": "Person",
+  "name": "Mead & Beard"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Waverly, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Gas_House,_Waverly,_N.Y,_by_Mead_%26_Beard.jpg"
+}

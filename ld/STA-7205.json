@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7205.json",
+ "name": "View on Quinnipiac Street, by Charles G. Hull",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7204.jpg",
+ "identifier": "STA-7205",
+ "creator": {
+  "@type": "Person",
+  "name": "Charles G. Hull"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_on_Quinnipiac_Street,_by_Charles_G._Hull.jpg"
+}

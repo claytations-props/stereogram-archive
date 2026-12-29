@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7241.json",
+ "name": "View of a large stone house, Middletown, Conn, by McIntosh, A. (Ansel)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7240.jpg",
+ "identifier": "STA-7241",
+ "creator": {
+  "@type": "Person",
+  "name": "McIntosh, A. (Ansel)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Middletown, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_large_stone_house,_Middletown,_Conn,_by_McIntosh,_A._(Ansel).jpg"
+}

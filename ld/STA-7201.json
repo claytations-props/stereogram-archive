@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7201.json",
+ "name": "State Reform School, by J. F. Green",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7200.jpg",
+ "identifier": "STA-7201",
+ "creator": {
+  "@type": "Person",
+  "name": "J. F. Green"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:State_Reform_School,_by_J._F._Green.jpg"
+}

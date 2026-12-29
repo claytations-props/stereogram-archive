@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7226.json",
+ "name": "Air Line bridge, by McIntosh, A. (Ansel)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7225.jpg",
+ "identifier": "STA-7226",
+ "creator": {
+  "@type": "Person",
+  "name": "McIntosh, A. (Ansel)"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Middlesex County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Air_Line_bridge,_by_McIntosh,_A._(Ansel).jpg"
+}

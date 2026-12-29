@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7184.json",
+ "name": "San Jose, from Convent Notre Dame, looking south",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7183.jpg",
+ "identifier": "STA-7184",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Jose, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:San_Jose,_from_Convent_Notre_Dame,_looking_south,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

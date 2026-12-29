@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7158.json",
+ "name": "Sharon Springs, N.Y. (View of women on horse-drawn carts.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7157.jpg",
+ "identifier": "STA-7158",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sharon Springs, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Sharon_Springs,_N.Y._(View_of_women_on_horse-drawn_carts.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

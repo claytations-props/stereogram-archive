@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7206.json",
+ "name": "West Main St., Meriden, Conn. From Town Hall",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7205.jpg",
+ "identifier": "STA-7206",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Meriden, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:West_Main_St.,_Meriden,_Conn._From_Town_Hall,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

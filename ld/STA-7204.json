@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7204.json",
+ "name": "View of an altar and the organ, by Page, W. F. (Wilbur F.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7203.jpg",
+ "identifier": "STA-7204",
+ "creator": {
+  "@type": "Person",
+  "name": "Page, W. F. (Wilbur F.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_an_altar_and_the_organ,_by_Page,_W._F._(Wilbur_F.).jpg"
+}

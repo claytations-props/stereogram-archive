@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7188.json",
+ "name": "An exhibit of Simpson, Hall, Miller & Co. merchandise at a fair, by Charles G. Hull",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7187.jpg",
+ "identifier": "STA-7188",
+ "creator": {
+  "@type": "Person",
+  "name": "Charles G. Hull"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:An_exhibit_of_Simpson,_Hall,_Miller_%26_Co._merchandise_at_a_fair,_by_Charles_G._Hull.jpg"
+}

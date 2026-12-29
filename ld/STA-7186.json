@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7186.json",
+ "name": "A child sitting in a wheelbarrow with her doll, ax sharpener, rake, basket and watering can nearby, by Charles G. Hull",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7185.jpg",
+ "identifier": "STA-7186",
+ "creator": {
+  "@type": "Person",
+  "name": "Charles G. Hull"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_child_sitting_in_a_wheelbarrow_with_her_doll,_ax_sharpener,_rake,_basket_and_watering_can_nearby,_by_Charles_G._Hull.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7202.json",
+ "name": "The flood of August 18th, 1875, by G. N. Granniss",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7201.jpg",
+ "identifier": "STA-7202",
+ "creator": {
+  "@type": "Person",
+  "name": "G. N. Granniss"
+ },
+ "dateCreated": "1875",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_flood_of_August_18th,_1875,_by_G._N._Granniss.jpg"
+}

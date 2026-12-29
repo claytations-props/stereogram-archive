@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7237.json",
+ "name": "Small sailing ships moored for loading and railroad bridge over the Connecticut River in the background, by McIntosh & Camp",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7236.jpg",
+ "identifier": "STA-7237",
+ "creator": {
+  "@type": "Person",
+  "name": "McIntosh & Camp"
+ },
+ "dateCreated": "1873",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Middlesex County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Small_sailing_ships_moored_for_loading_and_railroad_bridge_over_the_Connecticut_River_in_the_background,_by_McIntosh_%26_Camp.jpg"
+}

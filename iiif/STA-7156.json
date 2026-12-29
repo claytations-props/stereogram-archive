@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7156.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Miss Lizzie Smith of Canajoharie and her horse Cricket (23 years old), by Meske, Gilman & Rawson, ca. 1860s - 1870s"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Meske, Gilman & Rawson, ca. 1860s - 1870s"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1860s"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Sharon Springs, New York"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7156.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7156/canvas/1",
+   "type": "Canvas",
+   "width": 1434,
+   "height": 858,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7156/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7156/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7155.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1434,
+        "height": 858,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Miss_Lizzie_Smith_of_Canajoharie_and_her_horse_Cricket_%2823_years_old%29%2C_by_Meske%2C_Gilman_%26_Rawson%2C_ca._1860s_-_1870s.jpg/1920px-Miss_Lizzie_Smith_of_Canajoharie_and_her_horse_Cricket_%2823_years_old%29%2C_by_Meske%2C_Gilman_%26_Rawson%2C_ca._1860s_-_1870s.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7156/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

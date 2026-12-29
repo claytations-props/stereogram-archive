@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7185.json",
+ "name": "The Alameda at San Jose, California",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7184.jpg",
+ "identifier": "STA-7185",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Jose, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Alameda_at_San_Jose,_California,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

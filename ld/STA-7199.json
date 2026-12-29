@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7199.json",
+ "name": "Parlor, by Charles G. Hull",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7198.jpg",
+ "identifier": "STA-7199",
+ "creator": {
+  "@type": "Person",
+  "name": "Charles G. Hull"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Parlor,_by_Charles_G._Hull.png"
+}

@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7178.json",
+ "name": "Bank of San Jose, Cal",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7177.jpg",
+ "identifier": "STA-7178",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "San Jose, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bank_of_San_Jose,_Cal,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7189.json",
+ "name": "Church, Waterbury, Conn, by G. N. Granniss",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7188.jpg",
+ "identifier": "STA-7189",
+ "creator": {
+  "@type": "Person",
+  "name": "G. N. Granniss"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Waterbury, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Church,_Waterbury,_Conn,_by_G._N._Granniss.jpg"
+}

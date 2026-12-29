@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7194.json",
+ "name": "Ice storm, Winter of 1890. Colony Street North from Columbia",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7193.jpg",
+ "identifier": "STA-7194",
+ "dateCreated": "1890",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "New Haven County, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Ice_storm,_Winter_of_1890._Colony_Street_North_from_Columbia,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7247.json",
+ "name": "Group of people relaxing outdoors, East Jaffrey, N.H, by D. S. Rice",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7246.jpg",
+ "identifier": "STA-7247",
+ "creator": {
+  "@type": "Person",
+  "name": "D. S. Rice"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "East Jaffrey, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_of_people_relaxing_outdoors,_East_Jaffrey,_N.H,_by_D._S._Rice.jpg"
+}

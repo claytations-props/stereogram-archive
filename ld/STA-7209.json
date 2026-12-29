@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7209.json",
+ "name": "Boating on the Susquehanna, by Smith & Sayles",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7208.jpg",
+ "identifier": "STA-7209",
+ "creator": {
+  "@type": "Person",
+  "name": "Smith & Sayles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Southern Tier, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Boating_on_the_Susquehanna,_by_Smith_%26_Sayles.jpg"
+}

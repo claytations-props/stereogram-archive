@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7238.json",
+ "name": "Street view with a church in Middletown, by McIntosh, A. (Ansel)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7237.jpg",
+ "identifier": "STA-7238",
+ "creator": {
+  "@type": "Person",
+  "name": "McIntosh, A. (Ansel)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Middletown, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Street_view_with_a_church_in_Middletown,_by_McIntosh,_A._(Ansel).jpg"
+}

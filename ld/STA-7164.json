@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7164.json",
+ "name": "View of a church. Sharon Springs, N.Y, by Hinckley & Meske, (ca. 1860)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7163.jpg",
+ "identifier": "STA-7164",
+ "creator": {
+  "@type": "Person",
+  "name": "Hinckley & Meske, (ca. 1860)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sharon Springs, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_church._Sharon_Springs,_N.Y,_by_Hinckley_%26_Meske,_(ca._1860).jpg"
+}

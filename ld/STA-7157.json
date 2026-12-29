@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7157.json",
+ "name": "Mohawk Valley from Pavillion Piazza, Sharon Springs, New York, by Meske, Gilman & Rawson, ca. 1860s - 1870s",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7156.jpg",
+ "identifier": "STA-7157",
+ "creator": {
+  "@type": "Person",
+  "name": "Meske, Gilman & Rawson, ca. 1860s - 1870s"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sharon Springs, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Mohawk_Valley_from_Pavillion_Piazza,_Sharon_Springs,_New_York,_by_Meske,_Gilman_%26_Rawson,_ca._1860s_-_1870s.jpg"
+}

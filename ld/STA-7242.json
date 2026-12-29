@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7242.json",
+ "name": "View of an industrial or mill building in Center Brook, by H. Kirk",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7241.jpg",
+ "identifier": "STA-7242",
+ "creator": {
+  "@type": "Person",
+  "name": "H. Kirk"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Center Brook, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_an_industrial_or_mill_building_in_Center_Brook,_by_H._Kirk.jpg"
+}
