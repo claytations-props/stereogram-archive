@@ -1,0 +1,69 @@
+{
+ "title": "Soldier's Monument",
+ "place": "Cheshire County, New Hampshire",
+ "year": "1872",
+ "sy": 1872,
+ "era": "mid",
+ "cats": [
+  "war"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Soldier%27s_Monument%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Soldier%27s_Monument%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/a/af/Soldier%27s_Monument%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Soldier%27s_Monument,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1399,
+ "id": "STA-7253",
+ "rect": "rect/7252.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.11,
+ "rot": 0.01,
+ "range": 0.68,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.0579,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Soldier%27s_Monument%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Soldier%27s_Monument%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.0579,
+  "L": [
+   0.409375,
+   0.0,
+   0.083594,
+   0.0,
+   0.75739,
+   0.205403
+  ],
+  "R": [
+   0.411084,
+   -0.001349,
+   0.513779,
+   -0.006077,
+   0.756731,
+   0.203623
+  ],
+  "g": [
+   0.8876,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.01° of rotation. Depth measured gentle (0.68% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "war"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1872",
+ "date_start": 1872,
+ "date_end": 1872,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10019951,
+ "source_revision_id": null,
+ "source_sha1": "f1d4a056eb1dd5f3d63b8c1d25178a5bb76933a9"
+}
