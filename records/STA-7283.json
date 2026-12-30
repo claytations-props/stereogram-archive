@@ -1,0 +1,69 @@
+{
+ "title": "Nantasket beach",
+ "place": "Nantasket, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nantasket_beach%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nantasket_beach%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Nantasket_beach,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 394,
+ "id": "STA-7283",
+ "rect": "rect/7282.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.32,
+ "rot": 0.02,
+ "range": 2.92,
+ "f": 0.54,
+ "depth": "Deep",
+ "va": 2.2435,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Nantasket_beach%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 2.2435,
+  "L": [
+   0.339474,
+   0.0,
+   0.105921,
+   0.0,
+   0.291878,
+   0.468274
+  ],
+  "R": [
+   0.338343,
+   -0.006188,
+   0.516991,
+   -0.007868,
+   0.289997,
+   0.478677
+  ],
+  "g": [
+   0.8965,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.32% vertical error and 0.02° of rotation. Depth measured deep (2.92% of frame width); hung in the VR Parlor at 54% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7443188,
+ "source_revision_id": null,
+ "source_sha1": "8cfde022d509d22335ace0194d412f2e5447f6e8"
+}

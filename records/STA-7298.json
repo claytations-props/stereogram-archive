@@ -1,0 +1,69 @@
+{
+ "title": "Soda fountain, Nantasket",
+ "place": "Nantasket, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Soda_fountain%2C_Nantasket%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Soda_fountain%2C_Nantasket%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Soda_fountain,_Nantasket,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 398,
+ "id": "STA-7298",
+ "rect": "rect/7297.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.23,
+ "rot": 0.04,
+ "range": 5.14,
+ "f": 0.77,
+ "depth": "Deep",
+ "va": 0.7922,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Soda_fountain%2C_Nantasket%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.7922,
+  "L": [
+   0.346053,
+   0.0,
+   0.094079,
+   0.0,
+   0.834171,
+   0.066583
+  ],
+  "R": [
+   0.33566,
+   0.015562,
+   0.529072,
+   -0.025769,
+   0.820107,
+   0.071189
+  ],
+  "g": [
+   1.0,
+   0.9983
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.23% vertical error and 0.04° of rotation. Depth measured deep (5.14% of frame width); hung in the VR Parlor at 77% size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7443193,
+ "source_revision_id": null,
+ "source_sha1": "26befe9fb5e5f3b244fdf7559a6b2ef4d7be633c"
+}

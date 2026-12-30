@@ -1,0 +1,69 @@
+{
+ "title": "View of the beach, by J. H. Williams",
+ "place": "Nantasket, Massachusetts",
+ "year": "1859",
+ "sy": 1859,
+ "era": "early",
+ "cats": [
+  "water"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/6/61/View_of_the_beach%2C_by_J._H._Williams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/6/61/View_of_the_beach%2C_by_J._H._Williams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:View_of_the_beach,_by_J._H._Williams.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 387,
+ "id": "STA-7302",
+ "rect": "rect/7301.jpg",
+ "coll": "Source unrecorded",
+ "vert": 0.32,
+ "rot": 0.08,
+ "range": 0.46,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 2.3889,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/6/61/View_of_the_beach%2C_by_J._H._Williams.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 2.3889,
+  "L": [
+   0.396053,
+   0.0,
+   0.092763,
+   0.0,
+   0.325581,
+   0.422481
+  ],
+  "R": [
+   0.390527,
+   -0.000906,
+   0.504221,
+   -0.006433,
+   0.318571,
+   0.44142
+  ],
+  "g": [
+   0.9249,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.32% vertical error and 0.08° of rotation. Depth measured gentle (0.46% of frame width); hung in the VR Parlor at full size.",
+ "repository": null,
+ "collection_name": null,
+ "publisher": null,
+ "creator": "J. H. Williams",
+ "creator_dates": null,
+ "facets": [
+  "water"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1859",
+ "date_start": 1859,
+ "date_end": 1859,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7443248,
+ "source_revision_id": null,
+ "source_sha1": "c498780389be0b0e6b474505049a93ea7e1f53dd"
+}
