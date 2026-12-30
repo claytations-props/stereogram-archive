@@ -1,0 +1,875 @@
+{
+ "assignments": {
+  "STA-7256": {
+   "tags": [
+    "house",
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7257": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7258": {
+   "tags": [
+    "bridge",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7259": {
+   "tags": [
+    "meadow",
+    "trees",
+    "valley"
+   ],
+   "conf": "high"
+  },
+  "STA-7260": {
+   "tags": [
+    "lake",
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7261": {
+   "tags": [
+    "house",
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7262": {
+   "tags": [
+    "waterfall",
+    "dam",
+    "river",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7263": {
+   "tags": [
+    "house",
+    "valley",
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7264": {
+   "tags": [
+    "quarry",
+    "cliff",
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7265": {
+   "tags": [
+    "cemetery",
+    "monument",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7266": {
+   "tags": [
+    "quarry",
+    "cliff",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-7267": {
+   "tags": [
+    "quarry",
+    "cliff",
+    "rock formation",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-7268": {
+   "tags": [
+    "hotel",
+    "crowd",
+    "portrait group",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7269": {
+   "tags": [
+    "room interior",
+    "monument"
+   ],
+   "conf": "high"
+  },
+  "STA-7270": {
+   "tags": [
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7271": {
+   "tags": [
+    "house",
+    "meadow",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-7272": {
+   "tags": [
+    "house",
+    "trees",
+    "creek"
+   ],
+   "conf": "high"
+  },
+  "STA-7273": {
+   "tags": [
+    "house",
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7274": {
+   "tags": [
+    "house",
+    "river",
+    "valley",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7275": {
+   "tags": [
+    "house",
+    "trees",
+    "mountain",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7276": {
+   "tags": [
+    "valley",
+    "river",
+    "trees",
+    "mountain"
+   ],
+   "conf": "high"
+  },
+  "STA-7277": {
+   "tags": [
+    "hotel",
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7278": {
+   "tags": [
+    "beach",
+    "cliff",
+    "rock formation",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-7279": {
+   "tags": [
+    "beach",
+    "rock formation",
+    "rowboat"
+   ],
+   "conf": "high"
+  },
+  "STA-7280": {
+   "tags": [
+    "hotel",
+    "rock formation",
+    "beach"
+   ],
+   "conf": "high"
+  },
+  "STA-7281": {
+   "tags": [
+    "beach",
+    "house",
+    "rowboat",
+    "ocean"
+   ],
+   "conf": "high"
+  },
+  "STA-7282": {
+   "tags": [
+    "house",
+    "rock formation",
+    "beach"
+   ],
+   "conf": "high"
+  },
+  "STA-7283": {
+   "tags": [
+    "hotel",
+    "meadow",
+    "beach"
+   ],
+   "conf": "high"
+  },
+  "STA-7284": {
+   "tags": [
+    "rock formation",
+    "beach"
+   ],
+   "conf": "high"
+  },
+  "STA-7285": {
+   "tags": [
+    "beach",
+    "ocean",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-7286": {
+   "tags": [
+    "beach",
+    "ocean",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7287": {
+   "tags": [
+    "beach",
+    "ocean",
+    "cliff",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7288": {
+   "tags": [
+    "hotel",
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7289": {
+   "tags": [
+    "waves",
+    "cliff",
+    "ocean",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-7290": {
+   "tags": [
+    "beach",
+    "meadow",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-7291": {
+   "tags": [
+    "beach",
+    "portrait group",
+    "ocean"
+   ],
+   "conf": "high"
+  },
+  "STA-7292": {
+   "tags": [
+    "beach",
+    "ocean",
+    "children"
+   ],
+   "conf": "high"
+  },
+  "STA-7293": {
+   "tags": [
+    "rock formation",
+    "ocean",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-7294": {
+   "tags": [
+    "pavilion",
+    "house",
+    "meadow",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7295": {
+   "tags": [
+    "hotel",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7296": {
+   "tags": [
+    "hotel",
+    "meadow",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7297": {
+   "tags": [
+    "hotel",
+    "horse",
+    "wagon",
+    "beach"
+   ],
+   "conf": "high"
+  },
+  "STA-7298": {
+   "tags": [
+    "fountain",
+    "pavilion",
+    "room interior"
+   ],
+   "conf": "high"
+  },
+  "STA-7299": {
+   "tags": [
+    "rock formation",
+    "beach",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-7300": {
+   "tags": [
+    "house",
+    "rock formation",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7301": {
+   "tags": [
+    "beach",
+    "crowd",
+    "ocean"
+   ],
+   "conf": "high"
+  },
+  "STA-7302": {
+   "tags": [
+    "beach",
+    "ocean",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7303": {
+   "tags": [
+    "garden",
+    "flowers",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7304": {
+   "tags": [
+    "ocean",
+    "rock formation",
+    "waves"
+   ],
+   "conf": "high"
+  },
+  "STA-7305": {
+   "tags": [
+    "cliff",
+    "rock formation",
+    "ocean",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7306": {
+   "tags": [
+    "house",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7307": {
+   "tags": [
+    "trees",
+    "portrait group",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7308": {
+   "tags": [
+    "rock formation",
+    "garden",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7309": {
+   "tags": [
+    "garden",
+    "rock formation",
+    "portrait group",
+    "bridge"
+   ],
+   "conf": "high"
+  },
+  "STA-7310": {
+   "tags": [
+    "pavilion",
+    "portrait group",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7311": {
+   "tags": [
+    "rock formation",
+    "house",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7312": {
+   "tags": [
+    "wagon",
+    "horse",
+    "house",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7313": {
+   "tags": [
+    "pavilion",
+    "trees",
+    "meadow",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7314": {
+   "tags": [
+    "rock formation",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-7315": {
+   "tags": [
+    "rock formation",
+    "ocean",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7316": {
+   "tags": [
+    "rock formation",
+    "cliff",
+    "cave"
+   ],
+   "conf": "high"
+  },
+  "STA-7317": {
+   "tags": [
+    "mansion",
+    "house",
+    "trees",
+    "garden"
+   ],
+   "conf": "high"
+  },
+  "STA-7318": {
+   "tags": [
+    "pavilion",
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7319": {
+   "tags": [
+    "pavilion",
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7320": {
+   "tags": [
+    "beach",
+    "rock formation",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7321": {
+   "tags": [
+    "waves",
+    "ocean",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-7322": {
+   "tags": [
+    "waves",
+    "ocean",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-7323": {
+   "tags": [
+    "cave",
+    "rock formation",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-7324": {
+   "tags": [
+    "ocean",
+    "rock formation",
+    "island",
+    "beach"
+   ],
+   "conf": "high"
+  },
+  "STA-7325": {
+   "tags": [
+    "rock formation",
+    "beach",
+    "ocean"
+   ],
+   "conf": "high"
+  },
+  "STA-7326": {
+   "tags": [
+    "beach",
+    "ocean",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-7327": {
+   "tags": [
+    "cave",
+    "rock formation",
+    "cliff"
+   ],
+   "conf": "high"
+  },
+  "STA-7328": {
+   "tags": [
+    "pavilion",
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7329": {
+   "tags": [
+    "camping",
+    "tents",
+    "wagon",
+    "trees",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7330": {
+   "tags": [
+    "fishing",
+    "river",
+    "portrait group",
+    "trees",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-7331": {
+   "tags": [
+    "valley",
+    "mountain",
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7332": {
+   "tags": [
+    "mountain",
+    "valley",
+    "forest",
+    "rock formation"
+   ],
+   "conf": "high"
+  },
+  "STA-7333": {
+   "tags": [
+    "house",
+    "horse",
+    "wagon",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7334": {
+   "tags": [
+    "meadow",
+    "trees",
+    "mountain",
+    "forest"
+   ],
+   "conf": "high"
+  },
+  "STA-7335": {
+   "tags": [
+    "house",
+    "portrait group",
+    "forest",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7336": {
+   "tags": [
+    "river",
+    "valley",
+    "meadow",
+    "cattle"
+   ],
+   "conf": "high"
+  },
+  "STA-7337": {
+   "tags": [
+    "house",
+    "portrait group",
+    "wagon",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7338": {
+   "tags": [
+    "lake",
+    "mountain",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7339": {
+   "tags": [
+    "mountain",
+    "snow",
+    "horse",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7340": {
+   "tags": [
+    "mining",
+    "rock formation",
+    "creek",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-7341": {
+   "tags": [
+    "lake",
+    "mountain",
+    "forest",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7342": {
+   "tags": [
+    "fishing",
+    "river",
+    "trees",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7343": {
+   "tags": [
+    "river",
+    "gorge",
+    "trees",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7344": {
+   "tags": [
+    "rock formation",
+    "trees",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7345": {
+   "tags": [
+    "gorge",
+    "forest",
+    "cliff",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7346": {
+   "tags": [
+    "gorge",
+    "forest",
+    "cliff",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7347": {
+   "tags": [
+    "waterfall",
+    "creek",
+    "gorge",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7348": {
+   "tags": [
+    "house",
+    "lake",
+    "canoe",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7349": {
+   "tags": [
+    "dog",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-7350": {
+   "tags": [
+    "goat",
+    "portrait group",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7351": {
+   "tags": [
+    "horse",
+    "wagon",
+    "forest",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7352": {
+   "tags": [
+    "house",
+    "forest",
+    "workers"
+   ],
+   "conf": "high"
+  },
+  "STA-7353": {
+   "tags": [
+    "house",
+    "trees",
+    "meadow"
+   ],
+   "conf": "high"
+  },
+  "STA-7354": {
+   "tags": [
+    "dam",
+    "river",
+    "waterfall",
+    "rock formation",
+    "trees"
+   ],
+   "conf": "high"
+  },
+  "STA-7355": {
+   "tags": [
+    "forest",
+    "trees",
+    "house"
+   ],
+   "conf": "high"
+  },
+  "STA-7356": {
+   "tags": [
+    "hotel",
+    "horse",
+    "wagon",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7357": {
+   "tags": [
+    "room interior",
+    "fireplace",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7358": {
+   "tags": [
+    "house",
+    "house",
+    "trees",
+    "portrait group"
+   ],
+   "conf": "high"
+  },
+  "STA-7359": {
+   "tags": [
+    "house",
+    "portrait group",
+    "trees"
+   ],
+   "conf": "high"
+  }
+ },
+ "held": {}
+}
