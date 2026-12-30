@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7341.json",
+ "name": "Shadow Lake, from the south-west",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7340.jpg",
+ "identifier": "STA-7341",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Grand, Jackson and Larimer counties, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Shadow_Lake,_from_the_south-west,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

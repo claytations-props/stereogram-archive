@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7268.json",
+ "name": "Hyde's Hotel, Sudbury, Vt",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7267.jpg",
+ "identifier": "STA-7268",
+ "dateCreated": "1868",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sudbury, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Hyde%27s_Hotel,_Sudbury,_Vt,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

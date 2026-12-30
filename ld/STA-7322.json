@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7322.json",
+ "name": "Surf breaking on the rocks, Nahant, Mass, by Soule, John P., 1827-1904",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7321.jpg",
+ "identifier": "STA-7322",
+ "creator": {
+  "@type": "Person",
+  "name": "Soule, John P."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nahant, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Surf_breaking_on_the_rocks,_Nahant,_Mass,_by_Soule,_John_P.,_1827-1904.jpg"
+}

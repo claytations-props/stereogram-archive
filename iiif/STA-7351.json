@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7351.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "A man pausing with his horse and buggy on a narrow rural lane, by Farrar, Charles A. J. (Charles Alden John) , d. 1893"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Farrar, Charles A. J. (Charles Alden John)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "d. 1893"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Rangeley, Maine"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7351.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7351/canvas/1",
+   "type": "Canvas",
+   "width": 1470,
+   "height": 995,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7351/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7351/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7350.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1470,
+        "height": 995,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/A_man_pausing_with_his_horse_and_buggy_on_a_narrow_rural_lane%2C_by_Farrar%2C_Charles_A._J._%28Charles_Alden_John%29_%2C_d._1893.jpg/1920px-A_man_pausing_with_his_horse_and_buggy_on_a_narrow_rural_lane%2C_by_Farrar%2C_Charles_A._J._%28Charles_Alden_John%29_%2C_d._1893.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7351/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

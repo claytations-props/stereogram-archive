@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7311.json",
+ "name": "Nahant, by J.W. & J.S. Moulton",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7310.jpg",
+ "identifier": "STA-7311",
+ "creator": {
+  "@type": "Person",
+  "name": "J.W. & J.S. Moulton"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nahant, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Nahant,_by_J.W._%26_J.S._Moulton.jpg"
+}

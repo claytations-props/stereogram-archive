@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7343.json",
+ "name": "The \"Grand\" near Hot Springs, Middle Park",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7342.jpg",
+ "identifier": "STA-7343",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Grand County, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_%22Grand%22_near_Hot_Springs,_Middle_Park,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

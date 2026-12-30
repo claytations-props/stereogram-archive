@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7344.json",
+ "name": "The Elephant, by James Collier",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7343.jpg",
+ "identifier": "STA-7344",
+ "creator": {
+  "@type": "Person",
+  "name": "James Collier"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Grand, Jackson and Larimer counties, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Elephant,_by_James_Collier.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7359.json",
+ "name": "Log house, by Harry P. Dill",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7358.jpg",
+ "identifier": "STA-7359",
+ "creator": {
+  "@type": "Person",
+  "name": "Harry P. Dill"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rangeley, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Log_house,_by_Harry_P._Dill.jpg"
+}

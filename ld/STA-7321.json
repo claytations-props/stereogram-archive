@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7321.json",
+ "name": "Surf breaking on the beach, Nahant, Mass, by H. Ropes & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7320.jpg",
+ "identifier": "STA-7321",
+ "creator": {
+  "@type": "Person",
+  "name": "H. Ropes & Co."
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nahant, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Surf_breaking_on_the_beach,_Nahant,_Mass,_by_H._Ropes_%26_Co..jpg"
+}

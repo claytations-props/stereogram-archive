@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7354.json",
+ "name": "Dam, ledge and pot holes, from bridge, by O. M. Moore",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7353.jpg",
+ "identifier": "STA-7354",
+ "creator": {
+  "@type": "Person",
+  "name": "O. M. Moore"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rangeley, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Dam,_ledge_and_pot_holes,_from_bridge,_by_O._M._Moore.jpg"
+}

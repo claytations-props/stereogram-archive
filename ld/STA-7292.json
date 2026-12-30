@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7292.json",
+ "name": "Nantasket scenery, by J. H. Williams 8",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7291.jpg",
+ "identifier": "STA-7292",
+ "creator": {
+  "@type": "Person",
+  "name": "J. H. Williams"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nantasket, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Nantasket_scenery,_by_J._H._Williams_8.jpg"
+}

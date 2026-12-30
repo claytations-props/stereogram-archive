@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7300.json",
+ "name": "View of houses on rocks, by J. H. Williams",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7299.jpg",
+ "identifier": "STA-7300",
+ "creator": {
+  "@type": "Person",
+  "name": "J. H. Williams"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nantasket, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_houses_on_rocks,_by_J._H._Williams.jpg"
+}

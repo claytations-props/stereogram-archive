@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7332.json",
+ "name": "Long's Park, from Mt. Olympus, by J. R. Riddle",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7331.jpg",
+ "identifier": "STA-7332",
+ "creator": {
+  "@type": "Person",
+  "name": "J. R. Riddle"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Estes Park, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Long%27s_Park,_from_Mt._Olympus,_by_J._R._Riddle.jpg"
+}

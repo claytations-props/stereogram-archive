@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7270.json",
+ "name": "Late residence of Aunt Lucy Montague, Bennington, Vt, by Dart, C. (Calvin)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7269.jpg",
+ "identifier": "STA-7270",
+ "creator": {
+  "@type": "Person",
+  "name": "Dart, C. (Calvin)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bennington, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Late_residence_of_Aunt_Lucy_Montague,_Bennington,_Vt,_by_Dart,_C._(Calvin).jpg"
+}

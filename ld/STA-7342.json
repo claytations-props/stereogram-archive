@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7342.json",
+ "name": "Tenderfoot fisherman, by J. R. Riddle",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7341.jpg",
+ "identifier": "STA-7342",
+ "creator": {
+  "@type": "Person",
+  "name": "J. R. Riddle"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Grand, Jackson and Larimer counties, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Tenderfoot_fisherman,_by_J._R._Riddle.jpg"
+}

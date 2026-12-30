@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7338.json",
+ "name": "Reflections of Long's Peak, by Chamberlain, W. G. (William Gunnison)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7337.jpg",
+ "identifier": "STA-7338",
+ "creator": {
+  "@type": "Person",
+  "name": "Chamberlain, W. G. (William Gunnison)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Estes Park, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Reflections_of_Long%27s_Peak,_by_Chamberlain,_W._G._(William_Gunnison).jpg"
+}

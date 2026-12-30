@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7263.json",
+ "name": "Clarendon spa and surroundings, Clarendon, Vt, by Nichols, C. W. (Carlos W.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7262.jpg",
+ "identifier": "STA-7263",
+ "creator": {
+  "@type": "Person",
+  "name": "Nichols, C. W. (Carlos W.)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Clarendon, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Clarendon_spa_and_surroundings,_Clarendon,_Vt,_by_Nichols,_C._W._(Carlos_W.).jpg"
+}

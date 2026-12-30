@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7353.json",
+ "name": "Camp Kennebago, Headquarters Oquossoc Angling Association, by Farrar, Charles A. J. (Charles Alden John) , d. 1893",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7352.jpg",
+ "identifier": "STA-7353",
+ "creator": {
+  "@type": "Person",
+  "name": "Farrar, Charles A. J. (Charles Alden John)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rangeley, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Camp_Kennebago,_Headquarters_Oquossoc_Angling_Association,_by_Farrar,_Charles_A._J._(Charles_Alden_John)_,_d._1893.jpg"
+}

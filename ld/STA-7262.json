@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7262.json",
+ "name": "Brandon water tower, by J. Cady",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7261.jpg",
+ "identifier": "STA-7262",
+ "creator": {
+  "@type": "Person",
+  "name": "J. Cady"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Brandon, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Brandon_water_tower,_by_J._Cady.jpg"
+}

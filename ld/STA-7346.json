@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7346.json",
+ "name": "The Grand Crater, by James Collier 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7345.jpg",
+ "identifier": "STA-7346",
+ "creator": {
+  "@type": "Person",
+  "name": "James Collier"
+ },
+ "dateCreated": "1875",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Grand, Jackson and Larimer counties, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Grand_Crater,_by_James_Collier_2.jpg"
+}

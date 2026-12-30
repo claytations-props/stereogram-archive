@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7264.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "D. L. Kent & Co.'s marble quarry, East Dorset, Vt, by Allen, H. S. (Henry S.)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Allen, H. S. (Henry S.)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1868"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "East Dorset, Vermont"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7264.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7264/canvas/1",
+   "type": "Canvas",
+   "width": 1576,
+   "height": 753,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7264/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7264/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7263.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1576,
+        "height": 753,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/D._L._Kent_%26_Co.%27s_marble_quarry%2C_East_Dorset%2C_Vt%2C_by_Allen%2C_H._S._%28Henry_S.%29.jpg/1920px-D._L._Kent_%26_Co.%27s_marble_quarry%2C_East_Dorset%2C_Vt%2C_by_Allen%2C_H._S._%28Henry_S.%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7264/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

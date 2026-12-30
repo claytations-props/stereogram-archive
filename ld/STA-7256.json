@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7256.json",
+ "name": "View looking S.E. from Tower. House Observatory, Walpole, N.H",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7255.jpg",
+ "identifier": "STA-7256",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Walpole, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_looking_S.E._from_Tower._House_Observatory,_Walpole,_N.H,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

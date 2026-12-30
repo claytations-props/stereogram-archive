@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7325.json",
+ "name": "The shores of Nahant, Mass, Castle rock and Egg rock light, by Soule, John P., 1827-1904 3",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7324.jpg",
+ "identifier": "STA-7325",
+ "creator": {
+  "@type": "Person",
+  "name": "Soule, John P."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nahant, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_shores_of_Nahant,_Mass,_Castle_rock_and_Egg_rock_light,_by_Soule,_John_P.,_1827-1904_3.jpg"
+}

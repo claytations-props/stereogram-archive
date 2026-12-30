@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7272.json",
+ "name": "Old Gate House, Woodford, Vt, by Dart, C. (Calvin)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7271.jpg",
+ "identifier": "STA-7272",
+ "creator": {
+  "@type": "Person",
+  "name": "Dart, C. (Calvin)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Woodford, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Old_Gate_House,_Woodford,_Vt,_by_Dart,_C._(Calvin).jpg"
+}

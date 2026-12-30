@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7273.json",
+ "name": "Residence of Jonas Aldrich, by Taft, Frank M. (Frank Miller), 1851-",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7272.jpg",
+ "identifier": "STA-7273",
+ "creator": {
+  "@type": "Person",
+  "name": "Taft, Frank M. (Frank Miller)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bennington, Rutland and Windham counties, Vermont"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_Jonas_Aldrich,_by_Taft,_Frank_M._(Frank_Miller),_1851-.jpg"
+}

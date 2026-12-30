@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7355.json",
+ "name": "Fishing grounds, by O. M. Moore",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7354.jpg",
+ "identifier": "STA-7355",
+ "creator": {
+  "@type": "Person",
+  "name": "O. M. Moore"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rangeley, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fishing_grounds,_by_O._M._Moore.jpg"
+}

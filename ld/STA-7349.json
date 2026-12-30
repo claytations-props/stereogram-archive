@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7349.json",
+ "name": "A dog lying outside a log cabin",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7348.jpg",
+ "identifier": "STA-7349",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rangeley, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_dog_lying_outside_a_log_cabin,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

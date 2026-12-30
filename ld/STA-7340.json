@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7340.json",
+ "name": "Searching for gold quartz in the Midlle Moutains, Colorado, U.S.A, by Singley, B. L. (Benjamin Lloyd)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7339.jpg",
+ "identifier": "STA-7340",
+ "creator": {
+  "@type": "Person",
+  "name": "Singley, B. L. (Benjamin Lloyd)"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Grand, Jackson and Larimer counties, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Searching_for_gold_quartz_in_the_Midlle_Moutains,_Colorado,_U.S.A,_by_Singley,_B._L._(Benjamin_Lloyd).jpg"
+}

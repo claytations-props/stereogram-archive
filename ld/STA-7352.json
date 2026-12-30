@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7352.json",
+ "name": "A residence in the Backwoods, Rangeley, by Frank A. Morrill",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7351.jpg",
+ "identifier": "STA-7352",
+ "creator": {
+  "@type": "Person",
+  "name": "Frank A. Morrill"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rangeley, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_residence_in_the_Backwoods,_Rangeley,_by_Frank_A._Morrill.jpg"
+}

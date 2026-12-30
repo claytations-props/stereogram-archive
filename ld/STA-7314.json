@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7314.json",
+ "name": "Natural bridge, Nahant, by G. K. Proctor",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7313.jpg",
+ "identifier": "STA-7314",
+ "creator": {
+  "@type": "Person",
+  "name": "G. K. Proctor"
+ },
+ "dateCreated": "1859",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nahant, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Natural_bridge,_Nahant,_by_G._K._Proctor.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7307.json",
+ "name": "Group of people under a larger tree",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7306.jpg",
+ "identifier": "STA-7307",
+ "dateCreated": "1859",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Nahant, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_of_people_under_a_larger_tree,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
