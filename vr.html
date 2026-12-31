@@ -108,7 +108,7 @@ a{color:var(--brass)}
     <div class="controls">
       <label class="setpick">Set <select id="setSelect" aria-label="Choose a set"></select></label>
       <label class="setpick">Find <input type="search" id="parlorSearch" aria-label="Search the parlor by title, place or year" placeholder="Title, place, year…" title="Press / to focus Find"></label>
-      <button id="parlorSearchBtn">Find</button>
+      <button id="parlorSearchBtn" aria-label="Find a card by title, place or year">Find</button>
       <button id="parlorSearchClear" hidden aria-label="Clear the search" title="Clear the search">×</button>
       <button id="prev10Btn" aria-label="Jump back">«</button>
       <button id="prevBtn">‹ Prev</button>
@@ -1046,6 +1046,22 @@ function toggleSaveCurrent(){
    with its count, and clearing it returns to All cards on the same
    card. It is not persisted: a reload falls back to All cards. */
 let searchSet=null;
+/* Round 34: the Find button read only "Find" and its clear only
+   "Clear the search", naming neither the query nor the scope —
+   a screen reader could not tell what Find would search for,
+   or which search the \u00d7 would drop, the fault the gallery
+   Clear buttons shed in round 33. Both name the query in the
+   box now (or the fields Find searches while it is empty),
+   synced wherever the box or the search set changes. Visible
+   text is unchanged. */
+function syncParlorSearchLabels(){
+  const input=document.getElementById('parlorSearch');
+  const q=input?input.value.trim():'';
+  const btn=document.getElementById('parlorSearchBtn');
+  if(btn)btn.setAttribute('aria-label',q?'Find cards matching "'+q+'" in the whole archive':'Find a card by title, place or year');
+  const clr=document.getElementById('parlorSearchClear');
+  if(clr){const l=q?'Clear the search "'+q+'"':'Clear the search';clr.setAttribute('aria-label',l);clr.title=l;}
+}
 function rebuildSets(){
   SETS=deriveSets(DATA,readFavs());
   if(searchSet)SETS.splice(1,0,searchSet);
@@ -1066,6 +1082,7 @@ function runParlorSearch(q){
        to clear the failed query (the box keeps the query for correction,
        round 19 — the ✕ is the way out of it). */
     document.getElementById('parlorSearchClear').hidden=false;
+    syncParlorSearchLabels();
     return;
   }
   searchSet={key:'search:'+q,label:'Search: "'+q+'"',indices:idx};
@@ -1082,6 +1099,7 @@ function runParlorSearch(q){
   drawSetPanel();renderWall();
   showPos(0);
   document.getElementById('parlorSearchClear').hidden=false;
+  syncParlorSearchLabels();
   updateStatus();
   /* Round 22: the same dead-arrows fault as the set dropdown — after
      Enter the Find box keeps focus, so parlorKey ignores the arrows
@@ -1104,6 +1122,7 @@ function clearParlorSearch(){
      not a search is running; the set-clearing below still needs one. */
   const input=document.getElementById('parlorSearch');if(input)input.value='';
   document.getElementById('parlorSearchClear').hidden=true;
+  syncParlorSearchLabels();
   if(!searchSet)return;
   const wasCurrent=curSet&&curSet.key===searchSet.key;
   searchSet=null;
@@ -1430,6 +1449,7 @@ document.getElementById('parlorSearch').addEventListener('keydown',e=>{if(e.key=
 document.getElementById('parlorSearch').addEventListener('input',e=>{
   const v=e.target.value;
   document.getElementById('parlorSearchClear').hidden=!v;
+  syncParlorSearchLabels();
   if(!v)clearParlorSearch();
 });
 /* Round 27: the clear button hides itself once the search is gone,
@@ -1666,6 +1686,7 @@ function selectSet(key){
   if(findInput){
     if(searchSet&&s.key===searchSet.key){findInput.value=searchSet.key.slice(7);document.getElementById('parlorSearchClear').hidden=false;}
     else{findInput.value='';document.getElementById('parlorSearchClear').hidden=true;}
+    syncParlorSearchLabels();
   }
   const p=s.indices.indexOf(cur);
   curPos=p>=0?p:0;
