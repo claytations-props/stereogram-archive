@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7381.json",
+ "name": "Cascade, West Waterville, Maine",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7380.jpg",
+ "identifier": "STA-7381",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "West Waterville, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cascade,_West_Waterville,_Maine,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

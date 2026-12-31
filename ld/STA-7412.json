@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7412.json",
+ "name": "St. Paul's Church, Erie, Pa. (interior), by N. G. Johnson",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7411.jpg",
+ "identifier": "STA-7412",
+ "creator": {
+  "@type": "Person",
+  "name": "N. G. Johnson"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Erie, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:St._Paul%27s_Church,_Erie,_Pa._(interior),_by_N._G._Johnson.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7425.json",
+ "name": "Home with a white picket fence and summer house, Geneseo, by Greene's Gallery",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7424.jpg",
+ "identifier": "STA-7425",
+ "creator": {
+  "@type": "Person",
+  "name": "Greene's Gallery"
+ },
+ "dateCreated": "1880",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Geneseo, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Home_with_a_white_picket_fence_and_summer_house,_Geneseo,_by_Greene%27s_Gallery.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7435.json",
+ "name": "Delaware engine, South Street below 19th St., Philadelphia, by Newell, R., d. 1897",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7434.jpg",
+ "identifier": "STA-7435",
+ "creator": {
+  "@type": "Person",
+  "name": "Newell, R."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Delaware_engine,_South_Street_below_19th_St.,_Philadelphia,_by_Newell,_R.,_d._1897.jpg"
+}

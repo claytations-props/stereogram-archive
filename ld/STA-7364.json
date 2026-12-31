@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7364.json",
+ "name": "Oquossoc Angling Association building (porch), by Frank A. Morrill",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7363.jpg",
+ "identifier": "STA-7364",
+ "creator": {
+  "@type": "Person",
+  "name": "Frank A. Morrill"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Oquossoc, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Oquossoc_Angling_Association_building_(porch),_by_Frank_A._Morrill.jpg"
+}

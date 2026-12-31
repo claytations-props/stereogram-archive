@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7406.json",
+ "name": "Potter County farm, by J. B. Bergstresser",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7405.jpg",
+ "identifier": "STA-7406",
+ "creator": {
+  "@type": "Person",
+  "name": "J. B. Bergstresser"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Potter County, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Potter_County_farm,_by_J._B._Bergstresser.jpg"
+}

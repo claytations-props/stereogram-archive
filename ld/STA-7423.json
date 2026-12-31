@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7423.json",
+ "name": "General view of Moline showing homes and churches, by J. G. Mangold",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7422.jpg",
+ "identifier": "STA-7423",
+ "creator": {
+  "@type": "Person",
+  "name": "J. G. Mangold"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Moline, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_of_Moline_showing_homes_and_churches,_by_J._G._Mangold.jpg"
+}

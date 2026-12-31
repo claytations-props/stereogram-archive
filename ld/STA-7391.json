@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7391.json",
+ "name": "Views in Auburn. Main Street, looking up. (Androscoggin County)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7390.jpg",
+ "identifier": "STA-7391",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Auburn, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Views_in_Auburn._Main_Street,_looking_up._(Androscoggin_County),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

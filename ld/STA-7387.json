@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7387.json",
+ "name": "Stone Church, Gardiner",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7386.jpg",
+ "identifier": "STA-7387",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Gardiner, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Stone_Church,_Gardiner,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

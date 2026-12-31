@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7429.json",
+ "name": "Oat field, showing the prarie, Illinois, U.S.A, by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7428.jpg",
+ "identifier": "STA-7429",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1905",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "western Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Oat_field,_showing_the_prarie,_Illinois,_U.S.A,_by_Keystone_View_Company.jpg"
+}

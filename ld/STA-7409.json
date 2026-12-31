@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7409.json",
+ "name": "Residence of Henry Andreason, Kettle Creek, Potter Co., Pa, by J. B. Bergstresser",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7408.jpg",
+ "identifier": "STA-7409",
+ "creator": {
+  "@type": "Person",
+  "name": "J. B. Bergstresser"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Kettle Creek, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_Henry_Andreason,_Kettle_Creek,_Potter_Co.,_Pa,_by_J._B._Bergstresser.jpg"
+}

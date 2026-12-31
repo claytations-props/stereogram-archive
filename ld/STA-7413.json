@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7413.json",
+ "name": "The great Kinzua Bridge near Alton, Pa, by Detlor & Waddell",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7412.jpg",
+ "identifier": "STA-7413",
+ "creator": {
+  "@type": "Person",
+  "name": "Detlor & Waddell"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Alton, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_great_Kinzua_Bridge_near_Alton,_Pa,_by_Detlor_%26_Waddell.jpg"
+}

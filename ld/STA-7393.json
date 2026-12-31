@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7393.json",
+ "name": "Corner State & Seventh Sts., Erie, Pa",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7392.jpg",
+ "identifier": "STA-7393",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Erie, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Corner_State_%26_Seventh_Sts.,_Erie,_Pa,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

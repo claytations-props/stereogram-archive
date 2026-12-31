@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7402.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Multi-generation male and female family members, wearing suits and dark dresses, pose before white-columned porch and trellis of multi-story clapboard house; white board fence in foreground, by L. R. Bliss"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "L. R. Bliss"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1860"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "northwest Pennsylvania"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7402.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7402/canvas/1",
+   "type": "Canvas",
+   "width": 586,
+   "height": 385,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7402/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7402/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7401.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 586,
+        "height": 385,
+        "thumbnail": [
+         {
+          "id": "https://upload.wikimedia.org/wikipedia/commons/7/72/Multi-generation_male_and_female_family_members%2C_wearing_suits_and_dark_dresses%2C_pose_before_white-columned_porch_and_trellis_of_multi-story_clapboard_house%3B_white_board_fence_in_foreground%2C_by_L._R._Bliss.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7402/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

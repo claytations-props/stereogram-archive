@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7388.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "The last remaining one of the old blockhouses connected with Fort Halifax at Teconnet, now Winslow, Me., on a point of land between the rivers Kennebec and Sebasticook, built Sept. 3, 1754"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Repository"
+    ]
+   },
+   "value": {
+    "none": [
+     "New York Public Library"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Collection"
+    ]
+   },
+   "value": {
+    "none": [
+     "Robert N. Dennis Collection of Stereoscopic Views"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Winslow, Maine"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7388.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7388/canvas/1",
+   "type": "Canvas",
+   "width": 1274,
+   "height": 652,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7388/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7388/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7387.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1274,
+        "height": 652,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/The_last_remaining_one_of_the_old_blockhouses_connected_with_Fort_Halifax_at_Teconnet%2C_now_Winslow%2C_Me.%2C_on_a_point_of_land_between_the_rivers_Kennebec_and_Sebasticook%2C_built_Sept._3%2C_1754%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7388/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

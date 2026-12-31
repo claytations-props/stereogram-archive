@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7405.json",
+ "name": "Photographic copy of a print (?) copy of the painting The Battle of La Hogue, 23 May 1692 by Benjamin West published by Weber Bros. of Erie, Penn'a.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7404.jpg",
+ "identifier": "STA-7405",
+ "creator": {
+  "@type": "Person",
+  "name": "Weber Bros. of Erie, Penn'a.)"
+ },
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "northwest Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Photographic_copy_of_a_print_(%3F)_copy_of_the_painting_The_Battle_of_La_Hogue,_23_May_1692_by_Benjamin_West_published_by_Weber_Bros._of_Erie,_Penn%27a.),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

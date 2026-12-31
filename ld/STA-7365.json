@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7365.json",
+ "name": "Steamer \"Oquossoc.\" M'guntic Lake, by O. M. Moore",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7364.jpg",
+ "identifier": "STA-7365",
+ "creator": {
+  "@type": "Person",
+  "name": "O. M. Moore"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "M'guntic Lake, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Steamer_%22Oquossoc.%22_M%27guntic_Lake,_by_O._M._Moore.jpg"
+}

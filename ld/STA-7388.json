@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7388.json",
+ "name": "The last remaining one of the old blockhouses connected with Fort Halifax at Teconnet, now Winslow, Me., on a point of land between the rivers Kennebec and Sebasticook, built Sept. 3, 1754",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7387.jpg",
+ "identifier": "STA-7388",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Winslow, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_last_remaining_one_of_the_old_blockhouses_connected_with_Fort_Halifax_at_Teconnet,_now_Winslow,_Me.,_on_a_point_of_land_between_the_rivers_Kennebec_and_Sebasticook,_built_Sept._3,_1754,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

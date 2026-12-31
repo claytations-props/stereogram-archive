@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>7349</quantity>
+    <quantity>7450</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -14012,6 +14012,118 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7354.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-7362">
+     <did>
+      <unitid>STA-7362</unitid>
+      <unittitle>On the Piazza, by Frank A. Morrill</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7361.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7363">
+     <did>
+      <unitid>STA-7363</unitid>
+      <unittitle>On the Sandy River, Me</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7362.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7365">
+     <did>
+      <unitid>STA-7365</unitid>
+      <unittitle>Steamer "Oquossoc." M'guntic Lake, by O. M. Moore</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7364.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7373">
+     <did>
+      <unitid>STA-7373</unitid>
+      <unittitle>Sailboats at New London harbor, by Bolles &amp; Frisbie</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7372.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7375">
+     <did>
+      <unitid>STA-7375</unitid>
+      <unittitle>The harbor, New London</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7374.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7376">
+     <did>
+      <unitid>STA-7376</unitid>
+      <unittitle>View of a flood and destroyed bridge, by Bolton, G. M. (George M.)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7375.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7380">
+     <did>
+      <unitid>STA-7380</unitid>
+      <unittitle>Bridge over Livermore Falls, by E. B. Hodge</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7379.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7381">
+     <did>
+      <unitid>STA-7381</unitid>
+      <unittitle>Cascade, West Waterville, Maine</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7380.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7386">
+     <did>
+      <unitid>STA-7386</unitid>
+      <unittitle>Steam mill, Pittston</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7385.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7397">
+     <did>
+      <unitid>STA-7397</unitid>
+      <unittitle>Ice on Susquehanna, by J. B. Bergstresser</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7396.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7400">
+     <did>
+      <unitid>STA-7400</unitid>
+      <unittitle>Lake light house, Erie, Pa</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7399.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7415">
+     <did>
+      <unitid>STA-7415</unitid>
+      <unittitle>Trout fishing on Kettle Creek near Oleona, Potter Co., Pa, by J. B. Bergstresser</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7414.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7453">
+     <did>
+      <unitid>STA-7453</unitid>
+      <unittitle>Caves of the Ice King under Kauterskill Falls, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7452.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7454">
+     <did>
+      <unitid>STA-7454</unitid>
+      <unittitle>Drapery of ice, Kauterskill Falls, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7453.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -20343,6 +20455,70 @@
       <unittitle>The Grand Crater, by James Collier 2</unittitle>
       <unitdate normal="1875">1875</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7345.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7399">
+     <did>
+      <unitid>STA-7399</unitid>
+      <unittitle>Kinzua Viaduct 301 ft. high B. R. &amp; P. Ry</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7398.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7413">
+     <did>
+      <unitid>STA-7413</unitid>
+      <unittitle>The great Kinzua Bridge near Alton, Pa, by Detlor &amp; Waddell</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7412.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7455">
+     <did>
+      <unitid>STA-7455</unitid>
+      <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm) 10</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7454.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7456">
+     <did>
+      <unitid>STA-7456</unitid>
+      <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm) 11</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7455.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7457">
+     <did>
+      <unitid>STA-7457</unitid>
+      <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm) 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7456.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7458">
+     <did>
+      <unitid>STA-7458</unitid>
+      <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm) 4</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7457.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7459">
+     <did>
+      <unitid>STA-7459</unitid>
+      <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm) 5</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7458.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7460">
+     <did>
+      <unitid>STA-7460</unitid>
+      <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm) 6</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7459.jpg"/>
      </did>
     </c>
    </c>
@@ -46902,6 +47078,398 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7357.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-7361">
+     <did>
+      <unitid>STA-7361</unitid>
+      <unittitle>M.C.R.R. Station, Oquossoc, Me</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7360.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7364">
+     <did>
+      <unitid>STA-7364</unitid>
+      <unittitle>Oquossoc Angling Association building (porch), by Frank A. Morrill</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7363.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7367">
+     <did>
+      <unitid>STA-7367</unitid>
+      <unittitle>A home at Mystic River</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7366.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7370">
+     <did>
+      <unitid>STA-7370</unitid>
+      <unittitle>Bradley Street, New London, Conn</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7369.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7371">
+     <did>
+      <unitid>STA-7371</unitid>
+      <unittitle>Mansfield Center</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7370.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7372">
+     <did>
+      <unitid>STA-7372</unitid>
+      <unittitle>Post office, New London, Conn, by Walter S. Calvert</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7371.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7374">
+     <did>
+      <unitid>STA-7374</unitid>
+      <unittitle>Street scene, New London, Conn, by W. F. Douglass</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7373.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7378">
+     <did>
+      <unitid>STA-7378</unitid>
+      <unittitle>Winter street, New London, Conn, by W. F. Douglass</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7377.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7379">
+     <did>
+      <unitid>STA-7379</unitid>
+      <unittitle>Blockhouses in West Waterville, Me., (Kennebec County), by S.S. Vose &amp; Son</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7378.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7383">
+     <did>
+      <unitid>STA-7383</unitid>
+      <unittitle>High Street Church</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7382.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7384">
+     <did>
+      <unitid>STA-7384</unitid>
+      <unittitle>Mozes Crafts &amp; Co's Shoe Factory, Auburn</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7383.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7387">
+     <did>
+      <unitid>STA-7387</unitid>
+      <unittitle>Stone Church, Gardiner</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7386.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7389">
+     <did>
+      <unitid>STA-7389</unitid>
+      <unittitle>Universalist Church, Mechanic Falls, Maine. Christmas '75</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7388.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7390">
+     <did>
+      <unitid>STA-7390</unitid>
+      <unittitle>View of Mechanic Falls, Androscoggin County, by C. S. Gurney</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7389.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7391">
+     <did>
+      <unitid>STA-7391</unitid>
+      <unittitle>Views in Auburn. Main Street, looking up. (Androscoggin County)</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7390.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7393">
+     <did>
+      <unitid>STA-7393</unitid>
+      <unittitle>Corner State &amp; Seventh Sts., Erie, Pa</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7392.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7394">
+     <did>
+      <unitid>STA-7394</unitid>
+      <unittitle>Coudersport, Pa</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7393.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7403">
+     <did>
+      <unitid>STA-7403</unitid>
+      <unittitle>North Park Row, Erie, Pa</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7402.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7404">
+     <did>
+      <unitid>STA-7404</unitid>
+      <unittitle>Oleona Hotel, Kettle Creek, Potter Co., Pa, by J. B. Bergstresser</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7403.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7407">
+     <did>
+      <unitid>STA-7407</unitid>
+      <unittitle>Renovo, Pa, by J. B. Bergstresser</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7406.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7411">
+     <did>
+      <unitid>STA-7411</unitid>
+      <unittitle>Small village at foot of hill; small tree and railroad car in foreground, by James C. Harrling</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7410.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7412">
+     <did>
+      <unitid>STA-7412</unitid>
+      <unittitle>St. Paul's Church, Erie, Pa. (interior), by N. G. Johnson</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7411.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7416">
+     <did>
+      <unitid>STA-7416</unitid>
+      <unittitle>View of Coudersport, Potter County, Pa</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7415.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7419">
+     <did>
+      <unitid>STA-7419</unitid>
+      <unittitle>4th street in Quincy, by Sanftleben &amp; Westmann</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7418.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7421">
+     <did>
+      <unitid>STA-7421</unitid>
+      <unittitle>General view of Moline, Illinois showing homes, businesses and Mississippi River, by J. G. Mangold</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7420.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7422">
+     <did>
+      <unitid>STA-7422</unitid>
+      <unittitle>General view of Moline showing homes, churches, and businesses, by J. G. Mangold</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7421.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7423">
+     <did>
+      <unitid>STA-7423</unitid>
+      <unittitle>General view of Moline showing homes and churches, by J. G. Mangold</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7422.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7428">
+     <did>
+      <unitid>STA-7428</unitid>
+      <unittitle>Moline Plow works, by C. S. Newberry</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7427.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7432">
+     <did>
+      <unitid>STA-7432</unitid>
+      <unittitle>View of Quincy showing court house, by John Sanftleben</unittitle>
+      <unitdate normal="1880">1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7431.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7433">
+     <did>
+      <unitid>STA-7433</unitid>
+      <unittitle>Coining presses, Government Mint, Philadelphia</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7432.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7434">
+     <did>
+      <unitid>STA-7434</unitid>
+      <unittitle>Court House. Public Ledger building, by Christopher Bell</unittitle>
+      <unitdate normal="1868">1868</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7433.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7435">
+     <did>
+      <unitid>STA-7435</unitid>
+      <unittitle>Delaware engine, South Street below 19th St., Philadelphia, by Newell, R., d. 1897</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7434.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7436">
+     <did>
+      <unitid>STA-7436</unitid>
+      <unittitle>Entrance to the Mint, Philadelphia, Pa</unittitle>
+      <unitdate normal="1925">1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7435.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7437">
+     <did>
+      <unitid>STA-7437</unitid>
+      <unittitle>New city building, Philadelphia. Views of construction in sub-basement. No. 3. July 1874, by Cremer, James, 1821-1893</unittitle>
+      <unitdate normal="1874">1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7436.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7438">
+     <did>
+      <unitid>STA-7438</unitid>
+      <unittitle>New city building, Philadelphia. Views of construction in sub-basement. No. 7. July 1874, by Cremer, James, 1821-1893</unittitle>
+      <unitdate normal="1874">1874</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7437.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7439">
+     <did>
+      <unitid>STA-7439</unitid>
+      <unittitle>Penitentiary, Philadelphia</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7438.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7440">
+     <did>
+      <unitid>STA-7440</unitid>
+      <unittitle>Philadelphia, Mint assay furnace</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7439.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7441">
+     <did>
+      <unitid>STA-7441</unitid>
+      <unittitle>Philadelphia, Mint coining press</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7440.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7442">
+     <did>
+      <unitid>STA-7442</unitid>
+      <unittitle>Post Office, Chestnut Street. (Instantaneous)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7441.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7443">
+     <did>
+      <unitid>STA-7443</unitid>
+      <unittitle>Post Office, Philadelphia, Pa, by Christopher Bell</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7442.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7444">
+     <did>
+      <unitid>STA-7444</unitid>
+      <unittitle>Post Office, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7443.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7445">
+     <did>
+      <unitid>STA-7445</unitid>
+      <unittitle>The Mint</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7444.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7446">
+     <did>
+      <unitid>STA-7446</unitid>
+      <unittitle>U. S. Mint, Chestnut below Broad Street, Philadelphia, Pa</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7445.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7447">
+     <did>
+      <unitid>STA-7447</unitid>
+      <unittitle>U. S. Mint, Philadelphia</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7446.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7448">
+     <did>
+      <unitid>STA-7448</unitid>
+      <unittitle>U. S. Mint, Philadelphia, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7447.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7449">
+     <did>
+      <unitid>STA-7449</unitid>
+      <unittitle>U. S. Mint</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7448.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7450">
+     <did>
+      <unitid>STA-7450</unitid>
+      <unittitle>U. S. Mint, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7449.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7451">
+     <did>
+      <unitid>STA-7451</unitid>
+      <unittitle>U. S. Mint, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7450.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7452">
+     <did>
+      <unitid>STA-7452</unitid>
+      <unittitle>United States Mint, from Robert N. Dennis collection of stereoscopic views 3</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7451.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -48217,6 +48785,30 @@
       <unittitle>Soldier's Monument</unittitle>
       <unitdate normal="1872">1872</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7252.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7382">
+     <did>
+      <unitid>STA-7382</unitid>
+      <unittitle>Fort Halifax</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7381.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7388">
+     <did>
+      <unitid>STA-7388</unitid>
+      <unittitle>The last remaining one of the old blockhouses connected with Fort Halifax at Teconnet, now Winslow, Me., on a point of land between the rivers Kennebec and Sebasticook, built Sept. 3, 1754</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7387.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7405">
+     <did>
+      <unitid>STA-7405</unitid>
+      <unittitle>Photographic copy of a print (?) copy of the painting The Battle of La Hogue, 23 May 1692 by Benjamin West published by Weber Bros. of Erie, Penn'a.)</unittitle>
+      <unitdate normal="1870/1880">c. 1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7404.jpg"/>
      </did>
     </c>
    </c>
@@ -52675,6 +53267,102 @@
       <unittitle>A man pausing with his horse and buggy on a narrow rural lane, by Farrar, Charles A. J. (Charles Alden John) , d. 1893</unittitle>
       <unitdate>Undated</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7350.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7369">
+     <did>
+      <unitid>STA-7369</unitid>
+      <unittitle>A woman and a horse at Putnam</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7368.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7377">
+     <did>
+      <unitid>STA-7377</unitid>
+      <unittitle>Watch Hill House, by Prescott &amp; White</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7376.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7385">
+     <did>
+      <unitid>STA-7385</unitid>
+      <unittitle>Pishon's Ferry, Maine, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7384.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7392">
+     <did>
+      <unitid>STA-7392</unitid>
+      <unittitle>A Potter Country home near Germania, by J. B. Bergstresser</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7391.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7395">
+     <did>
+      <unitid>STA-7395</unitid>
+      <unittitle>Decorated tent (Fourth of July?), with American flags, ornamental plants, liberty bell in flowers, and drapery bearing phrase 'Virtue Liberty &amp; Independence;' bearded, hatted man stands inside, by Mather, J. A., 1829-1915</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7394.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7402">
+     <did>
+      <unitid>STA-7402</unitid>
+      <unittitle>Multi-generation male and female family members, wearing suits and dark dresses, pose before white-columned porch and trellis of multi-story clapboard house; white board fence in foreground, by L. R. Bliss</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7401.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7420">
+     <did>
+      <unitid>STA-7420</unitid>
+      <unittitle>At the speaker's stand after Decoration day at the cemetery in Kirkwood</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7419.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7424">
+     <did>
+      <unitid>STA-7424</unitid>
+      <unittitle>Group portrait of extended family(?) at Augusta(?), Hancock county, Illinois, by W. G. Ketchum</unittitle>
+      <unitdate normal="1875/1885">c. 1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7423.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7426">
+     <did>
+      <unitid>STA-7426</unitid>
+      <unittitle>Latest methods in man's ancient occupation -- ploughing on a prarie farm, Illinois, by Underwood &amp; Underwood</unittitle>
+      <unitdate normal="1895/1905">c. 1900</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7425.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7427">
+     <did>
+      <unitid>STA-7427</unitid>
+      <unittitle>Loading rye in the field, Illinois, U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1905">1905</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7426.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7429">
+     <did>
+      <unitid>STA-7429</unitid>
+      <unittitle>Oat field, showing the prarie, Illinois, U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1905">1905</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7428.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7431">
+     <did>
+      <unitid>STA-7431</unitid>
+      <unittitle>Threshing oats, general view, Illinois, U.S.A, by Keystone View Company</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7430.jpg"/>
      </did>
     </c>
    </c>
@@ -58848,6 +59536,126 @@
       <unittitle>Log house, by Harry P. Dill</unittitle>
       <unitdate normal="1869">1869</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7358.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7360">
+     <did>
+      <unitid>STA-7360</unitid>
+      <unittitle>Log houses, by Farrar, Charles A. J. (Charles Alden John) , d. 1893</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7359.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7366">
+     <did>
+      <unitid>STA-7366</unitid>
+      <unittitle>"Putnam Wolf Den" (a small cave?), Pomfret, Conn</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7365.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7368">
+     <did>
+      <unitid>STA-7368</unitid>
+      <unittitle>A mill at New London, by F. P. Kenyon</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7367.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7396">
+     <did>
+      <unitid>STA-7396</unitid>
+      <unittitle>Grape arbor</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7395.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7398">
+     <did>
+      <unitid>STA-7398</unitid>
+      <unittitle>In the tunnel of a coal mine, Pittsburg, Penn'a, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7397.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7401">
+     <did>
+      <unitid>STA-7401</unitid>
+      <unittitle>Lumber yard, Paddy's Run, Clinton Co., Pa, by J. B. Bergstresser</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7400.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7406">
+     <did>
+      <unitid>STA-7406</unitid>
+      <unittitle>Potter County farm, by J. B. Bergstresser</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7405.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7408">
+     <did>
+      <unitid>STA-7408</unitid>
+      <unittitle>Residence of E. Powers, Phillipston</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7407.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7409">
+     <did>
+      <unitid>STA-7409</unitid>
+      <unittitle>Residence of Henry Andreason, Kettle Creek, Potter Co., Pa, by J. B. Bergstresser</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7408.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7410">
+     <did>
+      <unitid>STA-7410</unitid>
+      <unittitle>School house, Tioga Co., Pa, by A. B. Stebbins</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7409.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7414">
+     <did>
+      <unitid>STA-7414</unitid>
+      <unittitle>Tioga Co</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7413.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7417">
+     <did>
+      <unitid>STA-7417</unitid>
+      <unittitle>Wagon used to haul ammunition to Admiral Perry on Lake Erie (1813) -- "Prairie Schooner" type</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7416.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7418">
+     <did>
+      <unitid>STA-7418</unitid>
+      <unittitle>Woods refinery, by W. M. Bashline</unittitle>
+      <unitdate normal="1892">1892</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7417.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7425">
+     <did>
+      <unitid>STA-7425</unitid>
+      <unittitle>Home with a white picket fence and summer house, Geneseo, by Greene's Gallery</unittitle>
+      <unitdate normal="1880">1880</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7424.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7430">
+     <did>
+      <unitid>STA-7430</unitid>
+      <unittitle>Reservoir at Rock Island Arsenal, by Western View Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7429.jpg"/>
      </did>
     </c>
    </c>

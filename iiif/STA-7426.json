@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7426.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Latest methods in man's ancient occupation -- ploughing on a prarie farm, Illinois, by Underwood & Underwood"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Underwood & Underwood"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "c. 1900"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "western Illinois"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7426.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7426/canvas/1",
+   "type": "Canvas",
+   "width": 1394,
+   "height": 868,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7426/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7426/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7425.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1394,
+        "height": 868,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Latest_methods_in_man%27s_ancient_occupation_--_ploughing_on_a_prarie_farm%2C_Illinois%2C_by_Underwood_%26_Underwood.jpg/1920px-Latest_methods_in_man%27s_ancient_occupation_--_ploughing_on_a_prarie_farm%2C_Illinois%2C_by_Underwood_%26_Underwood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7426/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

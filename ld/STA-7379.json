@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7379.json",
+ "name": "Blockhouses in West Waterville, Me., (Kennebec County), by S.S. Vose & Son",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7378.jpg",
+ "identifier": "STA-7379",
+ "creator": {
+  "@type": "Person",
+  "name": "S.S. Vose & Son"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "West Waterville, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Blockhouses_in_West_Waterville,_Me.,_(Kennebec_County),_by_S.S._Vose_%26_Son.png"
+}

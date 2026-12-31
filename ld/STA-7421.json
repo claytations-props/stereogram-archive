@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7421.json",
+ "name": "General view of Moline, Illinois showing homes, businesses and Mississippi River, by J. G. Mangold",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7420.jpg",
+ "identifier": "STA-7421",
+ "creator": {
+  "@type": "Person",
+  "name": "J. G. Mangold"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Moline, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_of_Moline,_Illinois_showing_homes,_businesses_and_Mississippi_River,_by_J._G._Mangold.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7389.json",
+ "name": "Universalist Church, Mechanic Falls, Maine. Christmas '75",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7388.jpg",
+ "identifier": "STA-7389",
+ "dateCreated": "1875",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mechanic Falls, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Universalist_Church,_Mechanic_Falls,_Maine._Christmas_%2775,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

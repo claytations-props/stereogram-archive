@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7398.json",
+ "name": "In the tunnel of a coal mine, Pittsburg, Penn'a, from Robert N. Dennis collection of stereoscopic views 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7397.jpg",
+ "identifier": "STA-7398",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Pittsburg, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:In_the_tunnel_of_a_coal_mine,_Pittsburg,_Penn%27a,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg"
+}

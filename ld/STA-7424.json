@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7424.json",
+ "name": "Group portrait of extended family(?) at Augusta(?), Hancock county, Illinois, by W. G. Ketchum",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7423.jpg",
+ "identifier": "STA-7424",
+ "creator": {
+  "@type": "Person",
+  "name": "W. G. Ketchum"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Augusta, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_portrait_of_extended_family(%3F)_at_Augusta(%3F),_Hancock_county,_Illinois,_by_W._G._Ketchum.jpg"
+}

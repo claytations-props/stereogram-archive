@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7432.json",
+ "name": "View of Quincy showing court house, by John Sanftleben",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7431.jpg",
+ "identifier": "STA-7432",
+ "creator": {
+  "@type": "Person",
+  "name": "John Sanftleben"
+ },
+ "dateCreated": "1880",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Quincy, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Quincy_showing_court_house,_by_John_Sanftleben.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7411.json",
+ "name": "Small village at foot of hill; small tree and railroad car in foreground, by James C. Harrling",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7410.jpg",
+ "identifier": "STA-7411",
+ "creator": {
+  "@type": "Person",
+  "name": "James C. Harrling"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "northwest Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Small_village_at_foot_of_hill;_small_tree_and_railroad_car_in_foreground,_by_James_C._Harrling.jpg"
+}

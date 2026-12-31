@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7437.json",
+ "name": "New city building, Philadelphia. Views of construction in sub-basement. No. 3. July 1874, by Cremer, James, 1821-1893",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7436.jpg",
+ "identifier": "STA-7437",
+ "creator": {
+  "@type": "Person",
+  "name": "Cremer, James"
+ },
+ "dateCreated": "1874",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:New_city_building,_Philadelphia._Views_of_construction_in_sub-basement._No._3._July_1874,_by_Cremer,_James,_1821-1893.png"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7404.json",
+ "name": "Oleona Hotel, Kettle Creek, Potter Co., Pa, by J. B. Bergstresser",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7403.jpg",
+ "identifier": "STA-7404",
+ "creator": {
+  "@type": "Person",
+  "name": "J. B. Bergstresser"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Oleona, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Oleona_Hotel,_Kettle_Creek,_Potter_Co.,_Pa,_by_J._B._Bergstresser.jpg"
+}

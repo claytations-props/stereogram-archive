@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7427.json",
+ "name": "Loading rye in the field, Illinois, U.S.A, by Keystone View Company",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7426.jpg",
+ "identifier": "STA-7427",
+ "creator": {
+  "@type": "Person",
+  "name": "Keystone View Company"
+ },
+ "dateCreated": "1905",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "western Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Loading_rye_in_the_field,_Illinois,_U.S.A,_by_Keystone_View_Company.jpg"
+}

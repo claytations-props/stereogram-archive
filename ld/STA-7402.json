@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7402.json",
+ "name": "Multi-generation male and female family members, wearing suits and dark dresses, pose before white-columned porch and trellis of multi-story clapboard house; white board fence in foreground, by L. R. Bliss",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7401.jpg",
+ "identifier": "STA-7402",
+ "creator": {
+  "@type": "Person",
+  "name": "L. R. Bliss"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "northwest Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Multi-generation_male_and_female_family_members,_wearing_suits_and_dark_dresses,_pose_before_white-columned_porch_and_trellis_of_multi-story_clapboard_house;_white_board_fence_in_foreground,_by_L._R._Bliss.jpg"
+}

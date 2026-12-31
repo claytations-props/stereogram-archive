@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7369.json",
+ "name": "A woman and a horse at Putnam",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7368.jpg",
+ "identifier": "STA-7369",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Putnam, Connecticut"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_woman_and_a_horse_at_Putnam,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

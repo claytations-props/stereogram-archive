@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7418.json",
+ "name": "Woods refinery, by W. M. Bashline",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7417.jpg",
+ "identifier": "STA-7418",
+ "creator": {
+  "@type": "Person",
+  "name": "W. M. Bashline"
+ },
+ "dateCreated": "1892",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "northwest Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Woods_refinery,_by_W._M._Bashline.jpg"
+}

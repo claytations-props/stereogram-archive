@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7430.json",
+ "name": "Reservoir at Rock Island Arsenal, by Western View Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7429.jpg",
+ "identifier": "STA-7430",
+ "creator": {
+  "@type": "Person",
+  "name": "Western View Co."
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rock Island, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Reservoir_at_Rock_Island_Arsenal,_by_Western_View_Co..jpg"
+}

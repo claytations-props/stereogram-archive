@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7443.json",
+ "name": "Post Office, Philadelphia, Pa, by Christopher Bell",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7442.jpg",
+ "identifier": "STA-7443",
+ "creator": {
+  "@type": "Person",
+  "name": "Christopher Bell"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Post_Office,_Philadelphia,_Pa,_by_Christopher_Bell.jpg"
+}

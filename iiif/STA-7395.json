@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7395.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Decorated tent (Fourth of July?), with American flags, ornamental plants, liberty bell in flowers, and drapery bearing phrase 'Virtue Liberty & Independence;' bearded, hatted man stands inside, by Mather, J. A., 1829-1915"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Mather, J. A."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1829-1915"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "northwest Pennsylvania"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7395.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7395/canvas/1",
+   "type": "Canvas",
+   "width": 612,
+   "height": 402,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7395/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7395/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7394.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 612,
+        "height": 402,
+        "thumbnail": [
+         {
+          "id": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Decorated_tent_%28Fourth_of_July%3F%29%2C_with_American_flags%2C_ornamental_plants%2C_liberty_bell_in_flowers%2C_and_drapery_bearing_phrase_%27Virtue_Liberty_%26_Independence%3B%27_bearded%2C_hatted_man_stands_inside%2C_by_Mather%2C_J._A.%2C_1829-1915.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7395/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

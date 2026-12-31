@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7390.json",
+ "name": "View of Mechanic Falls, Androscoggin County, by C. S. Gurney",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7389.jpg",
+ "identifier": "STA-7390",
+ "creator": {
+  "@type": "Person",
+  "name": "C. S. Gurney"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mechanic Falls, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_Mechanic_Falls,_Androscoggin_County,_by_C._S._Gurney.jpg"
+}

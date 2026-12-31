@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7441.json",
+ "name": "Philadelphia, Mint coining press",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7440.jpg",
+ "identifier": "STA-7441",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Philadelphia,_Mint_coining_press,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7419.json",
+ "name": "4th street in Quincy, by Sanftleben & Westmann",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7418.jpg",
+ "identifier": "STA-7419",
+ "creator": {
+  "@type": "Person",
+  "name": "Sanftleben & Westmann"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Quincy, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:4th_street_in_Quincy,_by_Sanftleben_%26_Westmann.jpg"
+}

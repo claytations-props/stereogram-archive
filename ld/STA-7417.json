@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7417.json",
+ "name": "Wagon used to haul ammunition to Admiral Perry on Lake Erie (1813) -- \"Prairie Schooner\" type",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7416.jpg",
+ "identifier": "STA-7417",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "northwest Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Wagon_used_to_haul_ammunition_to_Admiral_Perry_on_Lake_Erie_(1813)_--_%22Prairie_Schooner%22_type,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
