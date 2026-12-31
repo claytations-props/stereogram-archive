@@ -804,6 +804,16 @@ function render(){
     the current list, so its label names that list and its size,
     synced here beside its hidden state. Visible text is unchanged. */
  $("#reshuffle").setAttribute("aria-label","Shuffle again: reshuffle "+ctx+" ("+currentList.length+(currentList.length===1?" item":" items")+")");
+ /* Round 34: the view toggle named only its three words — a
+    screen reader heard "Shelves / Register / Timeline" with
+    nothing saying what each shows or how much of the current
+    list it would present. Each names the list, its size, and
+    its presentation now, synced here in render so they follow
+    every filter change. Visible text is unchanged. */
+ const viewN=" ("+currentList.length+(currentList.length===1?" item":" items")+")";
+ $("#vShelves").setAttribute("aria-label","Shelves view: "+ctx+viewN+" as catalogue cards");
+ $("#vRegister").setAttribute("aria-label","Register view: "+ctx+viewN+" as a table");
+ $("#vTimeline").setAttribute("aria-label","Timeline view: "+ctx+viewN+" in date order by decade");
  const em=$("#empty");em.style.display=currentList.length?"none":"block";
  /* Round 5: the empty message tells the visitor to clear, so the clear
     control sits with the message instead of only up in the toolbar.
