@@ -481,6 +481,14 @@ function buildFeatured(){
     title — with nothing saying it opens the record. It names itself
     now, like the grid cards below. */
  sh.querySelectorAll('.sitem').forEach(el=>{const d=DATA[+el.dataset.i];if(d)el.setAttribute('aria-label',d.title+' — '+d.place+', '+d.year+'. Open the record');el.onclick=()=>openViewer(+el.dataset.i,true);el.onkeydown=e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openViewer(+el.dataset.i,true)}}});
+ /* Round 34: the Featured shelf arrows named no size — a
+    screen reader scrolling the strip could not tell whether
+    it held four cards or forty. They name the number of
+    featured items actually on the shelf now. Visible text
+    (the arrows) is unchanged. */
+ const featN=sh.querySelectorAll(".sitem").length;
+ document.getElementById("featPrev").setAttribute("aria-label","Scroll featured items back ("+featN+" featured "+(featN===1?"item":"items")+")");
+ document.getElementById("featNext").setAttribute("aria-label","Scroll featured items forward ("+featN+" featured "+(featN===1?"item":"items")+")");
  syncShelfBtns("featShelf","featPrev","featNext");
 }
 /* One-time migration (Phase 0): reading-list favorites were keyed by title;
