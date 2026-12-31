@@ -1202,12 +1202,24 @@ function buildSetOptions(){
   });
   sel.value=curSet?curSet.key:'';
   sel.disabled=!SETS.length;
+  syncSetSelectLabel(sel);
+}
+/* Round 34: the set picker read only "Choose a set" — its
+   options carry counts, but the control itself never named
+   the set in force, so a screen reader landing on it heard
+   the choice without the current shelf. It names the current
+   set and its size now, synced wherever the options or the
+   selection are rebuilt. Visible text is unchanged. */
+function syncSetSelectLabel(sel){
+  sel=sel||document.getElementById('setSelect');if(!sel)return;
+  sel.setAttribute('aria-label',curSet?'Choose a set (currently '+curSet.label+', '+curSet.indices.length+(curSet.indices.length===1?' card':' cards')+')':'Choose a set');
 }
 function syncSetSwitcher(){
   const sel=document.getElementById('setSelect');if(!sel)return;
   if(sel.options.length!==SETS.length)buildSetOptions();
   sel.value=curSet?curSet.key:'';
   sel.disabled=!SETS.length;
+  syncSetSelectLabel(sel);
 }
 
 // main card loading. Every pair arrives already rectified by the overlay
