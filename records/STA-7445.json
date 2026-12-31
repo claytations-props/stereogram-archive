@@ -1,0 +1,69 @@
+{
+ "title": "The Mint",
+ "place": "Philadelphia, Pennsylvania",
+ "year": "1860",
+ "sy": 1860,
+ "era": "early",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/The_Mint%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Mint%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/2/20/The_Mint%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:The_Mint,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1432,
+ "id": "STA-7445",
+ "rect": "rect/7444.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.1,
+ "rot": 0.02,
+ "range": 0.62,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 0.9468,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/The_Mint%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-The_Mint%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 0.9468,
+  "L": [
+   0.361458,
+   0.0,
+   0.11276,
+   0.0,
+   0.729353,
+   0.083085
+  ],
+  "R": [
+   0.362606,
+   -0.001114,
+   0.520309,
+   -0.001234,
+   0.733126,
+   0.079706
+  ],
+  "g": [
+   1.0,
+   0.9743
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.02° of rotation. Depth measured gentle (0.62% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1860",
+ "date_start": 1860,
+ "date_end": 1860,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7487506,
+ "source_revision_id": null,
+ "source_sha1": "9c6b3b2b2464aef12bf05e5213d9600fb6e76f8d"
+}
