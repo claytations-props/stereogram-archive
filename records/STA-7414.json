@@ -1,0 +1,69 @@
+{
+ "title": "Tioga Co",
+ "place": "Tioga County, Pennsylvania",
+ "year": "1860",
+ "sy": 1860,
+ "era": "early",
+ "cats": [
+  "oddities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Tioga_Co%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Tioga_Co%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Tioga_Co,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 388,
+ "id": "STA-7414",
+ "rect": "rect/7413.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.18,
+ "rot": 0.01,
+ "range": 1.07,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 0.7844,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Tioga_Co%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 0.7844,
+  "L": [
+   0.344737,
+   0.0,
+   0.096711,
+   0.0,
+   0.860825,
+   0.083763
+  ],
+  "R": [
+   0.346269,
+   -0.006366,
+   0.5253,
+   -0.000449,
+   0.861743,
+   0.071062
+  ],
+  "g": [
+   0.9641,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.18% vertical error and 0.01° of rotation. Depth measured gentle (1.07% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "oddities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1860",
+ "date_start": 1860,
+ "date_end": 1860,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7480356,
+ "source_revision_id": null,
+ "source_sha1": "99b3fdced4d5b28559554575d57f919fb8de7473"
+}
