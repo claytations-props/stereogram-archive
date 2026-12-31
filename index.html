@@ -942,9 +942,10 @@ $("#surprise").onclick=()=>{const list=filtered();if(!list.length)return;current
 let viewerParlorSet=null;
 function parlorUrl(d){const s=viewerParlorSet||(d.cats&&d.cats[0]?"series:"+d.cats[0]:null);return "vr.html"+(s?"?set="+encodeURIComponent(s):"")+"#"+d.id}
 let vi=0,mode="pair",wigTimer=null,wigSide=false,lastFocus=null;
-let vrec=null,viewToken=0,viewerContext="All items";
+let vrec=null,viewToken=0,viewerContext="All items",viewerFromAll=true;
 function cur(){return currentList[vi]}
 function openViewer(i,fromAll){
+ viewerFromAll=!!fromAll;
  if(fromAll){vi=i;currentList=DATA.slice();viewerContext="All items";viewerParlorSet=null}else{vi=i;viewerContext=listContext();viewerParlorSet=state.cat==="favs"?"favs":state.coll!=="all"?"coll:"+state.coll:state.cat!=="all"?"series:"+state.cat:null}
  const d=cur();if(!d)return;
  lastFocus=document.activeElement;
@@ -988,6 +989,12 @@ function showCurrent(keepMode){
  document.title=b.id+" · "+b.title+" — The Stereograph Archive";
  $("#vMeta").textContent=b.id+" · "+b.place+" · "+b.year+" · "+b.coll;
  $("#vContext").textContent="Result "+(vi+1)+" of "+currentList.length+" · "+viewerContext;
+ /* Round 34: the close button named its kind of destination
+    (round 25) but not the list itself — a visitor deep in a
+    search heard only "Back to results". It names the context
+    and its size now, synced here so an unsave that shrinks
+    the list cannot leave a stale count. Visible text unchanged. */
+ $("#vClose").setAttribute("aria-label",viewerFromAll?"Close: back to the gallery (All items, "+currentList.length+(currentList.length===1?" item":" items")+")":"Back to results: "+viewerContext+" ("+currentList.length+(currentList.length===1?" item":" items")+")");
  $("#vBlurb").textContent=b.blurb;
  $("#vSource").removeAttribute("href");$("#vFull").removeAttribute("href");$("#vSource").removeAttribute("aria-label");$("#vFull").removeAttribute("aria-label");$("#vLic").textContent="";
  /* Round 11: the title swaps instantly but the picture does not, so the
