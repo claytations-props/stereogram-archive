@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7543.json",
+ "name": "Main Street, Central, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7542.jpg",
+ "identifier": "STA-7543",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Central City, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Main_Street,_Central,_by_Weitfle,_Charles,_1836-1921.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7516.json",
+ "name": "Relics of the cliff dwellers of the Mesa Verde, Colorado, U.S.A, from Robert N. Dennis collection of stereoscopic views 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7515.jpg",
+ "identifier": "STA-7516",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mesa Verde, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Relics_of_the_cliff_dwellers_of_the_Mesa_Verde,_Colorado,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg"
+}

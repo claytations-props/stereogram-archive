@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7549.json",
+ "name": "Dump Mountain, looking at north-east corner, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7548.jpg",
+ "identifier": "STA-7549",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Dump Mountain, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Dump_Mountain,_looking_at_north-east_corner,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

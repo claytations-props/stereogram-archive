@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7521.json",
+ "name": "Giant's causeway, by Whitney & Zimmerman",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7520.jpg",
+ "identifier": "STA-7521",
+ "creator": {
+  "@type": "Person",
+  "name": "Whitney & Zimmerman"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Minnesota"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Giant%27s_causeway,_by_Whitney_%26_Zimmerman.jpg"
+}

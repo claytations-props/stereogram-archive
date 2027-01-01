@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7531.json",
+ "name": "The mystic cross, by Caswell & Davy",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7530.jpg",
+ "identifier": "STA-7531",
+ "creator": {
+  "@type": "Person",
+  "name": "Caswell & Davy"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Minnesota"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_mystic_cross,_by_Caswell_%26_Davy.jpg"
+}

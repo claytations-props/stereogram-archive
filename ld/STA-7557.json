@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7557.json",
+ "name": "Railroad above the clouds, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7556.jpg",
+ "identifier": "STA-7557",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bent, Conejos, Costilla, Las Animas and Pueblo counties, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Railroad_above_the_clouds,_by_Weitfle,_Charles,_1836-1921.jpg"
+}

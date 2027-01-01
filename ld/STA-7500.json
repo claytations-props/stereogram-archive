@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7500.json",
+ "name": "Canon of the Rio Las Animas, by W. H. Jackson & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7499.jpg",
+ "identifier": "STA-7500",
+ "creator": {
+  "@type": "Person",
+  "name": "W. H. Jackson & Co."
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Animas Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Canon_of_the_Rio_Las_Animas,_by_W._H._Jackson_%26_Co..jpg"
+}

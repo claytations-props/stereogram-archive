@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7495.json",
+ "name": "View from the State House, by Simons, M. P. (Montgomery P.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7494.jpg",
+ "identifier": "STA-7495",
+ "creator": {
+  "@type": "Person",
+  "name": "Simons, M. P. (Montgomery P.)"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_from_the_State_House,_by_Simons,_M._P._(Montgomery_P.).jpg"
+}

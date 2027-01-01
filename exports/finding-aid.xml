@@ -19,7 +19,7 @@
    <unittitle>The Stereograph Archive</unittitle>
    <unitid>vrparlor.com</unitid>
    <physdescstructured coverage="whole" physdescstructuredtype="spaceoccupied">
-    <quantity>7450</quantity>
+    <quantity>7549</quantity>
     <unittype>items</unittype>
    </physdescstructured>
   </did>
@@ -14124,6 +14124,70 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7453.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-7463">
+     <did>
+      <unitid>STA-7463</unitid>
+      <unittitle>Ice scenes under Kauterskill Falls, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7462.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7466">
+     <did>
+      <unitid>STA-7466</unitid>
+      <unittitle>The Kauterskill Falls, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7465.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7468">
+     <did>
+      <unitid>STA-7468</unitid>
+      <unittitle>Along the wharf of Savannah River, Savannah, Ga, by Keystone View Company</unittitle>
+      <unitdate normal="1890/1900">c. 1895</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7467.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7475">
+     <did>
+      <unitid>STA-7475</unitid>
+      <unittitle>Down the River, by Wilson &amp; Havens</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7474.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7476">
+     <did>
+      <unitid>STA-7476</unitid>
+      <unittitle>Greatest resin market in the world, loading ocean vessels, Savannah, Ga, by A.C. Co.</unittitle>
+      <unitdate normal="1925">1925</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7475.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7504">
+     <did>
+      <unitid>STA-7504</unitid>
+      <unittitle>Deer Park cascade, Animas Canon (Canyon)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7503.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7508">
+     <did>
+      <unitid>STA-7508</unitid>
+      <unittitle>Elk Park cascade. Animas Canon (Canyon), by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7507.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7520">
+     <did>
+      <unitid>STA-7520</unitid>
+      <unittitle>View of the Animas River in Baker's Park, Colorado, 1875</unittitle>
+      <unitdate normal="1875">1875</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7519.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-mountains">
     <did>
@@ -20519,6 +20583,238 @@
       <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm) 6</unittitle>
       <unitdate normal="1860">1860</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7459.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7461">
+     <did>
+      <unitid>STA-7461</unitid>
+      <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7460.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7462">
+     <did>
+      <unitid>STA-7462</unitid>
+      <unittitle>Ice and snow scene in the Catskills, by E. &amp; H.T. Anthony (Firm) 8</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7461.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7464">
+     <did>
+      <unitid>STA-7464</unitid>
+      <unittitle>Scene of sun breaing through clouds, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7463.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7497">
+     <did>
+      <unitid>STA-7497</unitid>
+      <unittitle>"Dismantled towers, and turrets broken!" - Cliff Palace in the Mesa Verde, Colorado, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7496.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7498">
+     <did>
+      <unitid>STA-7498</unitid>
+      <unittitle>"Queen of the canyons" - Animas Canyon, Colorado, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7497.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7500">
+     <did>
+      <unitid>STA-7500</unitid>
+      <unittitle>Canon of the Rio Las Animas, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7499.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7501">
+     <did>
+      <unitid>STA-7501</unitid>
+      <unittitle>Canyon from the cascades, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7500.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7502">
+     <did>
+      <unitid>STA-7502</unitid>
+      <unittitle>Canyon of the Rio de Las Animas, D. &amp; R. G. R. R., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7501.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7507">
+     <did>
+      <unitid>STA-7507</unitid>
+      <unittitle>Durango and mountains, Colorado</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7506.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7509">
+     <did>
+      <unitid>STA-7509</unitid>
+      <unittitle>Horse Gulch, 2 miles above Rico</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7508.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7510">
+     <did>
+      <unitid>STA-7510</unitid>
+      <unittitle>In Animas Cañon (Canyon)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7509.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7511">
+     <did>
+      <unitid>STA-7511</unitid>
+      <unittitle>Kendal Mountain, by Kuhn &amp; Wheeler</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7510.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7513">
+     <did>
+      <unitid>STA-7513</unitid>
+      <unittitle>Needle Mountain. Animas Canon (Canyon), by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7512.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7514">
+     <did>
+      <unitid>STA-7514</unitid>
+      <unittitle>Palace of the cliff dwellers of the Mesa Verde, Colorado, U.S.A, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7513.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7517">
+     <did>
+      <unitid>STA-7517</unitid>
+      <unittitle>Rio de Las Animas Canyon, Colorado, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7516.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7518">
+     <did>
+      <unitid>STA-7518</unitid>
+      <unittitle>Uncompahgre Canyon near Ouray, by T. E. Barnhouse</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7517.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7519">
+     <did>
+      <unitid>STA-7519</unitid>
+      <unittitle>View in Navajo Canyon (Mesa Verde), Colorado, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7518.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7532">
+     <did>
+      <unitid>STA-7532</unitid>
+      <unittitle>Balancing Rock, Garden of the Gods, Colorado</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7531.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7548">
+     <did>
+      <unitid>STA-7548</unitid>
+      <unittitle>"The Mule shoe.", by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7547.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7549">
+     <did>
+      <unitid>STA-7549</unitid>
+      <unittitle>Dump Mountain, looking at north-east corner, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7548.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7550">
+     <did>
+      <unitid>STA-7550</unitid>
+      <unittitle>Dump Mountain from Mule Shoe, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7549.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7551">
+     <did>
+      <unitid>STA-7551</unitid>
+      <unittitle>Dump Mt. from milk ranch, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7550.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7552">
+     <did>
+      <unitid>STA-7552</unitid>
+      <unittitle>Fairy Grotto, Toltec tunnel, Colorado, by Rau, William Herman, 1855-1920</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7551.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7553">
+     <did>
+      <unitid>STA-7553</unitid>
+      <unittitle>Mule Shoe curve, Veta Pass, Colorado</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7552.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7554">
+     <did>
+      <unitid>STA-7554</unitid>
+      <unittitle>Mule Shoe curve, Veta Pass, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7553.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7556">
+     <did>
+      <unitid>STA-7556</unitid>
+      <unittitle>North side of Dump Mountain, looking down the grade, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7555.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7557">
+     <did>
+      <unitid>STA-7557</unitid>
+      <unittitle>Railroad above the clouds, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7556.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7558">
+     <did>
+      <unitid>STA-7558</unitid>
+      <unittitle>Sangre de Cristo station, summit of the range. Veta Mountain in the distance, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7557.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7559">
+     <did>
+      <unitid>STA-7559</unitid>
+      <unittitle>Stonewall Valley, Greenhorn range</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7558.jpg"/>
      </did>
     </c>
    </c>
@@ -47470,6 +47766,334 @@
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7451.jpg"/>
      </did>
     </c>
+    <c level="item" id="sta-7465">
+     <did>
+      <unitid>STA-7465</unitid>
+      <unittitle>Snow covered building in the Catskills, by E. &amp; H.T. Anthony (Firm)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7464.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7469">
+     <did>
+      <unitid>STA-7469</unitid>
+      <unittitle>Bird's eye view above the River, by Wilson, J. N. (Jerome Nelson), 1827-1897</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7468.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7470">
+     <did>
+      <unitid>STA-7470</unitid>
+      <unittitle>Bird's eye view down the River, by Havens, O. Pierre, 1838-1912</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7469.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7471">
+     <did>
+      <unitid>STA-7471</unitid>
+      <unittitle>Bird's eye view down the River, by Ryan, D. J., 1837- 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7470.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7472">
+     <did>
+      <unitid>STA-7472</unitid>
+      <unittitle>Bird's eye view down the River, by Wilson, J. N. (Jerome Nelson), 1827-1897</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7471.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7474">
+     <did>
+      <unitid>STA-7474</unitid>
+      <unittitle>Cotton yard at C.R.R, by Wilson, J. N. (Jerome Nelson), 1827-1897 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7473.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7477">
+     <did>
+      <unitid>STA-7477</unitid>
+      <unittitle>Panorama from Exchange St</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7476.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7479">
+     <did>
+      <unitid>STA-7479</unitid>
+      <unittitle>Bird's-eye view - Philadelphia and Girard College</unittitle>
+      <unitdate normal="1899">1899</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7478.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7480">
+     <did>
+      <unitid>STA-7480</unitid>
+      <unittitle>Colosseum. (no. 1), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7479.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7481">
+     <did>
+      <unitid>STA-7481</unitid>
+      <unittitle>Colosseum. (no. 10), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7480.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7482">
+     <did>
+      <unitid>STA-7482</unitid>
+      <unittitle>Colosseum. (no. 11)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7481.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7483">
+     <did>
+      <unitid>STA-7483</unitid>
+      <unittitle>Colosseum. (no. 12), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7482.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7484">
+     <did>
+      <unitid>STA-7484</unitid>
+      <unittitle>Colosseum. (no. 2), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7483.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7485">
+     <did>
+      <unitid>STA-7485</unitid>
+      <unittitle>Colosseum. (no. 3), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7484.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7486">
+     <did>
+      <unitid>STA-7486</unitid>
+      <unittitle>Colosseum. (no. 4), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7485.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7487">
+     <did>
+      <unitid>STA-7487</unitid>
+      <unittitle>Colosseum. (no. 5), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7486.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7488">
+     <did>
+      <unitid>STA-7488</unitid>
+      <unittitle>Colosseum. (no. 7), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7487.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7489">
+     <did>
+      <unitid>STA-7489</unitid>
+      <unittitle>Colosseum. (no. 8), by Gutekunst, Frederick, 1831-1917</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7488.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7490">
+     <did>
+      <unitid>STA-7490</unitid>
+      <unittitle>North from Broad and Market Sts, by Cremer, James, 1821-1893</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7489.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7491">
+     <did>
+      <unitid>STA-7491</unitid>
+      <unittitle>Panorama of Philadelphia. South-east from State House, by Newell, R., d. 1897</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7490.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7492">
+     <did>
+      <unitid>STA-7492</unitid>
+      <unittitle>Philadelphia, Pa., U.S.A. (bird's-eye view), by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7491.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7493">
+     <did>
+      <unitid>STA-7493</unitid>
+      <unittitle>Philadelphia, the city of homes, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7492.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7494">
+     <did>
+      <unitid>STA-7494</unitid>
+      <unittitle>View from State House</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7493.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7495">
+     <did>
+      <unitid>STA-7495</unitid>
+      <unittitle>View from the State House, by Simons, M. P. (Montgomery P.)</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7494.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7496">
+     <did>
+      <unitid>STA-7496</unitid>
+      <unittitle>View from the State House steeple</unittitle>
+      <unitdate normal="1860">1860</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7495.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7503">
+     <did>
+      <unitid>STA-7503</unitid>
+      <unittitle>Colorado Assay Office</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7502.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7506">
+     <did>
+      <unitid>STA-7506</unitid>
+      <unittitle>Durango, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7505.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7533">
+     <did>
+      <unitid>STA-7533</unitid>
+      <unittitle>Central City, Colorado, by W. H. Jackson &amp; Co.</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7532.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7534">
+     <did>
+      <unitid>STA-7534</unitid>
+      <unittitle>Central City, Colorado</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7533.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7535">
+     <did>
+      <unitid>STA-7535</unitid>
+      <unittitle>Central City, Colorado, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7534.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7536">
+     <did>
+      <unitid>STA-7536</unitid>
+      <unittitle>Central City, Colorado Ter, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7535.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7537">
+     <did>
+      <unitid>STA-7537</unitid>
+      <unittitle>Central City, Colorado Ter, by Chamberlain, W. G. (William Gunnison) 2</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7536.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7538">
+     <did>
+      <unitid>STA-7538</unitid>
+      <unittitle>Central City, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7537.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7539">
+     <did>
+      <unitid>STA-7539</unitid>
+      <unittitle>Central City, from the East, by James Collier</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7538.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7540">
+     <did>
+      <unitid>STA-7540</unitid>
+      <unittitle>Central City, the metropolis of the mines, on North Clear Creek. Elevation 8300 ft, by Chamberlain, W. G. (William Gunnison)</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7539.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7541">
+     <did>
+      <unitid>STA-7541</unitid>
+      <unittitle>General view of Central City, Colo, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7540.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7542">
+     <did>
+      <unitid>STA-7542</unitid>
+      <unittitle>General view of Central City, Colorado, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7541.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7543">
+     <did>
+      <unitid>STA-7543</unitid>
+      <unittitle>Main Street, Central, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7542.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7544">
+     <did>
+      <unitid>STA-7544</unitid>
+      <unittitle>Mill, by Reed &amp; McKenney</unittitle>
+      <unitdate normal="1865">1865</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7543.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7545">
+     <did>
+      <unitid>STA-7545</unitid>
+      <unittitle>Spring Street, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7544.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7547">
+     <did>
+      <unitid>STA-7547</unitid>
+      <unittitle>Train leaving Central, on Wonder R.R, by Weitfle, Charles, 1836-1921</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7546.jpg"/>
+     </did>
+    </c>
    </c>
    <c level="series" id="series-war">
     <did>
@@ -53363,6 +53987,86 @@
       <unittitle>Threshing oats, general view, Illinois, U.S.A, by Keystone View Company</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7430.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7467">
+     <did>
+      <unitid>STA-7467</unitid>
+      <unittitle>African-American longshore men and bales of cotton on the dock, by Havens. 2</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7466.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7473">
+     <did>
+      <unitid>STA-7473</unitid>
+      <unittitle>Cotton yard at C.R.R, by Wilson, J. N. (Jerome Nelson), 1827-1897</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7472.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7478">
+     <did>
+      <unitid>STA-7478</unitid>
+      <unittitle>The Greatest resin market in the world, loading ocean vessels, Savannah, Ga, by Underwood &amp; Underwood</unittitle>
+      <unitdate normal="1867">1867</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7477.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7499">
+     <did>
+      <unitid>STA-7499</unitid>
+      <unittitle>Boot &amp; Co. (general store). Meat market storage, groceries, liquors and cigars, by T. E. Barnhouse</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7498.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7505">
+     <did>
+      <unitid>STA-7505</unitid>
+      <unittitle>Driving a crosscut, Folus mine, Needle Mountain, Colorado, U.S.A</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7504.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7512">
+     <did>
+      <unitid>STA-7512</unitid>
+      <unittitle>Miners loading supplies, Silverton, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7511.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7515">
+     <did>
+      <unitid>STA-7515</unitid>
+      <unittitle>R. C. Luesley's burro pack train, in a mountain pass, loaded with merchandise for his store at Silverton, San Juan, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7514.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7529">
+     <did>
+      <unitid>STA-7529</unitid>
+      <unittitle>Minnesota ice harvest, by Whitney &amp; Zimmerman</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7528.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7530">
+     <did>
+      <unitid>STA-7530</unitid>
+      <unittitle>Minnesota ice harvest, by Whitney &amp; Zimmerman 3</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7529.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7546">
+     <did>
+      <unitid>STA-7546</unitid>
+      <unittitle>The little kiddy's, Central City, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7545.jpg"/>
      </did>
     </c>
    </c>
@@ -59656,6 +60360,94 @@
       <unittitle>Reservoir at Rock Island Arsenal, by Western View Co.</unittitle>
       <unitdate normal="1870">1870</unitdate>
       <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7429.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7516">
+     <did>
+      <unitid>STA-7516</unitid>
+      <unittitle>Relics of the cliff dwellers of the Mesa Verde, Colorado, U.S.A, from Robert N. Dennis collection of stereoscopic views 2</unittitle>
+      <unitdate normal="1870">1870</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7515.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7521">
+     <did>
+      <unitid>STA-7521</unitid>
+      <unittitle>Giant's causeway, by Whitney &amp; Zimmerman</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7520.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7522">
+     <did>
+      <unitid>STA-7522</unitid>
+      <unittitle>Home of the frost king, by A. A. Palmer</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7521.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7523">
+     <did>
+      <unitid>STA-7523</unitid>
+      <unittitle>Home of the frost king, by Whitney's Gallery</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7522.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7524">
+     <did>
+      <unitid>STA-7524</unitid>
+      <unittitle>Home of the frost king, by Whitney's Gallery 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7523.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7525">
+     <did>
+      <unitid>STA-7525</unitid>
+      <unittitle>Home of the frost king, by Whitney &amp; Zimmerman</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7524.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7526">
+     <did>
+      <unitid>STA-7526</unitid>
+      <unittitle>Home of the frost king, by Whitney &amp; Zimmerman 2</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7525.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7527">
+     <did>
+      <unitid>STA-7527</unitid>
+      <unittitle>Home of the frost king, by Zimmerman, Charles A., 1844-1909 2</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7526.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7528">
+     <did>
+      <unitid>STA-7528</unitid>
+      <unittitle>Looking east, by Caswell &amp; Davy</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7527.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7531">
+     <did>
+      <unitid>STA-7531</unitid>
+      <unittitle>The mystic cross, by Caswell &amp; Davy</unittitle>
+      <unitdate normal="1869">1869</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7530.jpg"/>
+     </did>
+    </c>
+    <c level="item" id="sta-7555">
+     <did>
+      <unitid>STA-7555</unitid>
+      <unittitle>Natural photograph of a bear on the rocks of the Purgatoire River, by Gurnsey, B. H. (Byron H.), 1833-1880</unittitle>
+      <unitdate>Undated</unitdate>
+      <dao daotype="derived" href="https://archive.org/download/stereogram-archive-images/rect/7554.jpg"/>
      </did>
     </c>
    </c>

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7518.json",
+ "name": "Uncompahgre Canyon near Ouray, by T. E. Barnhouse",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7517.jpg",
+ "identifier": "STA-7518",
+ "creator": {
+  "@type": "Person",
+  "name": "T. E. Barnhouse"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Ouray, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Uncompahgre_Canyon_near_Ouray,_by_T._E._Barnhouse.jpg"
+}

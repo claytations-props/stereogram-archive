@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7555.json",
+ "name": "Natural photograph of a bear on the rocks of the Purgatoire River, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7554.jpg",
+ "identifier": "STA-7555",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Purgatoire River, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Natural_photograph_of_a_bear_on_the_rocks_of_the_Purgatoire_River,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

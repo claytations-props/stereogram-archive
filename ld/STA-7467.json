@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7467.json",
+ "name": "African-American longshore men and bales of cotton on the dock, by Havens. 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7466.jpg",
+ "identifier": "STA-7467",
+ "creator": {
+  "@type": "Person",
+  "name": "Havens."
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:African-American_longshore_men_and_bales_of_cotton_on_the_dock,_by_Havens._2.jpg"
+}

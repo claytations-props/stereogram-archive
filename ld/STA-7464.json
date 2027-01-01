@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7464.json",
+ "name": "Scene of sun breaing through clouds, by E. & H.T. Anthony (Firm)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7463.jpg",
+ "identifier": "STA-7464",
+ "creator": {
+  "@type": "Person",
+  "name": "E. & H.T. Anthony (Firm)"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Catskills, New York"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Scene_of_sun_breaing_through_clouds,_by_E._%26_H.T._Anthony_(Firm).jpg"
+}

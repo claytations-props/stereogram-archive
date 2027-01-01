@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7552.json",
+ "name": "Fairy Grotto, Toltec tunnel, Colorado, by Rau, William Herman, 1855-1920",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7551.jpg",
+ "identifier": "STA-7552",
+ "creator": {
+  "@type": "Person",
+  "name": "Rau, William Herman"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Toltec Tunnel, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Fairy_Grotto,_Toltec_tunnel,_Colorado,_by_Rau,_William_Herman,_1855-1920.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7476.json",
+ "name": "Greatest resin market in the world, loading ocean vessels, Savannah, Ga, by A.C. Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7475.jpg",
+ "identifier": "STA-7476",
+ "creator": {
+  "@type": "Person",
+  "name": "A.C. Co."
+ },
+ "dateCreated": "1925",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Greatest_resin_market_in_the_world,_loading_ocean_vessels,_Savannah,_Ga,_by_A.C._Co..jpg"
+}

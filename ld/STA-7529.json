@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7529.json",
+ "name": "Minnesota ice harvest, by Whitney & Zimmerman",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7528.jpg",
+ "identifier": "STA-7529",
+ "creator": {
+  "@type": "Person",
+  "name": "Whitney & Zimmerman"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Minnesota"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Minnesota_ice_harvest,_by_Whitney_%26_Zimmerman.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7478.json",
+ "name": "The Greatest resin market in the world, loading ocean vessels, Savannah, Ga, by Underwood & Underwood",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7477.jpg",
+ "identifier": "STA-7478",
+ "creator": {
+  "@type": "Person",
+  "name": "Underwood & Underwood"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Greatest_resin_market_in_the_world,_loading_ocean_vessels,_Savannah,_Ga,_by_Underwood_%26_Underwood.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7505.json",
+ "name": "Driving a crosscut, Folus mine, Needle Mountain, Colorado, U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7504.jpg",
+ "identifier": "STA-7505",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Needle Mountain, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Driving_a_crosscut,_Folus_mine,_Needle_Mountain,_Colorado,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

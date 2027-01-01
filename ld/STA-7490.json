@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7490.json",
+ "name": "North from Broad and Market Sts, by Cremer, James, 1821-1893",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7489.jpg",
+ "identifier": "STA-7490",
+ "creator": {
+  "@type": "Person",
+  "name": "Cremer, James"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:North_from_Broad_and_Market_Sts,_by_Cremer,_James,_1821-1893.jpg"
+}

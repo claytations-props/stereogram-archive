@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7541.json",
+ "name": "General view of Central City, Colo, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7540.jpg",
+ "identifier": "STA-7541",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Central City, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_of_Central_City,_Colo,_by_Weitfle,_Charles,_1836-1921.jpg"
+}

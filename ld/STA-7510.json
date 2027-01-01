@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7510.json",
+ "name": "In Animas Cañon (Canyon)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7509.jpg",
+ "identifier": "STA-7510",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Animas Canyon, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:In_Animas_Ca%C3%B1on_(Canyon),_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

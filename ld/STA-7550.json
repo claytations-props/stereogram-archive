@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7550.json",
+ "name": "Dump Mountain from Mule Shoe, by W. H. Jackson & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7549.jpg",
+ "identifier": "STA-7550",
+ "creator": {
+  "@type": "Person",
+  "name": "W. H. Jackson & Co."
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Dump Mountain, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Dump_Mountain_from_Mule_Shoe,_by_W._H._Jackson_%26_Co..jpg"
+}

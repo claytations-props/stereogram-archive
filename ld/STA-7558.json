@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7558.json",
+ "name": "Sangre de Cristo station, summit of the range. Veta Mountain in the distance, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7557.jpg",
+ "identifier": "STA-7558",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sangre de Cristo, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Sangre_de_Cristo_station,_summit_of_the_range._Veta_Mountain_in_the_distance,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7547.json",
+ "name": "Train leaving Central, on Wonder R.R, by Weitfle, Charles, 1836-1921",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7546.jpg",
+ "identifier": "STA-7547",
+ "creator": {
+  "@type": "Person",
+  "name": "Weitfle, Charles"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Central City, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Train_leaving_Central,_on_Wonder_R.R,_by_Weitfle,_Charles,_1836-1921.jpg"
+}

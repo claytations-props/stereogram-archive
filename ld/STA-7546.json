@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7546.json",
+ "name": "The little kiddy's, Central City, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7545.jpg",
+ "identifier": "STA-7546",
+ "creator": {
+  "@type": "Person",
+  "name": "Kilburn, B. W. (Benjamin West)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Central City, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_little_kiddy%27s,_Central_City,_Col.,_U.S.A,_by_Kilburn,_B._W._(Benjamin_West),_1827-1909.jpg"
+}

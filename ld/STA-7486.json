@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7486.json",
+ "name": "Colosseum. (no. 4), by Gutekunst, Frederick, 1831-1917",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7485.jpg",
+ "identifier": "STA-7486",
+ "creator": {
+  "@type": "Person",
+  "name": "Gutekunst, Frederick"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Philadelphia, Pennsylvania"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Colosseum._(no._4),_by_Gutekunst,_Frederick,_1831-1917.jpg"
+}

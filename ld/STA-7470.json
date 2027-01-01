@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7470.json",
+ "name": "Bird's eye view down the River, by Havens, O. Pierre, 1838-1912",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7469.jpg",
+ "identifier": "STA-7470",
+ "creator": {
+  "@type": "Person",
+  "name": "Havens, O. Pierre"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bird%27s_eye_view_down_the_River,_by_Havens,_O._Pierre,_1838-1912.jpg"
+}

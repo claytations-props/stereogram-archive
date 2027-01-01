@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7497.json",
+ "name": "\"Dismantled towers, and turrets broken!\" - Cliff Palace in the Mesa Verde, Colorado, U.S.A",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7496.jpg",
+ "identifier": "STA-7497",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Mesa Verde, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%22Dismantled_towers,_and_turrets_broken!%22_-_Cliff_Palace_in_the_Mesa_Verde,_Colorado,_U.S.A,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

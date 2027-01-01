@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7475.json",
+ "name": "Down the River, by Wilson & Havens",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7474.jpg",
+ "identifier": "STA-7475",
+ "creator": {
+  "@type": "Person",
+  "name": "Wilson & Havens"
+ },
+ "dateCreated": "1867",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Savannah, Georgia"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Down_the_River,_by_Wilson_%26_Havens.jpg"
+}

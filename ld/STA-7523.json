@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7523.json",
+ "name": "Home of the frost king, by Whitney's Gallery",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7522.jpg",
+ "identifier": "STA-7523",
+ "creator": {
+  "@type": "Person",
+  "name": "Whitney's Gallery"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Minnesota"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Home_of_the_frost_king,_by_Whitney%27s_Gallery.jpg"
+}
