@@ -444297,5 +444297,949 @@
   "date_start": 1869,
   "date_end": 1869,
   "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Balancing Rock, Garden of the Gods, Colorado",
+  "place": "Garden of the Gods, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "mountains"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Balancing_Rock%2C_Garden_of_the_Gods%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Balancing_Rock%2C_Garden_of_the_Gods%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Balancing_Rock%2C_Garden_of_the_Gods%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Balancing_Rock,_Garden_of_the_Gods,_Colorado,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1610,
+  "id": "STA-7532",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7531.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.1,
+  "rot": 0.02,
+  "range": 1.02,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8142,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Balancing_Rock%2C_Garden_of_the_Gods%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Balancing_Rock%2C_Garden_of_the_Gods%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8142,
+   "L": [
+    0.40625,
+    0.0,
+    0.084635,
+    0.0,
+    0.848539,
+    0.051816
+   ],
+   "R": [
+    0.407575,
+    0.002313,
+    0.505033,
+    -0.003538,
+    0.84967,
+    0.057505
+   ],
+   "g": [
+    0.969,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.02° of rotation. Depth measured gentle (1.02% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Central City, Colorado, by W. H. Jackson & Co.",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Central_City%2C_Colorado%2C_by_W._H._Jackson_%26_Co..jpg/1920px-Central_City%2C_Colorado%2C_by_W._H._Jackson_%26_Co..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Central_City%2C_Colorado%2C_by_W._H._Jackson_%26_Co..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_City,_Colorado,_by_W._H._Jackson_%26_Co..jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1597,
+  "id": "STA-7533",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7532.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.07,
+  "rot": 0.0,
+  "range": 0.92,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.022,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Central_City%2C_Colorado%2C_by_W._H._Jackson_%26_Co..jpg/1920px-Central_City%2C_Colorado%2C_by_W._H._Jackson_%26_Co..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.022,
+   "L": [
+    0.411458,
+    0.0,
+    0.082031,
+    0.0,
+    0.690179,
+    0.259375
+   ],
+   "R": [
+    0.415323,
+    0.00058,
+    0.506652,
+    0.000231,
+    0.696085,
+    0.253139
+   ],
+   "g": [
+    0.9677,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.0° of rotation. Depth measured gentle (0.92% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "W. H. Jackson & Co.",
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Central City, Colorado",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/09/Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_City,_Colorado,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+  "license": "Public domain",
+  "w": 2725,
+  "h": 1402,
+  "id": "STA-7534",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7533.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.08,
+  "rot": 0.0,
+  "range": 0.28,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9067,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9067,
+   "L": [
+    0.4,
+    0.0,
+    0.076302,
+    0.0,
+    0.857287,
+    0.060223
+   ],
+   "R": [
+    0.401565,
+    0.005731,
+    0.508015,
+    -0.00701,
+    0.85823,
+    0.081836
+   ],
+   "g": [
+    0.8768,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.0° of rotation. Depth measured gentle (0.28% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Central City, Colorado, from Robert N. Dennis collection of stereoscopic views 2",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/12/Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_City,_Colorado,_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg",
+  "license": "Public domain",
+  "w": 2711,
+  "h": 1371,
+  "id": "STA-7535",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7534.jpg",
+  "coll": "Robert N. Dennis Collection",
+  "vert": 0.08,
+  "rot": 0.01,
+  "range": 0.32,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9895,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg/1920px-Central_City%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9895,
+   "L": [
+    0.441667,
+    0.0,
+    0.046615,
+    0.0,
+    0.882595,
+    0.053038
+   ],
+   "R": [
+    0.440997,
+    -0.006078,
+    0.513365,
+    0.010617,
+    0.878029,
+    0.057601
+   ],
+   "g": [
+    0.8549,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.01° of rotation. Depth measured gentle (0.32% of frame width); hung in the VR Parlor at full size.",
+  "repository": "New York Public Library",
+  "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+  "publisher": null,
+  "creator": null,
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Central City, Colorado Ter, by Chamberlain, W. G. (William Gunnison)",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg/1920px-Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_City,_Colorado_Ter,_by_Chamberlain,_W._G._(William_Gunnison).jpg",
+  "license": "Public domain",
+  "w": 2733,
+  "h": 1392,
+  "id": "STA-7536",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7535.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.11,
+  "rot": 0.02,
+  "range": 2.8,
+  "f": 0.89,
+  "depth": "Deep",
+  "va": 1.299,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg/1920px-Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.299,
+   "L": [
+    0.386979,
+    0.0,
+    0.10026,
+    0.0,
+    0.584867,
+    0.353272
+   ],
+   "R": [
+    0.387133,
+    -0.003379,
+    0.527389,
+    0.003679,
+    0.584951,
+    0.36373
+   ],
+   "g": [
+    1.0,
+    0.9125
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.02° of rotation. Depth measured deep (2.8% of frame width); hung in the VR Parlor at 89% size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Chamberlain, W. G. (William Gunnison)",
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Central City, Colorado Ter, by Chamberlain, W. G. (William Gunnison) 2",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29_2.jpg/1920px-Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_City,_Colorado_Ter,_by_Chamberlain,_W._G._(William_Gunnison)_2.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1421,
+  "id": "STA-7537",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7536.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.15,
+  "rot": 0.08,
+  "range": 1.56,
+  "f": 1.0,
+  "depth": "Moderate",
+  "va": 1.0879,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29_2.jpg/1920px-Central_City%2C_Colorado_Ter%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.0879,
+   "L": [
+    0.360938,
+    0.0,
+    0.114844,
+    0.0,
+    0.638917,
+    0.238215
+   ],
+   "R": [
+    0.358046,
+    -0.003329,
+    0.530201,
+    -0.003872,
+    0.63658,
+    0.244845
+   ],
+   "g": [
+    1.0,
+    0.9067
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.08° of rotation. Depth measured moderate (1.56% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Chamberlain, W. G. (William Gunnison)",
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Central City, by Chamberlain, W. G. (William Gunnison)",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Central_City%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg/1920px-Central_City%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Central_City%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_City,_by_Chamberlain,_W._G._(William_Gunnison).jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1575,
+  "id": "STA-7538",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7537.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.1,
+  "rot": 0.0,
+  "range": 0.49,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.837,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Central_City%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg/1920px-Central_City%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.837,
+   "L": [
+    0.353125,
+    0.0,
+    0.113802,
+    0.0,
+    0.733032,
+    0.216742
+   ],
+   "R": [
+    0.352238,
+    0.004381,
+    0.52307,
+    -0.005691,
+    0.732923,
+    0.226155
+   ],
+   "g": [
+    0.9889,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.1% vertical error and 0.0° of rotation. Depth measured gentle (0.49% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Chamberlain, W. G. (William Gunnison)",
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Central City, from the East, by James Collier",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Central_City%2C_from_the_East%2C_by_James_Collier.jpg/1920px-Central_City%2C_from_the_East%2C_by_James_Collier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/02/Central_City%2C_from_the_East%2C_by_James_Collier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_City,_from_the_East,_by_James_Collier.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1572,
+  "id": "STA-7539",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7538.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.12,
+  "rot": 0.0,
+  "range": 3.2,
+  "f": 0.72,
+  "depth": "Deep",
+  "va": 1.4362,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Central_City%2C_from_the_East%2C_by_James_Collier.jpg/1920px-Central_City%2C_from_the_East%2C_by_James_Collier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.4362,
+   "L": [
+    0.351562,
+    0.0,
+    0.128906,
+    0.0,
+    0.426111,
+    0.44107
+   ],
+   "R": [
+    0.346522,
+    -0.000101,
+    0.584371,
+    9.9e-05,
+    0.421002,
+    0.444832
+   ],
+   "g": [
+    1.0,
+    0.9951
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.0° of rotation. Depth measured deep (3.2% of frame width); hung in the VR Parlor at 72% size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "James Collier",
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Central City, the metropolis of the mines, on North Clear Creek. Elevation 8300 ft, by Chamberlain, W. G. (William Gunnison)",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Central_City%2C_the_metropolis_of_the_mines%2C_on_North_Clear_Creek._Elevation_8300_ft%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg/1920px-Central_City%2C_the_metropolis_of_the_mines%2C_on_North_Clear_Creek._Elevation_8300_ft%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/4/41/Central_City%2C_the_metropolis_of_the_mines%2C_on_North_Clear_Creek._Elevation_8300_ft%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Central_City,_the_metropolis_of_the_mines,_on_North_Clear_Creek._Elevation_8300_ft,_by_Chamberlain,_W._G._(William_Gunnison).jpg",
+  "license": "Public domain",
+  "w": 2736,
+  "h": 1432,
+  "id": "STA-7540",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7539.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.07,
+  "rot": 0.0,
+  "range": 0.42,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.7311,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Central_City%2C_the_metropolis_of_the_mines%2C_on_North_Clear_Creek._Elevation_8300_ft%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg/1920px-Central_City%2C_the_metropolis_of_the_mines%2C_on_North_Clear_Creek._Elevation_8300_ft%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7311,
+   "L": [
+    0.332813,
+    0.0,
+    0.13776,
+    0.0,
+    0.869652,
+    0.063184
+   ],
+   "R": [
+    0.334575,
+    -0.005351,
+    0.516301,
+    0.004847,
+    0.87173,
+    0.072772
+   ],
+   "g": [
+    0.9798,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.0° of rotation. Depth measured gentle (0.42% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Chamberlain, W. G. (William Gunnison)",
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "General view of Central City, Colo, by Weitfle, Charles, 1836-1921",
+  "place": "Central City, Colorado",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/General_view_of_Central_City%2C_Colo%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-General_view_of_Central_City%2C_Colo%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/07/General_view_of_Central_City%2C_Colo%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:General_view_of_Central_City,_Colo,_by_Weitfle,_Charles,_1836-1921.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1575,
+  "id": "STA-7541",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7540.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.08,
+  "rot": 0.0,
+  "range": 0.84,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.3355,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/General_view_of_Central_City%2C_Colo%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-General_view_of_Central_City%2C_Colo%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3355,
+   "L": [
+    0.4375,
+    0.0,
+    0.054948,
+    0.0,
+    0.569231,
+    0.324434
+   ],
+   "R": [
+    0.43699,
+    0.000611,
+    0.505458,
+    -0.002107,
+    0.56916,
+    0.32157
+   ],
+   "g": [
+    0.923,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.0° of rotation. Depth measured gentle (0.84% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Weitfle, Charles",
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "General view of Central City, Colorado, by Weitfle, Charles, 1836-1921",
+  "place": "Central City, Colorado",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/General_view_of_Central_City%2C_Colorado%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-General_view_of_Central_City%2C_Colorado%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/50/General_view_of_Central_City%2C_Colorado%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:General_view_of_Central_City,_Colorado,_by_Weitfle,_Charles,_1836-1921.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1593,
+  "id": "STA-7542",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7541.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.08,
+  "rot": 0.0,
+  "range": 0.29,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8161,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/General_view_of_Central_City%2C_Colorado%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-General_view_of_Central_City%2C_Colorado%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8161,
+   "L": [
+    0.390625,
+    0.0,
+    0.090365,
+    0.0,
+    0.822739,
+    0.058639
+   ],
+   "R": [
+    0.389875,
+    -0.001537,
+    0.519059,
+    0.000982,
+    0.821818,
+    0.082101
+   ],
+   "g": [
+    1.0,
+    0.9927
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.08% vertical error and 0.0° of rotation. Depth measured gentle (0.29% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Weitfle, Charles",
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Main Street, Central, by Weitfle, Charles, 1836-1921",
+  "place": "Central City, Colorado",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Main_Street%2C_Central%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-Main_Street%2C_Central%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/08/Main_Street%2C_Central%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Main_Street,_Central,_by_Weitfle,_Charles,_1836-1921.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1574,
+  "id": "STA-7543",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7542.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.11,
+  "rot": 0.01,
+  "range": 0.49,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.8106,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Main_Street%2C_Central%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-Main_Street%2C_Central%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.8106,
+   "L": [
+    0.367708,
+    0.0,
+    0.09974,
+    0.0,
+    0.788949,
+    0.166214
+   ],
+   "R": [
+    0.367959,
+    -0.008467,
+    0.531939,
+    0.009515,
+    0.78872,
+    0.157423
+   ],
+   "g": [
+    0.9009,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.11% vertical error and 0.01° of rotation. Depth measured gentle (0.49% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Weitfle, Charles",
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Mill, by Reed & McKenney",
+  "place": "Central City, Colorado",
+  "year": "1865",
+  "sy": 1865,
+  "era": "early",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mill%2C_by_Reed_%26_McKenney.jpg/1920px-Mill%2C_by_Reed_%26_McKenney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/0/01/Mill%2C_by_Reed_%26_McKenney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Mill,_by_Reed_%26_McKenney.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1381,
+  "id": "STA-7544",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7543.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.09,
+  "rot": 0.0,
+  "range": 0.86,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.7011,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mill%2C_by_Reed_%26_McKenney.jpg/1920px-Mill%2C_by_Reed_%26_McKenney.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7011,
+   "L": [
+    0.328646,
+    0.0,
+    0.138802,
+    0.0,
+    0.928793,
+    0.051084
+   ],
+   "R": [
+    0.324437,
+    -0.009666,
+    0.530632,
+    0.008295,
+    0.921935,
+    0.055252
+   ],
+   "g": [
+    1.0,
+    0.8845
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.09% vertical error and 0.0° of rotation. Depth measured gentle (0.86% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Reed & McKenney",
+  "date_edtf": "1865",
+  "date_start": 1865,
+  "date_end": 1865,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Spring Street, by Weitfle, Charles, 1836-1921",
+  "place": "Central City, Colorado",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Spring_Street%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-Spring_Street%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/1/12/Spring_Street%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Spring_Street,_by_Weitfle,_Charles,_1836-1921.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1594,
+  "id": "STA-7545",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7544.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.07,
+  "rot": 0.0,
+  "range": 0.34,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.9048,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Spring_Street%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-Spring_Street%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.9048,
+   "L": [
+    0.401042,
+    0.0,
+    0.091927,
+    0.0,
+    0.761181,
+    0.181127
+   ],
+   "R": [
+    0.401942,
+    0.001827,
+    0.514485,
+    -0.003814,
+    0.762176,
+    0.190198
+   ],
+   "g": [
+    1.0,
+    0.996
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.0° of rotation. Depth measured gentle (0.34% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Weitfle, Charles",
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "The little kiddy's, Central City, Col., U.S.A, by Kilburn, B. W. (Benjamin West), 1827-1909",
+  "place": "Central City, Colorado",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "people"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_little_kiddy%27s%2C_Central_City%2C_Col.%2C_U.S.A%2C_by_Kilburn%2C_B._W._%28Benjamin_West%29%2C_1827-1909.jpg/1920px-The_little_kiddy%27s%2C_Central_City%2C_Col.%2C_U.S.A%2C_by_Kilburn%2C_B._W._%28Benjamin_West%29%2C_1827-1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/5/55/The_little_kiddy%27s%2C_Central_City%2C_Col.%2C_U.S.A%2C_by_Kilburn%2C_B._W._%28Benjamin_West%29%2C_1827-1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:The_little_kiddy%27s,_Central_City,_Col.,_U.S.A,_by_Kilburn,_B._W._(Benjamin_West),_1827-1909.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1421,
+  "id": "STA-7546",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7545.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.12,
+  "rot": 0.01,
+  "range": 0.86,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 1.3016,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/The_little_kiddy%27s%2C_Central_City%2C_Col.%2C_U.S.A%2C_by_Kilburn%2C_B._W._%28Benjamin_West%29%2C_1827-1909.jpg/1920px-The_little_kiddy%27s%2C_Central_City%2C_Col.%2C_U.S.A%2C_by_Kilburn%2C_B._W._%28Benjamin_West%29%2C_1827-1909.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 1.3016,
+   "L": [
+    0.391146,
+    0.0,
+    0.079427,
+    0.0,
+    0.578736,
+    0.359579
+   ],
+   "R": [
+    0.390812,
+    -0.006085,
+    0.512192,
+    -0.001004,
+    0.578273,
+    0.362562
+   ],
+   "g": [
+    0.991,
+    1.0
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.12% vertical error and 0.01° of rotation. Depth measured gentle (0.86% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Kilburn, B. W. (Benjamin West)",
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
+ },
+ {
+  "title": "Train leaving Central, on Wonder R.R, by Weitfle, Charles, 1836-1921",
+  "place": "Central City, Colorado",
+  "year": "Undated",
+  "sy": 1900,
+  "era": "undated",
+  "cats": [
+   "cities"
+  ],
+  "blurb": "",
+  "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Train_leaving_Central%2C_on_Wonder_R.R%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-Train_leaving_Central%2C_on_Wonder_R.R%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "full": "https://upload.wikimedia.org/wikipedia/commons/8/87/Train_leaving_Central%2C_on_Wonder_R.R%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+  "source": "https://commons.wikimedia.org/wiki/File:Train_leaving_Central,_on_Wonder_R.R,_by_Weitfle,_Charles,_1836-1921.jpg",
+  "license": "Public domain",
+  "w": 2737,
+  "h": 1581,
+  "id": "STA-7547",
+  "rect": "https://archive.org/download/stereogram-archive-images/rect/7546.jpg",
+  "coll": "Source unrecorded",
+  "vert": 0.07,
+  "rot": 0.03,
+  "range": 0.66,
+  "f": 1.0,
+  "depth": "Gentle",
+  "va": 0.7374,
+  "px": {
+   "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Train_leaving_Central%2C_on_Wonder_R.R%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg/1920px-Train_leaving_Central%2C_on_Wonder_R.R%2C_by_Weitfle%2C_Charles%2C_1836-1921.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "ar": 0.7374,
+   "L": [
+    0.381771,
+    0.0,
+    0.11224,
+    0.0,
+    0.896303,
+    0.053652
+   ],
+   "R": [
+    0.380192,
+    -0.004998,
+    0.52085,
+    0.002408,
+    0.891951,
+    0.047819
+   ],
+   "g": [
+    1.0,
+    0.998
+   ]
+  },
+  "cond": "Rectified 2026. Halves registered to 0.07% vertical error and 0.03° of rotation. Depth measured gentle (0.66% of frame width); hung in the VR Parlor at full size.",
+  "repository": null,
+  "collection_name": null,
+  "publisher": null,
+  "creator": "Weitfle, Charles",
+  "date_edtf": null,
+  "date_start": null,
+  "date_end": null,
+  "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/"
  }
 ]
