@@ -1,0 +1,69 @@
+{
+ "title": "Napa",
+ "place": "Napa, California",
+ "year": "c. 1875",
+ "sy": 1875,
+ "era": "mid",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Napa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Napa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Napa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:Napa,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 2737,
+ "h": 1416,
+ "id": "STA-7582",
+ "rect": "rect/7581.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.17,
+ "rot": 0.0,
+ "range": 0.72,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.3785,
+ "px": {
+  "s": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Napa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg/1920px-Napa%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "ar": 1.3785,
+  "L": [
+   0.307292,
+   0.0,
+   0.140365,
+   0.0,
+   0.431017,
+   0.442598
+  ],
+  "R": [
+   0.308776,
+   -0.002635,
+   0.577962,
+   -0.000564,
+   0.435039,
+   0.424934
+  ],
+  "g": [
+   0.9666,
+   1.0
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.17% vertical error and 0.0° of rotation. Depth measured gentle (0.72% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1875~",
+ "date_start": 1870,
+ "date_end": 1880,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 7200501,
+ "source_revision_id": null,
+ "source_sha1": "d93498cd30ee2750dd35c2449c64fa887531c4be"
+}
