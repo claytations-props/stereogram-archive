@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7590.json",
+ "name": "Thousands of Uncle Sam's sailors, Training Station, Great Lakes, Ill",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7589.jpg",
+ "identifier": "STA-7590",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Great Lakes, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Thousands_of_Uncle_Sam%27s_sailors,_Training_Station,_Great_Lakes,_Ill,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7657.json",
+ "name": "Group portrait of family and friends gathered in honor of 60th anniversary of David Darling and Lydia Studley, at their home in Hanover",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7656.jpg",
+ "identifier": "STA-7657",
+ "dateCreated": "1860",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hanover, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Group_portrait_of_family_and_friends_gathered_in_honor_of_60th_anniversary_of_David_Darling_and_Lydia_Studley,_at_their_home_in_Hanover,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

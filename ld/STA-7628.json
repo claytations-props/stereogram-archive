@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7628.json",
+ "name": "Sulphur springs at Dr. Bary's residence, Enterprise, Florida",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7627.jpg",
+ "identifier": "STA-7628",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Enterprise, Florida"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Sulphur_springs_at_Dr._Bary%27s_residence,_Enterprise,_Florida,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

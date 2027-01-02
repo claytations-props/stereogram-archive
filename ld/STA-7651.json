@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7651.json",
+ "name": "Moonlight on the Lake, by J. Bullock 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7650.jpg",
+ "identifier": "STA-7651",
+ "creator": {
+  "@type": "Person",
+  "name": "J. Bullock"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Geneva Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Moonlight_on_the_Lake,_by_J._Bullock_2.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7644.json",
+ "name": "Village scenes in Newport, N.H, by John Bachelder 2",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7643.jpg",
+ "identifier": "STA-7644",
+ "creator": {
+  "@type": "Person",
+  "name": "John Bachelder"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Village_scenes_in_Newport,_N.H,_by_John_Bachelder_2.jpg"
+}

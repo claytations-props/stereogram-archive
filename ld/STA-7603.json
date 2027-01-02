@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7603.json",
+ "name": "Live oak park on the Barnwell Place, S.C, by Sam A. Cooley",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7602.jpg",
+ "identifier": "STA-7603",
+ "creator": {
+  "@type": "Person",
+  "name": "Sam A. Cooley"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Beaufort County, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Live_oak_park_on_the_Barnwell_Place,_S.C,_by_Sam_A._Cooley.jpg"
+}

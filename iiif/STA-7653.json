@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7653.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Steamer 'Gertie' from Mr. G.L. Dunlap's Grounds, by J. Bullock"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "J. Bullock"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "c. 1875"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Geneva Lake, Wisconsin"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7653.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7653/canvas/1",
+   "type": "Canvas",
+   "width": 1552,
+   "height": 587,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7653/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7653/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7652.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1552,
+        "height": 587,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Steamer_%27Gertie%27_from_Mr._G.L._Dunlap%27s_Grounds%2C_by_J._Bullock.jpg/1920px-Steamer_%27Gertie%27_from_Mr._G.L._Dunlap%27s_Grounds%2C_by_J._Bullock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7653/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

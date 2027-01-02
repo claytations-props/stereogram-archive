@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7620.json",
+ "name": "Shipyard. Washington County, Maine, by Wasgatt, L. (Lycurgus)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7619.jpg",
+ "identifier": "STA-7620",
+ "creator": {
+  "@type": "Person",
+  "name": "Wasgatt, L. (Lycurgus)"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Washington County, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Shipyard._Washington_County,_Maine,_by_Wasgatt,_L._(Lycurgus).jpg"
+}

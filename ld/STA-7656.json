@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7656.json",
+ "name": "Church in Hingham, by G. W. Tirrell",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7655.jpg",
+ "identifier": "STA-7656",
+ "creator": {
+  "@type": "Person",
+  "name": "G. W. Tirrell"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Hingham, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Church_in_Hingham,_by_G._W._Tirrell.jpg"
+}

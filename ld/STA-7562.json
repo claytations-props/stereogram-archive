@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7562.json",
+ "name": "The largest cottonwood tree in Colorado, Fifth Street, South Pueblo, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7561.jpg",
+ "identifier": "STA-7562",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "South Pueblo, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_largest_cottonwood_tree_in_Colorado,_Fifth_Street,_South_Pueblo,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

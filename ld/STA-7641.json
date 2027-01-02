@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7641.json",
+ "name": "Sugar River Mills, Newport, by John Bachelder",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7640.jpg",
+ "identifier": "STA-7641",
+ "creator": {
+  "@type": "Person",
+  "name": "John Bachelder"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Sugar_River_Mills,_Newport,_by_John_Bachelder.jpg"
+}

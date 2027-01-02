@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7563.json",
+ "name": "The railway on the end of Dump Mountain, by Gurnsey, B. H. (Byron H.), 1833-1880",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7562.jpg",
+ "identifier": "STA-7563",
+ "creator": {
+  "@type": "Person",
+  "name": "Gurnsey, B. H. (Byron H.)"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Dump Mountain, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_railway_on_the_end_of_Dump_Mountain,_by_Gurnsey,_B._H._(Byron_H.),_1833-1880.jpg"
+}

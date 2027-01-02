@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7581.json",
+ "name": "In the Grounds, North of the Hotel, by Thomas Houseworth & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7580.jpg",
+ "identifier": "STA-7581",
+ "creator": {
+  "@type": "Person",
+  "name": "Thomas Houseworth & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake, Napa and Sonoma Counties, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:In_the_Grounds,_North_of_the_Hotel,_by_Thomas_Houseworth_%26_Co..jpg"
+}

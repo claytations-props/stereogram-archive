@@ -1,0 +1,116 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7576.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Calistoga Springs, Entrance to Hot Sulphur Springs Hotel, by Muybridge, Eadweard, 1830-1904"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Muybridge, Eadweard"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Creator dates"
+    ]
+   },
+   "value": {
+    "none": [
+     "1830-1904"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "Undated"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Calistoga, California"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7576.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7576/canvas/1",
+   "type": "Canvas",
+   "width": 1366,
+   "height": 533,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7576/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7576/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7575.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1366,
+        "height": 533,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Calistoga_Springs%2C_Entrance_to_Hot_Sulphur_Springs_Hotel%2C_by_Muybridge%2C_Eadweard%2C_1830-1904.jpg/1920px-Calistoga_Springs%2C_Entrance_to_Hot_Sulphur_Springs_Hotel%2C_by_Muybridge%2C_Eadweard%2C_1830-1904.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7576/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

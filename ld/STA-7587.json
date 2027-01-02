@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7587.json",
+ "name": "Looking north from Winnebago County at Rockford, Ill, by W.T. Seely",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7586.jpg",
+ "identifier": "STA-7587",
+ "creator": {
+  "@type": "Person",
+  "name": "W.T. Seely"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rockford, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Looking_north_from_Winnebago_County_at_Rockford,_Ill,_by_W.T._Seely.jpg"
+}

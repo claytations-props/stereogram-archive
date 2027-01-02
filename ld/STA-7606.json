@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7606.json",
+ "name": "Post chaplain's residence, Beaufort, S.C, by E. W. Sinclair",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7605.jpg",
+ "identifier": "STA-7606",
+ "creator": {
+  "@type": "Person",
+  "name": "E. W. Sinclair"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Beaufort, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Post_chaplain%27s_residence,_Beaufort,_S.C,_by_E._W._Sinclair.jpg"
+}

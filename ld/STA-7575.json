@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7575.json",
+ "name": "Bartlett Springs, Northern Cal, by Bonine, R. (Robert K.)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7574.jpg",
+ "identifier": "STA-7575",
+ "creator": {
+  "@type": "Person",
+  "name": "Bonine, R. (Robert K.)"
+ },
+ "dateCreated": "1868",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Bartlett Springs, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Bartlett_Springs,_Northern_Cal,_by_Bonine,_R._(Robert_K.).jpg"
+}

@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7594.json",
+ "name": "View of the collapsed Rockford Court House, Illinois",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7593.jpg",
+ "identifier": "STA-7594",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rockford, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_the_collapsed_Rockford_Court_House,_Illinois,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7584.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "The vineyards and prune orchards of the Napa Valley, Cal, by H.C. White Co. 2"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "H.C. White Co."
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1909"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Napa Valley, California"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7584.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7584/canvas/1",
+   "type": "Canvas",
+   "width": 1538,
+   "height": 547,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7584/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7584/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7583.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1538,
+        "height": 547,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/The_vineyards_and_prune_orchards_of_the_Napa_Valley%2C_Cal%2C_by_H.C._White_Co._2.jpg/1920px-The_vineyards_and_prune_orchards_of_the_Napa_Valley%2C_Cal%2C_by_H.C._White_Co._2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7584/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

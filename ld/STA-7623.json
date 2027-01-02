@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7623.json",
+ "name": "Variety Store, Jonesboro Lumber Co",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7622.jpg",
+ "identifier": "STA-7623",
+ "dateCreated": "1869",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Jonesboro, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Variety_Store,_Jonesboro_Lumber_Co,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

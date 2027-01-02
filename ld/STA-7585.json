@@ -1,0 +1,15 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7585.json",
+ "name": "'Parade Rest' - Naval training station",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7584.jpg",
+ "identifier": "STA-7585",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "northern Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:%27Parade_Rest%27_-_Naval_training_station,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

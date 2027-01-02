@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7602.json",
+ "name": "Live Oak Avenue, at R.B. Rhett's plantation, Beaufort, Port Royal Island, S.C",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7601.jpg",
+ "identifier": "STA-7602",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Beaufort, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Live_Oak_Avenue,_at_R.B._Rhett%27s_plantation,_Beaufort,_Port_Royal_Island,_S.C,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

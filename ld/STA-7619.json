@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7619.json",
+ "name": "Scenes at \"Camp Webster,\" Jonesboro, Maine, by William V. Lane",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7618.jpg",
+ "identifier": "STA-7619",
+ "creator": {
+  "@type": "Person",
+  "name": "William V. Lane"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Jonesboro, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Scenes_at_%22Camp_Webster,%22_Jonesboro,_Maine,_by_William_V._Lane.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7569.json",
+ "name": "Veta Pass, train above the clouds, by Robert M. Davis",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7568.jpg",
+ "identifier": "STA-7569",
+ "creator": {
+  "@type": "Person",
+  "name": "Robert M. Davis"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Veta Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Veta_Pass,_train_above_the_clouds,_by_Robert_M._Davis.jpg"
+}

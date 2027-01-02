@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7561.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "The Fort Garland extension of the Denver and Rio Grande Railroad crosses the summit of Veta Pass at an elevation of 9339 feet. (...), by Chamberlain, W. G. (William Gunnison)"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Chamberlain, W. G. (William Gunnison)"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1870"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Veta Pass, Colorado"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7561.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7561/canvas/1",
+   "type": "Canvas",
+   "width": 606,
+   "height": 326,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7561/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7561/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7560.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 606,
+        "height": 326,
+        "thumbnail": [
+         {
+          "id": "https://upload.wikimedia.org/wikipedia/commons/b/b7/The_Fort_Garland_extension_of_the_Denver_and_Rio_Grande_Railroad_crosses_the_summit_of_Veta_Pass_at_an_elevation_of_9339_feet._%28...%29%2C_by_Chamberlain%2C_W._G._%28William_Gunnison%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7561/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

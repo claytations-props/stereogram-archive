@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7560.json",
+ "name": "The City of Trinidad, Colorado",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7559.jpg",
+ "identifier": "STA-7560",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Trinidad, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_City_of_Trinidad,_Colorado,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7607.json",
+ "name": "Probably Freedman's Bureau, Beaufort, S.C, by Sam A. Cooley",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7606.jpg",
+ "identifier": "STA-7607",
+ "creator": {
+  "@type": "Person",
+  "name": "Sam A. Cooley"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Beaufort, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Probably_Freedman%27s_Bureau,_Beaufort,_S.C,_by_Sam_A._Cooley.jpg"
+}

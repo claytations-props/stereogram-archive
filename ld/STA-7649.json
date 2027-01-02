@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7649.json",
+ "name": "Kaye's Park. (Steamer in view.), by McPherson & Sons",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7648.jpg",
+ "identifier": "STA-7649",
+ "creator": {
+  "@type": "Person",
+  "name": "McPherson & Sons"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Geneva Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Kaye%27s_Park._(Steamer_in_view.),_by_McPherson_%26_Sons.jpg"
+}

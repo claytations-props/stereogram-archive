@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7655.json",
+ "name": "A home in South Abington, by A. M. Turner",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7654.jpg",
+ "identifier": "STA-7655",
+ "creator": {
+  "@type": "Person",
+  "name": "A. M. Turner"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "South Abington, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:A_home_in_South_Abington,_by_A._M._Turner.jpg"
+}

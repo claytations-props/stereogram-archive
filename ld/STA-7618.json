@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7618.json",
+ "name": "Public building (?), Castine, Hancock County, Maine, by F. J. Herrick",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7617.jpg",
+ "identifier": "STA-7618",
+ "creator": {
+  "@type": "Person",
+  "name": "F. J. Herrick"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Castine, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Public_building_(%3F),_Castine,_Hancock_County,_Maine,_by_F._J._Herrick.jpg"
+}

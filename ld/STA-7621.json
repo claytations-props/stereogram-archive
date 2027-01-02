@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7621.json",
+ "name": "Smith's Cove, from High Head, by George E. Collins",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7620.jpg",
+ "identifier": "STA-7621",
+ "creator": {
+  "@type": "Person",
+  "name": "George E. Collins"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Washington and Hancock Counties, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Smith%27s_Cove,_from_High_Head,_by_George_E._Collins.jpg"
+}

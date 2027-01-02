@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7659.json",
+ "name": "House that was scene of a murder in Halifax, by J. H. Williams",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7658.jpg",
+ "identifier": "STA-7659",
+ "creator": {
+  "@type": "Person",
+  "name": "J. H. Williams"
+ },
+ "dateCreated": "1860",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Halifax, Massachusetts"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:House_that_was_scene_of_a_murder_in_Halifax,_by_J._H._Williams.jpg"
+}

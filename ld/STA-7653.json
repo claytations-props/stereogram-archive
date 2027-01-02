@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7653.json",
+ "name": "Steamer 'Gertie' from Mr. G.L. Dunlap's Grounds, by J. Bullock",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7652.jpg",
+ "identifier": "STA-7653",
+ "creator": {
+  "@type": "Person",
+  "name": "J. Bullock"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Geneva Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Steamer_%27Gertie%27_from_Mr._G.L._Dunlap%27s_Grounds,_by_J._Bullock.jpg"
+}

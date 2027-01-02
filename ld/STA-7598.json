@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7598.json",
+ "name": "Cooley's Photograph Gallety, Beaufort, S.C, by E. W. Sinclair",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7597.jpg",
+ "identifier": "STA-7598",
+ "creator": {
+  "@type": "Person",
+  "name": "E. W. Sinclair"
+ },
+ "dateCreated": "1865",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Beaufort, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Cooley%27s_Photograph_Gallety,_Beaufort,_S.C,_by_E._W._Sinclair.jpg"
+}

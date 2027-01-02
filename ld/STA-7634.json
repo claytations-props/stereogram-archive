@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7634.json",
+ "name": "From Bulk-head, Eagle Mills, Newport, by John Bachelder",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7633.jpg",
+ "identifier": "STA-7634",
+ "creator": {
+  "@type": "Person",
+  "name": "John Bachelder"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Newport, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:From_Bulk-head,_Eagle_Mills,_Newport,_by_John_Bachelder.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7589.json",
+ "name": "Residence of R.H. Tinker, Rockford, Illinois, by J. H. Wakeman",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7588.jpg",
+ "identifier": "STA-7589",
+ "creator": {
+  "@type": "Person",
+  "name": "J. H. Wakeman"
+ },
+ "dateCreated": "1871",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Rockford, Illinois"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Residence_of_R.H._Tinker,_Rockford,_Illinois,_by_J._H._Wakeman.jpg"
+}

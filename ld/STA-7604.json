@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7604.json",
+ "name": "Live oaks, Habersham place, Port Royal Island, S.C",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7603.jpg",
+ "identifier": "STA-7604",
+ "dateCreated": "1865",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Port Royal Island, South Carolina"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Live_oaks,_Habersham_place,_Port_Royal_Island,_S.C,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}

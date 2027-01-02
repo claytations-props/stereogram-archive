@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7654.json",
+ "name": "Whiting House, with sailboats and rowboats in foreground, by J. Bullock",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7653.jpg",
+ "identifier": "STA-7654",
+ "creator": {
+  "@type": "Person",
+  "name": "J. Bullock"
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Geneva Lake, Wisconsin"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Whiting_House,_with_sailboats_and_rowboats_in_foreground,_by_J._Bullock.jpg"
+}

@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7614.json",
+ "name": "Congregational Church interior. (Castine, Hancock Co., Maine), by George E. Collins",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7613.jpg",
+ "identifier": "STA-7614",
+ "creator": {
+  "@type": "Person",
+  "name": "George E. Collins"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Castine, Maine"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Congregational_Church_interior._(Castine,_Hancock_Co.,_Maine),_by_George_E._Collins.jpg"
+}

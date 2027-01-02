@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7642.json",
+ "name": "View of a mountain railroad, by J. C. Kelley",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7641.jpg",
+ "identifier": "STA-7642",
+ "creator": {
+  "@type": "Person",
+  "name": "J. C. Kelley"
+ },
+ "dateCreated": "1869",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Sullivan County, New Hampshire"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:View_of_a_mountain_railroad,_by_J._C._Kelley.jpg"
+}

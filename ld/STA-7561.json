@@ -1,0 +1,19 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7561.json",
+ "name": "The Fort Garland extension of the Denver and Rio Grande Railroad crosses the summit of Veta Pass at an elevation of 9339 feet. (...), by Chamberlain, W. G. (William Gunnison)",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7560.jpg",
+ "identifier": "STA-7561",
+ "creator": {
+  "@type": "Person",
+  "name": "Chamberlain, W. G. (William Gunnison)"
+ },
+ "dateCreated": "1870",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Veta Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:The_Fort_Garland_extension_of_the_Denver_and_Rio_Grande_Railroad_crosses_the_summit_of_Veta_Pass_at_an_elevation_of_9339_feet._(...),_by_Chamberlain,_W._G._(William_Gunnison).jpg"
+}

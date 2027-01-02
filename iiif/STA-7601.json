@@ -1,0 +1,104 @@
+{
+ "@context": "http://iiif.io/api/presentation/3/context.json",
+ "id": "https://vrparlor.com/iiif/STA-7601.json",
+ "type": "Manifest",
+ "label": {
+  "none": [
+   "Hospital No. 5, formerly Female Academy, Beaufort, S.C, by Sam A. Cooley"
+  ]
+ },
+ "metadata": [
+  {
+   "label": {
+    "en": [
+     "Creator"
+    ]
+   },
+   "value": {
+    "none": [
+     "Sam A. Cooley"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Date"
+    ]
+   },
+   "value": {
+    "none": [
+     "1865"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "Place"
+    ]
+   },
+   "value": {
+    "none": [
+     "Beaufort, South Carolina"
+    ]
+   }
+  },
+  {
+   "label": {
+    "en": [
+     "License"
+    ]
+   },
+   "value": {
+    "none": [
+     "Public domain"
+    ]
+   }
+  }
+ ],
+ "rights": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "seeAlso": [
+  {
+   "id": "https://vrparlor.com/records/STA-7601.json",
+   "type": "Dataset",
+   "format": "application/json"
+  }
+ ],
+ "items": [
+  {
+   "id": "https://vrparlor.com/iiif/STA-7601/canvas/1",
+   "type": "Canvas",
+   "width": 1706,
+   "height": 694,
+   "items": [
+    {
+     "id": "https://vrparlor.com/iiif/STA-7601/annotationpage/1",
+     "type": "AnnotationPage",
+     "items": [
+      {
+       "id": "https://vrparlor.com/iiif/STA-7601/annotation/1",
+       "type": "Annotation",
+       "motivation": "painting",
+       "body": {
+        "id": "https://archive.org/download/stereogram-archive-images/rect/7600.jpg",
+        "type": "Image",
+        "format": "image/jpeg",
+        "width": 1706,
+        "height": 694,
+        "thumbnail": [
+         {
+          "id": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Hospital_No._5%2C_formerly_Female_Academy%2C_Beaufort%2C_S.C%2C_by_Sam_A._Cooley.jpg/1920px-Hospital_No._5%2C_formerly_Female_Academy%2C_Beaufort%2C_S.C%2C_by_Sam_A._Cooley.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+          "type": "Image",
+          "format": "image/jpeg"
+         }
+        ]
+       },
+       "target": "https://vrparlor.com/iiif/STA-7601/canvas/1"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

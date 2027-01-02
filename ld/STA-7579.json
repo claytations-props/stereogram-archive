@@ -1,0 +1,18 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7579.json",
+ "name": "General view from Mount Lincoln, by Thomas Houseworth & Co.",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7578.jpg",
+ "identifier": "STA-7579",
+ "creator": {
+  "@type": "Person",
+  "name": "Thomas Houseworth & Co."
+ },
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Lake, Napa and Sonoma Counties, California"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:General_view_from_Mount_Lincoln,_by_Thomas_Houseworth_%26_Co..jpg"
+}

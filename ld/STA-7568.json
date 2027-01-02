@@ -1,0 +1,16 @@
+{
+ "@context": "https://schema.org",
+ "@type": "Photograph",
+ "@id": "https://vrparlor.com/ld/STA-7568.json",
+ "name": "Veta Pass, Colorado. Elevation 9,339 feet above the level of the sea",
+ "contentUrl": "https://archive.org/download/stereogram-archive-images/rect/7567.jpg",
+ "identifier": "STA-7568",
+ "dateCreated": "1870",
+ "creditText": "New York Public Library",
+ "license": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "contentLocation": {
+  "@type": "Place",
+  "name": "Veta Pass, Colorado"
+ },
+ "sameAs": "https://commons.wikimedia.org/wiki/File:Veta_Pass,_Colorado._Elevation_9,339_feet_above_the_level_of_the_sea,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg"
+}
