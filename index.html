@@ -825,6 +825,17 @@ function render(){
     now, and while a query is in force, the query and how many
     items the list is showing. Visible text is unchanged. */
  $("#q").setAttribute("aria-label",state.q?"Search the archive by title, place, year, accession number, collection or series (currently \""+state.q+"\", showing "+currentList.length+(currentList.length===1?" item":" items")+")":"Search the archive by title, place, year, accession number, collection or series ("+DATA.length+(DATA.length===1?" item":" items")+")");
+ /* Round 35: the era and sort dropdowns read only "Filter by era"
+    and "Sort items" — their options carry counts and names, but
+    the controls themselves never named the choice in force, the
+    fault the Parlor set picker shed in round 34. Each names its
+    current choice and the list size now; the sort names the
+    Timeline date order while that view disables it. Visible
+    text is unchanged. */
+ const eraOpt=document.querySelector("#era option[value='"+state.era+"']");
+ $("#era").setAttribute("aria-label","Filter by era (currently "+(eraOpt?(eraOpt.dataset.base||eraOpt.textContent):state.era)+", showing "+currentList.length+(currentList.length===1?" item":" items")+")");
+ const sortOpt=document.querySelector("#sort option[value='"+(state.view==="timeline"?"timeline":state.sort)+"']");
+ $("#sort").setAttribute("aria-label","Sort items (currently "+(sortOpt?sortOpt.textContent:state.sort)+", "+currentList.length+(currentList.length===1?" item":" items")+")");
  const viewN=" ("+currentList.length+(currentList.length===1?" item":" items")+")";
  $("#vShelves").setAttribute("aria-label","Shelves view: "+ctx+viewN+" as catalogue cards");
  $("#vRegister").setAttribute("aria-label","Register view: "+ctx+viewN+" as a table");
