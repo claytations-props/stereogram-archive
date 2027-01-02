@@ -107,7 +107,7 @@ a{color:var(--brass)}
     <div class="cardinfo"><div class="setcrumb" id="setCrumb" role="status" aria-live="polite"></div><h2 id="ciTitle"></h2><div id="ciMeta"></div><div><a id="backLink" href="index.html">← Back to the flat gallery</a></div></div>
     <div class="controls">
       <label class="setpick">Set <select id="setSelect" aria-label="Choose a set"></select></label>
-      <label class="setpick">Find <input type="search" id="parlorSearch" aria-label="Search the parlor by title, place or year" placeholder="Title, place, year…" title="Press / to focus Find"></label>
+      <label class="setpick">Find <input type="search" id="parlorSearch" aria-label="Search the parlor by title, place, year, accession number, collection or series" placeholder="Title, place, year…" title="Press / to focus Find"></label>
       <button id="parlorSearchBtn" aria-label="Find a card by title, place or year">Find</button>
       <button id="parlorSearchClear" hidden aria-label="Clear the search" title="Clear the search">×</button>
       <button id="prev10Btn" aria-label="Jump back">«</button>
@@ -1057,6 +1057,14 @@ let searchSet=null;
 function syncParlorSearchLabels(){
   const input=document.getElementById('parlorSearch');
   const q=input?input.value.trim():'';
+  /* Round 35: the Find box itself still read only "Search the
+     parlor by title, place or year" after round 34 named the
+     button and its clear — it named neither the full fields
+     Find actually searches (accession number, collection, and
+     series too) nor how many cards it covers. It names both
+     now, and the query while one is in the box. Visible text
+     is unchanged. */
+  if(input)input.setAttribute('aria-label',q?'Search the parlor for "'+q+'" by title, place, year, accession number, collection or series':'Search the parlor by title, place, year, accession number, collection or series ('+DATA.length+(DATA.length===1?' card':' cards')+')');
   const btn=document.getElementById('parlorSearchBtn');
   if(btn)btn.setAttribute('aria-label',q?'Find cards matching "'+q+'" in the whole archive':'Find a card by title, place or year');
   const clr=document.getElementById('parlorSearchClear');
@@ -1837,7 +1845,7 @@ fetch('vr.json',{cache:'no-cache'}).then(r=>r.json()).then(items=>{
       else if(ix>=0)curPos=ix;
     }
   }
-  syncSetSwitcher();
+  syncSetSwitcher();syncParlorSearchLabels();
   setState(startBrowse?'browse':'reading');
   showPos(curPos);
   initMode();
