@@ -338,7 +338,7 @@ canvas#ana.show{display:block}
     <button class="btn" id="clearFilters" hidden>Clear search &amp; filters</button>
     <span class="viewtog"><button class="btn on" id="vShelves" aria-pressed="true">Shelves</button><button class="btn" id="vRegister" aria-pressed="false">Register</button><button class="btn" id="vTimeline" aria-pressed="false">Timeline</button></span>
     <button class="btn" id="surprise">Surprise me</button>
-    <a class="btn gold" href="vr.html">Enter the VR Parlor</a>
+    <a class="btn gold" id="enterParlor" href="vr.html">Enter the VR Parlor</a>
     <button class="btn" id="howBtn" aria-controls="how">How to view</button>
   </div>
   <div class="chips" id="chips"></div>
@@ -836,6 +836,12 @@ function render(){
  $("#era").setAttribute("aria-label","Filter by era (currently "+(eraOpt?(eraOpt.dataset.base||eraOpt.textContent):state.era)+", showing "+currentList.length+(currentList.length===1?" item":" items")+")");
  const sortOpt=document.querySelector("#sort option[value='"+(state.view==="timeline"?"timeline":state.sort)+"']");
  $("#sort").setAttribute("aria-label","Sort items (currently "+(sortOpt?sortOpt.textContent:state.sort)+", "+currentList.length+(currentList.length===1?" item":" items")+")");
+ /* Round 35: the toolbar's Parlor link named no size, so the
+    choice to leave the gallery for the room was made without
+    knowing whether it held a shelf or the whole catalog. It
+    names the catalog size now, synced in render. Visible text
+    is unchanged. */
+ $("#enterParlor").setAttribute("aria-label","Enter the VR Parlor ("+DATA.length+(DATA.length===1?" card":" cards")+")");
  const viewN=" ("+currentList.length+(currentList.length===1?" item":" items")+")";
  $("#vShelves").setAttribute("aria-label","Shelves view: "+ctx+viewN+" as catalogue cards");
  $("#vRegister").setAttribute("aria-label","Register view: "+ctx+viewN+" as a table");
