@@ -1,0 +1,69 @@
+{
+ "title": "The City of Trinidad, Colorado",
+ "place": "Trinidad, Colorado",
+ "year": "1870",
+ "sy": 1870,
+ "era": "mid",
+ "cats": [
+  "cities"
+ ],
+ "blurb": "",
+ "img": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_City_of_Trinidad%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+ "full": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_City_of_Trinidad%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+ "source": "https://commons.wikimedia.org/wiki/File:The_City_of_Trinidad,_Colorado,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+ "license": "Public domain",
+ "w": 760,
+ "h": 478,
+ "id": "STA-7560",
+ "rect": "rect/7559.jpg",
+ "coll": "Robert N. Dennis Collection",
+ "vert": 0.15,
+ "rot": 0.03,
+ "range": 1.16,
+ "f": 1.0,
+ "depth": "Gentle",
+ "va": 1.2297,
+ "px": {
+  "s": "https://upload.wikimedia.org/wikipedia/commons/7/7a/The_City_of_Trinidad%2C_Colorado%2C_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+  "ar": 1.2297,
+  "L": [
+   0.359211,
+   0.0,
+   0.132237,
+   0.0,
+   0.464435,
+   0.444561
+  ],
+  "R": [
+   0.364884,
+   -0.014232,
+   0.519969,
+   0.001905,
+   0.470696,
+   0.447656
+  ],
+  "g": [
+   1.0,
+   0.9529
+  ]
+ },
+ "cond": "Rectified 2026. Halves registered to 0.15% vertical error and 0.03° of rotation. Depth measured gentle (1.16% of frame width); hung in the VR Parlor at full size.",
+ "repository": "New York Public Library",
+ "collection_name": "Robert N. Dennis Collection of Stereoscopic Views",
+ "publisher": null,
+ "creator": null,
+ "creator_dates": null,
+ "facets": [
+  "cities"
+ ],
+ "publisher_series": null,
+ "date_edtf": "1870",
+ "date_start": 1870,
+ "date_end": 1870,
+ "rights_uri": "https://rightsstatements.org/vocab/NoC-US/1.0/",
+ "rights_basis": "Source record marks the work public domain (Wikimedia Commons license short name: Public domain). Rights URI assigned by rule: RightsStatements.org No Copyright - United States (NoC-US).",
+ "license_url": null,
+ "source_page_id": 10090607,
+ "source_revision_id": null,
+ "source_sha1": "e1a2a790a7b7da6a8ce7aeaf54d791b94c5d855d"
+}
