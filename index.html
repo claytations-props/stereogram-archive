@@ -1017,6 +1017,12 @@ function showCurrent(keepMode){
     assistive tech, naming no card — the fault the hero actions shed
     in round 29, one screen later. It names the card on display. */
  $("#vParlor").setAttribute("aria-label","View "+b.title+" in the VR Parlor");
+ /* Round 35: the five view-mode buttons named only their mode —
+    the last viewer controls naming no card after rounds 28-34
+    named Save, the step arrows, the jumps, full screen, and the
+    close. Each names the card it would show in that mode now,
+    synced here on every card change. Visible text is unchanged. */
+ document.querySelectorAll(".mode[data-m]").forEach(mb=>mb.setAttribute("aria-label",mb.textContent+": "+b.title));
  $("#vTitle").textContent=b.title;
  /* Round 28: the hash already names the card (#STA-####), but the tab
     and history title stayed the generic site title, so two open cards
