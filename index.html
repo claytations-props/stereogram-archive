@@ -325,7 +325,7 @@ canvas#ana.show{display:block}
 
 <div class="toolbar">
   <div class="trow">
-    <input type="search" id="q" aria-label="Search the archive" placeholder="Search falls, castles, war, the Moon..." title="Press / to focus the search box">
+    <input type="search" id="q" aria-label="Search the archive by title, place, year, accession number, collection or series" placeholder="Search falls, castles, war, the Moon..." title="Press / to focus the search box">
     <span id="idxNote" role="status" style="font-size:12px;color:var(--dim)"></span>
     <select id="era" aria-label="Filter by era"><option value="all">All eras</option><option value="early">1840s–1860s</option><option value="mid">1870s–1890s</option><option value="late">1900s–1920s</option><option value="undated">Undated</option></select>
     <!-- Round 20: the sort labels did not say what they sort. "Newest
@@ -818,6 +818,13 @@ function render(){
     list it would present. Each names the list, its size, and
     its presentation now, synced here in render so they follow
     every filter change. Visible text is unchanged. */
+ /* Round 35: the search box read only "Search the archive", naming
+    neither what it searches nor how much archive it covers — the
+    Parlor Find button shed that fault in round 34, its gallery
+    counterpart had not. It names the fields and the catalog size
+    now, and while a query is in force, the query and how many
+    items the list is showing. Visible text is unchanged. */
+ $("#q").setAttribute("aria-label",state.q?"Search the archive by title, place, year, accession number, collection or series (currently \""+state.q+"\", showing "+currentList.length+(currentList.length===1?" item":" items")+")":"Search the archive by title, place, year, accession number, collection or series ("+DATA.length+(DATA.length===1?" item":" items")+")");
  const viewN=" ("+currentList.length+(currentList.length===1?" item":" items")+")";
  $("#vShelves").setAttribute("aria-label","Shelves view: "+ctx+viewN+" as catalogue cards");
  $("#vRegister").setAttribute("aria-label","Register view: "+ctx+viewN+" as a table");
